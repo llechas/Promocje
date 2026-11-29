@@ -1,93 +1,33 @@
 {
-  "updated_at": "2026-11-28 23:29",
+  "updated_at": "2026-11-29 00:13",
   "deals": [
     {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/chude-mieso-mielone-z-szynki-wieprzowej-77560001.html",
-      "title": "Aldi: Chude mięso mielone z szynki wieprzowej",
-      "link": "https://www.aldi.pl/produkt-szczegoly/chude-mieso-mielone-z-szynki-wieprzowej-77560001.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "1+1 GRATIS • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/06_fresh-meat-fish/06-68_fresh-pork/06-68-05_fresh-ground-meat-pork/pl/77560001/0/7756_4.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "11,99 zł",
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/wentylator-do-trenazera-do-treningu-vacmaster-cardio54-1404349",
+      "title": "Wentylator do trenażera, do treningu: Vacmaster Cardio54",
+      "link": "https://www.pepper.pl/promocje/wentylator-do-trenazera-do-treningu-vacmaster-cardio54-1404349",
+      "published": "Sun, 29 Nov 2026 00:46:48 +0100",
+      "summary": "369,90zł Szukając wentylatora do trenażera AI podpowiedział mi ten model, widzę też był na pepperze, opinie ma pozytywne. Można teraz na stronie producenta kupić z blackfrajdejową zniżką 10%, dostawa gratis. Aha, może komuś się uda nieco t…",
+      "image_url": "https://static.pepper.pl/threads/raw/zmbvC/1404349_1/re/150x150/qt/55/1404349_1.jpg",
+      "price": "369,90zł",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
+      "merchant": "",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
       "discount_pct": 100,
       "savings_pln": 0.0,
-      "deal_score": 215.0,
+      "deal_score": 200.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Chude+mi%C4%99so+mielone+szynki",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wentylator+do+trena%C5%BCera+do+treningu",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-27 11:44",
-          "price": "11,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/papier-toaletowy-4-warstwowy-80133170000.html",
-      "title": "Aldi: Papier toaletowy 4-warstwowy",
-      "link": "https://www.aldi.pl/produkt-szczegoly/papier-toaletowy-4-warstwowy-80133170000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "1+1 GRATIS • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/16_household/16-10_paper-products/16-10-01_toilet-paper/pl/80133170000/0/8013317_4.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "24,99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 100,
-      "savings_pln": 0.0,
-      "deal_score": 215.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Papier+toaletowy+4-warstwowy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-27 11:44",
-          "price": "24,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/kawa-mielona-classic-intense-80066540000.html",
-      "title": "Aldi: Kawa mielona Classic Intense",
-      "link": "https://www.aldi.pl/produkt-szczegoly/kawa-mielona-classic-intense-80066540000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "1+1 GRATIS • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/03_breakfast/03-45_coffee-cocoa/03-45-02_filter-coffee/pl/80066540000/0/80066540000-0-1-DALLMAYR_INTENSE_KAWA_MIELONA_500G.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "45,99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 100,
-      "savings_pln": 0.0,
-      "deal_score": 215.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Kawa+mielona+Classic+Intense",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-27 11:44",
-          "price": "45,99 zł",
-          "note": "Aldi.pl"
+          "date": "2026-11-29 00:13",
+          "price": "369,90zł",
+          "note": "Pepper.pl"
         }
       ]
     },
@@ -157,32 +97,42 @@
       ]
     },
     {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/woda-mineralna-80216160000.html",
-      "title": "Aldi: Woda mineralna",
-      "link": "https://www.aldi.pl/produkt-szczegoly/woda-mineralna-80216160000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "4+2 GRATIS • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/10_non-alcoholic-beverages/10-05_water/10-05-01_water/pl/80216160000/0/8021616_1.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "3,29 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100411932",
+      "title": "LIVARNO® Szafka nocna z drzwiami żaluzjowymi (jasny dąb)",
+      "link": "https://www.lidl.pl/p/livarno-szafka-nocna-z-drzwiami-zaluzjowymi/p100411932002",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpc3e8028b5ae54a3ea41f588916a7cd0d.png",
+      "price": "89 zł",
+      "old_price": "299 zł",
+      "lowest_30d": "299 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Urządzanie/Meble/Stoliki nocne",
       "store_group": "Spożywcze i markety",
-      "discount_pct": 100,
-      "savings_pln": 0.0,
-      "deal_score": 200.0,
+      "discount_pct": 70,
+      "savings_pln": 210.0,
+      "deal_score": 150.5,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Woda+mineralna",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+Szafka+nocna+drzwiami+%C5%BCaluzjowymi",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-27 19:26",
-          "price": "3,29 zł",
-          "note": "Aldi.pl"
+          "date": "przed promocją",
+          "price": "299 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "299 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-27 12:54",
+          "price": "89 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -222,86 +172,6 @@
         {
           "date": "2026-11-28 03:44",
           "price": "23,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100408137",
-      "title": "PARKSIDE® Zestaw bitów i nasadek, 40 elementów",
-      "link": "https://www.lidl.pl/p/parkside-zestaw-bitow-i-nasadek-40-elementow/p100408137",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp2ebcd54866224af1bfdb6f4be9d7562d.jpg",
-      "price": "7,29 zł",
-      "old_price": "24,99 zł",
-      "lowest_30d": "24,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Warsztat/Warsztat/Wyposażenie warsztatu/Zestawy & walizki narzędziowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 70,
-      "savings_pln": 17.7,
-      "deal_score": 140.88,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Zestaw+bit%C3%B3w+nasadek+40",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "24,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "24,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 03:27",
-          "price": "7,29 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100406619",
-      "title": "PARKSIDE® Pistolet do kartuszy",
-      "link": "https://www.lidl.pl/p/parkside-pistolet-do-kartuszy/p100406619",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp3f404126776c48d99f925ce6e8303200.jpg",
-      "price": "5,99 zł",
-      "old_price": "19,99 zł",
-      "lowest_30d": "19,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Warsztat/Warsztat/Wyposażenie warsztatu/Narzędzia ręczne",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 70,
-      "savings_pln": 14.0,
-      "deal_score": 140.7,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Pistolet+do+kartuszy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "19,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "19,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-28 03:44",
-          "price": "5,99 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -383,166 +253,6 @@
           "date": "2026-11-27 11:44",
           "price": "819,50 zł",
           "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/maslo-polskie-extra-80134030000.html",
-      "title": "Aldi: Masło polskie extra",
-      "link": "https://www.aldi.pl/produkt-szczegoly/maslo-polskie-extra-80134030000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "-66% CO DRUGA SZT. • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/04_dairy/04-83_milk-cream-butter/04-83-04_butter-animal-fats/pl/80134030000/0/8013403-mlekovita-maslo-ekstra-01.jpg?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "1,99 zł",
-      "old_price": "5,99 zł",
-      "lowest_30d": "5,99 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 67,
-      "savings_pln": 4.0,
-      "deal_score": 134.2,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Mas%C5%82o+polskie+extra",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "5,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "5,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 11:44",
-          "price": "1,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/jaja-z-chowu-ekologicznego-90360001.html",
-      "title": "Aldi: Jaja z chowu ekologicznego",
-      "link": "https://www.aldi.pl/produkt-szczegoly/jaja-z-chowu-ekologicznego-90360001.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "-60% CO DRUGA SZT. • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/04_dairy/04-55_eggs/04-55-01_fresh-eggs/pl/90360001/0/9036_bio_jaja_eko_01.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "6,39 zł",
-      "old_price": "15,99 zł",
-      "lowest_30d": "15,99 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 60,
-      "savings_pln": 9.6,
-      "deal_score": 120.48,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Jaja+chowu+ekologicznego",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "15,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "15,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 11:44",
-          "price": "6,39 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/kaki-62060000.html",
-      "title": "Aldi: Kaki",
-      "link": "https://www.aldi.pl/produkt-szczegoly/kaki-62060000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "60% TANIEJ • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-07_exotic-fruits/pl/62060000/0/62060000-0-1-KAKI_SZT.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "1,99 zł",
-      "old_price": "4,99 zł",
-      "lowest_30d": "4,99 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 60,
-      "savings_pln": 3.0,
-      "deal_score": 120.15,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Kaki",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "4,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "4,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 11:44",
-          "price": "1,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/kielbasa-mysliwska-z-szynki-42430003.html",
-      "title": "Aldi: Kiełbasa myśliwska z szynki",
-      "link": "https://www.aldi.pl/produkt-szczegoly/kielbasa-mysliwska-z-szynki-42430003.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "-55% CO DRUGA SZT. • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-69_chilled-processed-meat/05-69-14_fermented-cured-smoked-sausages/pl/42430003/0/4243%20KIE%C5%81BASA%20MY%C5%9ALIWSKA%20270G_packshot.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "5,49 zł",
-      "old_price": "12,45 zł",
-      "lowest_30d": "12,45 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 56,
-      "savings_pln": 6.96,
-      "deal_score": 112.35,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Kie%C5%82basa+my%C5%9Bliwska+szynki",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "12,45 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "12,45 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 11:44",
-          "price": "5,49 zł",
-          "note": "Aldi.pl"
         }
       ]
     },
@@ -788,46 +498,6 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100413892",
-      "title": "LIVARNO® Pluszowe prześcieradło z gumką, 140-160 x 200 cm (zielony)",
-      "link": "https://www.lidl.pl/p/livarno-pluszowe-przescieradlo-z-gumka-140-160-x-200-cm/p100413892003",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpbbf15179537d47ffb090068ad107ab48.png",
-      "price": "24,99 zł",
-      "old_price": "49,99 zł",
-      "lowest_30d": "49,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Urządzanie/Łóżka i materace/Prześcieradła",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 50,
-      "savings_pln": 25.0,
-      "deal_score": 101.25,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+Pluszowe+prze%C5%9Bcierad%C5%82o+gumk%C4%85+140-160",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "49,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "49,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-28 03:44",
-          "price": "24,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:800013876",
       "title": "SILVERCREST® Zestaw 6 rolek folii do zgrzewarki próżniowej",
       "link": "https://www.lidl.pl/p/silvercrest-zestaw-6-rolek-folii-do-zgrzewarki-prozniowej/p800013876",
@@ -863,46 +533,6 @@
           "date": "2026-11-27 12:54",
           "price": "23,74 zł",
           "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/winerki-wieprzowe-z-cielecina-24300002.html",
-      "title": "Aldi: Winerki wieprzowe z cielęciną",
-      "link": "https://www.aldi.pl/produkt-szczegoly/winerki-wieprzowe-z-cielecina-24300002.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "-50% CO DRUGA SZT. • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-69_chilled-processed-meat/05-69-06_frankfurter-sausages/pl/24300002/0/2430%20WINERKI%20WIEPRZOWE%20Z%20CIEL%C4%98CIN%C4%84%20300G_packshot.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "5,99 zł",
-      "old_price": "11,99 zł",
-      "lowest_30d": "11,99 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 50,
-      "savings_pln": 6.0,
-      "deal_score": 100.3,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Winerki+wieprzowe+ciel%C4%99cin%C4%85",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "11,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "11,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 12:54",
-          "price": "5,99 zł",
-          "note": "Aldi.pl"
         }
       ]
     },
@@ -1267,44 +897,28 @@
       ]
     },
     {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/kawa-ziarnista-80044690000.html",
-      "title": "Aldi: Kawa ziarnista",
-      "link": "https://www.aldi.pl/produkt-szczegoly/kawa-ziarnista-80044690000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "-37% PRZY ZAKUPIE 2 SZT. • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/03_breakfast/03-45_coffee-cocoa/03-45-02_filter-coffee/pl/80044690000/0/8004469_dallmayr_home_barista_kawa_ziarnista_01.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "49,99 zł",
-      "old_price": "79,99 zł",
-      "lowest_30d": "79,99 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 38,
-      "savings_pln": 30.0,
-      "deal_score": 77.5,
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/kupony/mountain-warehouse-znizka-na-cyber-monday-1404347",
+      "title": "Mountain Warehouse zniżka na Cyber Monday",
+      "link": "https://www.pepper.pl/kupony/mountain-warehouse-znizka-na-cyber-monday-1404347",
+      "published": "Sun, 29 Nov 2026 00:44:44 +0100",
+      "summary": "Mountain Warehouse CYBER MONDAY -40% LUB WIĘCEJ na wszystkie produkty plus EXTRA -20% z kodem BFEXTRA20 Dodatkowe -20% zniżki uprawnia do otrzymania dodatkowych -20% zniżki na wszystkie produkty na stonie mountainwarehouse.com/pl, oraz w s…",
+      "image_url": "https://static.pepper.pl/merchants/raw/avatar/1594_2/re/352x352/qt/60/1594_2.jpg",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Mountain Warehouse",
+      "category": "Moda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 40,
+      "savings_pln": 0.0,
+      "deal_score": 80.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Kawa+ziarnista",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Mountain+Warehouse+zni%C5%BCka+na+Cyber",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "79,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "79,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 12:54",
-          "price": "49,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
+      "price_history": []
     },
     {
       "source": "Lidl.pl (Promocje)",
@@ -1343,46 +957,6 @@
           "date": "2026-11-26 04:33",
           "price": "38,99 zł",
           "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/pomidory-miesiste-61690000.html",
-      "title": "Aldi: Pomidory mięsiste",
-      "link": "https://www.aldi.pl/produkt-szczegoly/pomidory-miesiste-61690000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "37% TANIEJ • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-38_vegetables/08-38-03_tomatoes/pl/61690000/0/61690000-0-2-POMIDOR_MI%C4%98SISTY_KG.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440&label=generated&lang=pl_pl&labelh=86&labelpad=16",
-      "price": "9,99 zł",
-      "old_price": "15,99 zł",
-      "lowest_30d": "15,99 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 38,
-      "savings_pln": 6.0,
-      "deal_score": 76.3,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Pomidory+mi%C4%99siste",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "15,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "15,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 12:54",
-          "price": "9,99 zł",
-          "note": "Aldi.pl"
         }
       ]
     },
@@ -1497,86 +1071,6 @@
       ]
     },
     {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/awokado-hass-12150000.html",
-      "title": "Aldi: Awokado Hass",
-      "link": "https://www.aldi.pl/produkt-szczegoly/awokado-hass-12150000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "35% TANIEJ • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-12_avocados/pl/12150000/0/12150000-0-1-AWOKADO_HASS.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "4,49 zł",
-      "old_price": "6,99 zł",
-      "lowest_30d": "6,99 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 36,
-      "savings_pln": 2.5,
-      "deal_score": 72.12,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Awokado+Hass",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "6,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "6,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 12:54",
-          "price": "4,49 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/szynkaschab-ze-swiniobicia-47390002.html",
-      "title": "Aldi: Szynka/Schab ze świniobicia",
-      "link": "https://www.aldi.pl/produkt-szczegoly/szynkaschab-ze-swiniobicia-47390002.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "-36% CO DRUGA SZT. • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-69_chilled-processed-meat/05-69-12_sliced-meats-sliced-sausages/pl/47390002/0/4739%20SZYNKA_SCHAB%20MIX%2080G_packshot_schab.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "3,99 zł",
-      "old_price": "5,99 zł",
-      "lowest_30d": "5,99 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 36,
-      "savings_pln": 2.0,
-      "deal_score": 72.1,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Szynka+Schab+ze+%C5%9Bwiniobicia",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "5,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "5,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 12:54",
-          "price": "3,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100408048",
       "title": "SILVERCREST® Mini szybkowar do ryżu SRK 200 A1",
@@ -1612,6 +1106,46 @@
         {
           "date": "2026-11-25 03:26",
           "price": "45,49 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100397941",
+      "title": "PARKSIDE® Zestaw do naprawy laminatów i parkietów lub zestaw do naprawy płytek (Zestaw do naprawy parkietu/laminatu)",
+      "link": "https://www.lidl.pl/p/parkside-zestaw-do-naprawy-laminatow-i-parkietow-lub-zestaw-do-naprawy-plytek/p100397941002",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp573af9ccf6b74d1f88700b44f2584b29.jpg",
+      "price": "32,49 zł",
+      "old_price": "49,99 zł",
+      "lowest_30d": "49,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Warsztat/Budowa & remont/Wykładziny podłogowe/Listwy wykończeniowe, profile & akcesoria",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 35,
+      "savings_pln": 17.5,
+      "deal_score": 70.88,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Zestaw+do+naprawy+laminat%C3%B3w",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "49,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "49,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-27 12:54",
+          "price": "32,49 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -2047,126 +1581,6 @@
       ]
     },
     {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/paski-z-fileta-z-piersi-kurczaka-23440001.html",
-      "title": "Aldi: Paski z fileta z piersi kurczaka",
-      "link": "https://www.aldi.pl/produkt-szczegoly/paski-z-fileta-z-piersi-kurczaka-23440001.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "-29% PRZY ZAKUPIE 2 SZT. • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/06_fresh-meat-fish/06-67_fresh-poultry/06-67-04_fresh-poultry-goods-specialties/pl/23440001/0/2344_8.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "11,99 zł",
-      "old_price": "16,99 zł",
-      "lowest_30d": "16,99 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 29,
-      "savings_pln": 5.0,
-      "deal_score": 58.25,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Paski+fileta+piersi+kurczaka",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "16,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "16,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 12:54",
-          "price": "11,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/czekolada-mleczna-z-calymi-orzechami-laskowymi-37060000.html",
-      "title": "Aldi: Czekolada mleczna z całymi orzechami laskowymi",
-      "link": "https://www.aldi.pl/produkt-szczegoly/czekolada-mleczna-z-calymi-orzechami-laskowymi-37060000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "-28% PRZY ZAKUPIE 2 SZT. • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/11_snacking/11-41_chocolates/11-41-01_chocolate-bars/pl/37060000/0/37060000-0-1-CHOCEUR_NUTCRACKER_MLECZNA_OK.100G.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "4,99 zł",
-      "old_price": "6,99 zł",
-      "lowest_30d": "6,99 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 29,
-      "savings_pln": 2.0,
-      "deal_score": 58.1,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Czekolada+mleczna+ca%C5%82ymi+orzechami",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "6,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "6,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 12:54",
-          "price": "4,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/kielbasa-krakowska-z-piersia-z-gesi-80190400000.html",
-      "title": "Aldi: Kiełbasa krakowska z piersią z gęsi",
-      "link": "https://www.aldi.pl/produkt-szczegoly/kielbasa-krakowska-z-piersia-z-gesi-80190400000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "28% TANIEJ • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-69_chilled-processed-meat/05-69-14_fermented-cured-smoked-sausages/pl/80190400000/0/8019040-KIELBASA-KRAKOWASKA-Z-PIERSIA-GESI%20W-PLASTRACH-100G-01.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "4,99 zł",
-      "old_price": "6,99 zł",
-      "lowest_30d": "6,99 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 29,
-      "savings_pln": 2.0,
-      "deal_score": 58.1,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Kie%C5%82basa+krakowska+piersi%C4%85+g%C4%99si",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "6,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "6,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 12:54",
-          "price": "4,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:45175",
       "title": "Bella podpaski higieniczne, ze skrzydełkami",
@@ -2247,82 +1661,42 @@
       ]
     },
     {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/kielbasa-z-kaczka-80190390000.html",
-      "title": "Aldi: Kiełbasa z kaczką",
-      "link": "https://www.aldi.pl/produkt-szczegoly/kielbasa-z-kaczka-80190390000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "27% TANIEJ • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-69_chilled-processed-meat/05-69-14_fermented-cured-smoked-sausages/pl/80190390000/0/8019039_1.jpg?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "7,99 zł",
-      "old_price": "10,99 zł",
-      "lowest_30d": "10,99 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100400894",
+      "title": "PARKSIDE® Wiertarka udarowa PSBM 750 C3 z zestawem 74 akcesoriów",
+      "link": "https://www.lidl.pl/p/parkside-wiertarka-udarowa-psbm-750-c3-z-zestawem-74-akcesoriow/p100400894",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpc5b16a3dbea14773b377b5d13edb28af.jpg",
+      "price": "129 zł",
+      "old_price": "179 zł",
+      "lowest_30d": "179 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Warsztat/Warsztat/Narzędzia akumulatorowe & elektryczne/Wiertarki & akcesoria/Wiertarki udarowe",
       "store_group": "Spożywcze i markety",
       "discount_pct": 27,
-      "savings_pln": 3.0,
-      "deal_score": 54.15,
+      "savings_pln": 50.0,
+      "deal_score": 56.5,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Kie%C5%82basa+kaczk%C4%85",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Wiertarka+udarowa+PSBM+750",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
           "date": "przed promocją",
-          "price": "10,99 zł",
+          "price": "179 zł",
           "note": "przed promocją"
         },
         {
           "date": "30 dni przed obniżką",
-          "price": "10,99 zł",
+          "price": "179 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
           "date": "2026-11-27 12:54",
-          "price": "7,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/klementynki-62230000.html",
-      "title": "Aldi: Klementynki",
-      "link": "https://www.aldi.pl/produkt-szczegoly/klementynki-62230000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "25% TANIEJ • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-06_citrus/pl/62230000/0/62220000-0-3-MANDARYNKI_KG.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "19,99 zł",
-      "old_price": "26,99 zł",
-      "lowest_30d": "26,99 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 26,
-      "savings_pln": 7.0,
-      "deal_score": 52.35,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Klementynki",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "26,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "26,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 12:54",
-          "price": "19,99 zł",
-          "note": "Aldi.pl"
+          "price": "129 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -2827,46 +2201,6 @@
       ]
     },
     {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/mieso-z-uda-indyka-na-gulasz-23430001.html",
-      "title": "Aldi: Mięso z uda indyka na gulasz",
-      "link": "https://www.aldi.pl/produkt-szczegoly/mieso-z-uda-indyka-na-gulasz-23430001.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "-16% PRZY ZAKUPIE 2 SZT. • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/06_fresh-meat-fish/06-67_fresh-poultry/06-67-02_fresh-turkey/pl/23430001/0/2343_8_1.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "9,99 zł",
-      "old_price": "11,99 zł",
-      "lowest_30d": "11,99 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 17,
-      "savings_pln": 2.0,
-      "deal_score": 34.1,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Mi%C4%99so+uda+indyka+na",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "11,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "11,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 12:54",
-          "price": "9,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
       "source": "OBI.pl (Promocje)",
       "deal_id": "obi:6803555",
       "title": "Einhell Wyrzynarka TC-JS 18 Li-Solo 215x90x240mm",
@@ -3065,30 +2399,6 @@
           "note": "Lidl.pl"
         }
       ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/kopyto-merino-czapki-swetry-koszulki-12-i-darmowa-dostawa-1404300",
-      "title": "Kopyto - Merino - Czapki Swetry Koszulki - 12% i darmowa dostawa",
-      "link": "https://www.pepper.pl/kupony/kopyto-merino-czapki-swetry-koszulki-12-i-darmowa-dostawa-1404300",
-      "published": "Sat, 28 Nov 2026 23:02:41 +0100",
-      "summary": "• Wykonane z wełny merynosów • Wełna z certyfikatem RWS • Produkcja w Polsce",
-      "image_url": "https://www.pepper.pl/assets/img/default-voucher_ee5e5.svg",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 12,
-      "savings_pln": 0.0,
-      "deal_score": 24.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kopyto+Merino+Czapki+Swetry+Koszulki",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
     },
     {
       "source": "OBI.pl (Promocje)",
@@ -3874,16 +3184,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 13:30",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-28 14:37",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-28 14:37",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -3970,6 +3270,16 @@
         },
         {
           "date": "2026-11-28 23:29",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-28 23:29",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 00:13",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -3999,16 +3309,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 13:30",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-28 14:37",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-28 14:37",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -4095,6 +3395,16 @@
         },
         {
           "date": "2026-11-28 23:29",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-28 23:29",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 00:13",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -4154,16 +3464,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 14:37",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-28 14:37",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-28 15:35",
           "price": "20 zł",
           "note": "Pepco.pl"
@@ -4250,6 +3550,16 @@
         },
         {
           "date": "2026-11-28 23:29",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 00:13",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 00:13",
           "price": "50 zł",
           "note": "Pepco.pl"
         }
@@ -4317,6 +3627,186 @@
     },
     {
       "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/gra-moving-out-nintendo-switch-1404356",
+      "title": "Gra Moving Out (Nintendo Switch)",
+      "link": "https://www.pepper.pl/promocje/gra-moving-out-nintendo-switch-1404356",
+      "published": "Sun, 29 Nov 2026 01:12:22 +0100",
+      "summary": "10zł - Nintendo eShop Gotowi na ekscytującą karierę w branży meblarskiej? Jako świeżo upieczeni technicy ds. rozmieszczania i przenoszenia mebli, podejmiecie się zleceń na terenie całego miasta Packmore. Firma „Smooth Moves” może nie jest…",
+      "image_url": "https://static.pepper.pl/threads/raw/Dq1Q5/1404356_1/re/150x150/qt/55/1404356_1.jpg",
+      "price": "10zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Nintendo eShop",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+Moving+Out",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 00:13",
+          "price": "10zł",
+          "note": "Nintendo eShop"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/sonos-move-2-przenosny-glosnik-wi-fibt-bialy-z-baza-ladujaca-at-amazon-pl-1404354",
+      "title": "Sonos Move 2 przenośny głośnik Wi-Fi+BT (biały) z bazą ładującą @Amazon PL",
+      "link": "https://www.pepper.pl/promocje/sonos-move-2-przenosny-glosnik-wi-fibt-bialy-z-baza-ladujaca-at-amazon-pl-1404354",
+      "published": "Sun, 29 Nov 2026 01:09:42 +0100",
+      "summary": "1 568,79zł - Amazon.pl Obniżono właśnie cenę tylko na białą wersję. Głośnik przenośny, ale nie jestem pewien czy mobilny (3 kg) 24 godziny pracy na akumulatorze Wodoodporny (IP56) Odporność na upadki Wi-Fi Bluetooth® Automatyczna regulacja…",
+      "image_url": "https://static.pepper.pl/threads/raw/GVkBG/1404354_1/re/150x150/qt/55/1404354_1.jpg",
+      "price": "1 568,79zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Sonos+Move+przeno%C5%9Bny+g%C5%82o%C5%9Bnik+Wi-Fi%2BBT",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 00:13",
+          "price": "1 568,79zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/ekspres-cisnieniowy-philips-series-5400-lattego-ep544150-1404353",
+      "title": "Ekspres ciśnieniowy PHILIPS Series 5400 LatteGo EP5441/50",
+      "link": "https://www.pepper.pl/promocje/ekspres-cisnieniowy-philips-series-5400-lattego-ep544150-1404353",
+      "published": "Sun, 29 Nov 2026 01:09:21 +0100",
+      "summary": "1 488zł - Allegro Ekspres ciśnieniowy Philips Series 5400 LatteGo Ep5441/50 – Kawa jak z kawiarni w Twoim domu Ekspres ciśnieniowy Philips Series 5400 LatteGo Ep5441/50 to innowacyjne urządzenie, które pozwala przygotować perfekcyjne napoj…",
+      "image_url": "https://static.pepper.pl/threads/raw/dwBjv/1404353_1/re/150x150/qt/55/1404353_1.jpg",
+      "price": "1 488zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ekspres+ci%C5%9Bnieniowy+PHILIPS+Series+5400",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 00:13",
+          "price": "1 488zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/wielkie-otwarcie-pasibus-dolacza-do-g-city-targowek-w-warszawie-burgery-za-1-zl-1404352",
+      "title": "Wielkie otwarcie! Pasibus dołącza do G City Targówek w Warszawie > burgery za 1 zł",
+      "link": "https://www.pepper.pl/promocje/wielkie-otwarcie-pasibus-dolacza-do-g-city-targowek-w-warszawie-burgery-za-1-zl-1404352",
+      "published": "Sun, 29 Nov 2026 01:00:56 +0100",
+      "summary": "1zł Już 4 grudnia zapraszamy Was na otwarcie nowej restauracji Pasibusa w G City Targówek! Z tej okazji mamy dla Was aż trzy dni wyjątkowej promocji. (y) Od 4 do 6 grudnia możecie dorwać burgera Bebek za jedyne 1 zł! Jak skorzystać z promo…",
+      "image_url": "https://static.pepper.pl/threads/raw/4zrc6/1404352_1/re/150x150/qt/55/1404352_1.jpg",
+      "price": "1zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wielkie+otwarcie+Pasibus+do%C5%82%C4%85cza+do",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 00:13",
+          "price": "1zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/airtag-gen-2-jedna-sztuka-1404345",
+      "title": "Airtag gen 2 - jedna sztuka",
+      "link": "https://www.pepper.pl/promocje/airtag-gen-2-jedna-sztuka-1404345",
+      "published": "Sun, 29 Nov 2026 00:34:48 +0100",
+      "summary": "99,99zł - RTV Euro AGD Apple AirTag 2 – promocja Black Friday",
+      "image_url": "https://static.pepper.pl/threads/raw/0d4OX/1404345_1/re/150x150/qt/55/1404345_1.jpg",
+      "price": "99,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "RTV Euro AGD",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Airtag+gen+jedna+sztuka",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 00:13",
+          "price": "99,99zł",
+          "note": "RTV Euro AGD"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/ryzowar-sencor-srm-0650ss-1404343",
+      "title": "Ryżowar SENCOR SRM 0650SS",
+      "link": "https://www.pepper.pl/promocje/ryzowar-sencor-srm-0650ss-1404343",
+      "published": "Sun, 29 Nov 2026 00:28:22 +0100",
+      "summary": "129,99zł - Media Expert Techniczne Moc [W]: 350 Funkcje: Automatyczne wyłączanie, Regulacja temperatury, Minutnik Pojemność [l]: 0.6 Minutnik: Tak Regulacja temperatury: Tak Automatyczne wyłączanie: Tak Wskaźnik poziomu wody: Nie Wykonanie…",
+      "image_url": "https://static.pepper.pl/threads/raw/nIyaV/1404343_1/re/150x150/qt/55/1404343_1.jpg",
+      "price": "129,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Media Expert",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ry%C5%BCowar+SENCOR+SRM+0650SS",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 00:13",
+          "price": "129,99zł",
+          "note": "Media Expert"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
       "deal_id": "https://www.pepper.pl/promocje/podkaszarka-elektryczna-dedra-ded8696-kod-dziala-a-aplikacji-1404342",
       "title": "Podkaszarka elektryczna DEDRA DED8696 (kod działa w aplikacji)",
       "link": "https://www.pepper.pl/promocje/podkaszarka-elektryczna-dedra-ded8696-kod-dziala-a-aplikacji-1404342",
@@ -4351,7 +3841,7 @@
       "title": "BEZ KOŃCA. UWOLNIJ UMYSŁ I WYGRAJ WEWNĘTRZNĄ WOJNĘ Goggins DAVID",
       "link": "https://www.pepper.pl/promocje/bez-konca-uwolnij-umysl-i-wygraj-wewnetrzna-wojne-goggins-david-1404340",
       "published": "Sun, 29 Nov 2026 00:21:31 +0100",
-      "summary": "23,57zł - Amazon.pl Liczba stron: 288",
+      "summary": "23,57zł - Amazon.pl Liczba stron: 288 „BEZ KOŃCA. UWOLNIJ UMYSŁ I WYGRAJ WEWNĘTRZNĄ WOJNĘ” autorstwa Davida Gogginsa to książka dostępna na Amazon za 23,57. Wydana przez Galaktykę , ta pozycja ukazuje się 22 lutego 2024 roku. Jest napisana…",
       "image_url": "https://static.pepper.pl/threads/raw/o12Oh/1404340_1/re/150x150/qt/55/1404340_1.jpg",
       "price": "23,57zł",
       "old_price": "",
@@ -4921,216 +4411,6 @@
       ]
     },
     {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/audio-technica-atr2100x-usb-dynamiczny-mikrofon-do-podcastu-1404312",
-      "title": "Audio-Technica ATR2100x-USB C - dynamiczny mikrofon do podcastu",
-      "link": "https://www.pepper.pl/promocje/audio-technica-atr2100x-usb-dynamiczny-mikrofon-do-podcastu-1404312",
-      "published": "Sat, 28 Nov 2026 23:33:24 +0100",
-      "summary": "326,81zł - Amazon.pl Dla mnie zaletą jest USB-C i XLR Audio-Technica ATR2100x-USB C, dostępny na Amazon za 326.81, to dynamiczny mikrofon ręczny, który wyróżnia się podwójnym wyjściem: cyfrowym USB-C oraz analogowym XLR. Dzięki temu można…",
-      "image_url": "https://static.pepper.pl/threads/raw/jOOG7/1404312_1/re/150x150/qt/55/1404312_1.jpg",
-      "price": "326,81zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Audio-Technica+ATR2100x-USB+dynamiczny+mikrofon+do",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 23:29",
-          "price": "326,81zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/ksiazka-w-pulapce-niepokoju-jak-przechytrzyc-wlasny-mozg-i-przestac-sie-zamartwiac-wyd-uniwersytet-jagiellonski-w-opisie-inne-ksiazki-1404311",
-      "title": "Książka. W pułapce niepokoju: Jak przechytrzyć własny mózg i przestać się zamartwiać. Wyd. Uniwersytet Jagielloński. {w opisie inne ksiązki}",
-      "link": "https://www.pepper.pl/promocje/ksiazka-w-pulapce-niepokoju-jak-przechytrzyc-wlasny-mozg-i-przestac-sie-zamartwiac-wyd-uniwersytet-jagiellonski-w-opisie-inne-ksiazki-1404311",
-      "published": "Sat, 28 Nov 2026 23:29:10 +0100",
-      "summary": "32,79zł - Amazon.pl David A. Carbonell przystępnie i zajmująco tłumaczy, dlaczego stare, sztampowe strategie zwalczania lęku nie działają i czemu nasze wytężone wysiłki pozbycia się niepokoju zwykle kończą się porażką. Autor odwołuje się d…",
-      "image_url": "https://static.pepper.pl/threads/raw/BhixB/1404311_1/re/150x150/qt/55/1404311_1.jpg",
-      "price": "32,79zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Kultura i rozrywka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ksi%C4%85%C5%BCka+pu%C5%82apce+niepokoju+Jak+przechytrzy%C4%87",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 22:31",
-          "price": "32,79zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/alan-wake-2-edycja-deluxe-na-ps5-1404309",
-      "title": "Alan Wake 2 - Edycja Deluxe na PS5",
-      "link": "https://www.pepper.pl/promocje/alan-wake-2-edycja-deluxe-na-ps5-1404309",
-      "published": "Sat, 28 Nov 2026 23:20:11 +0100",
-      "summary": "104,99zł - Media Expert Cześć! Alan Wake 2 w Edycji Deluxe na PS5 jest teraz za 104,99 zł z kodem R2711-291126. Wpisz go przy zakupie w Media Expert — działa do 29.11.2026 do 23:59 i nie łączy się z innymi kodami. Dostawa jest darmowa. W 3…",
-      "image_url": "https://static.pepper.pl/threads/raw/QGg2O/1404309_1/re/150x150/qt/55/1404309_1.jpg",
-      "price": "104,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Media Expert",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Alan+Wake+Edycja+Deluxe+na",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 22:31",
-          "price": "104,99zł",
-          "note": "Media Expert"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/telewizor-qled-lg-50qned86a3c-50-cali-4k-uhd-2025-1404308",
-      "title": "Telewizor QLED LG 50QNED86A3C 50 cali 4K UHD 2025",
-      "link": "https://www.pepper.pl/promocje/telewizor-qled-lg-50qned86a3c-50-cali-4k-uhd-2025-1404308",
-      "published": "Sat, 28 Nov 2026 23:16:20 +0100",
-      "summary": "1 998zł - Morele.net LG QNED evo AI 50QNED86A3C Telewizor 127 cm (50\") 4K Ultra HD Smart TV Wi-Fi Czarny LG QNED evo AI 50QNED86A3C. Długość przekątnej ekranu: 127 cm (50\"), Rozdzielczość: 3840 x 2160 px, Typ HD: 4K Ultra HD, Technologia w…",
-      "image_url": "https://static.pepper.pl/threads/raw/rDFLE/1404308_1/re/150x150/qt/55/1404308_1.jpg",
-      "price": "1 998zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Morele.net",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Telewizor+QLED+LG+50QNED86A3C+50",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 22:31",
-          "price": "1 998zł",
-          "note": "Morele.net"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/mis-obciazeniowy-15-kg-dla-dzieci-i-doroslych-1404306",
-      "title": "Miś obciążeniowy 1,5 kg dla dzieci i dorosłych",
-      "link": "https://www.pepper.pl/promocje/mis-obciazeniowy-15-kg-dla-dzieci-i-doroslych-1404306",
-      "published": "Sat, 28 Nov 2026 23:08:29 +0100",
-      "summary": "49,99zł - Amazon.pl Miś obciążeniowy pomaga dziecku (i nie tylko) wyciszyć emocje, zmniejszyć napięcie i poczuć głębszy spokój dzięki delikatnemu, równomiernemu naciskowi (stymulacja proprioceptywna / głęboki ucisk). Na Allegro nie znalazł…",
-      "image_url": "https://static.pepper.pl/threads/raw/FIQuk/1404306_1/re/150x150/qt/55/1404306_1.jpg",
-      "price": "49,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Mi%C5%9B+obci%C4%85%C5%BCeniowy+kg+dla+dzieci",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 22:31",
-          "price": "49,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/odkamieniacz-2-litry-1404305",
-      "title": "Odkamieniacz 2 litry, Pure Nest",
-      "link": "https://www.pepper.pl/promocje/odkamieniacz-2-litry-1404305",
-      "published": "Sat, 28 Nov 2026 23:04:47 +0100",
-      "summary": "54,05zł - Allegro Mam, używam, po co przepłacać.",
-      "image_url": "https://static.pepper.pl/threads/raw/kM8ml/1404305_1/re/150x150/qt/55/1404305_1.jpg",
-      "price": "54,05zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Odkamieniacz+litry+Pure+Nest",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 22:31",
-          "price": "54,05zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/motocykle-junak-na-wyprzedazy-junak-m15-125-za-14999-racer-125-za-7499-rsl-125-abs-za-11999-m12-vintage-abs-za-11499-1404303",
-      "title": "Motocykle Junak na wyprzedaży: Junak M15 125 za 14999, RACER 125 za 7499, RSL 125 ABS za 11999, M12 Vintage ABS za 11499",
-      "link": "https://www.pepper.pl/promocje/motocykle-junak-na-wyprzedazy-junak-m15-125-za-14999-racer-125-za-7499-rsl-125-abs-za-11999-m12-vintage-abs-za-11499-1404303",
-      "published": "Sat, 28 Nov 2026 22:59:35 +0100",
-      "summary": "14 999zł Dobre obniżki na Junak'i :) Junak M15 125: https://www.junak.com.pl/katalog/motocykle/junak-m15-125/ 14.999 zł Junak RACER 125: https://www.junak.com.pl/katalog/motocykle/junak-125-racer/ 7499zł Junak RSL 125 ABS https://www.junak…",
-      "image_url": "https://static.pepper.pl/threads/raw/PvwWo/1404303_1/re/150x150/qt/55/1404303_1.jpg",
-      "price": "14 999zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Motoryzacja",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Motocykle+Junak+na+wyprzeda%C5%BCy+Junak",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 22:31",
-          "price": "14 999zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
       "source": "ŁowcyChin.pl",
       "deal_id": "https://www.lowcychin.pl/?p=212574",
       "title": "Odkurzacz pionowy ze stacją ILIFE H90 Pro z Polski za $103.93 / ~420zł",
@@ -5427,336 +4707,6 @@
           "date": "2026-11-27 19:26",
           "price": "$44.18",
           "note": "Aliexpress.com"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/czekolada-do-picia-80251130000.html",
-      "title": "Aldi: Czekolada do picia",
-      "link": "https://www.aldi.pl/produkt-szczegoly/czekolada-do-picia-80251130000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/03_breakfast/03-45_coffee-cocoa/03-45-04_powder-mixes/pl/80251130000/0/80251130000-0-1-MOSER_ROTH_CZEKOLADA_DO_PICIA_275G.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "13,99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Czekolada+do+picia",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-27 14:12",
-          "price": "13,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/przekaski-dla-kota-80213660000.html",
-      "title": "Aldi: Przekąski dla kota",
-      "link": "https://www.aldi.pl/produkt-szczegoly/przekaski-dla-kota-80213660000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/16_household/16-85_pet-food/16-85-02_cat-food/pl/80213660000/0/80213660000-0-1-KREMOWA_PRZEK%C4%84SKA_DLA_KOTA_12X16G.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "11,99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Przek%C4%85ski+dla+kota",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-27 14:12",
-          "price": "11,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/goferki-o-smaku-cynamonowym-80245490000.html",
-      "title": "Aldi: Goferki o smaku cynamonowym",
-      "link": "https://www.aldi.pl/produkt-szczegoly/goferki-o-smaku-cynamonowym-80245490000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/11_snacking/11-42_biscuits/11-42-02_wafers/pl/80245490000/0/80245490000-0-2-BISCOTTO_GOFERKI_CYNAMONOWE_400G.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "13,99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Goferki+smaku+cynamonowym",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-27 14:12",
-          "price": "13,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/marynowane-oliwki-bez-pestek-80259260000.html",
-      "title": "Aldi: Marynowane oliwki bez pestek",
-      "link": "https://www.aldi.pl/produkt-szczegoly/marynowane-oliwki-bez-pestek-80259260000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-73_chilled-accompaniments/05-73-01_delicatessen-food/pl/80259260000/0/80259260000-0-1-OLIWKI_MIX_100_G.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "4,49 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Marynowane+oliwki+bez+pestek",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-27 14:12",
-          "price": "4,49 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/karp-wedzony-37230001.html",
-      "title": "Aldi: Karp wędzony",
-      "link": "https://www.aldi.pl/produkt-szczegoly/karp-wedzony-37230001.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-71_chilled-processed-fish/05-71-01_fish-seafood/pl/37230001/0/37230001-0-1-KARP_W%C4%98DZONY_KG.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "59,90 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Karp+w%C4%99dzony",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-27 14:12",
-          "price": "59,90 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/pierogi-z-kapusta-i-grzybami-26040001.html",
-      "title": "Aldi: Pierogi z kapustą i grzybami",
-      "link": "https://www.aldi.pl/produkt-szczegoly/pierogi-z-kapusta-i-grzybami-26040001.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-72_chilled-prepared-food/05-72-01_ready-meals/pl/26040001/0/26040001-0-1-PIEROGI_Z_KAPUST%C4%84_I_GRZYBAMI_400G.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "7,49 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Pierogi+kapust%C4%85+grzybami",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-27 14:12",
-          "price": "7,49 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/pstrag-lososiowy-wedzony-w-kawalku-80170500000.html",
-      "title": "Aldi: Pstrąg łososiowy wędzony w kawałku",
-      "link": "https://www.aldi.pl/produkt-szczegoly/pstrag-lososiowy-wedzony-w-kawalku-80170500000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-71_chilled-processed-fish/05-71-01_fish-seafood/pl/80170500000/0/80170500000-0-1-PSTR%C4%84G_%C5%81OS._W%C4%98DZONY_W_KAWA%C5%81KU_KG.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "99,90 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Pstr%C4%85g+%C5%82ososiowy+w%C4%99dzony+kawa%C5%82ku",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-27 14:12",
-          "price": "99,90 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/chleb-rustykalny-z-ziarnami-80238440000.html",
-      "title": "Aldi: Chleb rustykalny z ziarnami",
-      "link": "https://www.aldi.pl/produkt-szczegoly/chleb-rustykalny-z-ziarnami-80238440000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "AKCJA • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/02_bakery/02-56_bake-off/02-56-03_special-bread/pl/80238440000/0/kornkraft%20530g%20RGB.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "5,99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Chleb+rustykalny+ziarnami",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-27 14:12",
-          "price": "5,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/przekaska-z-nadzieniem-pomidorowym-80264290000.html",
-      "title": "Aldi: Przekąska z nadzieniem pomidorowym",
-      "link": "https://www.aldi.pl/produkt-szczegoly/przekaska-z-nadzieniem-pomidorowym-80264290000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "AKCJA • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/02_bakery/02-56_bake-off/02-56-04_savoury-snacks/pl/80264290000/0/10250899_GF%20342_Tomato-Franz%20115g_Standard.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "3,49 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Przek%C4%85ska+nadzieniem+pomidorowym",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-27 14:12",
-          "price": "3,49 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/szynka-serrano-xxl-80060520000.html",
-      "title": "Aldi: Szynka serrano XXL",
-      "link": "https://www.aldi.pl/produkt-szczegoly/szynka-serrano-xxl-80060520000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "AKCJA • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/pds-asset-migration/8006052/pl/8006052-szynka-serrano-xxl-01.jpg?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "21,99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Szynka+serrano+XXL",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-27 14:12",
-          "price": "21,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/kabanosy-xxl-80011190000.html",
-      "title": "Aldi: Kabanosy XXL",
-      "link": "https://www.aldi.pl/produkt-szczegoly/kabanosy-xxl-80011190000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "AKCJA • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-69_chilled-processed-meat/05-69-18_meat-other/pl/80011190000/0/8001119-KABANOSY-WEDLINIARNIA-PREMIUM-215G-01.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "9,99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Kabanosy+XXL",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-27 14:12",
-          "price": "9,99 zł",
-          "note": "Aldi.pl"
         }
       ]
     },
@@ -7312,6 +6262,30 @@
     },
     {
       "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000493223",
+      "title": "MG HOME",
+      "link": "https://home.biedronka.pl/mg-home-zestaw-nozy-w-bloku-mg-home-rose-gold-7-elementow-z-nozyczkami-000000000000493223.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw3a462521/images/hi-res/493223_6MOOD2.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000687311",
       "title": "DREAME",
       "link": "https://home.biedronka.pl/dreame-urzadzenie-do-stylizacji-wlosow-dreame-dazzle-1400-w-zlota-000000000000687311.html",
@@ -7503,30 +6477,6 @@
       "price_history": []
     },
     {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000760306",
-      "title": "HUSLOG",
-      "link": "https://home.biedronka.pl/huslog-czajnik-elektryczny-huslog-17-l-1850-2200-w-czarny-000000000000760306.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwfcdc4a6f/images/hi-res/760306_8.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HUSLOG",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:2119345",
       "title": "French Avenue woda perfumowana unisex",
@@ -7549,16 +6499,6 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
-        {
-          "date": "2026-11-28 13:30",
-          "price": "179,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 14:37",
-          "price": "159,99 zł",
-          "note": "Rossmann.pl"
-        },
         {
           "date": "2026-11-28 14:37",
           "price": "179,99 zł",
@@ -7648,130 +6588,45 @@
           "date": "2026-11-28 23:29",
           "price": "159,99 zł",
           "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 23:29",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 00:13",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:137794",
-      "title": "Calvin Klein woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Calvin-Klein-Obsession-woda-perfumowana-dla-kobiet-100-ml,137794,13266",
+      "deal_id": "rossmann:189586",
+      "title": "Rabanne woda toaletowa dla mężczyzn",
+      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Rabanne-Invictus-woda-toaletowa-dla-mezczyzn-100-ml,189586,13260",
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/137794_360_350_1780470333.webp",
-      "price": "149,99 zł",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/189586_360_350_1782294024.webp",
+      "price": "419,99 zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
+      "category": "Mężczyzna-Perfumy męskie-Wody toaletowe",
       "store_group": "Odzież i uroda",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Calvin+Klein+woda+perfumowana+dla",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Rabanne+woda+toaletowa+dla+m%C4%99%C5%BCczyzn",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 12:11",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 12:11",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 13:30",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 13:30",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 14:37",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 14:37",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 15:35",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 15:35",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 16:36",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 16:36",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 17:33",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 17:33",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 18:31",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 18:31",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 19:42",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 20:36",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 20:36",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 21:32",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 21:32",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 22:31",
-          "price": "149,99 zł",
+          "date": "2026-11-26 05:50",
+          "price": "419,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -7800,11 +6655,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 08:06",
-          "price": "67,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 13:30",
           "price": "94,99 zł",
           "note": "Rossmann.pl"
@@ -7891,6 +6741,16 @@
         },
         {
           "date": "2026-11-28 23:29",
+          "price": "67,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 23:29",
+          "price": "94,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 00:13",
           "price": "67,99 zł",
           "note": "Rossmann.pl"
         }
@@ -8023,125 +6883,125 @@
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:2121603",
-      "title": "French Avenue woda perfumowana unisex",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/French-Avenue-Vulcan-Feu-woda-perfumowana-unisex-100-ml,2121603,13279",
+      "deal_id": "rossmann:137794",
+      "title": "Calvin Klein woda perfumowana dla kobiet",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Calvin-Klein-Obsession-woda-perfumowana-dla-kobiet-100-ml,137794,13266",
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2121603_360_350_1782515173.webp",
-      "price": "179,99 zł",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/137794_360_350_1780470333.webp",
+      "price": "149,99 zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy unisex-Wody perfumowane",
+      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
       "store_group": "Odzież i uroda",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-French+Avenue+woda+perfumowana+unisex",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Calvin+Klein+woda+perfumowana+dla",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 14:37",
-          "price": "159,99 zł",
+          "date": "2026-11-28 13:30",
+          "price": "129,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 13:30",
+          "price": "149,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 14:37",
-          "price": "179,99 zł",
+          "price": "129,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 14:37",
+          "price": "149,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 15:35",
-          "price": "159,99 zł",
+          "price": "129,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 15:35",
-          "price": "179,99 zł",
+          "price": "149,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 16:36",
-          "price": "159,99 zł",
+          "price": "129,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 16:36",
-          "price": "179,99 zł",
+          "price": "149,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 17:33",
-          "price": "159,99 zł",
+          "price": "129,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 17:33",
-          "price": "179,99 zł",
+          "price": "149,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 18:31",
-          "price": "159,99 zł",
+          "price": "129,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 18:31",
-          "price": "179,99 zł",
+          "price": "149,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 19:42",
-          "price": "159,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 19:42",
-          "price": "179,99 zł",
+          "price": "129,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 20:36",
-          "price": "159,99 zł",
+          "price": "149,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 20:36",
-          "price": "179,99 zł",
+          "price": "129,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 21:32",
-          "price": "159,99 zł",
+          "price": "149,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 21:32",
-          "price": "179,99 zł",
+          "price": "129,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 22:31",
-          "price": "159,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 22:31",
-          "price": "179,99 zł",
+          "price": "149,99 zł",
           "note": "Rossmann.pl"
         },
         {
           "date": "2026-11-28 23:29",
-          "price": "159,99 zł",
+          "price": "129,99 zł",
           "note": "Rossmann.pl"
         },
         {
-          "date": "2026-11-28 23:29",
-          "price": "179,99 zł",
+          "date": "2026-11-29 00:13",
+          "price": "149,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -8178,30 +7038,125 @@
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:2076966",
-      "title": "Lattafa woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Lattafa-Yara-Tous-woda-perfumowana-dla-kobiet-100-ml,2076966,13266",
+      "deal_id": "rossmann:2121603",
+      "title": "French Avenue woda perfumowana unisex",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/French-Avenue-Vulcan-Feu-woda-perfumowana-unisex-100-ml,2121603,13279",
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2076966_360_350_1782526717.webp",
-      "price": "109,99 zł",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2121603_360_350_1782515173.webp",
+      "price": "179,99 zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
+      "category": "Perfumy-Perfumy unisex-Wody perfumowane",
       "store_group": "Odzież i uroda",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lattafa+woda+perfumowana+dla+kobiet",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-French+Avenue+woda+perfumowana+unisex",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-27 14:12",
-          "price": "109,99 zł",
+          "date": "2026-11-28 15:35",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 15:35",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 16:36",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 16:36",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 17:33",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 17:33",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 18:31",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 18:31",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 19:42",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 19:42",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 20:36",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 20:36",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 21:32",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 21:32",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 22:31",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 22:31",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 23:29",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-28 23:29",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 00:13",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 00:13",
+          "price": "179,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -8229,16 +7184,6 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
-        {
-          "date": "2026-11-28 08:06",
-          "price": "67,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 13:30",
-          "price": "94,99 zł",
-          "note": "Rossmann.pl"
-        },
         {
           "date": "2026-11-28 14:37",
           "price": "67,99 zł",
@@ -8326,6 +7271,16 @@
         },
         {
           "date": "2026-11-28 23:29",
+          "price": "94,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 00:13",
+          "price": "67,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 00:13",
           "price": "94,99 zł",
           "note": "Rossmann.pl"
         }
@@ -8488,6 +7443,36 @@
     },
     {
       "source": "Rossmann.pl",
+      "deal_id": "rossmann:2076966",
+      "title": "Lattafa woda perfumowana dla kobiet",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Lattafa-Yara-Tous-woda-perfumowana-dla-kobiet-100-ml,2076966,13266",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2076966_360_350_1782526717.webp",
+      "price": "109,99 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lattafa+woda+perfumowana+dla+kobiet",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-27 14:12",
+          "price": "109,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
       "deal_id": "rossmann:417606",
       "title": "Dolce & Gabbana woda toaletowa dla kobiet",
       "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Dolce-Gabbana-Light-Blue-woda-toaletowa-dla-kobiet-25-ml,417606,13267",
@@ -8517,36 +7502,6 @@
         {
           "date": "2026-11-27 18:17",
           "price": "199,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:403357",
-      "title": "Guess woda toaletowa dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Guess-Seductive-Red-woda-toaletowa-dla-kobiet-50-ml,403357,13267",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/403357_360_350_1782499396.webp",
-      "price": "129,99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody toaletowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Guess+woda+toaletowa+dla+kobiet",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 19:42",
-          "price": "129,99 zł",
           "note": "Rossmann.pl"
         }
       ]
