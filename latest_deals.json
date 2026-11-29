@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 02:45",
+  "updated_at": "2026-11-29 03:47",
   "deals": [
     {
       "source": "Pepper.pl",
@@ -172,6 +172,41 @@
         {
           "date": "2026-11-28 03:44",
           "price": "23,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100407481",
+      "title": "PARKSIDE® Zestaw 12 taśm izolacyjnych",
+      "link": "https://www.lidl.pl/p/parkside-zestaw-12-tasm-izolacyjnych/p100407481",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp5e8356f3beba4f598c7eb9a4687766f6.jpg",
+      "price": "5,99 zł",
+      "old_price": "19,99 zł",
+      "lowest_30d": "19,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Warsztat/Warsztat/Wyposażenie warsztatu/Materiały warsztatowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 70,
+      "savings_pln": 14.0,
+      "deal_score": 140.7,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Zestaw+12+ta%C5%9Bm+izolacyjnych",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "19,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-29 03:47",
+          "price": "5,99 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -378,46 +413,6 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100356527",
-      "title": "REMINGTON Trymer do włosów i zarostu Edge Personal Groomer PG6032",
-      "link": "https://www.lidl.pl/p/remington-trymer-do-wlosow-i-zarostu-edge-personal-groomer-pg6032/p100356527",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp41beaa6ddefa4f12830d89d3df396e81.jpeg",
-      "price": "59 zł",
-      "old_price": "119 zł",
-      "lowest_30d": "119 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Zdrowie & uroda/Uroda/Pielęgnacja ciała/Golarki",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 50,
-      "savings_pln": 60.0,
-      "deal_score": 103.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-REMINGTON+Trymer+do+w%C5%82os%C3%B3w+zarostu",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "119 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "119 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 03:27",
-          "price": "59 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100413892",
       "title": "LIVARNO® Pluszowe prześcieradło z gumką, 140-160 x 200 cm (Ciemnoszary)",
       "link": "https://www.lidl.pl/p/livarno-pluszowe-przescieradlo-z-gumka-140-160-x-200-cm/p100413892002",
@@ -492,46 +487,6 @@
         {
           "date": "2026-11-27 12:54",
           "price": "23,74 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100408919",
-      "title": "LIVARNO® Poduszka, 80 x 70 cm",
-      "link": "https://www.lidl.pl/p/livarno-poduszka-80-x-70-cm/p100408919",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp6c0a9962e77d4592ad34170aee830d70.jpg",
-      "price": "22,49 zł",
-      "old_price": "44,99 zł",
-      "lowest_30d": "44,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Urządzanie/Łóżka i materace/Poduszki/Poduszki syntetyczne",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 50,
-      "savings_pln": 22.5,
-      "deal_score": 101.12,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+Poduszka+80+70+cm",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "44,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "44,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 10:45",
-          "price": "22,49 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -738,6 +693,41 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100409172",
+      "title": "LIVARNO® Kołdra pikowana całoroczna, 160 x 200 cm",
+      "link": "https://www.lidl.pl/p/livarno-koldra-pikowana-caloroczna-160-x-200-cm/p100409172",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpd08a169cd8ea44c18085034f9e31a379.jpg",
+      "price": "71 zł",
+      "old_price": "119 zł",
+      "lowest_30d": "119 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Urządzanie/Łóżka i materace/Kołdry/Koce z mikrofibry",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 40,
+      "savings_pln": 48.0,
+      "deal_score": 82.4,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+Ko%C5%82dra+pikowana+ca%C5%82oroczna+160",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "119 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-29 03:47",
+          "price": "71 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100409102",
       "title": "SILVERCREST® Opiekacz 3 w 1, 750 W, SSMW 750 E1",
       "link": "https://www.lidl.pl/p/silvercrest-opiekacz-3-w-1-750-w-ssmw-750-e1/p100409102",
@@ -772,46 +762,6 @@
         {
           "date": "2026-11-27 12:54",
           "price": "59 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100406627",
-      "title": "SILVERCREST® Elektryczna tarka do warzyw, 150 W",
-      "link": "https://www.lidl.pl/p/silvercrest-elektryczna-tarka-do-warzyw-150-w/p100406627",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpb7cc1d1f3ad64ee3bbebd99ad671750e.jpg",
-      "price": "59,99 zł",
-      "old_price": "99,99 zł",
-      "lowest_30d": "99,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Elektryczne rozdrabniacze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 40,
-      "savings_pln": 40.0,
-      "deal_score": 82.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Elektryczna+tarka+do+warzyw",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "99,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "99,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-28 03:44",
-          "price": "59,99 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -921,46 +871,6 @@
       "price_history": []
     },
     {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100409419",
-      "title": "TRONIC® Ceramiczny termowentylator TKHL 1200 B1",
-      "link": "https://www.lidl.pl/p/tronic-ceramiczny-termowentylator-tkhl-1200-b1/p100409419",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp0c755e929bc0463780dab56ff12d5e78.jpg",
-      "price": "38,99 zł",
-      "old_price": "63,90 zł",
-      "lowest_30d": "63,90 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Kuchnia/Dom/Grzejniki wentylatorowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 38,
-      "savings_pln": 24.91,
-      "deal_score": 77.25,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-TRONIC+Ceramiczny+termowentylator+TKHL+1200",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "63,90 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "63,90 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-26 04:33",
-          "price": "38,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
       "source": "Dino (Promocje)",
       "deal_id": "dino:mandarynka kg",
       "title": "Dino: Mandarynka kg",
@@ -1027,46 +937,6 @@
           "date": "2026-11-27 04:35",
           "price": "459 zł",
           "note": "OBI.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100405852",
-      "title": "SILVERCREST® Wolnowar",
-      "link": "https://www.lidl.pl/p/silvercrest-wolnowar/p100405852",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp06a078fd239a47d1b55483a5e1797854.jpg",
-      "price": "96,85 zł",
-      "old_price": "149 zł",
-      "lowest_30d": "149 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Inne sprzęty elektryczne",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 35,
-      "savings_pln": 52.15,
-      "deal_score": 72.61,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Wolnowar",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "149 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "149 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-28 04:50",
-          "price": "96,85 zł",
-          "note": "Lidl.pl"
         }
       ]
     },
@@ -1192,6 +1062,46 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100405104",
+      "title": "W5 Zestaw ściereczek kuchennych i ręczników, 5 szt. (Czerwony/szary)",
+      "link": "https://www.lidl.pl/p/w5-zestaw-sciereczek-kuchennych-i-recznikow-5-szt/p100405104002",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpaa491ee3fa434bbca0e346cf8e9e3560.jpg",
+      "price": "19,49 zł",
+      "old_price": "29,99 zł",
+      "lowest_30d": "29,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Kuchnia/Nakrycia stołowe/Ręczniki kuchenne",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 35,
+      "savings_pln": 10.5,
+      "deal_score": 70.53,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-W5+Zestaw+%C5%9Bciereczek+kuchennych+r%C4%99cznik%C3%B3w",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "29,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "29,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-25 03:26",
+          "price": "19,49 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100408336",
       "title": "SILVERCREST® Grill kontaktowy 3 w 1, 2000 W",
       "link": "https://www.lidl.pl/p/silvercrest-grill-kontaktowy-3-w-1-2000-w/p100408336",
@@ -1302,40 +1212,35 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100406343",
-      "title": "LIVARNO® Wózek kuchenny wnękowy bambusowy",
-      "link": "https://www.lidl.pl/p/livarno-wozek-kuchenny-wnekowy-bambusowy/p100406343",
+      "deal_id": "lidl:100411842",
+      "title": "BIALETTI Zestaw filiżanek do espresso",
+      "link": "https://www.lidl.pl/p/bialetti-zestaw-filizanek-do-espresso/p100411842",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp3bc7b4b628d2414ebcc769fef0d3c5c8.jpg",
-      "price": "54,99 zł",
-      "old_price": "79,50 zł",
-      "lowest_30d": "79,50 zł",
+      "image_url": "https://www.lidl.pl/assets/gcp9c146e6524e9469882bded214aab27a0.jpg",
+      "price": "69,30 zł",
+      "old_price": "99 zł",
+      "lowest_30d": "99 zł",
       "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Urządzanie/Akcesoria/Regał kuchenny na kółkach",
+      "category": "Kategorie/Dom & Kuchnia/Naczynia i Sztućce/Porcelana/Filiżanki & kubki",
       "store_group": "Spożywcze i markety",
       "discount_pct": 30,
-      "savings_pln": 24.51,
-      "deal_score": 61.23,
+      "savings_pln": 29.7,
+      "deal_score": 61.48,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+W%C3%B3zek+kuchenny+wn%C4%99kowy+bambusowy",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-BIALETTI+Zestaw+fili%C5%BCanek+do+espresso",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "79,50 zł",
-          "note": "przed promocją"
-        },
-        {
           "date": "30 dni przed obniżką",
-          "price": "79,50 zł",
+          "price": "99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-11-27 12:54",
-          "price": "54,99 zł",
+          "date": "2026-11-29 03:47",
+          "price": "69,30 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -2011,6 +1916,41 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412083",
+      "title": "SODASTREAM Saturator do wody",
+      "link": "https://www.lidl.pl/p/sodastream-saturator-do-wody/p100412083",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpba18d63085034941a6ec3cf231875190.png",
+      "price": "215 zł",
+      "old_price": "269 zł",
+      "lowest_30d": "269 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Inne sprzęty elektryczne",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 20,
+      "savings_pln": 54.0,
+      "deal_score": 42.7,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SODASTREAM+Saturator+do+wody",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "269 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-29 03:47",
+          "price": "215 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Dino (Promocje)",
       "deal_id": "dino:bombonierka xmas toffifee 250g bn26",
       "title": "Dino: Bombonierka Xmas Toffifee 250g BN26",
@@ -2397,6 +2337,46 @@
           "date": "2026-11-27 15:24",
           "price": "159 zł",
           "note": "OBI.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412007",
+      "title": "LUPILU® Kolejka drewniana plac budowy / Kolejka drewniana park rozrywki",
+      "link": "https://www.lidl.pl/p/lupilu-kolejka-drewniana-plac-budowy-kolejka-drewniana-park-rozrywki/p100412007",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpc64831e6b17b4a91bc75d35b07b6201f.jpg",
+      "price": "119 zł",
+      "old_price": "139 zł",
+      "lowest_30d": "139 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dziecko/Zabawki/Zestawy do sklejania & modelowania",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 14,
+      "savings_pln": 20.0,
+      "deal_score": 29.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+Kolejka+drewniana+plac+budowy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "139 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "139 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-25 23:39",
+          "price": "119 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -3214,16 +3194,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 16:36",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-28 17:33",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-28 17:33",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -3310,6 +3280,16 @@
         },
         {
           "date": "2026-11-29 02:45",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -3339,16 +3319,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 16:36",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-28 17:33",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-28 17:33",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -3435,6 +3405,16 @@
         },
         {
           "date": "2026-11-29 02:45",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -3494,16 +3474,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 17:33",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-28 17:33",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-28 18:31",
           "price": "20 zł",
           "note": "Pepco.pl"
@@ -3590,6 +3560,16 @@
         },
         {
           "date": "2026-11-29 02:45",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
           "price": "50 zł",
           "note": "Pepco.pl"
         }
@@ -3687,11 +3667,41 @@
     },
     {
       "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/adidas-meskie-buty-trekkingowe-terrex-anylander-mid-rainrdy-40-i-41-4410-eur-1404375",
+      "title": "adidas Męskie buty trekkingowe Terrex Anylander Mid Rain.rdy 40 i 41 44,10 EUR",
+      "link": "https://www.pepper.pl/promocje/adidas-meskie-buty-trekkingowe-terrex-anylander-mid-rainrdy-40-i-41-4410-eur-1404375",
+      "published": "Sun, 29 Nov 2026 04:26:04 +0100",
+      "summary": "198,45zł - Amazon.de Krój regularny Sznurowadła Materiał wierzchni z tkaniny; wzmocniony nosek RAIN.RDY Podeszwa wewnętrzna: pianka EVA",
+      "image_url": "https://static.pepper.pl/threads/raw/YNtbv/1404375_1/re/150x150/qt/55/1404375_1.jpg",
+      "price": "198,45zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.de",
+      "category": "Sport i turystyka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-adidas+M%C4%99skie+buty+trekkingowe+Terrex",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 03:47",
+          "price": "198,45zł",
+          "note": "Amazon.de"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
       "deal_id": "https://www.pepper.pl/promocje/chlodzenie-wodne-procesora-tryx-panorama-se-360-mm-white-1404373",
       "title": "Chłodzenie wodne procesora Tryx PANORAMA SE 360 mm White",
       "link": "https://www.pepper.pl/promocje/chlodzenie-wodne-procesora-tryx-panorama-se-360-mm-white-1404373",
       "published": "Sun, 29 Nov 2026 03:34:57 +0100",
-      "summary": "999zł - Proshop Promocja kończy się: 30-11-26 23:59 Koszt wysyłki od 20,00 zł Czas dostawy 2-4 dni Długo czekałem na przecenę tego produktu. Otrzymałem go dzisiaj. Dostawa zajęła 3 dni.",
+      "summary": "999zł - Proshop Promocja kończy się: 30-11-26 23:59 Koszt wysyłki od 20,00 zł Czas dostawy 2-4 dni Długo czekałem na przecenę tego produktu. Otrzymałem go dzisiaj. Dostawa zajęła 3 dni. Wersja czarna https://www.proshop.pl/Chlodzenie-CPU/T…",
       "image_url": "https://static.pepper.pl/threads/raw/GwMz9/1404373_1/re/150x150/qt/55/1404373_1.jpg",
       "price": "999zł",
       "old_price": "",
@@ -4372,36 +4382,6 @@
           "date": "2026-11-28 23:29",
           "price": "49,99zł",
           "note": "dvdmax"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/maliny-mrozone-500-g-cena-przy-zakupie-2-at-lidl-1404332",
-      "title": "Frershona Maliny mrożone 500 g cena przy zakupie 2 @Lidl",
-      "link": "https://www.pepper.pl/promocje/maliny-mrozone-500-g-cena-przy-zakupie-2-at-lidl-1404332",
-      "published": "Sun, 29 Nov 2026 00:09:43 +0100",
-      "summary": "11,99zł - Lidl Oferta dostępna tylko 02.12.2026 r. Wymagana aplikacja. Limit: 6 produktów",
-      "image_url": "https://static.pepper.pl/threads/raw/Bxepe/1404332_1/re/150x150/qt/55/1404332_1.jpg",
-      "price": "11,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Frershona+Maliny+mro%C5%BCone+500+przy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 23:29",
-          "price": "11,99zł",
-          "note": "Lidl"
         }
       ]
     },
@@ -5752,6 +5732,36 @@
       "price_history": []
     },
     {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:6620389",
+      "title": "Wago Szybkozłączka mini do drutów 3x4mm 6szt.",
+      "link": "https://www.obi.pl/p/6620389/wago-szybkozlaczka-mini-do-drutow-3x4mm-6szt-",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl.",
+      "image_url": "https://bilder.obi.pl/486ce90b-75bf-4b00-b825-30dbe5d64f75/pr07F/image.jpeg",
+      "price": "13,29 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "OBI.pl",
+      "category": "Uchwyty kablowe wciskane",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wago+Szybkoz%C5%82%C4%85czka+mini+do+drut%C3%B3w",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 03:47",
+          "price": "13,29 zł",
+          "note": "OBI.pl"
+        }
+      ]
+    },
+    {
       "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000818178",
       "title": "DREAME",
@@ -5962,30 +5972,6 @@
       "deal_score": 0.0,
       "is_leaflet": false,
       "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000598914",
-      "title": "MG HOME",
-      "link": "https://home.biedronka.pl/mg-home-zestaw-obiadowy-z-porcelany-na-4-osoby-mg-home-antico-12-elementow-bialy-000000000000598914.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw3bfe1664/images/hi-res/598914_5MOOD.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -6472,6 +6458,30 @@
       "price_history": []
     },
     {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000674121",
+      "title": "AMW",
+      "link": "https://home.biedronka.pl/amw-koldra-pierze-160-x-200-cm-amw-kacze-pierze-i-puch-rozowa-000000000000674121.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw62422adf/images/hi-res/674121_6MOOD2.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-AMW",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:2119345",
       "title": "French Avenue woda perfumowana unisex",
@@ -6494,16 +6504,6 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
-        {
-          "date": "2026-11-28 16:36",
-          "price": "179,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 17:33",
-          "price": "159,99 zł",
-          "note": "Rossmann.pl"
-        },
         {
           "date": "2026-11-28 17:33",
           "price": "179,99 zł",
@@ -6591,6 +6591,16 @@
         },
         {
           "date": "2026-11-29 02:45",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
           "price": "159,99 zł",
           "note": "Rossmann.pl"
         }
@@ -6620,16 +6630,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 14:37",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 14:37",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 15:35",
           "price": "129,99 zł",
           "note": "Rossmann.pl"
@@ -6716,6 +6716,16 @@
         },
         {
           "date": "2026-11-29 02:45",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
+          "price": "129,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
         }
@@ -6745,16 +6755,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 15:35",
-          "price": "94,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 16:36",
-          "price": "67,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 17:33",
           "price": "94,99 zł",
           "note": "Rossmann.pl"
@@ -6841,6 +6841,16 @@
         },
         {
           "date": "2026-11-29 02:45",
+          "price": "67,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
+          "price": "94,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
           "price": "67,99 zł",
           "note": "Rossmann.pl"
         }
@@ -6870,16 +6880,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 14:37",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 15:35",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 15:35",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
@@ -6966,6 +6966,16 @@
         },
         {
           "date": "2026-11-29 02:45",
+          "price": "129,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
           "price": "129,99 zł",
           "note": "Rossmann.pl"
         }
@@ -6995,16 +7005,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 17:33",
-          "price": "159,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 17:33",
-          "price": "179,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 18:31",
           "price": "159,99 zł",
           "note": "Rossmann.pl"
@@ -7091,6 +7091,16 @@
         },
         {
           "date": "2026-11-29 02:45",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
           "price": "179,99 zł",
           "note": "Rossmann.pl"
         }
@@ -7180,16 +7190,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 16:36",
-          "price": "67,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 17:33",
-          "price": "94,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 18:31",
           "price": "67,99 zł",
           "note": "Rossmann.pl"
@@ -7276,6 +7276,16 @@
         },
         {
           "date": "2026-11-29 02:45",
+          "price": "94,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
+          "price": "67,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
           "price": "94,99 zł",
           "note": "Rossmann.pl"
         }
