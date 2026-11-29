@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 01:46",
+  "updated_at": "2026-11-29 02:45",
   "deals": [
     {
       "source": "Pepper.pl",
@@ -217,46 +217,6 @@
       ]
     },
     {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100408122",
-      "title": "LIVARNO® Nakładka na materac, 140 x 200 cm",
-      "link": "https://www.lidl.pl/p/livarno-nakladka-na-materac-140-x-200-cm/p100408122",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpdd5abe88f0bd4b4f85243aa65390327d.jpg",
-      "price": "79 zł",
-      "old_price": "169 zł",
-      "lowest_30d": "169 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Urządzanie/Łóżka i materace/Ochrona materaca i łóżka/Narzuty na łóżko",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 53,
-      "savings_pln": 90.0,
-      "deal_score": 110.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+Nak%C5%82adka+na+materac+140",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "169 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "169 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-25 03:26",
-          "price": "79 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
       "source": "OBI.pl (Promocje)",
       "deal_id": "obi:7423502",
       "title": "Qbrick System Skrzynka narzędziowa One RED 350 Technik",
@@ -452,6 +412,46 @@
         {
           "date": "2026-11-27 03:27",
           "price": "59 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100413892",
+      "title": "LIVARNO® Pluszowe prześcieradło z gumką, 140-160 x 200 cm (Ciemnoszary)",
+      "link": "https://www.lidl.pl/p/livarno-pluszowe-przescieradlo-z-gumka-140-160-x-200-cm/p100413892002",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp410c5824ecc64042b3e022064db7f598.png",
+      "price": "24,99 zł",
+      "old_price": "49,99 zł",
+      "lowest_30d": "49,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Urządzanie/Łóżka i materace/Prześcieradła",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 50,
+      "savings_pln": 25.0,
+      "deal_score": 101.25,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+Pluszowe+prze%C5%9Bcierad%C5%82o+gumk%C4%85+140-160",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "49,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "49,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-28 03:44",
+          "price": "24,99 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -2401,6 +2401,36 @@
       ]
     },
     {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/kalendarz-adwentowy-z-kuponami-11-kaufland-1404368",
+      "title": "Kalendarz adwentowy z kuponami 1+1 - Kaufland",
+      "link": "https://www.pepper.pl/promocje/kalendarz-adwentowy-z-kuponami-11-kaufland-1404368",
+      "published": "Sun, 29 Nov 2026 02:49:35 +0100",
+      "summary": "1zł - Kaufland Tradycyjnie jak co roku codziennie inny kupon, kupony na najbliższe dni można spardzic w linku https://sklep.kaufland.pl/kaufland-card-xtra/kalendarz-adwentowy.html",
+      "image_url": "https://static.pepper.pl/threads/raw/sKTfp/1404368_1/re/150x150/qt/55/1404368_1.jpg",
+      "price": "1zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Kaufland",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 15.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kalendarz+adwentowy+kuponami+1%2B1+Kaufland",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 02:45",
+          "price": "1zł",
+          "note": "Kaufland"
+        }
+      ]
+    },
+    {
       "source": "OBI.pl (Promocje)",
       "deal_id": "obi:7647480",
       "title": "Midea Klimatyzator Split Porta 12 000 BTU z funkcją chłodzenia i grzania",
@@ -3184,16 +3214,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 15:35",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-28 16:36",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-28 16:36",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -3280,6 +3300,16 @@
         },
         {
           "date": "2026-11-29 01:46",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 01:46",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -3309,16 +3339,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 15:35",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-28 16:36",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-28 16:36",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -3405,6 +3425,16 @@
         },
         {
           "date": "2026-11-29 01:46",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 01:46",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -3464,16 +3494,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 16:36",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-28 16:36",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-28 17:33",
           "price": "20 zł",
           "note": "Pepco.pl"
@@ -3560,6 +3580,16 @@
         },
         {
           "date": "2026-11-29 01:46",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
           "price": "50 zł",
           "note": "Pepco.pl"
         }
@@ -3622,6 +3652,156 @@
           "date": "2026-11-27 14:12",
           "price": "120 zł",
           "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/obudowa-corsair-frame-4000x-rs-rgb-czarna-1404369",
+      "title": "Obudowa Corsair FRAME 4000X RS RGB Czarna",
+      "link": "https://www.pepper.pl/promocje/obudowa-corsair-frame-4000x-rs-rgb-czarna-1404369",
+      "published": "Sun, 29 Nov 2026 03:06:38 +0100",
+      "summary": "399zł - TechLord Bardzo fajna cena na super obudowę i w końcu w czarnym kolorze. Dostępna też w kolorze białym jeszcze 50zł taniej - Klik Corsair FRAME 4000X RS RGB (Czarna) – kluczowe parametry: • Format: Mid-Tower (wymiary: 488 × 239 × 4…",
+      "image_url": "https://static.pepper.pl/threads/raw/TFvYC/1404369_1/re/150x150/qt/55/1404369_1.jpg",
+      "price": "399zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "TechLord",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 50.0,
+      "deal_score": 2.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Obudowa+Corsair+FRAME+4000X+RS",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 02:45",
+          "price": "399zł",
+          "note": "TechLord"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/chlodzenie-wodne-procesora-tryx-panorama-se-360-mm-white-1404373",
+      "title": "Chłodzenie wodne procesora Tryx PANORAMA SE 360 mm White",
+      "link": "https://www.pepper.pl/promocje/chlodzenie-wodne-procesora-tryx-panorama-se-360-mm-white-1404373",
+      "published": "Sun, 29 Nov 2026 03:34:57 +0100",
+      "summary": "999zł - Proshop Promocja kończy się: 30-11-26 23:59 Koszt wysyłki od 20,00 zł Czas dostawy 2-4 dni Długo czekałem na przecenę tego produktu. Otrzymałem go dzisiaj. Dostawa zajęła 3 dni.",
+      "image_url": "https://static.pepper.pl/threads/raw/GwMz9/1404373_1/re/150x150/qt/55/1404373_1.jpg",
+      "price": "999zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Proshop",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ch%C5%82odzenie+wodne+procesora+Tryx+PANORAMA",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 02:45",
+          "price": "999zł",
+          "note": "Proshop"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/chlodzenie-wodne-thermalright-aqua-elite-360-v3-argb-1404372",
+      "title": "Chłodzenie wodne Thermalright Aqua Elite 360 V3 ARGB",
+      "link": "https://www.pepper.pl/promocje/chlodzenie-wodne-thermalright-aqua-elite-360-v3-argb-1404372",
+      "published": "Sun, 29 Nov 2026 03:28:42 +0100",
+      "summary": "185,90zł - Amazon.pl Dostępna również biała wersja 10zł drożej - Klik Najważniejsze parametry chłodzenia Thermalright Aqua Elite 360 V3: • Typ chłodzenia: Wodne (AiO) • Rozmiar chłodnicy: 360 mm (wymiary: 397 × 120 × 27 mm, aluminium) • We…",
+      "image_url": "https://static.pepper.pl/threads/raw/04rWs/1404372_1/re/150x150/qt/55/1404372_1.jpg",
+      "price": "185,90zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ch%C5%82odzenie+wodne+Thermalright+Aqua+Elite",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 02:45",
+          "price": "185,90zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/patelnia-tytanowa-tefal-ultimate-28cm-1404371",
+      "title": "Patelnia tytanowa Tefal Ultimate 28cm",
+      "link": "https://www.pepper.pl/promocje/patelnia-tytanowa-tefal-ultimate-28cm-1404371",
+      "published": "Sun, 29 Nov 2026 03:24:35 +0100",
+      "summary": "99zł - Allegro Porzadna tytanowa patelnia za 99zl, darmowa dostawa ze smartem. Bralem 2 lata temu za 139zl, patelnia super na indukcje, odporna na uszkodzenia w przeciwieństwie do teflonu. Brak śladów zużycia, mozna myc w zmywarce.",
+      "image_url": "https://static.pepper.pl/threads/raw/BhqwS/1404371_1/re/150x150/qt/55/1404371_1.jpg",
+      "price": "99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Patelnia+tytanowa+Tefal+Ultimate+28cm",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 02:45",
+          "price": "99zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/powerbank-3mk-hardy-magsynergy-ni-5000mah-czarno-szary-1404370",
+      "title": "Powerbank 3MK Hardy MagSynergy Ni+ 5000mAh Czarno-szary",
+      "link": "https://www.pepper.pl/promocje/powerbank-3mk-hardy-magsynergy-ni-5000mah-czarno-szary-1404370",
+      "published": "Sun, 29 Nov 2026 03:16:36 +0100",
+      "summary": "35,99zł - Media Expert",
+      "image_url": "https://static.pepper.pl/threads/raw/gxXnq/1404370_1/re/150x150/qt/55/1404370_1.jpg",
+      "price": "35,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Media Expert",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Powerbank+3MK+Hardy+MagSynergy+Ni%2B",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 02:45",
+          "price": "35,99zł",
+          "note": "Media Expert"
         }
       ]
     },
@@ -4221,191 +4401,6 @@
         {
           "date": "2026-11-28 23:29",
           "price": "11,99zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/plecak-ewakuacyjny-help-bag-max-pro-1404331",
-      "title": "Plecak ewakuacyjny HELP BAG MAX PRO",
-      "link": "https://www.pepper.pl/promocje/plecak-ewakuacyjny-help-bag-max-pro-1404331",
-      "published": "Sun, 29 Nov 2026 00:09:34 +0100",
-      "summary": "2 399,99zł Plecak ewakuacyjny HELP BAG® MAX PRO: gotowość na 72 godziny bez kompletowania na własną rękę MAX PRO to najbardziej rozbudowany zestaw awaryjny HELP BAG®: plecak ewakuacyjny i skrzynia oraz ponad 100 elementów rozdzielonych na…",
-      "image_url": "https://static.pepper.pl/threads/raw/ZSUPS/1404331_1/re/150x150/qt/55/1404331_1.jpg",
-      "price": "2 399,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Plecak+ewakuacyjny+HELP+BAG+MAX",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 23:29",
-          "price": "2 399,99zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/ekspres-bosch-tie20109-szerokosc-251cm-1404330",
-      "title": "Ekspres Bosch TIE20109 Szerokość 25,1cm",
-      "link": "https://www.pepper.pl/promocje/ekspres-bosch-tie20109-szerokosc-251cm-1404330",
-      "published": "Sun, 29 Nov 2026 00:07:28 +0100",
-      "summary": "799zł - RTV Euro AGD Informacje podstawowe Typ ekspresu: automatyczny Ciśnienie: 15 barów Moc: 1300 W Rodzaj kawy: ziarnista Młynek: ceramiczny Pojemność zbiornika na wodę: 1,4 l Pojemność zbiornika na kawę: 250 g System grzewczy: przepływ…",
-      "image_url": "https://static.pepper.pl/threads/raw/6h2RN/1404330_1/re/150x150/qt/55/1404330_1.jpg",
-      "price": "799zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "RTV Euro AGD",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ekspres+Bosch+TIE20109+Szeroko%C5%9B%C4%87+25",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 23:29",
-          "price": "799zł",
-          "note": "RTV Euro AGD"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/wedel-ptasie-mleczko-340-g-cena-przy-zakupie-2-at-lidl-1404329",
-      "title": "E. Wedel Ptasie mleczko 340 g cena przy zakupie 2 @Lidl",
-      "link": "https://www.pepper.pl/promocje/wedel-ptasie-mleczko-340-g-cena-przy-zakupie-2-at-lidl-1404329",
-      "published": "Sun, 29 Nov 2026 00:07:03 +0100",
-      "summary": "9,45zł - Lidl Oferta dostępna od 30.11 do 02.12.2026 r. Wymagana aplikacja. Limit: 6 produktów Można dowolnie mieszać.",
-      "image_url": "https://static.pepper.pl/threads/raw/LO87u/1404329_1/re/150x150/qt/55/1404329_1.jpg",
-      "price": "9,45zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wedel+Ptasie+mleczko+340+przy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 23:29",
-          "price": "9,45zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/3-wentylator-be-quiet-pure-wings-3-120mm-pwm-reverse-biale-lub-czarne-at-amazonpl-1404328",
-      "title": "3* wentylator be quiet! Pure Wings 3 120mm PWM Reverse (białe lub czarne) @Amazon.pl",
-      "link": "https://www.pepper.pl/promocje/3-wentylator-be-quiet-pure-wings-3-120mm-pwm-reverse-biale-lub-czarne-at-amazonpl-1404328",
-      "published": "Sun, 29 Nov 2026 00:06:41 +0100",
-      "summary": "89zł - Amazon.pl Wentylatory 120mm Be Quiet! w promocji. Model Pure Wings 3 PWM Reverse (odwrócone łopatki). Zestaw wentylatorów be quiet! Pure Wings 3 120mm PWM Reverse White 3-pack (BL136) Zestaw wentylatorów be quiet! Pure Wings 3 120mm…",
-      "image_url": "https://static.pepper.pl/threads/raw/71L2y/1404328_1/re/150x150/qt/55/1404328_1.jpg",
-      "price": "89zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-wentylator+be+quiet+Pure+Wings",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 23:29",
-          "price": "89zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/banany-kg-at-lidl-1404327",
-      "title": "Banany kg @Lidl",
-      "link": "https://www.pepper.pl/promocje/banany-kg-at-lidl-1404327",
-      "published": "Sun, 29 Nov 2026 00:06:25 +0100",
-      "summary": "3,49zł - Lidl Oferta ogólnopolska z limitem 2kg na kupon.",
-      "image_url": "https://static.pepper.pl/threads/raw/RxIkT/1404327_1/re/150x150/qt/55/1404327_1.jpg",
-      "price": "3,49zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Banany+kg",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-24 23:39",
-          "price": "2,99zł",
-          "note": "Lidl"
-        },
-        {
-          "date": "2026-11-28 23:29",
-          "price": "3,49zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/losos-norweski-wedzony-na-zimno-100-g-cena-przy-zakupie-2-at-lidl-1404326",
-      "title": "Nautica Łosoś norweski w plastrach wędzony na zimno 100 g cena przy zakupie 2 @Lidl",
-      "link": "https://www.pepper.pl/promocje/losos-norweski-wedzony-na-zimno-100-g-cena-przy-zakupie-2-at-lidl-1404326",
-      "published": "Sun, 29 Nov 2026 00:05:09 +0100",
-      "summary": "5,99zł - Lidl Oferta dostępna tylko 01.12.2026 r. Wymagana aplikacja. Limit: 4 produkty",
-      "image_url": "https://static.pepper.pl/threads/raw/KELZb/1404326_1/re/150x150/qt/55/1404326_1.jpg",
-      "price": "5,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Nautica+%C5%81oso%C5%9B+norweski+plastrach+w%C4%99dzony",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 23:29",
-          "price": "5,99zł",
           "note": "Lidl"
         }
       ]
@@ -5830,6 +5825,30 @@
     },
     {
       "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000708594",
+      "title": "VACTIDY",
+      "link": "https://home.biedronka.pl/vactidy-odkurzacz-pionowy-vactidy-v10-pro-bezprzewodowy-45-kpa-z-akcesoriami-000000000000708594.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwec9b6509/images/hi-res/708594_992.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-VACTIDY",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000438424",
       "title": "MG HOME",
       "link": "https://home.biedronka.pl/mg-home-zestaw-garnkow-mg-home-verso-10-elementow-z-wkladem-do-gotowania-na-parze-000000000000438424.html",
@@ -5847,6 +5866,30 @@
       "deal_score": 0.0,
       "is_leaflet": false,
       "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000600433",
+      "title": "DREAME",
+      "link": "https://home.biedronka.pl/dreame-odkurzacz-pioracy-dreame-n10-12-kpa-450-w-000000000000600433.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw6605dc30/images/hi-res/600433_994.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -5878,12 +5921,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000708594",
-      "title": "VACTIDY",
-      "link": "https://home.biedronka.pl/vactidy-odkurzacz-pionowy-vactidy-v10-pro-bezprzewodowy-45-kpa-z-akcesoriami-000000000000708594.html",
+      "deal_id": "biedronka-home:000000000000818116",
+      "title": "HUSLOG",
+      "link": "https://home.biedronka.pl/huslog-blender-reczny-3-w-1-huslog-blendmaster-z-akcesoriami-1500-w-czarny-000000000000818116.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwec9b6509/images/hi-res/708594_992.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwa2e3ddee/images/hi-res/818116_5MOOD.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -5894,7 +5937,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-VACTIDY",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HUSLOG",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -5926,30 +5969,6 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000818116",
-      "title": "HUSLOG",
-      "link": "https://home.biedronka.pl/huslog-blender-reczny-3-w-1-huslog-blendmaster-z-akcesoriami-1500-w-czarny-000000000000818116.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwa2e3ddee/images/hi-res/818116_5MOOD.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HUSLOG",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000598914",
       "title": "MG HOME",
       "link": "https://home.biedronka.pl/mg-home-zestaw-obiadowy-z-porcelany-na-4-osoby-mg-home-antico-12-elementow-bialy-000000000000598914.html",
@@ -5967,6 +5986,30 @@
       "deal_score": 0.0,
       "is_leaflet": false,
       "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000747684",
+      "title": "DREAME",
+      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-mopujacy-dreame-h15s-21-kpa-z-funkcja-samoczyszczenia-i-suszenia-000000000000747684.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw884566af/images/hi-res/747684_99994.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -6022,12 +6065,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000597722",
-      "title": "HOFFEN EXPERT",
-      "link": "https://home.biedronka.pl/hoffen-expert-air-fryer-frytkownica-dwukomorowa-hoffen-expert-2400-w-35-l-i-6-l-czarna-000000000000597722.html",
+      "deal_id": "biedronka-home:000000000000715531",
+      "title": "GREENOTE",
+      "link": "https://home.biedronka.pl/greenote-odkurzacz-pionowy-greenote-gsc80-bezprzewodowy-45-kpa-000000000000715531.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwaee494e1/images/hi-res/597722_5MOOD.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw7561cee7/images/hi-res/715531_93.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -6038,31 +6081,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN+EXPERT",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000747684",
-      "title": "DREAME",
-      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-mopujacy-dreame-h15s-21-kpa-z-funkcja-samoczyszczenia-i-suszenia-000000000000747684.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw884566af/images/hi-res/747684_99994.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-GREENOTE",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -6094,12 +6113,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000715531",
-      "title": "GREENOTE",
-      "link": "https://home.biedronka.pl/greenote-odkurzacz-pionowy-greenote-gsc80-bezprzewodowy-45-kpa-000000000000715531.html",
+      "deal_id": "biedronka-home:000000000000597722",
+      "title": "HOFFEN EXPERT",
+      "link": "https://home.biedronka.pl/hoffen-expert-air-fryer-frytkownica-dwukomorowa-hoffen-expert-2400-w-35-l-i-6-l-czarna-000000000000597722.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw7561cee7/images/hi-res/715531_93.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwaee494e1/images/hi-res/597722_5MOOD.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -6110,7 +6129,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-GREENOTE",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN+EXPERT",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -6166,30 +6185,6 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000818196",
-      "title": "HUSLOG",
-      "link": "https://home.biedronka.pl/huslog-robot-planetarny-3-w-1-huslog-mixmaster-1300-w-5-l-z-blenderem-i-maszynka-do-miesa-bezowy-000000000000818196.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw92be62a1/images/hi-res/818196_7.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HUSLOG",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000764670",
       "title": "SAM COOK",
       "link": "https://home.biedronka.pl/sam-cook-ekspres-cisnieniowy-mpm-sam-cook-psc-170%2fb-15-barow-1650-w-czarny-000000000000764670.html",
@@ -6207,30 +6202,6 @@
       "deal_score": 0.0,
       "is_leaflet": false,
       "ceneo_url": "https://www.ceneo.pl/;szukaj-SAM+COOK",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000600433",
-      "title": "DREAME",
-      "link": "https://home.biedronka.pl/dreame-odkurzacz-pioracy-dreame-n10-12-kpa-450-w-000000000000600433.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw6605dc30/images/hi-res/600433_994.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -6262,6 +6233,30 @@
     },
     {
       "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000818196",
+      "title": "HUSLOG",
+      "link": "https://home.biedronka.pl/huslog-robot-planetarny-3-w-1-huslog-mixmaster-1300-w-5-l-z-blenderem-i-maszynka-do-miesa-bezowy-000000000000818196.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw92be62a1/images/hi-res/818196_7.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HUSLOG",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000681717",
       "title": "DREAME",
       "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-dreame-v11-essential-bezprzewodowy-20-kpa-z-akcesoriami-000000000000681717.html",
@@ -6279,78 +6274,6 @@
       "deal_score": 0.0,
       "is_leaflet": false,
       "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000493223",
-      "title": "MG HOME",
-      "link": "https://home.biedronka.pl/mg-home-zestaw-nozy-w-bloku-mg-home-rose-gold-7-elementow-z-nozyczkami-000000000000493223.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw3a462521/images/hi-res/493223_6MOOD2.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000687311",
-      "title": "DREAME",
-      "link": "https://home.biedronka.pl/dreame-urzadzenie-do-stylizacji-wlosow-dreame-dazzle-1400-w-zlota-000000000000687311.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw2ea30ed1/images/hi-res/687311_9994.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000973141",
-      "title": "CHODZIEŻ",
-      "link": "https://home.biedronka.pl/chodziez-zestaw-obiadowy-z-porcelany-na-6-osob-chodziez-maria-teresa-18-elementow-bialy-000000000000973141.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw4c177888/images/hi-res/973141_92.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CHODZIE%C5%BB",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -6406,12 +6329,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000782453",
-      "title": "HOFFEN",
-      "link": "https://home.biedronka.pl/hoffen-odkurzacz-pionowy-hoffen-bezprzewodowy-160-w-czarny-000000000000782453.html",
+      "deal_id": "biedronka-home:000000000000741082",
+      "title": "DREAME",
+      "link": "https://home.biedronka.pl/dreame-robot-koszacy-dreame-a2-2000-obszar-mapowania-do-2000-m2-000000000000741082.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw3cf49b86/images/hi-res/782453_91.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw5ca2f0ac/images/hi-res/741082_999991.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -6422,7 +6345,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -6430,12 +6353,84 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000715527",
-      "title": "DREAME",
-      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-mopujacy-dreame-h14-ae-18-kpa-000000000000715527.html",
+      "deal_id": "biedronka-home:000000000000822638",
+      "title": "EPEE",
+      "link": "https://home.biedronka.pl/epee-inteligentny-robot-do-gry-w-pilke-nozna-epee-soccer-bot-2.0-000000000000822638.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwa08d2e4d/images/hi-res/715527_9991.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw7b89ed95/images/hi-res/822638_8.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-EPEE",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000493223",
+      "title": "MG HOME",
+      "link": "https://home.biedronka.pl/mg-home-zestaw-nozy-w-bloku-mg-home-rose-gold-7-elementow-z-nozyczkami-000000000000493223.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw3a462521/images/hi-res/493223_6MOOD2.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000973141",
+      "title": "CHODZIEŻ",
+      "link": "https://home.biedronka.pl/chodziez-zestaw-obiadowy-z-porcelany-na-6-osob-chodziez-maria-teresa-18-elementow-bialy-000000000000973141.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw4c177888/images/hi-res/973141_92.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CHODZIE%C5%BB",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000687311",
+      "title": "DREAME",
+      "link": "https://home.biedronka.pl/dreame-urzadzenie-do-stylizacji-wlosow-dreame-dazzle-1400-w-zlota-000000000000687311.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw2ea30ed1/images/hi-res/687311_9994.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -6500,16 +6495,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 15:35",
-          "price": "179,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 16:36",
-          "price": "159,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 16:36",
           "price": "179,99 zł",
           "note": "Rossmann.pl"
@@ -6596,6 +6581,16 @@
         },
         {
           "date": "2026-11-29 01:46",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 01:46",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
           "price": "159,99 zł",
           "note": "Rossmann.pl"
         }
@@ -6625,16 +6620,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 13:30",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 13:30",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 14:37",
           "price": "129,99 zł",
           "note": "Rossmann.pl"
@@ -6721,6 +6706,16 @@
         },
         {
           "date": "2026-11-29 00:13",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 01:46",
+          "price": "129,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
         }
@@ -6750,16 +6745,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 14:37",
-          "price": "94,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 15:35",
-          "price": "67,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 15:35",
           "price": "94,99 zł",
           "note": "Rossmann.pl"
@@ -6846,6 +6831,16 @@
         },
         {
           "date": "2026-11-29 01:46",
+          "price": "67,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 01:46",
+          "price": "94,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
           "price": "67,99 zł",
           "note": "Rossmann.pl"
         }
@@ -6875,16 +6870,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 13:30",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 14:37",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 14:37",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
@@ -6971,6 +6956,16 @@
         },
         {
           "date": "2026-11-29 01:46",
+          "price": "129,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
           "price": "129,99 zł",
           "note": "Rossmann.pl"
         }
@@ -7000,16 +6995,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 16:36",
-          "price": "159,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 16:36",
-          "price": "179,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 17:33",
           "price": "159,99 zł",
           "note": "Rossmann.pl"
@@ -7096,6 +7081,16 @@
         },
         {
           "date": "2026-11-29 01:46",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
           "price": "179,99 zł",
           "note": "Rossmann.pl"
         }
@@ -7125,7 +7120,7 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-24 19:53",
+          "date": "2026-11-29 02:45",
           "price": "549,99 zł",
           "note": "Rossmann.pl"
         }
@@ -7185,16 +7180,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 15:35",
-          "price": "67,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 15:35",
-          "price": "94,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 16:36",
           "price": "67,99 zł",
           "note": "Rossmann.pl"
@@ -7281,6 +7266,16 @@
         },
         {
           "date": "2026-11-29 01:46",
+          "price": "94,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
+          "price": "67,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 02:45",
           "price": "94,99 zł",
           "note": "Rossmann.pl"
         }
