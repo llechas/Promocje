@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 03:47",
+  "updated_at": "2026-11-29 04:55",
   "deals": [
     {
       "source": "Pepper.pl",
@@ -200,6 +200,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "19,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "19,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -287,6 +292,41 @@
         {
           "date": "2026-11-27 14:12",
           "price": "119 zł",
+          "note": "OBI.pl"
+        }
+      ]
+    },
+    {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:7061765",
+      "title": "Stanley FatMax Kompresor bezolejowy pionowy 30L 10 bar",
+      "link": "https://www.obi.pl/p/7061765/stanley-fatmax-kompresor-bezolejowy-pionowy-30l-10-bar",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 1049 zł.",
+      "image_url": "https://bilder.obi.pl/2182a0cd-1bb9-407c-9188-5bbd5e752cc9/pr07F/image.jpeg",
+      "price": "599 zł",
+      "old_price": "1049 zł",
+      "lowest_30d": "1049 zł",
+      "merchant": "OBI.pl",
+      "category": "Kompresory",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 43,
+      "savings_pln": 450.0,
+      "deal_score": 108.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Stanley+FatMax+Kompresor+bezolejowy+pionowy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "1049 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-29 04:55",
+          "price": "599 zł",
           "note": "OBI.pl"
         }
       ]
@@ -714,6 +754,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "119 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "119 zł",
@@ -1181,6 +1226,46 @@
       ]
     },
     {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2117287",
+      "title": "MomMe zimowy sztyft do twarzy i ust, chroni przed wiatrem i mrozem, bezzapachowy, od 1. dnia życia",
+      "link": "https://www.rossmann.pl/Produkt/Kremy-i-balsamy-dla-dzieci/MomMe-zimowy-sztyft-do-twarzy-i-ust-chroni-przed-wiatrem-i-mrozem-bezzapachowy-od-1-dnia-zycia-,2117287,13285",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 22,49 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2117287_360_350_1794001956.webp",
+      "price": "21,99 zł",
+      "old_price": "31,99 zł",
+      "lowest_30d": "22,49 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Dziecko-Pielęgnacja dziecka-Ciało i twarz dziecka-Kremy i balsamy dla dzieci",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 31,
+      "savings_pln": 10.0,
+      "deal_score": 62.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-MomMe+zimowy+sztyft+do+twarzy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "31,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "22,49 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-27 15:24",
+          "price": "21,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
       "source": "Dino (Promocje)",
       "deal_id": "dino:pomarańcza siatka 1kg szt",
       "title": "Dino: Pomarańcza siatka 1kg szt",
@@ -1233,6 +1318,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "99 zł",
@@ -1938,6 +2028,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "269 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "269 zł",
@@ -3194,16 +3289,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 17:33",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-28 18:31",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-28 18:31",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -3290,6 +3375,16 @@
         },
         {
           "date": "2026-11-29 03:47",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -3319,16 +3414,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 17:33",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-28 18:31",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-28 18:31",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -3415,6 +3500,16 @@
         },
         {
           "date": "2026-11-29 03:47",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -3474,16 +3569,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 18:31",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-28 18:31",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-28 19:42",
           "price": "20 zł",
           "note": "Pepco.pl"
@@ -3570,6 +3655,16 @@
         },
         {
           "date": "2026-11-29 03:47",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
           "price": "50 zł",
           "note": "Pepco.pl"
         }
@@ -3662,6 +3757,36 @@
           "date": "2026-11-29 02:45",
           "price": "399zł",
           "note": "TechLord"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/nogeqi-7-sztuk-breloczkow-do-kluczy-w-ksztalcie-kota-1404377",
+      "title": "Nogeqi 7 sztuk breloczków do kluczy w kształcie kota",
+      "link": "https://www.pepper.pl/promocje/nogeqi-7-sztuk-breloczkow-do-kluczy-w-ksztalcie-kota-1404377",
+      "published": "Sun, 29 Nov 2026 05:45:56 +0100",
+      "summary": "8,91zł - Amazon.pl Informacje o przedmiocie Materiał Nasze breloki w kształcie kota wykonane są z wysokiej jakości stopu cynku, który nie blaknie ani nie pęka. Są trwałe i idealne do codziennego użytku Wzornictwo: te breloki z kotami mają…",
+      "image_url": "https://static.pepper.pl/threads/raw/DvoHL/1404377_1/re/150x150/qt/55/1404377_1.jpg",
+      "price": "8,91zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Kultura i rozrywka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Nogeqi+sztuk+breloczk%C3%B3w+do+kluczy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 04:55",
+          "price": "8,91zł",
+          "note": "Amazon.pl"
         }
       ]
     },
@@ -4352,36 +4477,6 @@
           "date": "2026-11-25 17:41",
           "price": "2,28zł",
           "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/07-zglos-sie-rekonstrukcja-cyfrowa-10xdvd-1404333",
-      "title": "07 zgłoś się (Rekonstrukcja Cyfrowa) Format 4:3 [10xDVD]",
-      "link": "https://www.pepper.pl/promocje/07-zglos-sie-rekonstrukcja-cyfrowa-10xdvd-1404333",
-      "published": "Sun, 29 Nov 2026 00:10:34 +0100",
-      "summary": "49,99zł - dvdmax Serial kryminalny, którego głównym bohaterem jest porucznik milicji Sławomir Borewicz. Inteligentny, pewny siebie i przebiegły porucznik jest zaprzeczeniem ówczesnego gapowatego, niedouczonego milicjanta. Uznawany był za P…",
-      "image_url": "https://static.pepper.pl/threads/raw/lescZ/1404333_1/re/150x150/qt/55/1404333_1.jpg",
-      "price": "49,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "dvdmax",
-      "category": "Kultura i rozrywka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-07+zg%C5%82o%C5%9B+si%C4%99+Format",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 23:29",
-          "price": "49,99zł",
-          "note": "dvdmax"
         }
       ]
     },
@@ -5732,36 +5827,6 @@
       "price_history": []
     },
     {
-      "source": "OBI.pl (Promocje)",
-      "deal_id": "obi:6620389",
-      "title": "Wago Szybkozłączka mini do drutów 3x4mm 6szt.",
-      "link": "https://www.obi.pl/p/6620389/wago-szybkozlaczka-mini-do-drutow-3x4mm-6szt-",
-      "published": "Aktualna promocja OBI.pl",
-      "summary": "Promocja w markecie OBI.pl.",
-      "image_url": "https://bilder.obi.pl/486ce90b-75bf-4b00-b825-30dbe5d64f75/pr07F/image.jpeg",
-      "price": "13,29 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "OBI.pl",
-      "category": "Uchwyty kablowe wciskane",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wago+Szybkoz%C5%82%C4%85czka+mini+do+drut%C3%B3w",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-29 03:47",
-          "price": "13,29 zł",
-          "note": "OBI.pl"
-        }
-      ]
-    },
-    {
       "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000818178",
       "title": "DREAME",
@@ -6411,6 +6476,30 @@
     },
     {
       "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000672297",
+      "title": "HOFFEN",
+      "link": "https://home.biedronka.pl/hoffen-opiekacz-do-kanapek-hoffen-1400-w-na-4-kanapki-czarny-000000000000672297.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw7cb185b7/images/hi-res/672297_9.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000687311",
       "title": "DREAME",
       "link": "https://home.biedronka.pl/dreame-urzadzenie-do-stylizacji-wlosow-dreame-dazzle-1400-w-zlota-000000000000687311.html",
@@ -6458,30 +6547,6 @@
       "price_history": []
     },
     {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000674121",
-      "title": "AMW",
-      "link": "https://home.biedronka.pl/amw-koldra-pierze-160-x-200-cm-amw-kacze-pierze-i-puch-rozowa-000000000000674121.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw62422adf/images/hi-res/674121_6MOOD2.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-AMW",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:2119345",
       "title": "French Avenue woda perfumowana unisex",
@@ -6504,16 +6569,6 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
-        {
-          "date": "2026-11-28 17:33",
-          "price": "179,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 18:31",
-          "price": "159,99 zł",
-          "note": "Rossmann.pl"
-        },
         {
           "date": "2026-11-28 18:31",
           "price": "179,99 zł",
@@ -6601,6 +6656,16 @@
         },
         {
           "date": "2026-11-29 03:47",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
           "price": "159,99 zł",
           "note": "Rossmann.pl"
         }
@@ -6630,16 +6695,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 15:35",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 15:35",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 16:36",
           "price": "129,99 zł",
           "note": "Rossmann.pl"
@@ -6726,6 +6781,16 @@
         },
         {
           "date": "2026-11-29 03:47",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
+          "price": "129,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
         }
@@ -6755,16 +6820,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 17:33",
-          "price": "94,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 18:31",
-          "price": "67,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 18:31",
           "price": "94,99 zł",
           "note": "Rossmann.pl"
@@ -6851,6 +6906,16 @@
         },
         {
           "date": "2026-11-29 03:47",
+          "price": "67,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 03:47",
+          "price": "94,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
           "price": "67,99 zł",
           "note": "Rossmann.pl"
         }
@@ -6880,16 +6945,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 15:35",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 16:36",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 16:36",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
@@ -6976,6 +7031,16 @@
         },
         {
           "date": "2026-11-29 03:47",
+          "price": "129,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
           "price": "129,99 zł",
           "note": "Rossmann.pl"
         }
@@ -7005,16 +7070,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 18:31",
-          "price": "159,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 18:31",
-          "price": "179,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 19:42",
           "price": "159,99 zł",
           "note": "Rossmann.pl"
@@ -7101,6 +7156,16 @@
         },
         {
           "date": "2026-11-29 03:47",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
           "price": "179,99 zł",
           "note": "Rossmann.pl"
         }
@@ -7190,16 +7255,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 18:31",
-          "price": "67,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 18:31",
-          "price": "94,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 19:42",
           "price": "67,99 zł",
           "note": "Rossmann.pl"
@@ -7286,6 +7341,16 @@
         },
         {
           "date": "2026-11-29 03:47",
+          "price": "94,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
+          "price": "67,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
           "price": "94,99 zł",
           "note": "Rossmann.pl"
         }
@@ -7477,36 +7542,6 @@
         {
           "date": "2026-11-27 18:17",
           "price": "199,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:403357",
-      "title": "Guess woda toaletowa dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Guess-Seductive-Red-woda-toaletowa-dla-kobiet-50-ml,403357,13267",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/403357_360_350_1782499396.webp",
-      "price": "129,99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody toaletowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Guess+woda+toaletowa+dla+kobiet",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 19:42",
-          "price": "129,99 zł",
           "note": "Rossmann.pl"
         }
       ]
