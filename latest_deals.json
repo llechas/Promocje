@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 04:55",
+  "updated_at": "2026-11-29 05:47",
   "deals": [
     {
       "source": "Pepper.pl",
@@ -58,41 +58,6 @@
           "date": "2026-11-29 00:13",
           "price": "369,90zł",
           "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/iosipados-nod-premium-dozywotnio-za-darmo-zamiast-22999-56-dzwiekow-snu-1404337",
-      "title": "[iOS/iPadOS] Nod Premium dożywotnio za darmo zamiast 229,99- 56 dźwięków snu",
-      "link": "https://www.pepper.pl/promocje/iosipados-nod-premium-dozywotnio-za-darmo-zamiast-22999-56-dzwiekow-snu-1404337",
-      "published": "Sun, 29 Nov 2026 00:17:11 +0100",
-      "summary": "iTunes / App Store Właśnie spróbowałem linku do wykupu. U mnie App Store pokazuje Nod Premium Lifetime za 0 PLN zamiast 229,99 PLN Aktywacja jest trwale ważna Dzięki Premium otrzymujesz 56 dźwięków snu , takich jak deszcz, szum morza lub b…",
-      "image_url": "https://static.pepper.pl/threads/raw/fdsc9/1404337_1/re/150x150/qt/55/1404337_1.jpg",
-      "price": "0 PLN",
-      "old_price": "229,99 zł",
-      "lowest_30d": "",
-      "merchant": "iTunes / App Store",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 100,
-      "savings_pln": 0.0,
-      "deal_score": 200.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Nod+Premium+do%C5%BCywotnio+darmo+229",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "229,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "2026-11-28 23:29",
-          "price": "0 PLN",
-          "note": "iTunes / App Store"
         }
       ]
     },
@@ -320,6 +285,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "1049 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "1049 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -454,11 +424,11 @@
     {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100413892",
-      "title": "LIVARNO® Pluszowe prześcieradło z gumką, 140-160 x 200 cm (Ciemnoszary)",
-      "link": "https://www.lidl.pl/p/livarno-pluszowe-przescieradlo-z-gumka-140-160-x-200-cm/p100413892002",
+      "title": "LIVARNO® Pluszowe prześcieradło z gumką, 140-160 x 200 cm",
+      "link": "https://www.lidl.pl/p/livarno-pluszowe-przescieradlo-z-gumka-140-160-x-200-cm/p100413892",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp410c5824ecc64042b3e022064db7f598.png",
+      "image_url": "https://www.lidl.pl/assets/gcpf839c2978ecb4b659691a90a55832a8a.png",
       "price": "24,99 zł",
       "old_price": "49,99 zł",
       "lowest_30d": "49,99 zł",
@@ -3289,16 +3259,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 18:31",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-28 19:42",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-28 19:42",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -3385,6 +3345,16 @@
         },
         {
           "date": "2026-11-29 04:55",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 05:47",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -3414,16 +3384,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 18:31",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-28 19:42",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-28 19:42",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -3510,6 +3470,16 @@
         },
         {
           "date": "2026-11-29 04:55",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 05:47",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -3569,16 +3539,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 19:42",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-28 19:42",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-28 20:36",
           "price": "20 zł",
           "note": "Pepco.pl"
@@ -3665,6 +3625,16 @@
         },
         {
           "date": "2026-11-29 04:55",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 05:47",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 05:47",
           "price": "50 zł",
           "note": "Pepco.pl"
         }
@@ -3757,6 +3727,180 @@
           "date": "2026-11-29 02:45",
           "price": "399zł",
           "note": "TechLord"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/silver-monkey-tag-android-1404383",
+      "title": "Silver Monkey TAG Android",
+      "link": "https://www.pepper.pl/promocje/silver-monkey-tag-android-1404383",
+      "published": "Sun, 29 Nov 2026 06:45:21 +0100",
+      "summary": "26,99zł - x-kom Rodzaj modułu Lokalizator Kompatybilność Google Find Hub Funkcje Alarm Liczba sztuk 1 Kolor Czarny Dodatkowe informacje Łączność: Bluetooth Zasięg 100 m Czas pracy na baterii do 12 miesięcy Wodoodporność IPX67 Certyfikat Go…",
+      "image_url": "https://static.pepper.pl/threads/raw/p1bNi/1404383_1/re/150x150/qt/55/1404383_1.jpg",
+      "price": "26,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "x-kom",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Silver+Monkey+TAG+Android",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 05:47",
+          "price": "26,99zł",
+          "note": "x-kom"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/bezplatne-materialy-do-ocieplenia-bud-dla-psow-oraz-folia-termoizolacyjna-i-sloma-gmina-strzalkowo-1404382",
+      "title": "Bezpłatne materiały do ocieplenia bud dla psów oraz folia termoizolacyjna i słoma > Gmina Strzałkowo",
+      "link": "https://www.pepper.pl/promocje/bezplatne-materialy-do-ocieplenia-bud-dla-psow-oraz-folia-termoizolacyjna-i-sloma-gmina-strzalkowo-1404382",
+      "published": "Sun, 29 Nov 2026 06:43:18 +0100",
+      "summary": "Bezpłatne materiały do ocieplenia bud dla psów oraz folia termoizolacyjna i słoma > Gmina Strzałkowo (y)",
+      "image_url": "https://static.pepper.pl/threads/raw/PqUdC/1404382_1/re/150x150/qt/55/1404382_1.jpg",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Bezp%C5%82atne+materia%C5%82y+do+ocieplenia+bud",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/tir-scania-s770-show-truck-ufc-v8-przebieg-36000-km-rocznik-2024-full-opcja-1404381",
+      "title": "Tir Scania S770 Show truck, UFC, V8, przebieg 36,000 km, rocznik 2024, full opcja + naczepa na @trucksnl.com",
+      "link": "https://www.pepper.pl/promocje/tir-scania-s770-show-truck-ufc-v8-przebieg-36000-km-rocznik-2024-full-opcja-1404381",
+      "published": "Sun, 29 Nov 2026 06:34:34 +0100",
+      "summary": "1 886 225zł Tir Scania S770 Show truck, UFC, V8, przebieg 36,000 km, rocznik 2024, full opcja (y) • Scania S770 z silnikiem V8 • W zestawie naczepa chłodnicza • Rok produkcji: 2024 • Przebieg: 36 500 km • Ogrzewanie • ABS • Tempomat",
+      "image_url": "https://static.pepper.pl/threads/raw/ln57z/1404381_1/re/150x150/qt/55/1404381_1.jpg",
+      "price": "1 886 225zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Motoryzacja",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Tir+Scania+S770+Show+truck",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 05:47",
+          "price": "1 886 225zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/trails-in-the-sky-1st-chapter-steelbook-edition-gra-nintendo-switch-high-on-life-na-ns12-za-183zl-1404380",
+      "title": "Trails in the Sky 1st Chapter SteelBook Edition - Gra Nintendo Switch (High on life na NS1/2 za 183zl)",
+      "link": "https://www.pepper.pl/promocje/trails-in-the-sky-1st-chapter-steelbook-edition-gra-nintendo-switch-high-on-life-na-ns12-za-183zl-1404380",
+      "published": "Sun, 29 Nov 2026 06:34:20 +0100",
+      "summary": "183zł Obecnie na wyprzedaży w Clearrivergames można w świetnej cenie kupić Trails in the Sky 1st Chapter SteelBook Edition (Nintendo Switch), edycja ciężko dostępna na naszym rynku, zwłaszcza w tej cenie. W porównaniu do poprzedniej wyprze…",
+      "image_url": "https://static.pepper.pl/threads/raw/eC4aV/1404380_1/re/150x150/qt/55/1404380_1.jpg",
+      "price": "183zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Trails+in+the+Sky+1st",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 05:47",
+          "price": "183zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/ori-the-collection-nintendo-switch-1404379",
+      "title": "Ori: The Collection - Nintendo Switch",
+      "link": "https://www.pepper.pl/promocje/ori-the-collection-nintendo-switch-1404379",
+      "published": "Sun, 29 Nov 2026 06:09:27 +0100",
+      "summary": "123,36zł - Amazon.pl Chyba najtaniej, jak do tej pory. Sprzedaje Amazon. Ori: The Collection na Nintendo Switch, dostępny na Amazon za 123,36 , to zestaw, który łączy w sobie dwie niezwykle popularne gry w jednym wydaniu. W skład kolekcji…",
+      "image_url": "https://static.pepper.pl/threads/raw/5KsAV/1404379_1/re/150x150/qt/55/1404379_1.jpg",
+      "price": "123,36zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ori+The+Collection+Nintendo",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 05:47",
+          "price": "123,36zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/soundbar-sonos-arc-ultra-bialy-1404378",
+      "title": "Soundbar Sonos ARC ULTRA Biały",
+      "link": "https://www.pepper.pl/promocje/soundbar-sonos-arc-ultra-bialy-1404378",
+      "published": "Sun, 29 Nov 2026 05:57:39 +0100",
+      "summary": "3 452,40zł - Allegro Biała wersja listwy Sonos Arc Ultra w dobrej cenie. Darmowa dostawa ze smartem, dodatkowo 1 smart moneta za zakup i możliwe 50 dodatkowych smart monet w ramach wyzwania Black Week za zrobienie zakupów w kategorii elekt…",
+      "image_url": "https://static.pepper.pl/threads/raw/hvWx8/1404378_1/re/150x150/qt/55/1404378_1.jpg",
+      "price": "3 452,40zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Soundbar+Sonos+ARC+ULTRA+Bia%C5%82y",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 05:47",
+          "price": "3 452,40zł",
+          "note": "Allegro"
         }
       ]
     },
@@ -4327,156 +4471,6 @@
           "date": "2026-11-29 00:13",
           "price": "129,99zł",
           "note": "Media Expert"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/podkaszarka-elektryczna-dedra-ded8696-kod-dziala-a-aplikacji-1404342",
-      "title": "Podkaszarka elektryczna DEDRA DED8696 (kod działa w aplikacji)",
-      "link": "https://www.pepper.pl/promocje/podkaszarka-elektryczna-dedra-ded8696-kod-dziala-a-aplikacji-1404342",
-      "published": "Sun, 29 Nov 2026 00:24:55 +0100",
-      "summary": "49zł - Media Expert Podkaszarka elektryczna DEDRA DED8696 posiada głowicę 22cm szerokość koszenia. Pozwala to na szybkie i efektywne docinanie trawy. Automatyczny system wysuwania żyłki jest komfortowy w użyciu. Zasobnik zawiera dwie żyłki…",
-      "image_url": "https://static.pepper.pl/threads/raw/8YghH/1404342_1/re/150x150/qt/55/1404342_1.jpg",
-      "price": "49zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Media Expert",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Podkaszarka+elektryczna+DEDRA+DED8696",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 23:29",
-          "price": "49zł",
-          "note": "Media Expert"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/bez-konca-uwolnij-umysl-i-wygraj-wewnetrzna-wojne-goggins-david-1404340",
-      "title": "BEZ KOŃCA. UWOLNIJ UMYSŁ I WYGRAJ WEWNĘTRZNĄ WOJNĘ Goggins DAVID",
-      "link": "https://www.pepper.pl/promocje/bez-konca-uwolnij-umysl-i-wygraj-wewnetrzna-wojne-goggins-david-1404340",
-      "published": "Sun, 29 Nov 2026 00:21:31 +0100",
-      "summary": "23,57zł - Amazon.pl Liczba stron: 288 „BEZ KOŃCA. UWOLNIJ UMYSŁ I WYGRAJ WEWNĘTRZNĄ WOJNĘ” autorstwa Davida Gogginsa to książka dostępna na Amazon za 23,57. Wydana przez Galaktykę , ta pozycja ukazuje się 22 lutego 2024 roku. Jest napisana…",
-      "image_url": "https://static.pepper.pl/threads/raw/o12Oh/1404340_1/re/150x150/qt/55/1404340_1.jpg",
-      "price": "23,57zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Kultura i rozrywka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-BEZ+KO%C5%83CA+UWOLNIJ+UMYS%C5%81+WYGRAJ",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 23:29",
-          "price": "23,57zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/2-grande-latte-2-x-serniki-z-truskawkami-za-40-zl-starbucks-1404336",
-      "title": "2 Grande Latte + 2 x Serniki z truskawkami | za 40 zł | Starbucks",
-      "link": "https://www.pepper.pl/promocje/2-grande-latte-2-x-serniki-z-truskawkami-za-40-zl-starbucks-1404336",
-      "published": "Sun, 29 Nov 2026 00:16:53 +0100",
-      "summary": "40zł Starbucks: 2× Grande Latte + 2× Sernik z truskawkami za 40 zł! ⏰ Dzisiaj ostatni dzień! Podwójna oferta - idealna by zaprosić kogoś na kawę i ciasto lub by pójść samemu. 40 zł - kwota za całość (2 kawy + 2 serniki) Kawiarnie Starbucks…",
-      "image_url": "https://static.pepper.pl/threads/raw/FVKVT/1404336_1/re/150x150/qt/55/1404336_1.jpg",
-      "price": "40zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Usługi i subskrypcje",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Grande+Latte+Serniki+truskawkami+Starbucks",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 23:29",
-          "price": "40zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/odtwarzacz-multimedialny-xiaomi-tv-stick-4k-2-generacji-1404335",
-      "title": "Odtwarzacz Multimedialny Xiaomi TV Stick 4K (2. generacji) [Oficjalny sklep Xiaomi na allegro]",
-      "link": "https://www.pepper.pl/promocje/odtwarzacz-multimedialny-xiaomi-tv-stick-4k-2-generacji-1404335",
-      "published": "Sun, 29 Nov 2026 00:13:54 +0100",
-      "summary": "231,88zł - Allegro Specyfikacja Wyświetlacz Rozdzielczość wyjściowa: 4K System operacyjny Google TV™ * Google TV to nazwa oprogramowania tego urządzenia i znak towarowy Google LLC . Google, YouTube, Chromecast built-in oraz YouTube Music s…",
-      "image_url": "https://static.pepper.pl/threads/raw/7cUAR/1404335_1/re/150x150/qt/55/1404335_1.jpg",
-      "price": "231,88zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Odtwarzacz+Multimedialny+Xiaomi+TV+Stick",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-28 23:29",
-          "price": "231,88zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/trefl-karty-classic-24-listki-klasyczne-karty-1404334",
-      "title": "Trefl - Karty Classic, 24 Listki - Klasyczne Karty",
-      "link": "https://www.pepper.pl/promocje/trefl-karty-classic-24-listki-klasyczne-karty-1404334",
-      "published": "Sun, 29 Nov 2026 00:11:34 +0100",
-      "summary": "2,28zł - Amazon.pl Talia klasycznych kart składającą się z 24 listoków - od dziewiątek do as-ów Polecane do wszystkich rodzajów klasycznych gier karcianych Charakterystyczny rewers kart w bursztynowym kolorze, ozdobiony liśćmi dębu Kolory…",
-      "image_url": "https://static.pepper.pl/threads/raw/XitVS/1404334_1/re/150x150/qt/55/1404334_1.jpg",
-      "price": "2,28zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Trefl+Karty+Classic+24+Listki",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-25 17:41",
-          "price": "2,28zł",
-          "note": "Amazon.pl"
         }
       ]
     },
@@ -6570,16 +6564,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 18:31",
-          "price": "179,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 19:42",
-          "price": "159,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 19:42",
           "price": "179,99 zł",
           "note": "Rossmann.pl"
@@ -6666,6 +6650,16 @@
         },
         {
           "date": "2026-11-29 04:55",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 05:47",
           "price": "159,99 zł",
           "note": "Rossmann.pl"
         }
@@ -6695,16 +6689,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 16:36",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 16:36",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 17:33",
           "price": "129,99 zł",
           "note": "Rossmann.pl"
@@ -6791,6 +6775,16 @@
         },
         {
           "date": "2026-11-29 04:55",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
+          "price": "129,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 05:47",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
         }
@@ -6820,16 +6814,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 18:31",
-          "price": "94,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 19:42",
-          "price": "67,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 19:42",
           "price": "94,99 zł",
           "note": "Rossmann.pl"
@@ -6916,6 +6900,16 @@
         },
         {
           "date": "2026-11-29 04:55",
+          "price": "67,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 04:55",
+          "price": "94,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 05:47",
           "price": "67,99 zł",
           "note": "Rossmann.pl"
         }
@@ -6945,16 +6939,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 16:36",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 17:33",
-          "price": "129,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 17:33",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
@@ -7041,6 +7025,16 @@
         },
         {
           "date": "2026-11-29 04:55",
+          "price": "129,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 05:47",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 05:47",
           "price": "129,99 zł",
           "note": "Rossmann.pl"
         }
@@ -7070,16 +7064,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 19:42",
-          "price": "159,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 19:42",
-          "price": "179,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 20:36",
           "price": "159,99 zł",
           "note": "Rossmann.pl"
@@ -7166,6 +7150,16 @@
         },
         {
           "date": "2026-11-29 04:55",
+          "price": "179,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 05:47",
+          "price": "159,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 05:47",
           "price": "179,99 zł",
           "note": "Rossmann.pl"
         }
@@ -7255,16 +7249,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-28 19:42",
-          "price": "67,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-11-28 19:42",
-          "price": "94,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-11-28 20:36",
           "price": "67,99 zł",
           "note": "Rossmann.pl"
@@ -7351,6 +7335,16 @@
         },
         {
           "date": "2026-11-29 04:55",
+          "price": "94,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 05:47",
+          "price": "67,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-11-29 05:47",
           "price": "94,99 zł",
           "note": "Rossmann.pl"
         }
