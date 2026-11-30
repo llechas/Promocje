@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 23:33",
+  "updated_at": "2026-11-30 00:43",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -103,6 +103,46 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100408445",
+      "title": "LIVARNO® Komplet 2 poszewek na poduszki, 40 x 40 cm (kwiaty / niebieskie)",
+      "link": "https://www.lidl.pl/p/livarno-komplet-2-poszewek-na-poduszki-40-x-40-cm/p100408445001",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp468ef9ece4174326b9aa30add6f60b30.jpg",
+      "price": "2,99 zł",
+      "old_price": "9,98 zł",
+      "lowest_30d": "9,98 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Urządzanie/Łóżka i materace/Poduszki/Poszewka na poduszkę",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 70,
+      "savings_pln": 6.99,
+      "deal_score": 140.35,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+Komplet+poszewek+na+poduszki",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "9,98 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "9,98 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-27 18:17",
+          "price": "2,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100313968",
       "title": "HIGH PEAK Namiot kempingowy rodzinny High Peak Kimberly, dla 6 osób",
       "link": "https://www.lidl.pl/p/high-peak-namiot-kempingowy-rodzinny-high-peak-kimberly-dla-6-osob/p100313968",
@@ -165,6 +205,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "5,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "5,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -200,6 +245,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "6,89 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "6,89 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -234,6 +284,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "5,49 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "5,49 zł",
@@ -350,6 +405,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "5,39 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "5,39 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -397,46 +457,6 @@
         {
           "date": "2026-11-28 03:44",
           "price": "149 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100412290",
-      "title": "REMINGTON Suszarka do włosów Rose Shimmer »D5306«",
-      "link": "https://www.lidl.pl/p/remington-suszarka-do-wlosow-rose-shimmer-d5306/p100412290",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp0eaa201eb8974366a9390737a477ddc8.png",
-      "price": "64,50 zł",
-      "old_price": "129 zł",
-      "lowest_30d": "129 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Zdrowie & uroda/Uroda/Pielęgnacja włosów/Suszarki do włosów",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 50,
-      "savings_pln": 64.5,
-      "deal_score": 103.22,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-REMINGTON+Suszarka+do+w%C5%82os%C3%B3w+Rose",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "129 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "129 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 03:27",
-          "price": "64,50 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -505,6 +525,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "12,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "12,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -539,6 +564,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "11,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "11,99 zł",
@@ -575,6 +605,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "11,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "11,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -609,6 +644,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "5,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "5,99 zł",
@@ -719,6 +759,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "72,90 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "72,90 zł",
@@ -995,6 +1040,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "149,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "149,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -1029,6 +1079,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "12,59 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "12,59 zł",
@@ -1105,6 +1160,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "14,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "14,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -1139,6 +1199,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "7,49 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "7,49 zł",
@@ -1254,6 +1319,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "7,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "7,99 zł",
@@ -1600,6 +1670,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "5,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "5,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -1634,6 +1709,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "6,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "6,99 zł",
@@ -2119,10 +2199,10 @@
     {
       "source": "Pepper.pl",
       "deal_id": "https://www.pepper.pl/promocje/dodatkowe-30-na-cala-wyprzedaz-new-balance-1405013",
-      "title": "DODATKOWE 30% NA CAŁĄ WYPRZEDAŻ NEW BALANCE",
+      "title": "DODATKOWE -30% NA CAŁĄ WYPRZEDAŻ NEW BALANCE",
       "link": "https://www.pepper.pl/promocje/dodatkowe-30-na-cala-wyprzedaz-new-balance-1405013",
       "published": "Mon, 30 Nov 2026 00:04:37 +0100",
-      "summary": "New Balance Dodatkowe -30% na całą wyprzedaż new balance z kodem NBSALE30",
+      "summary": "New Balance Dodatkowe -30% na całą aktualną wyprzedaż w polskim sklepie new balance z kodem NBSALE30",
       "image_url": "https://static.pepper.pl/threads/raw/Cfxoh/1405013_1/re/150x150/qt/55/1405013_1.jpg",
       "price": "",
       "old_price": "",
@@ -2134,7 +2214,7 @@
       "savings_pln": 0.0,
       "deal_score": 60.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-DODATKOWE+30+NA+CA%C5%81%C4%84+NEW",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DODATKOWE+-30+NA+CA%C5%81%C4%84+NEW",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -2324,6 +2404,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "19,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "19,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2439,6 +2524,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "11,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "11,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2449,6 +2539,30 @@
           "note": "Aldi.pl"
         }
       ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/kupony/hel-performance-przewody-hamulcowe-1405033",
+      "title": "Hel performance przewody hamulcowe",
+      "link": "https://www.pepper.pl/kupony/hel-performance-przewody-hamulcowe-1405033",
+      "published": "Mon, 30 Nov 2026 00:43:06 +0100",
+      "summary": "Rabat 25% na przewody w oplocie, pompy i zaciski hamulcowe HEL!",
+      "image_url": "https://www.pepper.pl/assets/img/default-voucher_ee5e5.svg",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Motoryzacja",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 25,
+      "savings_pln": 0.0,
+      "deal_score": 50.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Hel+performance+przewody+hamulcowe",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
     },
     {
       "source": "Rossmann.pl",
@@ -2513,6 +2627,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "16,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "16,99 zł",
@@ -2849,6 +2968,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "8,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "8,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2897,6 +3021,66 @@
           "date": "2026-11-26 00:47",
           "price": "2,79 zł",
           "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/cyber-monday-na-adidaspl-dodatkowe-20-powyzej-259zl-dziala-na-przecenione-buty-do-biegania-odziez-sportowa-1405049",
+      "title": "Cyber Monday na Adidas.pl - Dodatkowe -20% powyżej 259zł - działa na przecenione / Buty do biegania / odzież sportowa",
+      "link": "https://www.pepper.pl/promocje/cyber-monday-na-adidaspl-dodatkowe-20-powyzej-259zl-dziala-na-przecenione-buty-do-biegania-odziez-sportowa-1405049",
+      "published": "Mon, 30 Nov 2026 01:34:11 +0100",
+      "summary": "311,52zł - adidas Cena z okazji na buty: Buty Adizero EVO SL - rabat nalicza się automatycznie w koszyku. Ponadto m.in. Buty turystyczne Terrex Eastrail 3 Climaproof za 207,48 Kurtka Synthetic Hooded 232,76 Spodnie Terrex Xperior CLIMA365…",
+      "image_url": "https://static.pepper.pl/threads/raw/geoGI/1405049_1/re/150x150/qt/55/1405049_1.jpg",
+      "price": "311,52zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "adidas",
+      "category": "Sport i turystyka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 20,
+      "savings_pln": 0.0,
+      "deal_score": 40.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cyber+Monday+na+Adidas+pl",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-30 00:43",
+          "price": "311,52zł",
+          "note": "adidas"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/wizz-air-cyber-escape-do-20-na-wybrane-loty-tylko-dzis-podroze-7122026-17032027-np-gdansk-billund-63-zl-1405044",
+      "title": "Wizz Air Cyber Escape: do -20% na wybrane loty, tylko dziś (podróże 7.12.2026–17.03.2027), np. Gdańsk–Billund 63 zł",
+      "link": "https://www.pepper.pl/promocje/wizz-air-cyber-escape-do-20-na-wybrane-loty-tylko-dzis-podroze-7122026-17032027-np-gdansk-billund-63-zl-1405044",
+      "published": "Mon, 30 Nov 2026 01:15:30 +0100",
+      "summary": "63zł - Wizz Air Cena: 63 zł Link: https://www.wizzair.com/pl-pl Kategoria: Podróże → Loty Wygasa: 30.11.2026, 23:59 Opis: Wizz Air ma dziś promocję Cyber Escape: do 20% zniżki na wybrane loty. Rezerwujesz tylko 30.11, a lecisz od 7 grudnia…",
+      "image_url": "https://static.pepper.pl/threads/raw/vhROu/1405044_1/re/150x150/qt/55/1405044_1.jpg",
+      "price": "63zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Wizz Air",
+      "category": "Podróże",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 20,
+      "savings_pln": 0.0,
+      "deal_score": 40.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wizz+Air+Cyber+Escape+do",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-30 00:43",
+          "price": "63zł",
+          "note": "Wizz Air"
         }
       ]
     },
@@ -3063,6 +3247,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "3,59 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "3,59 zł",
@@ -4129,16 +4318,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-29 13:31",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-29 14:37",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-29 14:37",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -4225,6 +4404,16 @@
         },
         {
           "date": "2026-11-29 23:33",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 23:33",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-30 00:43",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -4254,16 +4443,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-29 13:31",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-29 14:37",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-29 14:37",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -4350,6 +4529,16 @@
         },
         {
           "date": "2026-11-29 23:33",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-29 23:33",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-30 00:43",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -4409,16 +4598,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-29 14:37",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-29 14:37",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-29 15:33",
           "price": "20 zł",
           "note": "Pepco.pl"
@@ -4505,6 +4684,16 @@
         },
         {
           "date": "2026-11-29 23:33",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-30 00:43",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-30 00:43",
           "price": "50 zł",
           "note": "Pepco.pl"
         }
@@ -4572,8 +4761,218 @@
     },
     {
       "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/tablet-samsung-galaxy-tab-a11-109-6128-gb-wi-fi-szary-zakup-w-aplikacji-nalezy-dobrac-drugi-produkt-1405050",
+      "title": "Tablet SAMSUNG Galaxy Tab A11+ 10.9\" 6/128 GB Wi-Fi Szary (zakup w aplikacji, należy dobrać drugi produkt)",
+      "link": "https://www.pepper.pl/promocje/tablet-samsung-galaxy-tab-a11-109-6128-gb-wi-fi-szary-zakup-w-aplikacji-nalezy-dobrac-drugi-produkt-1405050",
+      "published": "Mon, 30 Nov 2026 01:37:50 +0100",
+      "summary": "719,10zł - Media Expert Zniżka 10% działa w aplikacji po dodaniu drugiego produktu objętego promocją. Przykładowo: filtr Brita za 20,60 zł, Listwa BRENNENSTUHL za 20,41 zł. Indywidualny kupon znajduje się w Profilu>Kupony rabatowe.",
+      "image_url": "https://static.pepper.pl/threads/raw/mTFf0/1405050_1/re/150x150/qt/55/1405050_1.jpg",
+      "price": "719,10zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Media Expert",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Tablet+SAMSUNG+Galaxy+Tab+A11%2B",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-30 00:43",
+          "price": "719,10zł",
+          "note": "Media Expert"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/soundbar-hisense-bass12s-czarny-1405046",
+      "title": "Soundbar HISENSE Bass12S Czarny",
+      "link": "https://www.pepper.pl/promocje/soundbar-hisense-bass12s-czarny-1405046",
+      "published": "Mon, 30 Nov 2026 01:25:37 +0100",
+      "summary": "599zł - Media Expert Soundbar HISENSE Bass12S to 2.1 kanałowy soundbar z bezprzewodowym subwooferem o mocy 240W. Dźwięk przestrzenny Dolby Audio i DTS Virtual:X oraz dedykowanym trybem TV. Dzięki EzPlay 3.0 sterowanie całym systemem za pom…",
+      "image_url": "https://static.pepper.pl/threads/raw/NhP0T/1405046_1/re/150x150/qt/55/1405046_1.jpg",
+      "price": "599zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Media Expert",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Soundbar+HISENSE+Bass12S+Czarny",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-30 00:43",
+          "price": "599zł",
+          "note": "Media Expert"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/ryanair-cyber-monday-loty-z-polski-od-71-zl-w-jedna-strone-goteborg-71-londyn-75-kopenhaga-78-madryt-95-bolonia-98-1405042",
+      "title": "Ryanair Cyber Monday: loty z Polski od 71 zł w jedną stronę (Göteborg 71, Londyn 75, Kopenhaga 78, Madryt 95, Bolonia 98).",
+      "link": "https://www.pepper.pl/promocje/ryanair-cyber-monday-loty-z-polski-od-71-zl-w-jedna-strone-goteborg-71-londyn-75-kopenhaga-78-madryt-95-bolonia-98-1405042",
+      "published": "Mon, 30 Nov 2026 01:05:40 +0100",
+      "summary": "71zł - Ryanair Cena: 71 zł Link: https://www.ryanair.com/pl/pl/lp/znizki-i-promocje/Lecmy Kategoria: Podróże → Loty Wygasa: 30.11.2026, 23:59 Opis: Ryanair kończy Cyber Week promocją na Cyber Monday. Rezerwacja tylko dziś (do 30.11), a pod…",
+      "image_url": "https://static.pepper.pl/threads/raw/YYHwO/1405042_1/re/150x150/qt/55/1405042_1.jpg",
+      "price": "71zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Ryanair",
+      "category": "Podróże",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ryanair+Cyber+Monday+loty+Polski",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-30 00:43",
+          "price": "71zł",
+          "note": "Ryanair"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/tabwee-156-calowy-cyfrowy-kalendarz-z-tabela-obowiazkow-bialy-1405040",
+      "title": "TABWEE 15,6-calowy cyfrowy kalendarz z tabelą obowiązków-Biały",
+      "link": "https://www.pepper.pl/promocje/tabwee-156-calowy-cyfrowy-kalendarz-z-tabela-obowiazkow-bialy-1405040",
+      "published": "Mon, 30 Nov 2026 00:56:10 +0100",
+      "summary": "599zł - Empik Jeżeli macie problem z pamiętaniem o wszystkim to w super cenie możecie dostać elektroniczny organizer obowiązków i wydarzeń. Przeważnie koło 1000zł chodzi. Jak macie dzieci to na pewno wam się przyda :) TABWEE 15,6-calowy cy…",
+      "image_url": "https://static.pepper.pl/threads/raw/mqYpb/1405040_1/re/150x150/qt/55/1405040_1.jpg",
+      "price": "599zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Empik",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-TABWEE+15+6-calowy+cyfrowy+kalendarz",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-30 00:43",
+          "price": "599zł",
+          "note": "Empik"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/zabka-plac-zblizeniowo-blikiem-za-min-5-zl-i-zgarniaj-kolejne-nagrody-1405039",
+      "title": "Żabka: Płać zbliżeniowo Blikiem za min 5 zł i zgarniaj kolejne nagrody",
+      "link": "https://www.pepper.pl/promocje/zabka-plac-zblizeniowo-blikiem-za-min-5-zl-i-zgarniaj-kolejne-nagrody-1405039",
+      "published": "Mon, 30 Nov 2026 00:55:18 +0100",
+      "summary": "W sekcji \"Podejmij Wyzwanie\" w aplikacji Żappka pojawiło się wyzwanie: płać zbliżeniowo Blikiem za min 5 zł i zgarniaj nagrody. Kolejne nagrody odblokujesz po wykonaniu 1, 3, 6 i 10 płatności. Każdy etap ma osobny limit nagród. Szczegóły n…",
+      "image_url": "https://static.pepper.pl/threads/raw/o8ZUZ/1405039_1/re/150x150/qt/55/1405039_1.jpg",
+      "price": "5 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-%C5%BBabka+P%C5%82a%C4%87+zbli%C5%BCeniowo+Blikiem+min",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-30 00:43",
+          "price": "5 zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/wodoodporne-buty-trekkingowe-adidas-terrex-eastrail-3-1405032",
+      "title": "Wodoodporne buty trekkingowe adidas terrex eastrail 3",
+      "link": "https://www.pepper.pl/promocje/wodoodporne-buty-trekkingowe-adidas-terrex-eastrail-3-1405032",
+      "published": "Mon, 30 Nov 2026 00:39:35 +0100",
+      "summary": "263,40zł - adidas Cena obniży sie w koszyku Informacje o produkcie i design * Model i marka: Buty turystyczne z podwyższoną cholewką marki adidas TERREX, model Terrex Eastrail 3 Mid Climaproof w ziemistej, wieloelementowej kolorystyce łącz…",
+      "image_url": "https://static.pepper.pl/threads/raw/OHmx6/1405032_1/re/150x150/qt/55/1405032_1.jpg",
+      "price": "263,40zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "adidas",
+      "category": "Sport i turystyka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wodoodporne+buty+trekkingowe+adidas+terrex",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-30 00:43",
+          "price": "263,40zł",
+          "note": "adidas"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/silvercrest-waga-kuchenna-dokladnosc-podzialki-001-g-1405030",
+      "title": "SILVERCREST Waga kuchenna [dokładność podziałki 0,01 g]",
+      "link": "https://www.pepper.pl/promocje/silvercrest-waga-kuchenna-dokladnosc-podzialki-001-g-1405030",
+      "published": "Mon, 30 Nov 2026 00:36:06 +0100",
+      "summary": "12,50zł - Lidl Aby uzyskać darmową dostawę należy aktywować kupon w aplikacji na darmową dostawę. Cecha: precyzyjne ważenie do 200 g Dokładność: dokładność podziałki 0,01 g Funkcje: funkcja doważania (TARA), automatyczne wyłączanie Wyświet…",
+      "image_url": "https://static.pepper.pl/threads/raw/bNcds/1405030_1/re/150x150/qt/55/1405030_1.jpg",
+      "price": "12,50zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Lidl",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Waga+kuchenna",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-30 00:43",
+          "price": "12,50zł",
+          "note": "Lidl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
       "deal_id": "https://www.pepper.pl/promocje/ser-zolty-dojrzewajacy-150g-at-kaufland-1405028",
-      "title": "Ser żółty dojrzewający 150g @Kaufland",
+      "title": "Ser żółty dojrzewający Sergiusz 150g (16,67zł/kg) @Kaufland",
       "link": "https://www.pepper.pl/promocje/ser-zolty-dojrzewajacy-150g-at-kaufland-1405028",
       "published": "Mon, 30 Nov 2026 00:31:07 +0100",
       "summary": "2,50zł - Kaufland Kaufland Jaworzno.",
@@ -4588,13 +4987,13 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ser+%C5%BC%C3%B3%C5%82ty+dojrzewaj%C4%85cy+150g+Kaufland",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ser+%C5%BC%C3%B3%C5%82ty+dojrzewaj%C4%85cy+Sergiusz+150g",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-29 23:33",
+          "date": "2026-11-30 00:43",
           "price": "2,50zł",
           "note": "Kaufland"
         }
@@ -4933,7 +5332,7 @@
     {
       "source": "Pepper.pl",
       "deal_id": "https://www.pepper.pl/promocje/garmin-fenix-8-51mm-gps-czarny-1405012",
-      "title": "Smartwatch Garmin Fenix 8 51mm GPS Czarny",
+      "title": "Smartwatch Garmin Fenix 8 51mm GPS Czarny AMOLED",
       "link": "https://www.pepper.pl/promocje/garmin-fenix-8-51mm-gps-czarny-1405012",
       "published": "Mon, 30 Nov 2026 00:04:20 +0100",
       "summary": "2 499zł - RTV Euro AGD Wbudowane profile aktywności Synchronizacja z aplikacją Connect IQ Śledzenie postępów i otrzymywanie inteligentnych powiadomień Kompleksowe dane o stanie energetycznym, poziomie stresu, jakości snu Inne funkcje zdrow…",
@@ -5107,306 +5506,6 @@
           "date": "2026-11-29 23:33",
           "price": "2 811zł",
           "note": "Wakacje.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/xgimi-mogo-4-laser-projektor-przenosny-1405003",
-      "title": "XGIMI MoGo 4 Laser Projektor Przenośny",
-      "link": "https://www.pepper.pl/promocje/xgimi-mogo-4-laser-projektor-przenosny-1405003",
-      "published": "Sun, 29 Nov 2026 23:45:21 +0100",
-      "summary": "1 799zł - Amazon.pl Ktoś wrzucał wcześniej ten projektor, ale za 1929, dlatego wrzucam raz jeszcze Teraz jest za 1799 zł (50 zł drożej, niż MoGo Mini (nielaserowy). Ten, z tego, co czytałem, lepszy, a niewiele droższy. XGIMI MoGo 4 Laser P…",
-      "image_url": "https://static.pepper.pl/threads/raw/yMJb6/1405003_1/re/150x150/qt/55/1405003_1.jpg",
-      "price": "1 799zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-XGIMI+MoGo+Laser+Projektor+Przeno%C5%9Bny",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-29 23:33",
-          "price": "1 799zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/smsl-a50pro-wzmacniacz-hifi-21-bluetooth-50-hdmi-1405002",
-      "title": "S.M.S.L A50Pro - wzmacniacz HiFi 2.1 Bluetooth 5.0 HDMI",
-      "link": "https://www.pepper.pl/promocje/smsl-a50pro-wzmacniacz-hifi-21-bluetooth-50-hdmi-1405002",
-      "published": "Sun, 29 Nov 2026 23:43:57 +0100",
-      "summary": "374zł - Amazon.pl Kompaktowy wzmacniacz głośnikowy 2.1, który podnosi moc głośników pasywnych oraz subwoofer, odbierając dźwięk z telewizora, komputera, smartfona lub odtwarzaczy audio. Uzyskaj 10 punktów częstotliwości skrzyżowania, każdy…",
-      "image_url": "https://static.pepper.pl/threads/raw/DO8mk/1405002_1/re/150x150/qt/55/1405002_1.jpg",
-      "price": "374zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-A50Pro+wzmacniacz+HiFi+Bluetooth+HDMI",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-29 23:33",
-          "price": "374zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/air-frayer-dwie-misy-po-55l-2800w-mocy-12-programow-1405001",
-      "title": "Air frayer dwie misy po 5,5L, 2800W mocy, 12 programów",
-      "link": "https://www.pepper.pl/promocje/air-frayer-dwie-misy-po-55l-2800w-mocy-12-programow-1405001",
-      "published": "Sun, 29 Nov 2026 23:42:40 +0100",
-      "summary": "249zł - Allegro Air frayer z podwójnymi misami każda po 5,5L z dużą mocą 2800W oraz z 12 programami. Myślę, że produkt godny ceny bo jak patrzyłem na innych sklepach (mediaexpert, rtv euro) w podobnej cenie jest mniej funkcji, słabsza moc…",
-      "image_url": "https://static.pepper.pl/threads/raw/7RoXG/1405001_1/re/150x150/qt/55/1405001_1.jpg",
-      "price": "249zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Air+frayer+dwie+misy+po",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-29 23:33",
-          "price": "249zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/dron-dji-lito-x1-fly-more-combo-dji-rc-2-1405000",
-      "title": "Dron DJI Lito X1 Fly More Combo DJI RC 2",
-      "link": "https://www.pepper.pl/promocje/dron-dji-lito-x1-fly-more-combo-dji-rc-2-1405000",
-      "published": "Sun, 29 Nov 2026 23:24:59 +0100",
-      "summary": "2 454,35zł - Allegro Drona chyba nie trzeba przedstawiać. Długo czekałem na jakąś kolejną okazję po tej z Amazona i chyba właśnie się pojawiła. ;) Aktualnie najlepsza cena na FMC z RC2 od sprawdzonego sklepu (Flystore.pl). Do tego da się d…",
-      "image_url": "https://static.pepper.pl/threads/raw/P2UUq/1405000_1/re/150x150/qt/55/1405000_1.jpg",
-      "price": "2 454,35zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dron+DJI+Lito+X1+Fly",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-29 22:35",
-          "price": "2 454,35zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/czujnik-tlenku-wegla-z-matter-over-thread-homeassistant-1404999",
-      "title": "Czujnik tlenku węgla z matter over thread (HomeAssistant)",
-      "link": "https://www.pepper.pl/promocje/czujnik-tlenku-wegla-z-matter-over-thread-homeassistant-1404999",
-      "published": "Sun, 29 Nov 2026 23:23:10 +0100",
-      "summary": "113zł Szukałem czujnika CO pod Home Assistant ale koniecznie przez Matter over Thread. Na alleedrogo za 200 zł, a tutaj jest za 130 zł z dostawą. Dostawa paczkomat, niestety deklarują dostępność dopiero 18.12.2026 r., ale przy tej różnicy…",
-      "image_url": "https://static.pepper.pl/threads/raw/Gyjcy/1404999_1/re/150x150/qt/55/1404999_1.jpg",
-      "price": "113zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Czujnik+tlenku+w%C4%99gla+matter+over",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-29 22:35",
-          "price": "113zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/motorola-signature-5g-16512gb-carbon-1404998",
-      "title": "Motorola Signature 5G 16/512GB Carbon",
-      "link": "https://www.pepper.pl/promocje/motorola-signature-5g-16512gb-carbon-1404998",
-      "published": "Sun, 29 Nov 2026 23:18:33 +0100",
-      "summary": "3 269zł - Empik Niewiele taniej, niż w ofercie od proshop, ale zawsze ;) Oferta ważna do 30 listopada. Możliwe raty 0% - 163,45 zł x 20 (oraz 60 dni nie płacisz). Taka sama cena na allegro: https://allegro.pl/produkt/smartfon-motorola-sign…",
-      "image_url": "https://static.pepper.pl/threads/raw/zKPf6/1404998_1/re/150x150/qt/55/1404998_1.jpg",
-      "price": "3 269zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Empik",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Motorola+Signature+5G+16+512GB",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-29 22:35",
-          "price": "3 269zł",
-          "note": "Empik"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/mysz-glorious-model-d2-czarna-1404997",
-      "title": "Mysz Glorious Model D2 Czarna",
-      "link": "https://www.pepper.pl/promocje/mysz-glorious-model-d2-czarna-1404997",
-      "published": "Sun, 29 Nov 2026 23:16:27 +0100",
-      "summary": "22,88zł - Morele.net Sprzedaje sklep Morele. Zamówiłem , może nie anulują. Dobra cena za solidnego gryzonia",
-      "image_url": "https://static.pepper.pl/threads/raw/ZMUzo/1404997_1/re/150x150/qt/55/1404997_1.jpg",
-      "price": "22,88zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Morele.net",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Mysz+Glorious+Model+D2+Czarna",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-29 22:35",
-          "price": "22,88zł",
-          "note": "Morele.net"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/ekspres-do-kawy-fellow-aiden-bialy-1404995",
-      "title": "Ekspres do kawy Fellow Aiden biały",
-      "link": "https://www.pepper.pl/promocje/ekspres-do-kawy-fellow-aiden-bialy-1404995",
-      "published": "Sun, 29 Nov 2026 23:13:12 +0100",
-      "summary": "946zł - Przyjaciele Kawy Fellow Aiden to zaawansowany ekspres przelewowy zaprojektowany z myślą o miłośnikach kaw specialty. Oferuje precyzyjną kontrolę temperatury, proporcji kawy do wody oraz profilu parzenia, dzięki czemu można dostosow…",
-      "image_url": "https://static.pepper.pl/threads/raw/ThsYe/1404995_1/re/150x150/qt/55/1404995_1.jpg",
-      "price": "946zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Przyjaciele Kawy",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ekspres+do+kawy+Fellow+Aiden",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-29 22:35",
-          "price": "946zł",
-          "note": "Przyjaciele Kawy"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/xiaomi-17t-pro-12gb-256gb-czarny-allegro-1404996",
-      "title": "Xiaomi 17T Pro 12GB + 256GB Czarny Allegro + 60 (110 opis) monet",
-      "link": "https://www.pepper.pl/promocje/xiaomi-17t-pro-12gb-256gb-czarny-allegro-1404996",
-      "published": "Sun, 29 Nov 2026 23:13:11 +0100",
-      "summary": "2 403zł - Allegro Uważam, że dobra cena za telefon z oryginalnej dystrybucji. Jeżeli ktoś ma, to może cashback zasilić+ 60 monet + 50(elektronika) na allegro. Oficjalny sprzedawca. Wczoraj cena była 2899zł, dzisiaj miłe zaskoczenie w koszy…",
-      "image_url": "https://static.pepper.pl/threads/raw/x2frQ/1404996_1/re/150x150/qt/55/1404996_1.jpg",
-      "price": "2 403zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Xiaomi+17T+Pro+12GB+256GB",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-29 22:35",
-          "price": "2 403zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/wszystkie-produkty-vizir-kapsulki-proszki-plyny-drugi-tanszy-za-5-zl-biedronka-tylko-3011-1404994",
-      "title": "Wszystkie produkty Vizir (kapsułki, proszki, płyny) - drugi tańszy za 5 zł | Biedronka, tylko 30.11",
-      "link": "https://www.pepper.pl/promocje/wszystkie-produkty-vizir-kapsulki-proszki-plyny-drugi-tanszy-za-5-zl-biedronka-tylko-3011-1404994",
-      "published": "Sun, 29 Nov 2026 23:11:13 +0100",
-      "summary": "5zł - Biedronka Jutro w Biedronce wszystkie produkty Vizir w promocji „drugi tańszy za 5 zł”. Dotyczy kapsułek, proszków i żelów, widać też duże opakowania XL i XXL, a produkty można dowolnie mieszać. Tańsza z dwóch paczek kosztuje 5 zł be…",
-      "image_url": "https://static.pepper.pl/threads/raw/ls4ep/1404994_1/re/150x150/qt/55/1404994_1.jpg",
-      "price": "5zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-produkty+Vizir+drugi+ta%C5%84szy+30",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-29 22:35",
-          "price": "5zł",
-          "note": "Biedronka"
         }
       ]
     },
@@ -7442,6 +7541,30 @@
     },
     {
       "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000672744",
+      "title": "TEFAL",
+      "link": "https://home.biedronka.pl/tefal-odkurzacz-bezworkowy-tefal-compact-power-xxl-przewodowy-900-w-czarny-000000000000672744.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dweb17f81c/images/hi-res/672744_7.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-TEFAL",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000582107",
       "title": "IBOX",
       "link": "https://home.biedronka.pl/ibox-alkomat-elektrochemiczny-ibox-hr01-000000000000582107.html",
@@ -7627,30 +7750,6 @@
       "deal_score": 0.0,
       "is_leaflet": false,
       "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000748360",
-      "title": "BIKFUN",
-      "link": "https://home.biedronka.pl/bikfun-rower-elektryczny-damski-bikfun-amak00053-kola-26-ciemnozielony-000000000000748360.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwbb1ecd55/images/hi-res/748360_995.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-BIKFUN",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
