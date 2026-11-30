@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 03:32",
+  "updated_at": "2026-11-30 05:02",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -194,6 +194,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "149 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "149 zł",
@@ -528,6 +533,46 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100413892",
+      "title": "LIVARNO® Pluszowe prześcieradło z gumką, 140-160 x 200 cm (Ciemnoszary)",
+      "link": "https://www.lidl.pl/p/livarno-pluszowe-przescieradlo-z-gumka-140-160-x-200-cm/p100413892002",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp410c5824ecc64042b3e022064db7f598.png",
+      "price": "24,99 zł",
+      "old_price": "49,99 zł",
+      "lowest_30d": "49,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Urządzanie/Łóżka i materace/Prześcieradła",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 50,
+      "savings_pln": 25.0,
+      "deal_score": 101.25,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+Pluszowe+prze%C5%9Bcierad%C5%82o+gumk%C4%85+140-160",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "49,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "49,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-28 03:44",
+          "price": "24,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:800013876",
       "title": "SILVERCREST® Zestaw 6 rolek folii do zgrzewarki próżniowej",
       "link": "https://www.lidl.pl/p/silvercrest-zestaw-6-rolek-folii-do-zgrzewarki-prozniowej/p800013876",
@@ -750,6 +795,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "24,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "24,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -964,11 +1014,11 @@
     {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100411101",
-      "title": "SILVERCREST® Elektryczny młynek do soli i pieprzu pastelowy",
-      "link": "https://www.lidl.pl/p/silvercrest-elektryczny-mlynek-do-soli-i-pieprzu-pastelowy/p100411101",
+      "title": "SILVERCREST® Elektryczny młynek do soli i pieprzu pastelowy (Różowy)",
+      "link": "https://www.lidl.pl/p/silvercrest-elektryczny-mlynek-do-soli-i-pieprzu-pastelowy/p100411101003",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp5721e67190314646b6821f67ddd82e6a.jpg",
+      "image_url": "https://www.lidl.pl/assets/gcpc86a6b5724fc40948436a0b3d59d6bbd.jpg",
       "price": "16,49 zł",
       "old_price": "29,99 zł",
       "lowest_30d": "29,99 zł",
@@ -1144,6 +1194,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "19,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "19,99 zł",
@@ -1538,46 +1593,6 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100397941",
-      "title": "PARKSIDE® Zestaw do naprawy laminatów i parkietów lub zestaw do naprawy płytek",
-      "link": "https://www.lidl.pl/p/parkside-zestaw-do-naprawy-laminatow-i-parkietow-lub-zestaw-do-naprawy-plytek/p100397941",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp0b36b87a29804325bc0cd12c2f2c4fc6.jpg",
-      "price": "32,49 zł",
-      "old_price": "49,99 zł",
-      "lowest_30d": "49,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Warsztat/Budowa & remont/Wykładziny podłogowe/Listwy wykończeniowe, profile & akcesoria",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 35,
-      "savings_pln": 17.5,
-      "deal_score": 70.88,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Zestaw+do+naprawy+laminat%C3%B3w",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "49,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "49,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 12:54",
-          "price": "32,49 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100399289",
       "title": "W5 Zestaw 10 worków próżniowych do przechowywania (Worek próżniowy 10szt)",
       "link": "https://www.lidl.pl/p/w5-zestaw-10-workow-prozniowych-do-przechowywania/p100399289001",
@@ -1870,6 +1885,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "89,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "89,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -1884,11 +1904,11 @@
     {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100410238",
-      "title": "LIVARNO® Skrzynia do siedzenia ze schowkiem (Jasnoszary)",
-      "link": "https://www.lidl.pl/p/livarno-skrzynia-do-siedzenia-ze-schowkiem/p100410238001",
+      "title": "LIVARNO® Skrzynia do siedzenia ze schowkiem",
+      "link": "https://www.lidl.pl/p/livarno-skrzynia-do-siedzenia-ze-schowkiem/p100410238",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp967c2b1fffeb4fecb067d7cfc421f119.jpg",
+      "image_url": "https://www.lidl.pl/assets/gcpa7f61be5f8aa4859b492f8b7ac2e108a.jpg",
       "price": "48,99 zł",
       "old_price": "70,90 zł",
       "lowest_30d": "70,90 zł",
@@ -1984,6 +2004,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "35,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "35,99 zł",
@@ -3174,6 +3199,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "48,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "48,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -4349,16 +4379,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-29 16:35",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-29 17:34",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-29 17:34",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -4445,6 +4465,16 @@
         },
         {
           "date": "2026-11-30 03:32",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-30 03:32",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-30 05:02",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -4474,16 +4504,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-29 16:35",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-29 17:34",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-29 17:34",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -4570,6 +4590,16 @@
         },
         {
           "date": "2026-11-30 03:32",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-30 03:32",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-30 05:02",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -4629,16 +4659,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-29 17:34",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-29 17:34",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-29 18:34",
           "price": "20 zł",
           "note": "Pepco.pl"
@@ -4725,6 +4745,16 @@
         },
         {
           "date": "2026-11-30 03:32",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-30 05:02",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-11-30 05:02",
           "price": "50 zł",
           "note": "Pepco.pl"
         }
@@ -4787,6 +4817,126 @@
           "date": "2026-11-27 14:12",
           "price": "120 zł",
           "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/przenosna-wanna-do-morsowania-i-regeneracji-1405071",
+      "title": "Przenośna wanna do morsowania i regeneracji",
+      "link": "https://www.pepper.pl/promocje/przenosna-wanna-do-morsowania-i-regeneracji-1405071",
+      "published": "Mon, 30 Nov 2026 05:55:09 +0100",
+      "summary": "94,99zł - Allegro Wanna REGENBERG łączy izolowaną konstrukcję, wygodę przenoszenia i praktyczne wyposażenie, dzięki któremu możesz przygotować kąpiel w wybranym miejscu. Pojemność 330 l – przestrzeń do zimnych kąpieli bez stałej instalacji…",
+      "image_url": "https://static.pepper.pl/threads/raw/NekkH/1405071_1/re/150x150/qt/55/1405071_1.jpg",
+      "price": "94,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Sport i turystyka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Przeno%C5%9Bna+wanna+do+morsowania+regeneracji",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-30 05:02",
+          "price": "94,99zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/raczki-na-buty-turystyczne-standard-s-xl-i-w-opisie-wersja-premium-kolce-nakladki-antyposlizgowe-1405070",
+      "title": "Raczki na buty turystyczne STANDARD S-XL I w opisie wersja Premium (kolce, nakładki antypoślizgowe)",
+      "link": "https://www.pepper.pl/promocje/raczki-na-buty-turystyczne-standard-s-xl-i-w-opisie-wersja-premium-kolce-nakladki-antyposlizgowe-1405070",
+      "published": "Mon, 30 Nov 2026 05:31:26 +0100",
+      "summary": "39,82zł - 4fizjo RACZKI RAKI NA BUTY - STANDARD XL [39,82PLN] RACZKI RAKI NA BUTY - STANDARD L [39,82PLN] RACZKI RAKI NA BUTY - STANDARD M [39,14PLN] RACZKI RAKI NA BUTY - STANDARD S [39,82PLN] Raczki na buty MOUNTAIN GOAT to najwyższej ja…",
+      "image_url": "https://static.pepper.pl/threads/raw/3SkqH/1405070_1/re/150x150/qt/55/1405070_1.jpg",
+      "price": "39,82zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "4fizjo",
+      "category": "Sport i turystyka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Raczki+na+buty+turystyczne+STANDARD",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-30 05:02",
+          "price": "39,82zł",
+          "note": "4fizjo"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/pamiec-ram-patriot-viper-elite-ii-32gb-3200mhz-1405069",
+      "title": "Pamięć RAM PATRIOT Viper Elite II 32GB 3200MHz",
+      "link": "https://www.pepper.pl/promocje/pamiec-ram-patriot-viper-elite-ii-32gb-3200mhz-1405069",
+      "published": "Mon, 30 Nov 2026 05:29:01 +0100",
+      "summary": "899zł - Media Expert Pamięć RAM PATRIOT Viper Elite II 32GB 3200MHz DDR4 dobra cena na dzisiejsze czasy :) Jest to okazja dnia tylko do 23:59 Taka cebulka- jezeli ktos korzysta z Payback mozna uzyc kuponu 4 razy wiecej i uzyskac 716 punkto…",
+      "image_url": "https://static.pepper.pl/threads/raw/oIIrs/1405069_1/re/150x150/qt/55/1405069_1.jpg",
+      "price": "899zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Media Expert",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pami%C4%99%C4%87+RAM+PATRIOT+Viper+Elite",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-30 05:02",
+          "price": "899zł",
+          "note": "Media Expert"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/powerbank-baseus-energeek-gp12-20800mah-145w-1405068",
+      "title": "Powerbank Baseus Energeek GP12 20800mAh 145W",
+      "link": "https://www.pepper.pl/promocje/powerbank-baseus-energeek-gp12-20800mah-145w-1405068",
+      "published": "Mon, 30 Nov 2026 04:30:32 +0100",
+      "summary": "99,99zł - Media Expert Pojemność nominalna [mAh]: 20800 Prąd wyjściowy [A]: 2, 2.25, 2.5, 3, 3.25, 5 Liczba portów wyjściowych [szt]: 4 Typ ładowania: Power Delivery Materiał wykonania: Tworzywo sztuczne Zintegrowany kabel: Nie Kabel w zes…",
+      "image_url": "https://static.pepper.pl/threads/raw/dnjhD/1405068_1/re/150x150/qt/55/1405068_1.jpg",
+      "price": "99,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Media Expert",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Powerbank+Baseus+Energeek+GP12+20800mAh",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-30 05:02",
+          "price": "99,99zł",
+          "note": "Media Expert"
         }
       ]
     },
@@ -5362,126 +5512,6 @@
           "date": "2026-11-29 23:33",
           "price": "258,99zł",
           "note": "New Balance"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-performance-ceramiczny-termowentylator-pkh-5000-b2-1405024",
-      "title": "PARKSIDE PERFORMANCE Ceramiczny termowentylator PKH 5000 B2",
-      "link": "https://www.pepper.pl/promocje/parkside-performance-ceramiczny-termowentylator-pkh-5000-b2-1405024",
-      "published": "Mon, 30 Nov 2026 00:23:19 +0100",
-      "summary": "219zł - Lidl PARKSIDE PERFORMANCE® Ceramiczny termowentylator PKH 5000 B2",
-      "image_url": "https://static.pepper.pl/threads/raw/1woWB/1405024_1/re/150x150/qt/55/1405024_1.jpg",
-      "price": "219zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+PERFORMANCE+Ceramiczny+termowentylator+PKH",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-29 23:33",
-          "price": "219zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/buty-trekkingowe-adidas-terrex-ax4-1405023",
-      "title": "Buty trekkingowe adidas terrex ax4",
-      "link": "https://www.pepper.pl/promocje/buty-trekkingowe-adidas-terrex-ax4-1405023",
-      "published": "Mon, 30 Nov 2026 00:22:47 +0100",
-      "summary": "210,76zł - adidas Dodatkowy rabat naliczy sie w koszyku Informacje o produkcie i design * Model i marka: Niskie buty lifestyle o outdoorowym rodowodzie marki adidas TERREX, model Terrex AX4 w jasnoszarej kolorystyce z ciemnoszarymi trzema…",
-      "image_url": "https://static.pepper.pl/threads/raw/dkuy7/1405023_1/re/150x150/qt/55/1405023_1.jpg",
-      "price": "210,76zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "adidas",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Buty+trekkingowe+adidas+terrex+ax4",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-29 23:33",
-          "price": "210,76zł",
-          "note": "adidas"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/buty-adidas-campus-00s-1405022",
-      "title": "Buty adidas Campus 00s",
-      "link": "https://www.pepper.pl/promocje/buty-adidas-campus-00s-1405022",
-      "published": "Mon, 30 Nov 2026 00:19:03 +0100",
-      "summary": "211,60zł - adidas Dodatkowy rabat naliczy sie w koszyku :) Informacje o produkcie i design * Model i marka: Niskie sneakersy lifestyle unisex marki adidas Originals, model Campus 00s Shoes (np. w klasycznym wariancie Core Black / Cloud Whi…",
-      "image_url": "https://static.pepper.pl/threads/raw/KLdnl/1405022_1/re/150x150/qt/55/1405022_1.jpg",
-      "price": "211,60zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "adidas",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Buty+adidas+Campus+00s",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-29 23:33",
-          "price": "211,60zł",
-          "note": "adidas"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-performance-20-v-zestaw-akumulatorowej-wiertarko-wkretarki-udarowej-psbsap-20-li-c3-z-2x-akumulatorem-2ah-i-ladowarka-1405021",
-      "title": "PARKSIDE PERFORMANCE 20 V Zestaw akumulatorowej wiertarko-wkrętarki udarowej PSBSAP 20-Li C3 (z 2x akumulatorem 2ah i ładowarką)",
-      "link": "https://www.pepper.pl/promocje/parkside-performance-20-v-zestaw-akumulatorowej-wiertarko-wkretarki-udarowej-psbsap-20-li-c3-z-2x-akumulatorem-2ah-i-ladowarka-1405021",
-      "published": "Mon, 30 Nov 2026 00:14:26 +0100",
-      "summary": "419zł - Lidl PARKSIDE PERFORMANCE® 20 V Zestaw akumulatorowej wiertarko-wkrętarki udarowej PSBSAP 20-Li C3 (z 2x akumulatorem 2ah i ładowarką) Opis produktu kompletny zestaw wiertarko-wkrętarki udarowej, w tym 2 akumulatory (2 Ah), 1 ładow…",
-      "image_url": "https://static.pepper.pl/threads/raw/SUe6k/1405021_1/re/150x150/qt/55/1405021_1.jpg",
-      "price": "419zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+PERFORMANCE+20+Zestaw+akumulatorowej",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-29 23:33",
-          "price": "419zł",
-          "note": "Lidl"
         }
       ]
     },
@@ -7541,30 +7571,6 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000723989",
-      "title": "HOFFEN",
-      "link": "https://home.biedronka.pl/hoffen-opiekacz-do-orzeszkow-hoffen-1400-w-czarny-000000000000723989.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwa7555cf8/images/hi-res/723989_7.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000672744",
       "title": "TEFAL",
       "link": "https://home.biedronka.pl/tefal-odkurzacz-bezworkowy-tefal-compact-power-xxl-przewodowy-900-w-czarny-000000000000672744.html",
@@ -7726,6 +7732,30 @@
       "deal_score": 0.0,
       "is_leaflet": false,
       "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000753223",
+      "title": "WINGS",
+      "link": "https://home.biedronka.pl/wings-zestaw-walizek-wings-merlin-z-policarbonu-3-szt.-czarne-000000000000753223.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw4168fc6a/images/hi-res/753223_92.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-WINGS",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
