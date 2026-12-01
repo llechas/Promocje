@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 01:05",
+  "updated_at": "2026-12-01 03:28",
   "deals": [
     {
       "source": "Pepper.pl",
@@ -328,6 +328,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "199 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "199 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -547,6 +552,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "81,90 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "81,90 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -554,46 +564,6 @@
         {
           "date": "2026-12-01 01:05",
           "price": "44,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100379766",
-      "title": "LUPILU® Kombinezon zimowy niemowlęcy",
-      "link": "https://www.lidl.pl/p/lupilu-kombinezon-zimowy-niemowlecy/p100379766",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp4b9098c9e2fd40f18114987a448ef03e.jpeg",
-      "price": "39,95 zł",
-      "old_price": "72,90 zł",
-      "lowest_30d": "72,90 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda dziecięca/Moda dla niemowląt chłopiec (0-2 lata)/Pajacyki",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 45,
-      "savings_pln": 32.95,
-      "deal_score": 91.65,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+Kombinezon+zimowy+niemowl%C4%99cy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "72,90 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "72,90 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-29 23:33",
-          "price": "39,95 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -622,17 +592,12 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "52,99 zł",
-          "note": "przed promocją"
-        },
-        {
           "date": "30 dni przed obniżką",
           "price": "52,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-11-26 18:43",
+          "date": "2026-12-01 03:28",
           "price": "28,99 zł",
           "note": "Rossmann.pl"
         }
@@ -907,6 +872,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "83,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "83,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -941,6 +911,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "49,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "49,99 zł",
@@ -1024,46 +999,6 @@
       ]
     },
     {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100410478",
-      "title": "LUPILU® Drewniane akcesoria kuchenne",
-      "link": "https://www.lidl.pl/p/lupilu-drewniane-akcesoria-kuchenne/p100410478",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp214c8a29bb7348c9a11ddb081803749b.jpg",
-      "price": "27,99 zł",
-      "old_price": "45,99 zł",
-      "lowest_30d": "45,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dziecko/Zabawki/Gry dla dzieci",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 39,
-      "savings_pln": 18.0,
-      "deal_score": 78.9,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+Drewniane+akcesoria+kuchenne",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "45,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "45,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-30 23:52",
-          "price": "27,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:2098291",
       "title": "Regenerum serum do paznokci, regeneracyjne, utwardzające, w lakierze",
@@ -1140,46 +1075,6 @@
           "date": "2026-11-29 23:33",
           "price": "4,99 zł",
           "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "OBI.pl (Promocje)",
-      "deal_id": "obi:2191185418969",
-      "title": "Stanley FatMax Kompresor olejowy FCCC404STF514 24L 8 bar",
-      "link": "https://www.obi.pl/p/2191185418969/stanley-fatmax-kompresor-olejowy-fccc404stf514-24l-8-bar",
-      "published": "Aktualna promocja OBI.pl",
-      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 679 zł.",
-      "image_url": "https://bilder.obi.pl/6e468ce0-d896-4253-b6ac-d33c5cda49fd/pr07F/image.jpeg",
-      "price": "459 zł",
-      "old_price": "679 zł",
-      "lowest_30d": "679 zł",
-      "merchant": "OBI.pl",
-      "category": "Kompresory",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 32,
-      "savings_pln": 220.0,
-      "deal_score": 75.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Stanley+FatMax+Kompresor+olejowy+FCCC404STF514",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "679 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "679 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 04:35",
-          "price": "459 zł",
-          "note": "OBI.pl"
         }
       ]
     },
@@ -1265,46 +1160,6 @@
     },
     {
       "source": "OBI.pl (Promocje)",
-      "deal_id": "obi:6858948",
-      "title": "Neo Tools Zestaw kluczy 100-elementowy 1/2'', 1/4''",
-      "link": "https://www.obi.pl/p/6858948/neo-tools-zestaw-kluczy-100-elementowy-1-2-1-4-",
-      "published": "Aktualna promocja OBI.pl",
-      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 259 zł.",
-      "image_url": "https://bilder.obi.pl/47629b4c-ae63-4ba5-b16d-7ce73a9532e3/pr07F/image.jpeg",
-      "price": "179 zł",
-      "old_price": "259 zł",
-      "lowest_30d": "259 zł",
-      "merchant": "OBI.pl",
-      "category": "Klucze i zestawy kluczy",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 31,
-      "savings_pln": 80.0,
-      "deal_score": 66.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Neo+Tools+Zestaw+kluczy+100-elementowy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "259 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "259 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 14:12",
-          "price": "179 zł",
-          "note": "OBI.pl"
-        }
-      ]
-    },
-    {
-      "source": "OBI.pl (Promocje)",
       "deal_id": "obi:6415111",
       "title": "LUX-TOOLS Zestaw startowy - akumulator 20V 2Ah + ładowarka",
       "link": "https://www.obi.pl/p/6415111/lux-tools-zestaw-startowy-akumulator-20v-2ah-ladowarka",
@@ -1326,6 +1181,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "99,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "99,99 zł",
@@ -1362,6 +1222,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "49,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "49,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -1396,6 +1261,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "199,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "199,99 zł",
@@ -1462,6 +1332,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "99,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "99,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -1497,6 +1372,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "213 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "213 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -1504,6 +1384,41 @@
         {
           "date": "2026-12-01 01:05",
           "price": "149,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100398220",
+      "title": "KRUPS Kompaktowy ekspres ciśnieniowy z młynkiem, Essential Espresso, EA8100, 1450 W, 15 barów",
+      "link": "https://www.lidl.pl/p/krups-kompaktowy-ekspres-cisnieniowy-z-mlynkiem-essential-espresso-ea8100-1450-w-15-barow/p100398220",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp37cb1106952d47e29b4a6eacd874a628.jpg",
+      "price": "999 zł",
+      "old_price": "1299 zł",
+      "lowest_30d": "1299 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Kawa & więcej/Ekspresy automatyczne",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 23,
+      "savings_pln": 300.0,
+      "deal_score": 61.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-KRUPS+Kompaktowy+ekspres+ci%C5%9Bnieniowy+m%C5%82ynkiem",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "1299 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-01 03:28",
+          "price": "999 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -1531,6 +1446,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "59,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "59,99 zł",
@@ -1847,6 +1767,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "299 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "299 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -1858,6 +1783,16 @@
         },
         {
           "date": "2026-12-01 01:05",
+          "price": "219 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-01 01:05",
+          "price": "219zł",
+          "note": "Lidl"
+        },
+        {
+          "date": "2026-12-01 03:28",
           "price": "219 zł",
           "note": "Lidl.pl"
         }
@@ -1940,41 +1875,6 @@
           "date": "2026-11-29 23:33",
           "price": "8,99 zł",
           "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:133702",
-      "title": "Biały Jeleń żel do higieny intymnej, hipoalergiczny, Aloes",
-      "link": "https://www.rossmann.pl/Produkt/Zele-i-plyny-do-higieny-intymnej/Bialy-Jelen-Codzienna-Pielegnacja-zel-do-higieny-intymnej-hipoalergiczny-Aloes-500-ml,133702,13146",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 10,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/133702_360_350_1785552747.webp",
-      "price": "8,29 zł",
-      "old_price": "10,99 zł",
-      "lowest_30d": "10,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Pielęgnacja i higiena-Strefa intymna-Higiena intymna-Żele i płyny do higieny intymnej",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 25,
-      "savings_pln": 2.7,
-      "deal_score": 50.13,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Bia%C5%82y+Jele%C5%84+%C5%BCel+do+higieny",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "30 dni przed obniżką",
-          "price": "10,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-01 01:05",
-          "price": "8,29 zł",
-          "note": "Rossmann.pl"
         }
       ]
     },
@@ -2081,6 +1981,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "49,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "49,99 zł",
@@ -2297,6 +2202,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "149 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "149 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2472,6 +2382,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "110,48 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "110,48 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2507,6 +2422,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "56,98 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "56,98 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2514,6 +2434,41 @@
         {
           "date": "2026-12-01 01:05",
           "price": "46,49 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100408210",
+      "title": "REEBOK Klasyczne skórzane sneakersy.",
+      "link": "https://www.lidl.pl/p/reebok-klasyczne-skorzane-sneakersy/p100408210",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpf04200ab09924756ab33df1543cd844e.jpg",
+      "price": "203,11 zł",
+      "old_price": "247 zł",
+      "lowest_30d": "247 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Obuwie/Sneakersy",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 17,
+      "savings_pln": 43.89,
+      "deal_score": 36.19,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-REEBOK+Klasyczne+sk%C3%B3rzane+sneakersy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "247 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-01 03:28",
+          "price": "203,11 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -2559,6 +2514,41 @@
       ]
     },
     {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:7341613",
+      "title": "LUX-Tools Zestaw narzędzi akumulatorowych 3w1 20V 2,0 Ah",
+      "link": "https://www.obi.pl/p/7341613/lux-tools-zestaw-narzedzi-akumulatorowych-3w1-20v-2-0-ah",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 369 zł.",
+      "image_url": "https://bilder.obi.pl/bb657dcd-4614-4ac9-be9c-faaebbaaecbe/pr07F/image.jpeg",
+      "price": "313,65 zł",
+      "old_price": "369 zł",
+      "lowest_30d": "369 zł",
+      "merchant": "OBI.pl",
+      "category": "Wkrętarki",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 15,
+      "savings_pln": 55.35,
+      "deal_score": 32.77,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUX-Tools+Zestaw+narz%C4%99dzi+akumulatorowych+3w1",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "369 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-01 03:28",
+          "price": "313,65 zł",
+          "note": "OBI.pl"
+        }
+      ]
+    },
+    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100352040",
       "title": "PLAYSHOES Spodnie przeciwdeszczowe dziecięce dla dziewczynki / chłopca, na szelkach z odblaskami",
@@ -2581,6 +2571,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "66,90 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "66,90 zł",
@@ -2670,40 +2665,35 @@
     },
     {
       "source": "OBI.pl (Promocje)",
-      "deal_id": "obi:7225238",
-      "title": "Einhell Lampa TC-CL18/1800 Li-Solo",
-      "link": "https://www.obi.pl/p/7225238/einhell-lampa-tc-cl18-1800-li-solo",
+      "deal_id": "obi:7084445",
+      "title": "Lux-Tools Narzędzie wielofunkcyjne 20V",
+      "link": "https://www.obi.pl/p/7084445/lux-tools-narzedzie-wielofunkcyjne-20v",
       "published": "Aktualna promocja OBI.pl",
-      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 141,99 zł.",
-      "image_url": "https://bilder.obi.pl/af451009-4d91-44e4-9d16-9fc40bc99fac/pr07F/image.jpeg",
-      "price": "120,69 zł",
-      "old_price": "141,99 zł",
-      "lowest_30d": "141,99 zł",
+      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 129 zł.",
+      "image_url": "https://bilder.obi.pl/1e3241ab-7569-4a30-afde-bee5c6cde6d9/pr07F/image.jpeg",
+      "price": "109,65 zł",
+      "old_price": "129 zł",
+      "lowest_30d": "129 zł",
       "merchant": "OBI.pl",
-      "category": "Latarki",
+      "category": "Urządzenia wielofunkcyjne",
       "store_group": "Budowlane i dom",
       "discount_pct": 15,
-      "savings_pln": 21.3,
-      "deal_score": 31.07,
+      "savings_pln": 19.35,
+      "deal_score": 30.97,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Einhell+Lampa+TC-CL18+1800+Li-Solo",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lux-Tools+Narz%C4%99dzie+wielofunkcyjne+20V",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "141,99 zł",
-          "note": "przed promocją"
-        },
-        {
           "date": "30 dni przed obniżką",
-          "price": "141,99 zł",
+          "price": "129 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-11-27 15:24",
-          "price": "120,69 zł",
+          "date": "2026-12-01 03:28",
+          "price": "109,65 zł",
           "note": "OBI.pl"
         }
       ]
@@ -2732,6 +2722,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "113,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "113,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2739,6 +2734,41 @@
         {
           "date": "2026-12-01 01:05",
           "price": "96,89 zł",
+          "note": "OBI.pl"
+        }
+      ]
+    },
+    {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:7316128",
+      "title": "OBI Basic Box Wkrętak akumulatorowy 3,6 V + 56 bitów",
+      "link": "https://www.obi.pl/p/7316128/obi-basic-box-wkretak-akumulatorowy-3-6-v-56-bitow",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 59 zł.",
+      "image_url": "https://bilder.obi.pl/22e8850e-8fe3-47f2-b531-f7cd5f5738e6/pr07F/image.jpeg",
+      "price": "50,15 zł",
+      "old_price": "59 zł",
+      "lowest_30d": "59 zł",
+      "merchant": "OBI.pl",
+      "category": "Wkrętarki",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 15,
+      "savings_pln": 8.85,
+      "deal_score": 30.44,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-OBI+Basic+Box+Wkr%C4%99tak+akumulatorowy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "59 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-01 03:28",
+          "price": "50,15 zł",
           "note": "OBI.pl"
         }
       ]
@@ -2767,6 +2797,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "13,49 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "13,49 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2775,46 +2810,6 @@
           "date": "2026-12-01 01:05",
           "price": "11,49 zł",
           "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "OBI.pl (Promocje)",
-      "deal_id": "obi:7014053",
-      "title": "Zestaw skrzyń Qbrick PRO Cart + walizka na narzędzia",
-      "link": "https://www.obi.pl/p/7014053/zestaw-skrzyn-qbrick-pro-cart-walizka-na-narzedzia",
-      "published": "Aktualna promocja OBI.pl",
-      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 184,99 zł.",
-      "image_url": "https://bilder.obi.pl/523e3259-63e5-4ff5-9d81-fd3de6adf52b/pr07F/image.jpeg",
-      "price": "159 zł",
-      "old_price": "184,99 zł",
-      "lowest_30d": "184,99 zł",
-      "merchant": "OBI.pl",
-      "category": "Skrzynki narzędziowe",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 14,
-      "savings_pln": 25.99,
-      "deal_score": 29.3,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestaw+skrzy%C5%84+Qbrick+PRO+Cart",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "184,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "184,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-11-27 15:24",
-          "price": "159 zł",
-          "note": "OBI.pl"
         }
       ]
     },
@@ -2922,6 +2917,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "6,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "6,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2956,6 +2956,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "6,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "6,99 zł",
@@ -2992,6 +2997,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "199 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "199 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -3026,6 +3036,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "39,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "39,99 zł",
@@ -3062,6 +3077,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "549 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "549 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -3096,6 +3116,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "8,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "8,99 zł",
@@ -3172,6 +3197,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "144,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "144,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -3206,6 +3236,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "549 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "549 zł",
@@ -3322,6 +3357,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "19,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "19,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -3357,6 +3397,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "439 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "439 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -3365,6 +3410,46 @@
           "date": "2026-12-01 01:05",
           "price": "399 zł",
           "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:222619",
+      "title": "E.Wedel Czekotubka krem czekoladowy",
+      "link": "https://www.rossmann.pl/Produkt/Kremy-czekoladowe-i-orzechowe/EWedel-Czekotubka-krem-czekoladowy-50-g,222619,19050",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 5,29 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/222619_360_350_1785548263.webp",
+      "price": "4,79 zł",
+      "old_price": "5,29 zł",
+      "lowest_30d": "5,29 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Żywność-Kremy i smarowidła-Kremy czekoladowe i orzechowe",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 9,
+      "savings_pln": 0.5,
+      "deal_score": 18.02,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wedel+Czekotubka+krem+czekoladowy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "5,29 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "5,29 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-28 01:47",
+          "price": "4,79 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -3391,6 +3476,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "259 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "259 zł",
@@ -3470,36 +3560,6 @@
           "date": "2026-12-01 01:05",
           "price": "100 zł",
           "note": "Empik"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/zaplanuj-szafe-pax-i-odbierz-100-zl-rabatu-na-zakupy-wybrane-punkty-ikea-1405897",
-      "title": "Zaplanuj szafę PAX i odbierz za to 100 zł rabatu na dowolne zakupy | wybrane punkty IKEA",
-      "link": "https://www.pepper.pl/kupony/zaplanuj-szafe-pax-i-odbierz-100-zl-rabatu-na-zakupy-wybrane-punkty-ikea-1405897",
-      "published": "Tue, 01 Dec 2026 00:15:41 +0100",
-      "summary": "IKEA IKEA przygotowała promocję dla członków IKEA Family oraz IKEA Business Network. Wystarczy skorzystać ze stacjonarnej usługi planowania szafy PAX, aby otrzymać elektroniczny kod rabatowy o wartości 100 zł na kolejne zakupy w IKEA. Jak…",
-      "image_url": "https://static.pepper.pl/merchants/raw/avatar/39_3/re/352x352/qt/60/39_3.jpg",
-      "price": "100 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "IKEA",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 100.0,
-      "deal_score": 5.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zaplanuj+szaf%C4%99+PAX+odbierz+to",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-30 23:52",
-          "price": "100 zł",
-          "note": "IKEA"
         }
       ]
     },
@@ -4247,16 +4307,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-30 14:20",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-30 15:35",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-30 15:35",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -4343,6 +4393,16 @@
         },
         {
           "date": "2026-12-01 01:05",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-01 01:05",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-01 03:28",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -4372,16 +4432,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-30 14:20",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-30 15:35",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-30 15:35",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -4468,6 +4518,16 @@
         },
         {
           "date": "2026-12-01 01:05",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-01 01:05",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-01 03:28",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -4527,16 +4587,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-11-30 15:35",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-11-30 15:35",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-11-30 16:51",
           "price": "20 zł",
           "note": "Pepco.pl"
@@ -4623,6 +4673,16 @@
         },
         {
           "date": "2026-12-01 01:05",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-01 03:28",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-01 03:28",
           "price": "50 zł",
           "note": "Pepco.pl"
         }
@@ -4685,6 +4745,216 @@
           "date": "2026-11-27 14:12",
           "price": "120 zł",
           "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/smartfon-samsung-galaxy-a37-5g-6128gb-67-120hz-50mpix-szary-1405938",
+      "title": "Smartfon Samsung Galaxy A37 5G 6/128GB 6,7\" 120Hz 50Mpix Szary",
+      "link": "https://www.pepper.pl/promocje/smartfon-samsung-galaxy-a37-5g-6128gb-67-120hz-50mpix-szary-1405938",
+      "published": "Tue, 01 Dec 2026 03:44:12 +0100",
+      "summary": "999zł Samsung Galaxy A37 5G 6/128GB Smartfon 6,7 cala, aparat 50 Mpix, pamięć 6 Gb Ram, bateria 5000mAh.",
+      "image_url": "https://static.pepper.pl/threads/raw/mrC5b/1405938_1/re/150x150/qt/55/1405938_1.jpg",
+      "price": "999zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Smartfon+Samsung+Galaxy+A37+5G",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-01 03:28",
+          "price": "999zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/pomarancze-kg-at-auchan-1405937",
+      "title": "Pomarańcze kg @Auchan",
+      "link": "https://www.pepper.pl/promocje/pomarancze-kg-at-auchan-1405937",
+      "published": "Tue, 01 Dec 2026 03:24:24 +0100",
+      "summary": "1,99zł Oferta ogólnopolska ważna w dniach 3-9.12 z limitem 4 kg.",
+      "image_url": "https://static.pepper.pl/threads/raw/avbVW/1405937_1/re/150x150/qt/55/1405937_1.jpg",
+      "price": "1,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pomara%C5%84cze+kg+Auchan",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-01 03:28",
+          "price": "1,99zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/akumulatorowy-wkretak-precyzyjny-4v-1405936",
+      "title": "Akumulatorowy wkrętak precyzyjny 4v",
+      "link": "https://www.pepper.pl/promocje/akumulatorowy-wkretak-precyzyjny-4v-1405936",
+      "published": "Tue, 01 Dec 2026 03:23:13 +0100",
+      "summary": "74,90zł - Lidl • Napięcie: 4 V",
+      "image_url": "https://static.pepper.pl/threads/raw/0yrTm/1405936_1/re/150x150/qt/55/1405936_1.jpg",
+      "price": "74,90zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Lidl",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Akumulatorowy+wkr%C4%99tak+precyzyjny+4v",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-01 03:28",
+          "price": "74,90zł",
+          "note": "Lidl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/soundbar-philips-tab560110-czarny-21-kanalowy-bezprzewodowy-subwoofer-hdmi-arc-bt-dts-virtualx-dts-digital-surround-1405935",
+      "title": "Soundbar PHILIPS TAB5601/10 Czarny 2.1-kanałowy, Bezprzewodowy Subwoofer, HDMI ARC, BT, DTS Virtual:X, DTS Digital Surround",
+      "link": "https://www.pepper.pl/promocje/soundbar-philips-tab560110-czarny-21-kanalowy-bezprzewodowy-subwoofer-hdmi-arc-bt-dts-virtualx-dts-digital-surround-1405935",
+      "published": "Tue, 01 Dec 2026 03:07:20 +0100",
+      "summary": "499,99zł - Media Expert • 2.1 kanały • Moc całkowita: 290 W • Bezprzewodowy subwoofer • HDMI ARC • Bluetooth • DTS Virtual:X • DTS Digital Surround • Czarny",
+      "image_url": "https://static.pepper.pl/threads/raw/3NBU9/1405935_1/re/150x150/qt/55/1405935_1.jpg",
+      "price": "499,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Media Expert",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Soundbar+PHILIPS+TAB5601+10+Czarny",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-01 03:28",
+          "price": "499,99zł",
+          "note": "Media Expert"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/maszynka-do-miesa-zelmer-zmm1540b-szatkownica-1405934",
+      "title": "Maszynka do mięsa ZELMER ZMM1540B Szatkownica",
+      "link": "https://www.pepper.pl/promocje/maszynka-do-miesa-zelmer-zmm1540b-szatkownica-1405934",
+      "published": "Tue, 01 Dec 2026 02:34:45 +0100",
+      "summary": "199,99zł - Media Expert Taniej elektryczna maszyna do mielenia mięsa. Ma dodatkowo opcję szatkowania. Proma również u nich na allegro allegro.pl/produkt/maszynka-do-mielenia-miesa-zelmer-zmm1540b-bialy-400-w-8a4638f1-1725-475a-8564-92fb9ed…",
+      "image_url": "https://static.pepper.pl/threads/raw/fcQGt/1405934_1/re/150x150/qt/55/1405934_1.jpg",
+      "price": "199,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Media Expert",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Maszynka+do+mi%C4%99sa+ZELMER+ZMM1540B",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-01 03:28",
+          "price": "199,99zł",
+          "note": "Media Expert"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/gunship-gunship-2000-symulator-lotu-helikopterem-at-steam-1405933",
+      "title": "Gunship + Gunship 2000 - symulator lotu helikopterem @steam",
+      "link": "https://www.pepper.pl/promocje/gunship-gunship-2000-symulator-lotu-helikopterem-at-steam-1405933",
+      "published": "Tue, 01 Dec 2026 02:26:08 +0100",
+      "summary": "12,18zł - Steam Gunship 2000 to symulator lotu śmigłowca bojowego, opracowany i wydany przez MicroProse jako kontynuacja wcześniejszej gry Gunship. Gra pierwotnie ukazała się w 1991 roku na system MS-DOS; w 1992 roku otrzymała rozszerzenie…",
+      "image_url": "https://static.pepper.pl/threads/raw/Q5C9i/1405933_1/re/150x150/qt/55/1405933_1.jpg",
+      "price": "12,18zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Steam",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gunship+Gunship+2000+symulator+lotu",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-01 03:28",
+          "price": "12,18zł",
+          "note": "Steam"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/kawa-ziarnista-dallmayr-crema-doro-1-kg-darmowa-dostawa-inpost-paczkomat-opis-doro-selektion-sudamerika-1-kg-prodomo-crema-1-kg-1405932",
+      "title": "Kawa ziarnista DALLMAYR Crema d'Oro 1 kg + Darmowa dostawa InPost Paczkomat | OPIS - d'Oro Selektion Sudamerika 1 kg, Prodomo Crema 1 kg",
+      "link": "https://www.pepper.pl/promocje/kawa-ziarnista-dallmayr-crema-doro-1-kg-darmowa-dostawa-inpost-paczkomat-opis-doro-selektion-sudamerika-1-kg-prodomo-crema-1-kg-1405932",
+      "published": "Tue, 01 Dec 2026 02:08:44 +0100",
+      "summary": "69,98zł - Media Expert Kawa ziarnista DALLMAYR Crema d'Oro 1 kg + Darmowa dostawa InPost Paczkomat | OPIS - d'Oro Selektion Sudamerika 1 kg, Prodomo Crema 1 kg. Cena z kodem obowiązuje do 20.12.2026 r. do godz. 23:59. DALLMAYR Crema d'Oro…",
+      "image_url": "https://static.pepper.pl/threads/raw/j8jR3/1405932_1/re/150x150/qt/55/1405932_1.jpg",
+      "price": "69,98zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Media Expert",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kawa+ziarnista+DALLMAYR+Crema+Oro",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-01 03:28",
+          "price": "69,98zł",
+          "note": "Media Expert"
         }
       ]
     },
@@ -5084,6 +5354,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "299 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "299 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -5100,6 +5375,16 @@
         },
         {
           "date": "2026-12-01 01:05",
+          "price": "219zł",
+          "note": "Lidl"
+        },
+        {
+          "date": "2026-12-01 03:28",
+          "price": "219 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-01 03:28",
           "price": "219zł",
           "note": "Lidl"
         }
@@ -5216,186 +5501,6 @@
           "date": "2026-11-30 23:52",
           "price": "79zł",
           "note": "Jula"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/ryobi-zestaw-wiertlelbitow-60-slementow-1405898",
-      "title": "Ryobi Zestaw wiertleł,bitów 60 slementow",
-      "link": "https://www.pepper.pl/promocje/ryobi-zestaw-wiertlelbitow-60-slementow-1405898",
-      "published": "Tue, 01 Dec 2026 00:16:53 +0100",
-      "summary": "69zł - Jula • 60 elementów • Zawiera bity i nasadki • Torba do przechowywania w zestawie Zestaw wierteł i końcówek z serii Ryobi! Ten wysokiej jakości zestaw końcówek i wierteł marki Ryobi ma w sumie 60 elementów i pozwala wykonać większoś…",
-      "image_url": "https://static.pepper.pl/threads/raw/SsUhh/1405898_1/re/150x150/qt/55/1405898_1.jpg",
-      "price": "69zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Jula",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ryobi+Zestaw+wiertle%C5%82+bit%C3%B3w+60",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-30 23:52",
-          "price": "69zł",
-          "note": "Jula"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/klimatyzator-split-pompa-ciepla-powietrze-powietrze-grundig-geepde090-1405896",
-      "title": "Klimatyzator Split, Pompa ciepła powietrze - powietrze GRUNDIG GEEPDE090",
-      "link": "https://www.pepper.pl/promocje/klimatyzator-split-pompa-ciepla-powietrze-powietrze-grundig-geepde090-1405896",
-      "published": "Tue, 01 Dec 2026 00:15:33 +0100",
-      "summary": "1 799,99zł - Media Expert Klimatyzator GRUNDIG GEEPDE090 o mocy 2,5 kW to nowoczesne urządzenie typu Split z funkcją pompy ciepła powietrze–powietrze, które zapewnia komfortową temperaturę przez cały rok. Doskonale sprawdzi się w pomieszcz…",
-      "image_url": "https://static.pepper.pl/threads/raw/BFDhq/1405896_1/re/150x150/qt/55/1405896_1.jpg",
-      "price": "1 799,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Media Expert",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Klimatyzator+Split+Pompa+ciep%C5%82a+powietrze",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-30 23:52",
-          "price": "1 799,99zł",
-          "note": "Media Expert"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/200-smart-monet-za-zakupy-za-3500-zl-2-bilety-w-cenie-1-do-multikina-za-zakupy-za-50-zl-1405895",
-      "title": "200 Smart! Monet za zakupy za 3500 zł + 2 bilety w cenie 1 do Multikina za zakupy za 50 zł",
-      "link": "https://www.pepper.pl/promocje/200-smart-monet-za-zakupy-za-3500-zl-2-bilety-w-cenie-1-do-multikina-za-zakupy-za-50-zl-1405895",
-      "published": "Tue, 01 Dec 2026 00:15:05 +0100",
-      "summary": "Ruszyła kolejna edycja wyzwania Allegro Smart! Tym razem świąteczna. Zamiast bonusu do McDonald's możemy zgarnąć 2 bilety w cenie 1 do Multikina. Myślę że główną atrakcją będą 2 bilety w cenie 1, przy zakupach za 50, bo to pewnie 99% użytk…",
-      "image_url": "https://static.pepper.pl/threads/raw/AJMwv/1405895_1/re/150x150/qt/55/1405895_1.jpg",
-      "price": "3500 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-200+Smart+Monet+zakupy+bilety",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-30 23:52",
-          "price": "3500 zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/stanley-odkurzacz-przemyslowy-30l-1600w-1405894",
-      "title": "Stanley odkurzacz przemysłowy 30L 1600W",
-      "link": "https://www.pepper.pl/promocje/stanley-odkurzacz-przemyslowy-30l-1600w-1405894",
-      "published": "Tue, 01 Dec 2026 00:14:57 +0100",
-      "summary": "369zł - Jula • Do mokrych i suchych zabrudzeń • Funkcja dmuchawy • Filtr nadający się do prania Odkurzacz przemysłowy FATMAX marki Stanley! Dzięki odkurzaczowi przemysłowemu FATMAX SXFVC30XTD-E marki Stanley sprzątanie po ciężkiej pracy st…",
-      "image_url": "https://static.pepper.pl/threads/raw/Z0t2Y/1405894_1/re/150x150/qt/55/1405894_1.jpg",
-      "price": "369zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Jula",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Stanley+odkurzacz+przemys%C5%82owy+30L+1600W",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-30 23:52",
-          "price": "369zł",
-          "note": "Jula"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/plecak-podrozny-peterson-do-samolotu-40-x-30-x-20-cm-24-litry-czarny-1405893",
-      "title": "Plecak podróżny Peterson do samolotu 40 x 30 x 20 cm, 24 litry, czarny",
-      "link": "https://www.pepper.pl/promocje/plecak-podrozny-peterson-do-samolotu-40-x-30-x-20-cm-24-litry-czarny-1405893",
-      "published": "Tue, 01 Dec 2026 00:14:51 +0100",
-      "summary": "56,99zł - Empik Plecak Peterson do samolotu za 56,99 zł Na Allegro od 69 zł Dostawa od 8,99 zł :) Dane podstawowe Wymiary (wariant rozsunięty): 40 × 30 × 20 cm Wymiary (wariant zamknięty): 40 × 30 × 15 cm Regulacja głębokości: dodatkowy su…",
-      "image_url": "https://static.pepper.pl/threads/raw/TyHih/1405893_1/re/150x150/qt/55/1405893_1.jpg",
-      "price": "56,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Empik",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Plecak+podr%C3%B3%C5%BCny+Peterson+do+samolotu",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-30 23:52",
-          "price": "56,99zł",
-          "note": "Empik"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/sluchawki-bezprzewodowe-anker-soundcore-p30i-anc-do-42-db-bluetooth-54-do-45h-pracy-za-79-zl-at-amazonpl-1405891",
-      "title": "Słuchawki bezprzewodowe Anker Soundcore P30i (ANC do 42 dB, Bluetooth 5.4, do 45h pracy) za 79 zł @ Amazon.pl",
-      "link": "https://www.pepper.pl/promocje/sluchawki-bezprzewodowe-anker-soundcore-p30i-anc-do-42-db-bluetooth-54-do-45h-pracy-za-79-zl-at-amazonpl-1405891",
-      "published": "Tue, 01 Dec 2026 00:13:57 +0100",
-      "summary": "79zł - Amazon.pl Dobra cena na dokanałowe słuchawki bezprzewodowe Anker Soundcore P30i z aktywną redukcją szumów (ANC) i bardzo długim czasem pracy na baterii. Model cieszy się świetnymi opiniami w swoim budżecie (średnia ok. 4,7/5 w polsk…",
-      "image_url": "https://static.pepper.pl/threads/raw/CKktE/1405891_1/re/150x150/qt/55/1405891_1.jpg",
-      "price": "79zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-S%C5%82uchawki+bezprzewodowe+Anker+Soundcore+P30i",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-11-30 23:52",
-          "price": "79zł",
-          "note": "Amazon.pl"
         }
       ]
     },
@@ -6917,6 +7022,51 @@
       ]
     },
     {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:2191185418969",
+      "title": "Stanley FatMax Kompresor olejowy FCCC404STF514 24L 8 bar",
+      "link": "https://www.obi.pl/p/2191185418969/stanley-fatmax-kompresor-olejowy-fccc404stf514-24l-8-bar",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl.",
+      "image_url": "https://bilder.obi.pl/6e468ce0-d896-4253-b6ac-d33c5cda49fd/pr07F/image.jpeg",
+      "price": "679 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "OBI.pl",
+      "category": "Kompresory",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Stanley+FatMax+Kompresor+olejowy+FCCC404STF514",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "679 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "679 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-27 04:35",
+          "price": "459 zł",
+          "note": "OBI.pl"
+        },
+        {
+          "date": "2026-12-01 03:28",
+          "price": "679 zł",
+          "note": "OBI.pl"
+        }
+      ]
+    },
+    {
       "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000438424",
       "title": "MG HOME",
@@ -6966,30 +7116,6 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000672624",
-      "title": "DREAME",
-      "link": "https://home.biedronka.pl/dreame-robot-sprzatajacy-dreame-l10s-pro-ultra-pureheat-z-funkcja-mopowania-i-samoczyszczenia-bialy-000000000000672624.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwbb841feb/images/hi-res/672624_99995.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000715531",
       "title": "GREENOTE",
       "link": "https://home.biedronka.pl/greenote-odkurzacz-pionowy-greenote-gsc80-bezprzewodowy-45-kpa-000000000000715531.html",
@@ -7007,6 +7133,30 @@
       "deal_score": 0.0,
       "is_leaflet": false,
       "ceneo_url": "https://www.ceneo.pl/;szukaj-GREENOTE",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000672624",
+      "title": "DREAME",
+      "link": "https://home.biedronka.pl/dreame-robot-sprzatajacy-dreame-l10s-pro-ultra-pureheat-z-funkcja-mopowania-i-samoczyszczenia-bialy-000000000000672624.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwbb841feb/images/hi-res/672624_99995.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7062,30 +7212,6 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000822418",
-      "title": "NAC",
-      "link": "https://home.biedronka.pl/nac-regal-warsztatowy-180-x-90-x-40-cm-nac-czarny-000000000000822418.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw872d413d/images/hi-res/822418_8.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-NAC",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000759107",
       "title": "SAM COOK",
       "link": "https://home.biedronka.pl/sam-cook-termorobot-wi-fi-sam-cook-psc-11%2fb1-1400-w-z-akcesoriami-000000000000759107.html",
@@ -7110,12 +7236,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000764670",
-      "title": "SAM COOK",
-      "link": "https://home.biedronka.pl/sam-cook-ekspres-cisnieniowy-mpm-sam-cook-psc-170%2fb-15-barow-1650-w-czarny-000000000000764670.html",
+      "deal_id": "biedronka-home:000000000000822418",
+      "title": "NAC",
+      "link": "https://home.biedronka.pl/nac-regal-warsztatowy-180-x-90-x-40-cm-nac-czarny-000000000000822418.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw34e0eb85/images/hi-res/764670_995.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw872d413d/images/hi-res/822418_8.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7126,31 +7252,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SAM+COOK",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000822631",
-      "title": "CANAL TOYS",
-      "link": "https://home.biedronka.pl/canal-toys-wideopamietnik-canal-toys-cyfrowe-kreacje-z-karta-pamieci-000000000000822631.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwf5bbb994/images/hi-res/822631_9.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CANAL+TOYS",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-NAC",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7182,12 +7284,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000582107",
-      "title": "IBOX",
-      "link": "https://home.biedronka.pl/ibox-alkomat-elektrochemiczny-ibox-hr01-000000000000582107.html",
+      "deal_id": "biedronka-home:000000000000764670",
+      "title": "SAM COOK",
+      "link": "https://home.biedronka.pl/sam-cook-ekspres-cisnieniowy-mpm-sam-cook-psc-170%2fb-15-barow-1650-w-czarny-000000000000764670.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwe88ae864/images/hi-res/582107_4ZOOM.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw34e0eb85/images/hi-res/764670_995.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7198,7 +7300,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-IBOX",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SAM+COOK",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7230,6 +7332,54 @@
     },
     {
       "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000822631",
+      "title": "CANAL TOYS",
+      "link": "https://home.biedronka.pl/canal-toys-wideopamietnik-canal-toys-cyfrowe-kreacje-z-karta-pamieci-000000000000822631.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwf5bbb994/images/hi-res/822631_9.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CANAL+TOYS",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000582107",
+      "title": "IBOX",
+      "link": "https://home.biedronka.pl/ibox-alkomat-elektrochemiczny-ibox-hr01-000000000000582107.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwe88ae864/images/hi-res/582107_4ZOOM.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-IBOX",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000973141",
       "title": "CHODZIEŻ",
       "link": "https://home.biedronka.pl/chodziez-zestaw-obiadowy-z-porcelany-na-6-osob-chodziez-maria-teresa-18-elementow-bialy-000000000000973141.html",
@@ -7247,6 +7397,30 @@
       "deal_score": 0.0,
       "is_leaflet": false,
       "ceneo_url": "https://www.ceneo.pl/;szukaj-CHODZIE%C5%BB",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000687516",
+      "title": "AMW",
+      "link": "https://home.biedronka.pl/amw-koldra-puchowa-160-x-200-cm-amw-kacze-puch-i-pierze-rozowa-000000000000687516.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwb5aca053/images/hi-res/687516_6MOOD2.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-AMW",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7295,30 +7469,6 @@
       "deal_score": 0.0,
       "is_leaflet": false,
       "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000687516",
-      "title": "AMW",
-      "link": "https://home.biedronka.pl/amw-koldra-puchowa-160-x-200-cm-amw-kacze-puch-i-pierze-rozowa-000000000000687516.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwb5aca053/images/hi-res/687516_6MOOD2.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-AMW",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7398,30 +7548,6 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000764607",
-      "title": "BLOW",
-      "link": "https://home.biedronka.pl/blow-masazer-karku-plecow-i-szyi-blow-relax-pro-zielony-000000000000764607.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw94d4392f/images/hi-res/764607_99.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-BLOW",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000559937",
       "title": "GREENOTE",
       "link": "https://home.biedronka.pl/greenote-odkurzacz-pionowy-greenote-gsc50-bezprzewodowy-23-kpa-szary-000000000000559937.html",
@@ -7446,12 +7572,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000822637",
-      "title": "EPEE",
-      "link": "https://home.biedronka.pl/epee-interaktywne-misie-episie-pandy-pandek-000000000000822637.html",
+      "deal_id": "biedronka-home:000000000000672297",
+      "title": "HOFFEN",
+      "link": "https://home.biedronka.pl/hoffen-opiekacz-do-kanapek-hoffen-1400-w-na-4-kanapki-czarny-000000000000672297.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw8276dae8/images/hi-res/822637_93.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw7cb185b7/images/hi-res/672297_9.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7462,7 +7588,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-EPEE",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7470,12 +7596,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000488676",
-      "title": "REBELTEC",
-      "link": "https://home.biedronka.pl/rebeltec-powerbank-rebeltec-p20-lcdpd-20000-mah-225-w-czarny-000000000000488676.html",
+      "deal_id": "biedronka-home:000000000000493223",
+      "title": "MG HOME",
+      "link": "https://home.biedronka.pl/mg-home-zestaw-nozy-w-bloku-mg-home-rose-gold-7-elementow-z-nozyczkami-000000000000493223.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw482f8b04/images/hi-res/488676_5MOOD.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw3a462521/images/hi-res/493223_6MOOD2.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7486,79 +7612,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-REBELTEC",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000599565",
-      "title": "MAESTRO",
-      "link": "https://home.biedronka.pl/maestro-robot-planetarny-maestro-mr-557-1200-w-3-l--3-koncowki-000000000000599565.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw5903ba3c/images/hi-res/599565_5MOOD.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-MAESTRO",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000818535",
-      "title": "TEFAL",
-      "link": "https://home.biedronka.pl/tefal-robot-planetarny-tefal-bake-easy-qb140af0-500-w-35-l-bezowy-000000000000818535.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw7ba365f8/images/hi-res/818535_3SIDE.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-TEFAL",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000687492",
-      "title": "AMW",
-      "link": "https://home.biedronka.pl/amw-poduszka-puchowa-70-x-80-cm-amw-kaczy-puch-i-pierze-rozowa-000000000000687492.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwf41beec3/images/hi-res/687492_7.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-AMW",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7590,12 +7644,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000652702",
-      "title": "WINGS",
-      "link": "https://home.biedronka.pl/wings-zestaw-walizek-wings-egret-3-szt.-czarne-000000000000652702.html",
+      "deal_id": "biedronka-home:000000000000764607",
+      "title": "BLOW",
+      "link": "https://home.biedronka.pl/blow-masazer-karku-plecow-i-szyi-blow-relax-pro-zielony-000000000000764607.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw209e1fee/images/hi-res/652702_5MOOD.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw94d4392f/images/hi-res/764607_99.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7606,7 +7660,79 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-WINGS",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-BLOW",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000599565",
+      "title": "MAESTRO",
+      "link": "https://home.biedronka.pl/maestro-robot-planetarny-maestro-mr-557-1200-w-3-l--3-koncowki-000000000000599565.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw5903ba3c/images/hi-res/599565_5MOOD.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-MAESTRO",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000488676",
+      "title": "REBELTEC",
+      "link": "https://home.biedronka.pl/rebeltec-powerbank-rebeltec-p20-lcdpd-20000-mah-225-w-czarny-000000000000488676.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw482f8b04/images/hi-res/488676_5MOOD.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-REBELTEC",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000817895",
+      "title": "PHILIPS",
+      "link": "https://home.biedronka.pl/philips-czajnik-elektryczny-philips-seria-1000-hd9314%2f90-17-l-2020-w-czarny-000000000000817895.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwbfac5e7c/images/hi-res/817895_7.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PHILIPS",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7637,13 +7763,37 @@
       "price_history": []
     },
     {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000687492",
+      "title": "AMW",
+      "link": "https://home.biedronka.pl/amw-poduszka-puchowa-70-x-80-cm-amw-kaczy-puch-i-pierze-rozowa-000000000000687492.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwf41beec3/images/hi-res/687492_7.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-AMW",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
       "source": "Biedronka.pl (Gazetki)",
-      "deal_id": "biedronka-gazetka:j3hx53uxn",
-      "title": "Biedronka: Codziennie niskie ceny p oferta od 26 11",
-      "link": "https://www.biedronka.pl/pl/press,id,j3hx53uxn,title,codziennie-niskie-ceny-p-oferta-od-26-11",
+      "deal_id": "biedronka-gazetka:j37i922q8",
+      "title": "Biedronka: Moje dania gotowe z biedronki",
+      "link": "https://www.biedronka.pl/pl/press,id,j37i922q8,title,moje-dania-gotowe-z-biedronki",
       "published": "Oficjalna gazetka Biedronka.pl",
       "summary": "Bezpośrednia gazetka promocyjna ze strony biedronka.pl.",
-      "image_url": "https://cdn.biedronka.pl/__2026/T48B/tyg_banery/2026_T48B_W_TYM_TYGODNIU_ybg8lkdzz9_310x475.jpg",
+      "image_url": "https://cdn.biedronka.pl/__2026/T47A/dania_gotowe/2026_T47A_KATALOG_ybg8lkdzz9_310x475.jpg",
       "price": "Gazetka",
       "old_price": "",
       "lowest_30d": "",
@@ -7668,30 +7818,6 @@
       "published": "Oficjalna gazetka Biedronka.pl",
       "summary": "Bezpośrednia gazetka promocyjna ze strony biedronka.pl.",
       "image_url": "https://cdn.biedronka.pl/__2026/T37A/TGTG_EBOOK/2026_T34_PRZEPISY_sx6wcwqcsd_310x475.jpg",
-      "price": "Gazetka",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka.pl",
-      "category": "Gazetki marketowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": true,
-      "ceneo_url": "",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka.pl (Gazetki)",
-      "deal_id": "biedronka-gazetka:j37i922q8",
-      "title": "Biedronka: Moje dania gotowe z biedronki",
-      "link": "https://www.biedronka.pl/pl/press,id,j37i922q8,title,moje-dania-gotowe-z-biedronki",
-      "published": "Oficjalna gazetka Biedronka.pl",
-      "summary": "Bezpośrednia gazetka promocyjna ze strony biedronka.pl.",
-      "image_url": "https://cdn.biedronka.pl/__2026/T47A/dania_gotowe/2026_T47A_KATALOG_ybg8lkdzz9_310x475.jpg",
       "price": "Gazetka",
       "old_price": "",
       "lowest_30d": "",
@@ -7806,12 +7932,12 @@
     },
     {
       "source": "Biedronka.pl (Gazetki)",
-      "deal_id": "biedronka-gazetka:j3k8y5q7f",
-      "title": "Biedronka: Cyber monday oferta od 30 11#page=1",
-      "link": "https://www.biedronka.pl/pl/press,id,j3k8y5q7f,title,cyber-monday-oferta-od-30-11#page=1",
+      "deal_id": "biedronka-gazetka:j3omchtnt",
+      "title": "Biedronka: Hity i inspiracje od 28 11#page=1",
+      "link": "https://www.biedronka.pl/pl/press,id,j3omchtnt,title,hity-i-inspiracje-od-28-11#page=1",
       "published": "Oficjalna gazetka Biedronka.pl",
       "summary": "Bezpośrednia gazetka promocyjna ze strony biedronka.pl.",
-      "image_url": "https://cdn.biedronka.pl/__2026/T49A/cyber_monday/2026_T49A_CYBER_PONIEDZIALEK_ybg8lkdzz9_310x475.jpg",
+      "image_url": "https://cdn.biedronka.pl/__2026/T49A/hity/2026_T49AB_HITY_I_INSPIRACJE_trokwhvzby_310x475.jpg",
       "price": "Gazetka",
       "old_price": "",
       "lowest_30d": "",
@@ -7926,12 +8052,12 @@
     },
     {
       "source": "Biedronka.pl (Gazetki)",
-      "deal_id": "biedronka-gazetka:j3omchtnt",
-      "title": "Biedronka: Hity i inspiracje od 28 11#page=1",
-      "link": "https://www.biedronka.pl/pl/press,id,j3omchtnt,title,hity-i-inspiracje-od-28-11#page=1",
+      "deal_id": "biedronka-gazetka:j3hx53uxn",
+      "title": "Biedronka: Codziennie niskie ceny p oferta od 26 11",
+      "link": "https://www.biedronka.pl/pl/press,id,j3hx53uxn,title,codziennie-niskie-ceny-p-oferta-od-26-11",
       "published": "Oficjalna gazetka Biedronka.pl",
       "summary": "Bezpośrednia gazetka promocyjna ze strony biedronka.pl.",
-      "image_url": "https://cdn.biedronka.pl/__2026/T49A/hity/2026_T49AB_HITY_I_INSPIRACJE_trokwhvzby_310x475.jpg",
+      "image_url": "https://cdn.biedronka.pl/__2026/T48B/tyg_banery/2026_T48B_W_TYM_TYGODNIU_ybg8lkdzz9_310x475.jpg",
       "price": "Gazetka",
       "old_price": "",
       "lowest_30d": "",
