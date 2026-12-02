@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 13:46",
+  "updated_at": "2026-12-02 16:03",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -62,32 +62,181 @@
       ]
     },
     {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/telewizor-lg-oled77c64la-77-oled-w-ratach-7920-pln-1407224",
-      "title": "Telewizor LG OLED77C64LA 77\" OLED (W RATACH 7920 PLN)",
-      "link": "https://www.pepper.pl/promocje/telewizor-lg-oled77c64la-77-oled-w-ratach-7920-pln-1407224",
-      "published": "Wed, 02 Dec 2026 14:01:14 +0100",
-      "summary": "8 799zł - RTV Euro AGD LG C6 77\" wychodzi za 8799 (w ratach 7920, 4 raty gratis). W koszyku zaznaczamy pole 100 za 800. Niestety okazja wygasa dzisiaj.",
-      "image_url": "https://static.pepper.pl/threads/raw/muzux/1407224_1/re/150x150/qt/55/1407224_1.jpg",
-      "price": "8 799zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "RTV Euro AGD",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/barbie-wymarzony-kamper--lalka-barbie-fashionistas-gratis-zestaw-promocyjny-i8467440",
+      "title": "Barbie, Wymarzony Kamper + lalka Barbie Fashionistas GRATIS, zestaw promocyjny",
+      "link": "https://www.smyk.com/pl/pl/p/barbie-wymarzony-kamper--lalka-barbie-fashionistas-gratis-zestaw-promocyjny-i8467440",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 449 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/barbie-wymarzony-kamper--lalka-barbie-fashionistas-gratis-zestaw-promocyjny-8467440.jpg",
+      "price": "319 zł",
+      "old_price": "449 zł",
+      "lowest_30d": "449 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
       "discount_pct": 100,
-      "savings_pln": 0.0,
-      "deal_score": 200.0,
+      "savings_pln": 130.0,
+      "deal_score": 206.5,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Telewizor+LG+OLED77C64LA+77+OLED",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Barbie+Wymarzony+Kamper+lalka+Barbie",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-02 13:46",
-          "price": "8 799zł",
-          "note": "RTV Euro AGD"
+          "date": "przed promocją",
+          "price": "449 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "449 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-01 19:42",
+          "price": "319 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/gta-vi-gratis-do-zakupu-opon-uniroyal-1407319",
+      "title": "GTA VI gratis do zakupu opon Uniroyal",
+      "link": "https://www.pepper.pl/promocje/gta-vi-gratis-do-zakupu-opon-uniroyal-1407319",
+      "published": "Wed, 02 Dec 2026 16:35:03 +0100",
+      "summary": "Nowa pula 150 sztuk bonów. Kto pierwszy ten lepszy https://promocjacontinental.pl/uniroyal-gra-2026/",
+      "image_url": "https://static.pepper.pl/threads/raw/13dpA/1407319_1/re/150x150/qt/55/1407319_1.jpg",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 100,
+      "savings_pln": 0.0,
+      "deal_score": 200.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-GTA+VI+gratis+do+zakupu",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/fotel-dla-gracza-cobra-junior-pro-bialy-1407314",
+      "title": "Fotel dla gracza Cobra JUNIOR PRO BIAŁY",
+      "link": "https://www.pepper.pl/promocje/fotel-dla-gracza-cobra-junior-pro-bialy-1407314",
+      "published": "Wed, 02 Dec 2026 16:22:52 +0100",
+      "summary": "99zł - Neonet Cena z kodem rabatowym: BWXMASS Najniższa cena na Ceneo: 239 zł Najniższa cena z ostatnich 30 dni: 239 zł Cobra Junior Pro Biały CRF2307 Fotele dla graczy są nieodłącznym elementem przestrzeni gamingowej, wpływającym na komfo…",
+      "image_url": "https://static.pepper.pl/threads/raw/NPfzu/1407314_1/re/150x150/qt/55/1407314_1.jpg",
+      "price": "99zł",
+      "old_price": "239 zł",
+      "lowest_30d": "",
+      "merchant": "Neonet",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 59,
+      "savings_pln": 140.0,
+      "deal_score": 125.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Fotel+dla+gracza+Cobra+JUNIOR",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "239 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "2026-12-02 16:03",
+          "price": "99zł",
+          "note": "Neonet"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/hot-wheels-t-rex-mega-transporter-zestaw-do-zabawy-z-2-autkami-i7518809",
+      "title": "Hot Wheels, T-Rex Mega Transporter, zestaw do zabawy z 2 autkami",
+      "link": "https://www.smyk.com/pl/pl/p/hot-wheels-t-rex-mega-transporter-zestaw-do-zabawy-z-2-autkami-i7518809",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 390 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/hot-wheels-t-rex-mega-transporter-zestaw-do-zabawy-z-2-autkami-7518809.jpg",
+      "price": "199,99 zł",
+      "old_price": "390 zł",
+      "lowest_30d": "390 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 49,
+      "savings_pln": 190.01,
+      "deal_score": 107.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Hot+Wheels+T-Rex+Mega+Transporter",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "390 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "390 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-01 19:42",
+          "price": "199,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/fisher-price-little-people-wielka-gorska-przygoda-tor-zjezdzalnia-zestaw-do-zabawy-i8502962",
+      "title": "Fisher-Price, Little People, Wielka górska przygoda, tor zjeżdżalnia, zestaw do zabawy",
+      "link": "https://www.smyk.com/pl/pl/p/fisher-price-little-people-wielka-gorska-przygoda-tor-zjezdzalnia-zestaw-do-zabawy-i8502962",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 299 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/fisher-price-little-people-wielka-gorska-przygoda-tor-zjezdzalnia-zestaw-do-zabawy-8502962.jpg",
+      "price": "149,99 zł",
+      "old_price": "299 zł",
+      "lowest_30d": "299 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 50,
+      "savings_pln": 149.01,
+      "deal_score": 107.45,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Fisher-Price+Little+People+Wielka+g%C3%B3rska",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "299 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "299 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-28 09:16",
+          "price": "149,99 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -132,6 +281,46 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/style4ever-projekt-deko-sekretny-pamietnik-zestaw-kreatywny-i7852401",
+      "title": "Style4Ever, Projekt Deko, Sekretny Pamiętnik, zestaw kreatywny",
+      "link": "https://www.smyk.com/pl/pl/p/style4ever-projekt-deko-sekretny-pamietnik-zestaw-kreatywny-i7852401",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 100,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/style4ever-projekt-deko-sekretny-pamietnik-zestaw-kreatywny-7852401.jpg",
+      "price": "49,99 zł",
+      "old_price": "100,99 zł",
+      "lowest_30d": "100,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 51,
+      "savings_pln": 51.0,
+      "deal_score": 104.55,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Style4Ever+Projekt+Deko+Sekretny+Pami%C4%99tnik",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "100,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "100,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-30 20:40",
+          "price": "49,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/jaja-z-wolnego-wybiegu-l-30590003.html",
       "title": "Aldi: Jaja z wolnego wybiegu L",
@@ -172,37 +361,37 @@
       ]
     },
     {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/samochod-opel-combo-elektryczny-136km-1407231",
-      "title": "Samochód Opel Combo Elektryczny 136KM",
-      "link": "https://www.pepper.pl/promocje/samochod-opel-combo-elektryczny-136km-1407231",
-      "published": "Wed, 02 Dec 2026 14:12:29 +0100",
-      "summary": "110 100zł Opel obniżył Combo – wersja Edition (Elektryczny 136KM) kosztuje 110 100 zł zamiast 148 100 zł (−26%). Co dostajesz: • napęd elektryczny, 136KM, automat • zasięg do 345 km (WLTP), bateria 50 kWh • 0–100 km/h w 11,7 s, długość 4,4…",
-      "image_url": "https://static.pepper.pl/threads/raw/KgtOY/1407231_1/re/150x150/qt/55/1407231_1.jpg",
-      "price": "110 100zł",
-      "old_price": "148100 zł",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Motoryzacja",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 26,
-      "savings_pln": 38000.0,
-      "deal_score": 92.0,
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/smart-sketcher-ai-projektor-do-szkicowania-z-aplikacja-ai-i8442746",
+      "title": "Smart Sketcher AI, projektor do szkicowania z aplikacją AI",
+      "link": "https://www.smyk.com/pl/pl/p/smart-sketcher-ai-projektor-do-szkicowania-z-aplikacja-ai-i8442746",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 499 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/smart-sketcher-ai-projektor-do-szkicowania-z-aplikacja-ai-8442746.png",
+      "price": "279 zł",
+      "old_price": "499 zł",
+      "lowest_30d": "499 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 44,
+      "savings_pln": 220.0,
+      "deal_score": 99.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Samoch%C3%B3d+Opel+Combo+Elektryczny+136KM",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Smart+Sketcher+AI+projektor+do",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "148100 zł",
-          "note": "przed promocją"
+          "date": "30 dni przed obniżką",
+          "price": "499 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-02 13:46",
-          "price": "110 100zł",
-          "note": "Pepper.pl"
+          "date": "2026-12-02 16:03",
+          "price": "279 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -412,13 +601,53 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/baby-born-emma-w-stroju-zimowym-lalka-bobas-z-akcesoriami-43-cm-i8195202",
+      "title": "Baby Born, Emma w stroju zimowym, lalka bobas z akcesoriami, 43 cm",
+      "link": "https://www.smyk.com/pl/pl/p/baby-born-emma-w-stroju-zimowym-lalka-bobas-z-akcesoriami-43-cm-i8195202",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 263 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/baby-born-emma-w-stroju-zimowym-lalka-bobas-z-akcesoriami-43-cm-8195202.jpg",
+      "price": "159,99 zł",
+      "old_price": "263 zł",
+      "lowest_30d": "263 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 39,
+      "savings_pln": 103.01,
+      "deal_score": 83.15,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Baby+Born+Emma+stroju+zimowym",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "263 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "263 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-01 19:42",
+          "price": "159,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100413375",
-      "title": "ESMARA® Sweter damski premium z wełny",
-      "link": "https://www.lidl.pl/p/esmara-sweter-damski-premium-z-welny/p100413375",
+      "title": "ESMARA® Sweter damski premium z wełny (Beżowy, L(44/46))",
+      "link": "https://www.lidl.pl/p/esmara-sweter-damski-premium-z-welny/p100413375008",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcped33d20f85e8467389c580b12ad71e7b.png",
+      "image_url": "https://www.lidl.pl/assets/gcp76d03d574dbb46faad8c4a270a3cffcf.png",
       "price": "89,99 zł",
       "old_price": "149,99 zł",
       "lowest_30d": "149,99 zł",
@@ -486,46 +715,6 @@
         },
         {
           "date": "2026-12-02 11:42",
-          "price": "49,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2130489",
-      "title": "Celimax serum do twarzy, z retinolem, ujędrniające",
-      "link": "https://www.rossmann.pl/Produkt/Serum-boostery-i-esencje/Celimax-Retinol-Shot-Tightening-serum-do-twarzy-z-retinolem-ujedrniajace-30-ml,2130489,13051",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 83,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2130489_360_350_1786623155.webp",
-      "price": "49,99 zł",
-      "old_price": "83,99 zł",
-      "lowest_30d": "83,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Pielęgnacja i higiena-Twarz-Pielęgnacja twarzy-Serum, boostery i esencje",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 40,
-      "savings_pln": 34.0,
-      "deal_score": 81.7,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Celimax+serum+do+twarzy+retinolem",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "83,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "83,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-01 01:05",
           "price": "49,99 zł",
           "note": "Rossmann.pl"
         }
@@ -827,41 +1016,6 @@
       ]
     },
     {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/lego-speed-champions-77262-65-ford-mustang-hoonicorn-v1-kena-blocka-1407253",
-      "title": "LEGO Speed Champions 77262 65 Ford Mustang Hoonicorn V1 Kena Blocka",
-      "link": "https://www.pepper.pl/promocje/lego-speed-champions-77262-65-ford-mustang-hoonicorn-v1-kena-blocka-1407253",
-      "published": "Wed, 02 Dec 2026 14:38:46 +0100",
-      "summary": "66,96zł - Allegro LEGO 77262 65 Ford Mustang Hoonicorn V1 Kena Blocka (345 el.) za 66,96 zł w Allegro. Cena katalogowa LEGO: ok. 116,16 zł - z dostawą wychodzi o 34% taniej. Średnia cena z ostatnich 30 dni w 8 polskich sklepach: 70,03 zł.…",
-      "image_url": "https://static.pepper.pl/threads/raw/zWT2Y/1407253_1/re/150x150/qt/55/1407253_1.jpg",
-      "price": "66,96zł",
-      "old_price": "70,03 zł",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 34,
-      "savings_pln": 3.07,
-      "deal_score": 68.15,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LEGO+Speed+Champions+77262+65",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "70,03 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "2026-12-02 13:46",
-          "price": "66,96zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100414466",
       "title": "CIEN Zestaw do manicure i pedicure CMPS 7 G1",
@@ -898,6 +1052,46 @@
           "date": "2026-12-02 04:03",
           "price": "39,99 zł",
           "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-kombinezon-chlopiecy-z-kapturem-ocieplany-grafitowy-iCCOB3300436/i8253765",
+      "title": "Cool Club, Kombinezon chłopięcy z kapturem, ocieplany, grafitowy",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-kombinezon-chlopiecy-z-kapturem-ocieplany-grafitowy-iCCOB3300436/i8253765",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 159,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-kombinezon-chlopiecy-z-kapturem-ocieplany-grafitowy-8253765.jpg",
+      "price": "109 zł",
+      "old_price": "159,99 zł",
+      "lowest_30d": "159,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 32,
+      "savings_pln": 50.99,
+      "deal_score": 66.55,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Kombinezon+ch%C5%82opi%C4%99cy+kapturem",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "159,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "159,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-28 21:32",
+          "price": "109 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -1182,6 +1376,131 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-sukienka-dziewczeca-z-dlugim-rekawem-rozowa-iCCCG3312429/i8236990",
+      "title": "Cool Club, Sukienka dziewczęca z długim rękawem, różowa",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-sukienka-dziewczeca-z-dlugim-rekawem-rozowa-iCCCG3312429/i8236990",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 69,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-sukienka-dziewczeca-z-dlugim-rekawem-rozowa-8236990.webp",
+      "price": "49 zł",
+      "old_price": "69,99 zł",
+      "lowest_30d": "69,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 30,
+      "savings_pln": 20.99,
+      "deal_score": 61.05,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Sukienka+dziewcz%C4%99ca+d%C5%82ugim",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 14:37",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 17:34",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 17:34",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 17:34",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 19:43",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 19:43",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 19:43",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 22:35",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 22:35",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 22:35",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-30 20:40",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-30 20:40",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-30 20:40",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-01 19:42",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-01 19:42",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-01 19:42",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 04:03",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 04:03",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 04:03",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 16:03",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100398220",
       "title": "KRUPS Kompaktowy ekspres ciśnieniowy z młynkiem, Essential Espresso, EA8100, 1450 W, 15 barów",
@@ -1258,6 +1577,86 @@
           "date": "2026-12-01 01:05",
           "price": "41,99 zł",
           "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-czapka-chlopieca-prazkowana-brazowa-iCCAB3300843/i8225921",
+      "title": "Cool Club, Czapka chłopięca, prążkowana, brązowa",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-czapka-chlopieca-prazkowana-brazowa-iCCAB3300843/i8225921",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 29,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-czapka-chlopieca-prazkowana-brazowa-8225921.webp",
+      "price": "21 zł",
+      "old_price": "29,99 zł",
+      "lowest_30d": "29,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 30,
+      "savings_pln": 8.99,
+      "deal_score": 60.45,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Czapka+ch%C5%82opi%C4%99ca+pr%C4%85%C5%BCkowana",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "29,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "29,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-28 21:32",
+          "price": "21 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-czapka-chlopieca-bezowa-iCCAB3300857/i8225925",
+      "title": "Cool Club, Czapka chłopięca, beżowa",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-czapka-chlopieca-bezowa-iCCAB3300857/i8225925",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 29,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-czapka-chlopieca-bezowa-8225925.webp",
+      "price": "21 zł",
+      "old_price": "29,99 zł",
+      "lowest_30d": "29,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 30,
+      "savings_pln": 8.99,
+      "deal_score": 60.45,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Czapka+ch%C5%82opi%C4%99ca+be%C5%BCowa",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "29,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "29,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-28 21:32",
+          "price": "21 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -1342,6 +1741,341 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-plaszcz-dziewczecy-z-kapturem-ocieplany-srebrny-iCCOG3311792/i8295954",
+      "title": "Cool Club, Płaszcz dziewczęcy z kapturem, ocieplany, srebrny",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-plaszcz-dziewczecy-z-kapturem-ocieplany-srebrny-iCCOG3311792/i8295954",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 139 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-plaszcz-dziewczecy-z-kapturem-ocieplany-srebrny-8295954.jpg",
+      "price": "99 zł",
+      "old_price": "139 zł",
+      "lowest_30d": "139 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 29,
+      "savings_pln": 40.0,
+      "deal_score": 60.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+P%C5%82aszcz+dziewcz%C4%99cy+kapturem",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "199,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "199,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-28 21:32",
+          "price": "139 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 16:03",
+          "price": "99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-komplet-dziewczecy-sukienka-z-dlugim-rekawem-welurowa-rajstopy-rozowy-iCCCG3303131-00/i8312380",
+      "title": "Cool Club, Komplet dziewczęcy, Sukienka z długim rękawem, welurowa, Rajstopy, różowy",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-komplet-dziewczecy-sukienka-z-dlugim-rekawem-welurowa-rajstopy-rozowy-iCCCG3303131-00/i8312380",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 89,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-komplet-dziewczecy-sukienka-z-dlugim-rekawem-welurowa-rajstopy-rozowy-8312380.jpg",
+      "price": "64 zł",
+      "old_price": "89,99 zł",
+      "lowest_30d": "89,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 29,
+      "savings_pln": 25.99,
+      "deal_score": 59.3,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Komplet+dziewcz%C4%99cy+Sukienka",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "89,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "89,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-28 21:32",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-sukienka-dziewczeca-z-dlugim-rekawem-fioletowa-iCCCG3301137/i8281435",
+      "title": "Cool Club, Sukienka dziewczęca z długim rękawem, fioletowa",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-sukienka-dziewczeca-z-dlugim-rekawem-fioletowa-iCCCG3301137/i8281435",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 89,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-sukienka-dziewczeca-z-dlugim-rekawem-fioletowa-8281435.webp",
+      "price": "64 zł",
+      "old_price": "89,99 zł",
+      "lowest_30d": "89,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 29,
+      "savings_pln": 25.99,
+      "deal_score": 59.3,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Sukienka+dziewcz%C4%99ca+d%C5%82ugim",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 17:34",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 17:34",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 17:34",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 19:43",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 19:43",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 19:43",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 22:35",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 22:35",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 22:35",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-30 20:40",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-30 20:40",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-30 20:40",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-01 19:42",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-01 19:42",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-01 19:42",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 04:03",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 04:03",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 04:03",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 16:03",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 16:03",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-sukienka-dziewczeca-z-dlugim-rekawem-szara-iCCCG3322043/i8292937",
+      "title": "Cool Club, Sukienka dziewczęca z długim rękawem, szara",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-sukienka-dziewczeca-z-dlugim-rekawem-szara-iCCCG3322043/i8292937",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 79,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-sukienka-dziewczeca-z-dlugim-rekawem-szara-8292937.webp",
+      "price": "57 zł",
+      "old_price": "79,99 zł",
+      "lowest_30d": "79,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 29,
+      "savings_pln": 22.99,
+      "deal_score": 59.15,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Sukienka+dziewcz%C4%99ca+d%C5%82ugim",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 17:34",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 17:34",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 19:43",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 19:43",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 19:43",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 22:35",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 22:35",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-29 22:35",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-30 20:40",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-30 20:40",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-11-30 20:40",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-01 19:42",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-01 19:42",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-01 19:42",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 04:03",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 04:03",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 04:03",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 16:03",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 16:03",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-02 16:03",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:45175",
       "title": "Bella podpaski higieniczne, ze skrzydełkami",
@@ -1418,6 +2152,126 @@
           "date": "2026-11-30 14:20",
           "price": "4,99 zł",
           "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/hot-wheels-city-transporter---epicki-zjazd-2w1-pojazd-i7101951",
+      "title": "Hot Wheels City, Transporter - epicki zjazd 2w1, pojazd",
+      "link": "https://www.smyk.com/pl/pl/p/hot-wheels-city-transporter---epicki-zjazd-2w1-pojazd-i7101951",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 149,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/hot-wheels-city-transporter---epicki-zjazd-2w1-pojazd-7101951.jpg",
+      "price": "109,99 zł",
+      "old_price": "149,99 zł",
+      "lowest_30d": "149,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 27,
+      "savings_pln": 40.0,
+      "deal_score": 56.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Hot+Wheels+City+Transporter+epicki",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "149,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "149,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-01 19:42",
+          "price": "109,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/hot-wheels-city-petla-t-rexa-zestaw-do-zabawy-i7416598",
+      "title": "Hot Wheels City, Pętla T-rexa, zestaw do zabawy",
+      "link": "https://www.smyk.com/pl/pl/p/hot-wheels-city-petla-t-rexa-zestaw-do-zabawy-i7416598",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 149,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/hot-wheels-city-petla-t-rexa-zestaw-do-zabawy-7416598.jpg",
+      "price": "109,99 zł",
+      "old_price": "149,99 zł",
+      "lowest_30d": "149,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 27,
+      "savings_pln": 40.0,
+      "deal_score": 56.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Hot+Wheels+City+P%C4%99tla+T-rexa",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "149,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "149,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-01 19:42",
+          "price": "109,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-luzna-bluzka-chlopieca-z-dlugim-rekawem-szara-keith-haring-iCLCB3311346/i8286583",
+      "title": "Cool Club, Luźna bluzka chłopięca z długim rękawem, szara, Keith Haring",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-luzna-bluzka-chlopieca-z-dlugim-rekawem-szara-keith-haring-iCLCB3311346/i8286583",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 39,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-luzna-bluzka-chlopieca-z-dlugim-rekawem-szara-keith-haring-8286583.jpg",
+      "price": "29 zł",
+      "old_price": "39,99 zł",
+      "lowest_30d": "39,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 27,
+      "savings_pln": 10.99,
+      "deal_score": 54.55,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Lu%C5%BAna+bluzka+ch%C5%82opi%C4%99ca",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "39,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "39,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-27 16:30",
+          "price": "29 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -1502,6 +2356,41 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/vtech-ksiazka-pelna-aktywnosci-edukacyjna-zabawka-interaktywna-i7825348",
+      "title": "Vtech, Książka Pełna Aktywności, edukacyjna zabawka interaktywna",
+      "link": "https://www.smyk.com/pl/pl/p/vtech-ksiazka-pelna-aktywnosci-edukacyjna-zabawka-interaktywna-i7825348",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 119,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/vtech-ksiazka-pelna-aktywnosci-edukacyjna-zabawka-interaktywna-7825348.png",
+      "price": "89,99 zł",
+      "old_price": "119,99 zł",
+      "lowest_30d": "119,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 25,
+      "savings_pln": 30.0,
+      "deal_score": 51.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Vtech+Ksi%C4%85%C5%BCka+Pe%C5%82na+Aktywno%C5%9Bci+edukacyjna",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "119,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-02 16:03",
+          "price": "89,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/schab-wieprzowy-bez-kosci-76570001.html",
       "title": "Aldi: Schab wieprzowy bez kości",
@@ -1565,6 +2454,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "549,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "500,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -1573,6 +2467,91 @@
           "date": "2026-12-02 13:46",
           "price": "429,99 zł",
           "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2152760",
+      "title": "Satisfyer kalendarz adwentowy z akcesoriami erotycznymi, 24 elementy",
+      "link": "https://www.rossmann.pl/Produkt/Kalendarze-adwentowe/Satisfyer-Premium-kalendarz-adwentowy-z-akcesoriami-erotycznymi-24-elementy-1-szt,2152760,20086",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 699,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2152760_360_350_1791263963.webp",
+      "price": "549,99 zł",
+      "old_price": "699,99 zł",
+      "lowest_30d": "699,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Kolekcje limitowane-Święta-Kalendarze adwentowe",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 21,
+      "savings_pln": 150.0,
+      "deal_score": 49.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Satisfyer+kalendarz+adwentowy+akcesoriami+erotycznymi",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "699,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "449,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-01 13:05",
+          "price": "349,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-01 15:37",
+          "price": "549,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/hot-wheels-city-rajdowy-rollercoaster--5-autek-zestaw-z-napedem-i8032403",
+      "title": "Hot Wheels City, Rajdowy Rollercoaster + 5 autek, zestaw z napędem",
+      "link": "https://www.smyk.com/pl/pl/p/hot-wheels-city-rajdowy-rollercoaster--5-autek-zestaw-z-napedem-i8032403",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 259 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/hot-wheels-city-rajdowy-rollercoaster--5-autek-zestaw-z-napedem-8032403.jpg",
+      "price": "199,99 zł",
+      "old_price": "259 zł",
+      "lowest_30d": "259 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 23,
+      "savings_pln": 59.01,
+      "deal_score": 48.95,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Hot+Wheels+City+Rajdowy+Rollercoaster",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "259 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "259 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-01 19:42",
+          "price": "199,99 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -1723,6 +2702,41 @@
           "date": "2026-11-28 22:31",
           "price": "16,99 zł",
           "note": "Dino"
+        }
+      ]
+    },
+    {
+      "source": "Morele.net (Alarm)",
+      "deal_id": "morele:https://www.morele.net/monitor-lenovo-loq-24-10-68f1gacbeu-15873148/?sprzedawca=m",
+      "title": "Monitor Lenovo LOQ 24-10",
+      "link": "https://www.morele.net/monitor-lenovo-loq-24-10-68f1gacbeu-15873148/?sprzedawca=m",
+      "published": "Morele Alarm Cenowy",
+      "summary": "Kod: PROMO26 • Promocja bezpośrednio w sklepie Morele.net.",
+      "image_url": "https://images.morele.net/i256/15873148_2_i256.jpg",
+      "price": "319 zł",
+      "old_price": "399 zł",
+      "lowest_30d": "399 zł",
+      "merchant": "Morele.net",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 20,
+      "savings_pln": 80.0,
+      "deal_score": 44.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Monitor+Lenovo+LOQ+24-10",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "399 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-02 16:03",
+          "price": "319 zł",
+          "note": "Morele.net"
         }
       ]
     },
@@ -1883,6 +2897,46 @@
           "date": "2026-12-01 01:05",
           "price": "119 zł",
           "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/hot-wheels-city-wyscigowa-wieza-z-transformacja-zestaw-do-zabawy-i7416600",
+      "title": "Hot Wheels City, Wyścigowa wieża z transformacją, zestaw do zabawy",
+      "link": "https://www.smyk.com/pl/pl/p/hot-wheels-city-wyscigowa-wieza-z-transformacja-zestaw-do-zabawy-i7416600",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 149,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/hot-wheels-city-wyscigowa-wieza-z-transformacja-zestaw-do-zabawy-7416600.jpg",
+      "price": "119,99 zł",
+      "old_price": "149,99 zł",
+      "lowest_30d": "149,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 20,
+      "savings_pln": 30.0,
+      "deal_score": 41.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Hot+Wheels+City+Wy%C5%9Bcigowa+wie%C5%BCa",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "149,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "149,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-30 20:40",
+          "price": "119,99 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -2222,46 +3276,6 @@
       ]
     },
     {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100397926",
-      "title": "VILEDA Zestaw do sprzątania Easy Wring & Clean z dodatkową nakładką",
-      "link": "https://www.lidl.pl/p/vileda-zestaw-do-sprzatania-easy-wring-clean-z-dodatkowa-nakladka/p100397926",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp0a21fd823aed483e8d11821eb6a886b4.jpg",
-      "price": "109,99 zł",
-      "old_price": "129,99 zł",
-      "lowest_30d": "129,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Kuchnia/Sprzątanie/Urządzenia czyszczące/Mopy podłogowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 15,
-      "savings_pln": 20.0,
-      "deal_score": 31.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-VILEDA+Zestaw+do+sprz%C4%85tania+Easy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "129,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "129,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-01 23:32",
-          "price": "109,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
       "source": "OBI.pl (Promocje)",
       "deal_id": "obi:7084445",
       "title": "Lux-Tools Narzędzie wielofunkcyjne 20V",
@@ -2378,6 +3392,41 @@
           "date": "2026-12-01 01:05",
           "price": "11,49 zł",
           "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100370448",
+      "title": "CROCKPOT Wolnowar SCCPRC507B, 4,7 l.",
+      "link": "https://www.lidl.pl/p/crockpot-wolnowar-sccprc507b-4-7-l/p100370448",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpa6735cf411d34cfba0b5dc854cefdd50.jpeg",
+      "price": "189 zł",
+      "old_price": "222,13 zł",
+      "lowest_30d": "222,13 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Inne sprzęty elektryczne",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 14,
+      "savings_pln": 33.13,
+      "deal_score": 29.66,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CROCKPOT+Wolnowar+SCCPRC507B",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "222,13 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-02 16:03",
+          "price": "189 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -2502,46 +3551,6 @@
       ]
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2141483",
-      "title": "Sence maseczki pod oczy, odżywcze, Holiday Cookie",
-      "link": "https://www.rossmann.pl/Produkt/Platki-pod-oczy/Sence-The-Christmas-Treats-maseczki-pod-oczy-odzywcze-Holiday-Cookie-6-szt,2141483,19876",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 6,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2141483_360_350_1788163321.webp",
-      "price": "5,99 zł",
-      "old_price": "6,99 zł",
-      "lowest_30d": "6,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Pielęgnacja i higiena-Twarz-Pielęgnacja twarzy-Płatki pod oczy",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 14,
-      "savings_pln": 1.0,
-      "deal_score": 28.05,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Sence+maseczki+pod+oczy+od%C5%BCywcze",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "6,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "6,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-01 01:05",
-          "price": "5,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100413514",
       "title": "LEGO BOTANICALS 11504 Skrzydłokwiat",
@@ -2578,46 +3587,6 @@
           "date": "2026-12-01 01:05",
           "price": "173,15 zł",
           "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Morele.net (Alarm)",
-      "deal_id": "morele:https://www.morele.net/obudowa-preyon-nest-aero-argb-pna04b-15473860/?sprzedawca=m",
-      "title": "Obudowa PREYON Nest Aero ARGB",
-      "link": "https://www.morele.net/obudowa-preyon-nest-aero-argb-pna04b-15473860/?sprzedawca=m",
-      "published": "Morele Alarm Cenowy",
-      "summary": "Kod: CYBER26 • Promocja bezpośrednio w sklepie Morele.net.",
-      "image_url": "https://images.morele.net/i256/15473860_0_i256.jpg",
-      "price": "174 zł",
-      "old_price": "198 zł",
-      "lowest_30d": "198 zł",
-      "merchant": "Morele.net",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 12,
-      "savings_pln": 24.0,
-      "deal_score": 25.2,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Obudowa+PREYON+Nest+Aero+ARGB",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "198 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "198 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-01 15:37",
-          "price": "174 zł",
-          "note": "Morele.net"
         }
       ]
     },
@@ -2698,6 +3667,46 @@
           "date": "2026-12-02 06:35",
           "price": "28,66 zł",
           "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:242179",
+      "title": "Velvet ręcznik papierowy, 3-warstwowe",
+      "link": "https://www.rossmann.pl/Produkt/Reczniki-papierowe/Velvet-Turbo-recznik-papierowy-3-warstwowe-1-szt,242179,19237",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 12,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/242179_360_350_1779092910.webp",
+      "price": "11,49 zł",
+      "old_price": "12,99 zł",
+      "lowest_30d": "12,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Dom i ogród-Artykuły papierowe-Ręczniki papierowe",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 12,
+      "savings_pln": 1.5,
+      "deal_score": 24.07,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Velvet+r%C4%99cznik+papierowy+3-warstwowe",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "12,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "12,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-29 09:17",
+          "price": "11,49 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -2902,6 +3911,41 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/barbie-lalka-i-kon-zestaw-i6411542",
+      "title": "Barbie, Lalka i koń, zestaw",
+      "link": "https://www.smyk.com/pl/pl/p/barbie-lalka-i-kon-zestaw-i6411542",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 99,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/barbie-lalka-i-kon-zestaw-6411542.jpg",
+      "price": "89,99 zł",
+      "old_price": "99,99 zł",
+      "lowest_30d": "99,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 10,
+      "savings_pln": 10.0,
+      "deal_score": 20.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Barbie+Lalka+ko%C5%84+zestaw",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "99,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-02 16:03",
+          "price": "89,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100367965",
       "title": "HAPE Instrument muzyczny (Pianino)",
@@ -3062,6 +4106,81 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/lego-gabbys-dollhouse-koci-domek-gabi-10788-i7501831",
+      "title": "LEGO Gabby's Dollhouse, Koci domek Gabi, 10788",
+      "link": "https://www.smyk.com/pl/pl/p/lego-gabbys-dollhouse-koci-domek-gabi-10788-i7501831",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 259 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/lego-gabbys-dollhouse-koci-domek-gabi-10788-7501831.jpg",
+      "price": "239 zł",
+      "old_price": "259 zł",
+      "lowest_30d": "259 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 8,
+      "savings_pln": 20.0,
+      "deal_score": 17.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LEGO+Gabby+Dollhouse+Koci+domek",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "259 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-02 16:03",
+          "price": "239 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/lego-ninjago-wielofunkcyjny-samochod-jaya-71856-i8182148",
+      "title": "LEGO NINJAGO, Wielofunkcyjny samochód Jaya, 71856",
+      "link": "https://www.smyk.com/pl/pl/p/lego-ninjago-wielofunkcyjny-samochod-jaya-71856-i8182148",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 142,90 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/lego-ninjago-wielofunkcyjny-samochod-jaya-71856-8182148.jpg",
+      "price": "134,90 zł",
+      "old_price": "142,90 zł",
+      "lowest_30d": "142,90 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 6,
+      "savings_pln": 8.0,
+      "deal_score": 12.4,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LEGO+NINJAGO+Wielofunkcyjny+samoch%C3%B3d+Jaya",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "142,90 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "142,90 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-11-30 20:40",
+          "price": "134,90 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "OBI.pl (Promocje)",
       "deal_id": "obi:7647480",
       "title": "Midea Klimatyzator Split Porta 12 000 BTU z funkcją chłodzenia i grzania",
@@ -3098,6 +4217,41 @@
           "date": "2026-12-01 19:42",
           "price": "3899 zł",
           "note": "OBI.pl"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/topbright-baby-koala-zabawka-interaktywna-i8138737",
+      "title": "Topbright, Baby Koala, zabawka interaktywna",
+      "link": "https://www.smyk.com/pl/pl/p/topbright-baby-koala-zabawka-interaktywna-i8138737",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 131,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/topbright-baby-koala-zabawka-interaktywna-8138737.jpg",
+      "price": "124,99 zł",
+      "old_price": "131,99 zł",
+      "lowest_30d": "131,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 5,
+      "savings_pln": 7.0,
+      "deal_score": 10.35,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Topbright+Baby+Koala+zabawka+interaktywna",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "131,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-02 16:03",
+          "price": "124,99 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -3845,16 +4999,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-01 15:37",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-01 17:41",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-01 17:41",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -3941,6 +5085,16 @@
         },
         {
           "date": "2026-12-02 13:46",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-02 13:46",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-02 16:03",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -3970,16 +5124,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-01 15:37",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-01 17:41",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-01 17:41",
           "price": "50 zł",
           "note": "Pepco.pl"
@@ -4066,6 +5210,16 @@
         },
         {
           "date": "2026-12-02 13:46",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-02 13:46",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-02 16:03",
           "price": "20 zł",
           "note": "Pepco.pl"
         }
@@ -4125,16 +5279,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-01 17:41",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-01 17:41",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-01 19:42",
           "price": "20 zł",
           "note": "Pepco.pl"
@@ -4221,6 +5365,16 @@
         },
         {
           "date": "2026-12-02 13:46",
+          "price": "50 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-02 16:03",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-02 16:03",
           "price": "50 zł",
           "note": "Pepco.pl"
         }
@@ -4288,421 +5442,43 @@
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/pitbull-2-produkt-za-50-ceny-1407254",
-      "title": "Pitbull - 2 produkt za 50% ceny",
-      "link": "https://www.pepper.pl/kupony/pitbull-2-produkt-za-50-ceny-1407254",
-      "published": "Wed, 02 Dec 2026 14:41:41 +0100",
-      "summary": "Pitbull Kup jeden produkt, a drugi otrzymasz za połowę ceny. Ale jest takie, że zwrot lub wymiana na inny model wg polityki sklepu nie wchodzą w grę po skorzystaniu z promocji. Jedynie możliwość wymiany na inny rozmiar i to tylko w danym s…",
-      "image_url": "https://www.pepper.pl/assets/img/default-merchant.svg",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Pitbull",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pitbull+produkt+50+ceny",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/2pac-me-against-the-world-podwojny-vinyl-1407252",
-      "title": "2Pac Me Against The World - podwójny vinyl",
-      "link": "https://www.pepper.pl/promocje/2pac-me-against-the-world-podwojny-vinyl-1407252",
-      "published": "Wed, 02 Dec 2026 14:38:40 +0100",
-      "summary": "92,25zł - Amazon.pl Dobra cena za 2Paca na vinylu! Kolejna najniższa na allegro - 149zł. Wysyła i sprzedaje Amazon, wysyłka za free (także dla kont bez Prime) [shortcode id=\"5876347\"/] Tracklista: LP 1 – Strona A • A1. Intro • A2. If I Die…",
-      "image_url": "https://static.pepper.pl/threads/raw/Ff3eU/1407252_1/re/150x150/qt/55/1407252_1.jpg",
-      "price": "92,25zł",
+      "deal_id": "https://www.pepper.pl/promocje/msi-mag-272qp-qd-oled-x24-ekran-do-gier-265-wqhd-1407336",
+      "title": "MSI MAG 272QP QD-OLED X24 ekran do gier 26,5\" WQHD",
+      "link": "https://www.pepper.pl/promocje/msi-mag-272qp-qd-oled-x24-ekran-do-gier-265-wqhd-1407336",
+      "published": "Wed, 02 Dec 2026 16:57:26 +0100",
+      "summary": "1 336,50zł - Amazon.pl QUANTUM DOT OLED - Wyświetlacz gamingowy MSI MAG 272QP QD-OLED X24 łączy w sobie 10-bitową konwersję kolorów Quantum Dot z samowystarczalnymi pikselami OLED dla niezrównanej czerni i wyjątkowego czasu reakcji. 26,5\"…",
+      "image_url": "https://static.pepper.pl/threads/raw/BHhTh/1407336_1/re/150x150/qt/55/1407336_1.jpg",
+      "price": "1 336,50zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Amazon.pl",
-      "category": "Kultura i rozrywka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-2Pac+Me+Against+The+World",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-02 13:46",
-          "price": "92,25zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/gra-planszowa-trivial-pursuit-domowka-ultimate-winning-moves-2-graczy-60-min-1407251",
-      "title": "Gra planszowa Trivial Pursuit: Domówka Ultimate (Winning Moves, 2+ graczy, 60 min)",
-      "link": "https://www.pepper.pl/promocje/gra-planszowa-trivial-pursuit-domowka-ultimate-winning-moves-2-graczy-60-min-1407251",
-      "published": "Wed, 02 Dec 2026 14:37:03 +0100",
-      "summary": "72,25zł - Allegro Trivial Pursuit: Domówka Ultimate za 72,25 zł W planszeo od 97,99 zł W Ceneo od 97,99 zł Dostawa od 10,49 zł lub darmowa ze Smart!em :) Oceny: BoardGameGeek: 5,8/10 (48 ocen, #25092 w rankingu) planszeo: 7,8/10 (24 ocen)…",
-      "image_url": "https://static.pepper.pl/threads/raw/2EFOt/1407251_1/re/150x150/qt/55/1407251_1.jpg",
-      "price": "72,25zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+planszowa+Trivial+Pursuit+Dom%C3%B3wka",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-02 13:46",
-          "price": "72,25zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/stark-kettlebell-android-google-play-1407250",
-      "title": "Stark Kettlebell – Android (Google Play)",
-      "link": "https://www.pepper.pl/promocje/stark-kettlebell-android-google-play-1407250",
-      "published": "Wed, 02 Dec 2026 14:33:06 +0100",
-      "summary": "Google Play Stark Kettlebell to aplikacja do treningu z kettlebell na Androida, dostępna w Google Play. Zawiera 51 nagrań ćwiczeń w jakości HD, na których ruchy demonstruje trener personalny Andreas Lanker. Możesz skorzystać z gotowego pro…",
-      "image_url": "https://static.pepper.pl/threads/raw/eWuAB/1407250_1/re/150x150/qt/55/1407250_1.jpg",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Google Play",
-      "category": "Zdrowie i uroda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Stark+Kettlebell+Android",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/tossit-gra-zrecznosciowa-pakiet-rodzinny-13-sztuk-gra-dla-4-osob-1407248",
-      "title": "TOSSIT Gra zręcznościowa - Pakiet Rodzinny 13 sztuk Gra dla 4 osób",
-      "link": "https://www.pepper.pl/promocje/tossit-gra-zrecznosciowa-pakiet-rodzinny-13-sztuk-gra-dla-4-osob-1407248",
-      "published": "Wed, 02 Dec 2026 14:32:01 +0100",
-      "summary": "126zł - InPost W całkiem niezłej cenie możemy teraz dostać grę TOSSIT w nieco powiększonym zestawie dla 4 osób (łącznie 13 rzutek). Wchodzimy na aplikację InPost > Zakupy z VonHalsky > Następnie wpisujemy w wyszukiwarkę TOSSIT > Szukamy of…",
-      "image_url": "https://static.pepper.pl/threads/raw/FOjW6/1407248_1/re/150x150/qt/55/1407248_1.jpg",
-      "price": "126zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "InPost",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-TOSSIT+Gra+zr%C4%99czno%C5%9Bciowa+Pakiet+Rodzinny",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-02 13:46",
-          "price": "126zł",
-          "note": "InPost"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/grill-weglowy-bar-b-kettle-47-cm-weber-1231004-allegropl-1407246",
-      "title": "Grill węglowy Bar-B-Kettle 47 cm Weber 1231004 Allegro.pl",
-      "link": "https://www.pepper.pl/promocje/grill-weglowy-bar-b-kettle-47-cm-weber-1231004-allegropl-1407246",
-      "published": "Wed, 02 Dec 2026 14:30:30 +0100",
-      "summary": "260zł - Allegro Genialna cena za Webera. Mam i szczerze polecam. Jakościowo za 260 zł to jest wow.",
-      "image_url": "https://static.pepper.pl/threads/raw/hnxRD/1407246_1/re/150x150/qt/55/1407246_1.jpg",
-      "price": "260zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Grill+w%C4%99glowy+Bar-B-Kettle+47+cm",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-02 13:46",
-          "price": "260zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/rabat-200-zl-za-kazde-wydane-600-zl-na-wybrane-meble-i-materace-1407236",
-      "title": "Rabat 200 zł za każde wydane 600 zł na wybrane meble i materace",
-      "link": "https://www.pepper.pl/kupony/rabat-200-zl-za-kazde-wydane-600-zl-na-wybrane-meble-i-materace-1407236",
-      "published": "Wed, 02 Dec 2026 14:30:28 +0100",
-      "summary": "Black Red White Oferta dostępna tylko w sklepach stacjonarnych, lista sklepów i regulamin dostępna na stronie po kliknięciu w link. Mam nadzieję że komuś się przyda",
-      "image_url": "https://static.pepper.pl/merchants/raw/avatar/89_2/re/352x352/qt/60/89_2.jpg",
-      "price": "200zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Black Red White",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-ka%C5%BCde+wydane+na+wybrane+meble",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-02 13:46",
-          "price": "200zł",
-          "note": "Black Red White"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/burger-wolowy-1407245",
-      "title": "Burger Wołowy",
-      "link": "https://www.pepper.pl/promocje/burger-wolowy-1407245",
-      "published": "Wed, 02 Dec 2026 14:29:32 +0100",
-      "summary": "7,50zł - Auchan Burger wołowy lepszy niż Burger drwala za 7,50 zl • Produkt wołowy • Masa opakowania: 280 g • 2 kotlety po 140 g • Przyprawiony • Pakowany w atmosferze ochronnej • Do przygotowania na grillu lub patelni",
-      "image_url": "https://static.pepper.pl/threads/raw/mRhN8/1407245_1/re/150x150/qt/55/1407245_1.jpg",
-      "price": "7,50zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Auchan",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Burger+Wo%C5%82owy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-02 13:46",
-          "price": "7,50zł",
-          "note": "Auchan"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/bourjois-little-round-pot-blush-roz-do-policzkow-1407243",
-      "title": "Bourjois Little Round Pot Blush róż do policzków",
-      "link": "https://www.pepper.pl/promocje/bourjois-little-round-pot-blush-roz-do-policzkow-1407243",
-      "published": "Wed, 02 Dec 2026 14:27:14 +0100",
-      "summary": "13,93zł - Notino Kilka kolorów dostępnych Róż do policzków w kamieniu Bourjois Blush ma jedwabistą i nieco błyszczącą teksturę, która w naturalny sposób podkreśli policzki i nada twarzy zdrowy wygląd. Właściwości: definiuje i podkreśla ksz…",
-      "image_url": "https://static.pepper.pl/threads/raw/5UjPl/1407243_1/re/150x150/qt/55/1407243_1.jpg",
-      "price": "13,93zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Notino",
-      "category": "Zdrowie i uroda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Bourjois+Little+Round+Pot+Blush",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-02 13:46",
-          "price": "13,93zł",
-          "note": "Notino"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/lalka-barbie-dziadek-do-orzechow-klara-baletnica-jlw53-1407241",
-      "title": "Lalka Barbie Dziadek do Orzechów - Klara Baletnica | JLW53",
-      "link": "https://www.pepper.pl/promocje/lalka-barbie-dziadek-do-orzechow-klara-baletnica-jlw53-1407241",
-      "published": "Wed, 02 Dec 2026 14:25:46 +0100",
-      "summary": "99,99zł - Allegro Barbie JLW53 za 99,99 zł W Ceneo od 119,99 zł Dostawa od 10,49 zł lub darmowa ze Smart!em :) Dane o produkcie: Wiek dziecka: 3 lata + Bohater / Bajka: Barbie Baterie: Liczba baterii: 0 Wysokość produktu: 29 cm Szerokość p…",
-      "image_url": "https://static.pepper.pl/threads/raw/LrGBj/1407241_1/re/150x150/qt/55/1407241_1.jpg",
-      "price": "99,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lalka+Barbie+Dziadek+do+Orzech%C3%B3w",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-02 13:46",
-          "price": "99,99zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/dron-antigravity-a1-kamera-360-infinity-bundle-1407240",
-      "title": "Dron ANTIGRAVITY A1 Kamera 360 Infinity Bundle",
-      "link": "https://www.pepper.pl/promocje/dron-antigravity-a1-kamera-360-infinity-bundle-1407240",
-      "published": "Wed, 02 Dec 2026 14:25:08 +0100",
-      "summary": "4 249zł - Media Expert ANTIGRAVITY Lot z niezwykłej perspektywy Dziel się emocjami Zacieraj granice między rzeczywistością a wyobraźnią. Wybierz motyw kokpitu i przełączaj się między kokpitem myśliwca a mitycznym smokiem. ANTIGRAVITY A1 to…",
-      "image_url": "https://static.pepper.pl/threads/raw/WaQkj/1407240_1/re/150x150/qt/55/1407240_1.jpg",
-      "price": "4 249zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Media Expert",
       "category": "Elektronika",
       "store_group": "Elektronika i okazje",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dron+ANTIGRAVITY+A1+Kamera+360",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-MSI+MAG+272QP+QD-OLED+X24",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-02 13:46",
-          "price": "4 249zł",
-          "note": "Media Expert"
+          "date": "2026-12-02 16:03",
+          "price": "1 336,50zł",
+          "note": "Amazon.pl"
         }
       ]
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/lego-marvel-76329-maska-milesa-moralesa-1407239",
-      "title": "LEGO Marvel 76329 Maska Milesa Moralesa",
-      "link": "https://www.pepper.pl/promocje/lego-marvel-76329-maska-milesa-moralesa-1407239",
-      "published": "Wed, 02 Dec 2026 14:19:50 +0100",
-      "summary": "328,71zł - Allegro Na allegro z kodem PREZENT obniża zakupy powyżej 300 zł o 40 zł w kategorii Zabawki.",
-      "image_url": "https://static.pepper.pl/threads/raw/OLp6Z/1407239_1/re/150x150/qt/55/1407239_1.jpg",
-      "price": "328,71zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LEGO+Marvel+76329+Maska+Milesa",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-02 13:46",
-          "price": "328,71zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/fuerteventura-tydzien-w-4-hotelu-hotel-fuerteventura-princess-z-all-inclusive-1412-2112-at-itaka-1407237",
-      "title": "Fuerteventura - tydzień w 4* hotelu Hotel Fuerteventura Princess z all inclusive (14.12-21.12) @ Itaka",
-      "link": "https://www.pepper.pl/promocje/fuerteventura-tydzien-w-4-hotelu-hotel-fuerteventura-princess-z-all-inclusive-1412-2112-at-itaka-1407237",
-      "published": "Wed, 02 Dec 2026 14:16:49 +0100",
-      "summary": "2 829zł - Itaka Oferta tygodniowej wycieczki na Wyspy Kanaryjskie, na Fuerteventurę. Pobyt w 4* hotelu Hotel Fuerteventura Princess z wyżywieniem all inclusive za 2829 zł za osobę (cena zawiera już doliczone 30 zł). To rozległy kompleks na…",
-      "image_url": "https://static.pepper.pl/threads/raw/hD30g/1407237_1/re/150x150/qt/55/1407237_1.jpg",
-      "price": "2 829zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Itaka",
-      "category": "Podróże",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Fuerteventura+tydzie%C5%84+hotelu+Hotel+Fuerteventura",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-02 13:46",
-          "price": "2 829zł",
-          "note": "Itaka"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/catrice-instant-bright-serum-concealer-korektor-rozjasniajacy-o-dzialaniu-nawilzajacym-015w-i-039w-1407235",
-      "title": "Catrice instant bright serum concealer korektor rozjaśniający o działaniu nawilżającym 015W i 039W",
-      "link": "https://www.pepper.pl/promocje/catrice-instant-bright-serum-concealer-korektor-rozjasniajacy-o-dzialaniu-nawilzajacym-015w-i-039w-1407235",
-      "published": "Wed, 02 Dec 2026 14:15:30 +0100",
-      "summary": "5,90zł - Notino Rozjaśnij cerę i ukryj oznaki zmęczenia za jednym pociągnięciem. Rozświetlający korektor o działaniu nawilżającym Catrice Instant Bright Serum błyskawicznie rozjaśnia okolice pod oczami i maskuje cienie pod oczami, a jego l…",
-      "image_url": "https://static.pepper.pl/threads/raw/8LRjZ/1407235_1/re/150x150/qt/55/1407235_1.jpg",
-      "price": "5,90zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Notino",
-      "category": "Zdrowie i uroda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Catrice+instant+bright+serum+concealer",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-02 13:46",
-          "price": "5,90zł",
-          "note": "Notino"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/zegar-cyfrowy-divoom-times-gate-wifi-pixel-art-5-ekranow-ips-128-128-sterowanie-aplikacja-srebrny-1407234",
-      "title": "Zegar cyfrowy Divoom Times Gate WiFi Pixel Art, 5 ekranów IPS 128 × 128, sterowanie aplikacją, srebrny",
-      "link": "https://www.pepper.pl/promocje/zegar-cyfrowy-divoom-times-gate-wifi-pixel-art-5-ekranow-ips-128-128-sterowanie-aplikacja-srebrny-1407234",
-      "published": "Wed, 02 Dec 2026 14:14:46 +0100",
-      "summary": "414,50zł - Amazon.pl Divoom Times Gate to nowoczesny zegar cyfrowy wyposażony w pięć kolorowych wyświetlaczy IPS o rozdzielczości 128 × 128 pikseli każdy. Urządzenie umożliwia wyświetlanie godziny, informacji, grafik oraz animacji w stylu…",
-      "image_url": "https://static.pepper.pl/threads/raw/nYjuV/1407234_1/re/150x150/qt/55/1407234_1.jpg",
-      "price": "414,50zł",
+      "deal_id": "https://www.pepper.pl/promocje/krysztalowa-kula-3d-uklad-sloneczny-hotut-6-cm-lampka-nocna-led-usb-drewniana-podstawa-1407335",
+      "title": "Kryształowa kula 3D Układ Słoneczny HOTUT 6 cm, lampka nocna LED USB, drewniana podstawa",
+      "link": "https://www.pepper.pl/promocje/krysztalowa-kula-3d-uklad-sloneczny-hotut-6-cm-lampka-nocna-led-usb-drewniana-podstawa-1407335",
+      "published": "Wed, 02 Dec 2026 16:57:22 +0100",
+      "summary": "15,19zł - Amazon.pl Kryształowa kula HOTUT z trójwymiarowym modelem Układu Słonecznego to dekoracyjna lampka nocna wykonana z przezroczystego kryształu. Planety, ich nazwy oraz otaczające je gwiazdy zostały wygrawerowane laserowo wewnątrz…",
+      "image_url": "https://static.pepper.pl/threads/raw/zowm1/1407335_1/re/150x150/qt/55/1407335_1.jpg",
+      "price": "15,19zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Amazon.pl",
@@ -4712,87 +5488,27 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zegar+cyfrowy+Divoom+Times+Gate",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kryszta%C5%82owa+kula+3D+Uk%C5%82ad+S%C5%82oneczny",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-02 13:46",
-          "price": "414,50zł",
+          "date": "2026-12-02 16:03",
+          "price": "15,19zł",
           "note": "Amazon.pl"
         }
       ]
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/bezprzewodowy-masazer-szyi-i-karku-3-tryby-pracy-podgrzewanie-4045c-2000mah-usb-c-at-alibaba-1407232",
-      "title": "Bezprzewodowy masażer szyi i karku (3 tryby pracy, podgrzewanie 40/45°C, 2000mAh, USB-C) @ Alibaba",
-      "link": "https://www.pepper.pl/promocje/bezprzewodowy-masazer-szyi-i-karku-3-tryby-pracy-podgrzewanie-4045c-2000mah-usb-c-at-alibaba-1407232",
-      "published": "Wed, 02 Dec 2026 14:13:55 +0100",
-      "summary": "51,83zł - Alibaba - Mamo, chcę Romana - Mamy Romana w domu Roman w domu: Okazja wyłącznie dla osób, które nie posiadały wcześniej konta na Alibabie. Cena zawiera wszystkie opłaty dodatkowe. Bezprzewodowy masażer szyi i karku za 51,83 zł, w…",
-      "image_url": "https://static.pepper.pl/threads/raw/FIhaw/1407232_1/re/150x150/qt/55/1407232_1.jpg",
-      "price": "51,83zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Alibaba",
-      "category": "Zdrowie i uroda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Bezprzewodowy+masa%C5%BCer+szyi+karku+Alibaba",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-02 13:46",
-          "price": "51,83zł",
-          "note": "Alibaba"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/gra-saints-row-the-third-remastered-na-ps4-ps5-playstation-store-1407229",
-      "title": "Gra Saints Row: The Third Remastered na PS4 & PS5 [Playstation Store]",
-      "link": "https://www.pepper.pl/promocje/gra-saints-row-the-third-remastered-na-ps4-ps5-playstation-store-1407229",
-      "published": "Wed, 02 Dec 2026 14:07:52 +0100",
-      "summary": "12,90zł - PlayStation Store Najlepsza część Saints Row w wersji na konsole PS4 i PS5 w niezłej cenie w PSStore.",
-      "image_url": "https://static.pepper.pl/threads/raw/nu8Qv/1407229_1/re/150x150/qt/55/1407229_1.jpg",
-      "price": "12,90zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "PlayStation Store",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+Saints+Row+The+Third",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-02 13:46",
-          "price": "12,90zł",
-          "note": "PlayStation Store"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/lampa-solarna-led-zewnetrzna-z-czujnikiem-ruchu-parence-3-tryby-swiecenia-5500-k-czarna-1407228",
-      "title": "Lampa solarna LED zewnętrzna z czujnikiem ruchu PARENCE, 3 tryby świecenia, 5500 K, czarna",
-      "link": "https://www.pepper.pl/promocje/lampa-solarna-led-zewnetrzna-z-czujnikiem-ruchu-parence-3-tryby-swiecenia-5500-k-czarna-1407228",
-      "published": "Wed, 02 Dec 2026 14:06:22 +0100",
-      "summary": "7,99zł - Amazon.pl Lampa solarna LED PARENCE to praktyczne oświetlenie zewnętrzne przeznaczone do montażu na ścianie budynku, ogrodzeniu lub przy wejściu do garażu. Wbudowany panel fotowoltaiczny ładuje akumulator za pomocą energii słonecz…",
-      "image_url": "https://static.pepper.pl/threads/raw/kUJGD/1407228_1/re/150x150/qt/55/1407228_1.jpg",
-      "price": "7,99zł",
+      "deal_id": "https://www.pepper.pl/promocje/skorzany-dziennik-alcraft-vintage-178-127-cm-recznie-robiony-notes-notatnik-brazowy-1390607",
+      "title": "Skórzany dziennik ALCRAFT Vintage 17,8 × 12,7 cm ręcznie robiony notes notatnik brązowy",
+      "link": "https://www.pepper.pl/promocje/skorzany-dziennik-alcraft-vintage-178-127-cm-recznie-robiony-notes-notatnik-brazowy-1390607",
+      "published": "Wed, 02 Dec 2026 16:57:11 +0100",
+      "summary": "42,67zł - Amazon.pl Dziennik ALCRAFT Vintage to ręcznie wykonany notes w stylu retro, oprawiony w naturalną skórę w brązowym kolorze. Antyczny wygląd okładki i postarzany papier nadają mu klasyczny charakter. Gładkie kartki z papieru baweł…",
+      "image_url": "https://static.pepper.pl/threads/raw/rBebs/1390607_1/re/150x150/qt/55/1390607_1.jpg",
+      "price": "42,67zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Amazon.pl",
@@ -4802,27 +5518,27 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lampa+solarna+LED+zewn%C4%99trzna+czujnikiem",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Sk%C3%B3rzany+dziennik+ALCRAFT+Vintage+17",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-02 13:46",
-          "price": "7,99zł",
+          "date": "2026-12-02 16:03",
+          "price": "42,67zł",
           "note": "Amazon.pl"
         }
       ]
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/zestaw-lawinowe-abc-arva-evo-5-1407216",
-      "title": "Zestaw Lawinowe ABC Arva evo 5+",
-      "link": "https://www.pepper.pl/promocje/zestaw-lawinowe-abc-arva-evo-5-1407216",
-      "published": "Wed, 02 Dec 2026 14:05:17 +0100",
-      "summary": "1 043,74zł • Zestaw obejmuje trzy produkty: urządzenie lawinowe, sondę i łopatę • Urządzenie lawinowe EVO5+ ma szerokość przeszukiwania 50 m • Sonda ACCESS 240 PROBE ma 240 cm długości • Sonda składa się z sześciu odcinków po 40 cm • Sonda…",
-      "image_url": "https://static.pepper.pl/threads/raw/sQp2Z/1407216_1/re/150x150/qt/55/1407216_1.jpg",
-      "price": "1 043,74zł",
+      "deal_id": "https://www.pepper.pl/promocje/spodnie-nordwand-pro-pants-damskie-rozne-rozmiary-rozne-kolory-outlet-1407334",
+      "title": "Spodnie Nordwand Pro Pants Damskie - różne rozmiary, różne kolory - outlet",
+      "link": "https://www.pepper.pl/promocje/spodnie-nordwand-pro-pants-damskie-rozne-rozmiary-rozne-kolory-outlet-1407334",
+      "published": "Wed, 02 Dec 2026 16:56:20 +0100",
+      "summary": "149zł Znane i lubiane spodnie trekkingowe dla Pań. Na chwilę obecną nawet spory wybór, np. w kolorze khaki mamy prawie pełną rozmiarówkę od S do 3XL. Można sprawdzać też inne kolory, są różne rozmiarówki a w cena 149 PLN za wersję Pro, to…",
+      "image_url": "https://static.pepper.pl/threads/raw/kE6t4/1407334_1/re/150x150/qt/55/1407334_1.jpg",
+      "price": "149zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "",
@@ -4832,27 +5548,207 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestaw+Lawinowe+ABC+Arva+evo",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Spodnie+Nordwand+Pro+Pants+Damskie",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-02 13:46",
-          "price": "1 043,74zł",
+          "date": "2026-12-02 16:03",
+          "price": "149zł",
           "note": "Pepper.pl"
         }
       ]
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/lego-technic-mercedes-benz-g-500-professional-line-42177-1407227",
-      "title": "LEGO Technic Mercedes-Benz G 500 PROFESSIONAL Line 42177",
-      "link": "https://www.pepper.pl/promocje/lego-technic-mercedes-benz-g-500-professional-line-42177-1407227",
-      "published": "Wed, 02 Dec 2026 14:02:37 +0100",
-      "summary": "707,50zł - Allegro Zestaw LEGO® Technic Mercedes-Benz G 500 PROFESSIONAL Line",
-      "image_url": "https://static.pepper.pl/threads/raw/DAAx1/1407227_1/re/150x150/qt/55/1407227_1.jpg",
-      "price": "707,50zł",
+      "deal_id": "https://www.pepper.pl/promocje/mleko-uht-32-1l-z-mlecznej-drogi-cena-za-1-szt-przy-zakupie-6-intermarche-1407333",
+      "title": "Mleko UHT 3,2% 1L Z Mlecznej Drogi - cena za 1 szt. przy zakupie 6 - Intermarche",
+      "link": "https://www.pepper.pl/promocje/mleko-uht-32-1l-z-mlecznej-drogi-cena-za-1-szt-przy-zakupie-6-intermarche-1407333",
+      "published": "Wed, 02 Dec 2026 16:53:14 +0100",
+      "summary": "1,89zł - Intermarche Promocje od czwartku 3.12 do niedzieli 6.12 tylko z apką lub kartą. Limit dzienny: 12 sztuk.",
+      "image_url": "https://static.pepper.pl/threads/raw/vuSzt/1407333_1/re/150x150/qt/55/1407333_1.jpg",
+      "price": "1,89zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Intermarche",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Mleko+UHT+1L+Mlecznej+Drogi",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "1,89zł",
+          "note": "Intermarche"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/ladowarka-65w-usb-c-3mk-1407330",
+      "title": "Ładowarka 65W USB C 3MK",
+      "link": "https://www.pepper.pl/promocje/ladowarka-65w-usb-c-3mk-1407330",
+      "published": "Wed, 02 Dec 2026 16:52:54 +0100",
+      "summary": "59,99zł - Media Expert 3MK Hyper Charger 65W to kompaktowa i wydajna ładowarka sieciowa, która pozwala szybko naładować nie tylko smartfon, ale również tablet, słuchawki czy laptopa z USB-C. Dzięki mocy aż 65 W i dwóm portom (USB-A oraz US…",
+      "image_url": "https://static.pepper.pl/threads/raw/3DdV9/1407330_1/re/150x150/qt/55/1407330_1.jpg",
+      "price": "59,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Media Expert",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-%C5%81adowarka+65W+USB+3MK",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "59,99zł",
+          "note": "Media Expert"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/lego-icons-diuna-szej-hulud-czerw-pustyni-z-arrakis-11392-przedsprzedaz-amazon-mozliwe-uzyskanie-25-zl-na-kolejne-zakupy-1407331",
+      "title": "LEGO Icons Diuna: Szej-Hulud — czerw pustyni z Arrakis 11392 - przedsprzedaż Amazon. Możliwe uzyskanie 25 zł na kolejne zakupy",
+      "link": "https://www.pepper.pl/promocje/lego-icons-diuna-szej-hulud-czerw-pustyni-z-arrakis-11392-przedsprzedaz-amazon-mozliwe-uzyskanie-25-zl-na-kolejne-zakupy-1407331",
+      "published": "Wed, 02 Dec 2026 16:51:10 +0100",
+      "summary": "557,43zł - Amazon.pl Przedsprzedaż - data premiery: 1 stycznia 2027. Możliwe uzyskanie kuponu 25 zł na kolejne zakupy. Gwarancja Ceny Przedpremierowej - cena, którą zapłacisz, będzie najniższą oferowaną przez Amazon.pl między czasem złożen…",
+      "image_url": "https://static.pepper.pl/threads/raw/4UOOm/1407331_1/re/150x150/qt/55/1407331_1.jpg",
+      "price": "557,43zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Rodzina i dzieci",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LEGO+Icons+Diuna+Szej-Hulud+czerw",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "557,43zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/perlator-do-kranu-acual-m24-3-sztuki-chromowany-mosiadz-oszczedzanie-wody-4-uszczelki-1407329",
+      "title": "Perlator do kranu Acual M24, 3 sztuki, chromowany mosiądz, oszczędzanie wody, 4 uszczelki",
+      "link": "https://www.pepper.pl/promocje/perlator-do-kranu-acual-m24-3-sztuki-chromowany-mosiadz-oszczedzanie-wody-4-uszczelki-1407329",
+      "published": "Wed, 02 Dec 2026 16:47:11 +0100",
+      "summary": "9,49zł - Amazon.pl Zestaw trzech perlatorów Acual z gwintem zewnętrznym M24 przeznaczony jest do baterii kuchennych i łazienkowych. Wbudowane sitko ze stali nierdzewnej 304 i tworzywa ABS zatrzymuje drobne zanieczyszczenia mechaniczne. Sys…",
+      "image_url": "https://static.pepper.pl/threads/raw/MsRcH/1407329_1/re/150x150/qt/55/1407329_1.jpg",
+      "price": "9,49zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Perlator+do+kranu+Acual+M24",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "9,49zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/20-zl-na-karte-zabka-gaming-za-zakup-3-sztuk-7-days-1407312",
+      "title": "20 zł na karte żabka gaming za zakup 3 sztuk 7-days",
+      "link": "https://www.pepper.pl/promocje/20-zl-na-karte-zabka-gaming-za-zakup-3-sztuk-7-days-1407312",
+      "published": "Wed, 02 Dec 2026 16:46:16 +0100",
+      "summary": "Żabka Regulamin: https://zappka.app/regulamin-akcji-promocyjnej-milkaoreodelicje-czas-na-gaming Tak jak w poprzedniej wstawce, przy zakupie 3 różnych produktów 7 days oreo max, kakao max i kakao zwykle. Dostajemy 20 zł na kartę Żabka gamin…",
+      "image_url": "https://static.pepper.pl/threads/raw/qpXe4/1407312_1/re/150x150/qt/55/1407312_1.jpg",
+      "price": "20 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Żabka",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-na+karte+%C5%BCabka+gaming+zakup",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "20 zł",
+          "note": "Żabka"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/pakiet-gier-silent-hill-2-silent-hill-standard-dual-pack-xbox-4059-isk-1407328",
+      "title": "Pakiet gier SILENT HILL 2 & SILENT HILL Standard Dual Pack – Xbox – 4059 ISK",
+      "link": "https://www.pepper.pl/promocje/pakiet-gier-silent-hill-2-silent-hill-standard-dual-pack-xbox-4059-isk-1407328",
+      "published": "Wed, 02 Dec 2026 16:46:03 +0100",
+      "summary": "131,43zł - Xbox SILENT HILL 2 & SILENT HILL f Standard Dual Pack to zestaw dwóch pełnoprawnych gier z kultowej serii survival horror na platformę Xbox. SILENT HILL 2 to remake klasycznej produkcji, w której wcielamy się w Jamesa Sunderland…",
+      "image_url": "https://static.pepper.pl/threads/raw/H8dqE/1407328_1/re/150x150/qt/55/1407328_1.jpg",
+      "price": "131,43zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Xbox",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pakiet+gier+SILENT+HILL+SILENT",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "131,43zł",
+          "note": "Xbox"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/mata-edukacyjna-fisher-price-z-pianinkiem-muzyczne-zwierzatka-hwy57-1407327",
+      "title": "Mata edukacyjna Fisher Price z pianinkiem - muzyczne zwierzątka | HWY57",
+      "link": "https://www.pepper.pl/promocje/mata-edukacyjna-fisher-price-z-pianinkiem-muzyczne-zwierzatka-hwy57-1407327",
+      "published": "Wed, 02 Dec 2026 16:43:46 +0100",
+      "summary": "149zł - Allegro Fisher Price mata HWY57 za 149 zł W Ceneo od 240,00 zł , standardowo ~199 zł Dostawa od 14,99 zł lub darmowa ze Smart!em :) Dane o produkcie: Wiek dziecka: 0 + Wysokość produktu: 45 cm Szerokość produktu: 68 cm Płeć: chłopc…",
+      "image_url": "https://static.pepper.pl/threads/raw/Wyq0W/1407327_1/re/150x150/qt/55/1407327_1.jpg",
+      "price": "149zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Allegro",
@@ -4862,27 +5758,207 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LEGO+Technic+Mercedes-Benz+500+PROFESSIONAL",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Mata+edukacyjna+Fisher+Price+pianinkiem",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-02 13:46",
-          "price": "707,50zł",
+          "date": "2026-12-02 16:03",
+          "price": "149zł",
           "note": "Allegro"
         }
       ]
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/symulator-myszy-niewykrywalny-symulator-ruchu-myszy-usb-1407222",
-      "title": "Symulator myszy, niewykrywalny symulator ruchu myszy USB",
-      "link": "https://www.pepper.pl/promocje/symulator-myszy-niewykrywalny-symulator-ruchu-myszy-usb-1407222",
-      "published": "Wed, 02 Dec 2026 14:00:52 +0100",
-      "summary": "19,99zł - Amazon.pl Niewykrywalny symulator myszy. Cena całkiem spoko. 3 tryby: wystarczy krótko nacisnąć przycisk, aby przełączać się między trzema trybami Tryb lekkiego drżenia nie wpływa na normalne użytkowanie. W lekkim trybie losowego…",
-      "image_url": "https://static.pepper.pl/threads/raw/9I93I/1407222_1/re/150x150/qt/55/1407222_1.jpg",
-      "price": "19,99zł",
+      "deal_id": "https://www.pepper.pl/promocje/torba-lenovo-156-cali-1023eur-1407326",
+      "title": "Torba Lenovo 15.6 Cali – 10,23€",
+      "link": "https://www.pepper.pl/promocje/torba-lenovo-156-cali-1023eur-1407326",
+      "published": "Wed, 02 Dec 2026 16:42:55 +0100",
+      "summary": "45,45zł - Amazon.de Darmowa wysyłka do Paczkomatu InPost / Punktu DHL. https://www.pepper.pl/dyskusji/darmowe-dostawy-z-amazonde-do-polskich-paczkomatow-i-punktow-odbioru-paczek-dhl-1228924 Lenovo Casual Topload Laptop Bag T210 to torba na…",
+      "image_url": "https://static.pepper.pl/threads/raw/749E4/1407326_1/re/150x150/qt/55/1407326_1.jpg",
+      "price": "45,45zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.de",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Torba+Lenovo+15+Cali",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "45,45zł",
+          "note": "Amazon.de"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/soundbar-atmos-za-opinie-o-miniled-sharp-1407325",
+      "title": "Soundbar Atmos za opinie o miniled sharp",
+      "link": "https://www.pepper.pl/promocje/soundbar-atmos-za-opinie-o-miniled-sharp-1407325",
+      "published": "Wed, 02 Dec 2026 16:42:36 +0100",
+      "summary": "3 199zł - RTV Euro AGD KROK 1 Kup TV SHARP objęty Promocją Wybierz model z serii JT, dodaj go do swojego koszyka i zrealizuj zakup w terminie 1-31.12.2026. KROK 2 Napisz opinię i wypełnij formularz zgłoszeniowy Napisz i zamieść opinię, ozn…",
+      "image_url": "https://static.pepper.pl/threads/raw/01QsV/1407325_1/re/150x150/qt/55/1407325_1.jpg",
+      "price": "3 199zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "RTV Euro AGD",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Soundbar+Atmos+opinie+miniled+sharp",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "3 199zł",
+          "note": "RTV Euro AGD"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/podwojny-wieszak-na-reczniki-39-cm-obrotowy-180-stal-nierdzewna-304-bez-wiercenia-1407324",
+      "title": "Podwójny wieszak na ręczniki 39 cm, obrotowy 180°, stal nierdzewna 304, bez wiercenia",
+      "link": "https://www.pepper.pl/promocje/podwojny-wieszak-na-reczniki-39-cm-obrotowy-180-stal-nierdzewna-304-bez-wiercenia-1407324",
+      "published": "Wed, 02 Dec 2026 16:41:14 +0100",
+      "summary": "16,15zł - Amazon.pl Podwójny wieszak na ręczniki Azyvum wykonany jest ze stali nierdzewnej 304 ze szczotkowanym wykończeniem, odpornym na korozję i zarysowania. Dwa niezależne ramiona obracane o 180° umożliwiają wygodne zawieszenie dwóch r…",
+      "image_url": "https://static.pepper.pl/threads/raw/4af1t/1407324_1/re/150x150/qt/55/1407324_1.jpg",
+      "price": "16,15zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Podw%C3%B3jny+wieszak+na+r%C4%99czniki+39",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "16,15zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/lp-plyta-winylowa-no-spill-blood-eye-of-night-1407323",
+      "title": "LP płyta winylowa No Spill Blood - \"Eye Of Night\" w cenie 29,96 tylko od Amazon",
+      "link": "https://www.pepper.pl/promocje/lp-plyta-winylowa-no-spill-blood-eye-of-night-1407323",
+      "published": "Wed, 02 Dec 2026 16:40:29 +0100",
+      "summary": "29,96zł - Amazon.pl Jak ktoś lubi to poczeka na winylową płytę No Spill Blood - \"Eye Of Night\" W tej cenie tylko od Amazon. Trio z Dublina udoskonaliło i rozwinęło swój charakterystyczny styl, wplatając elementy doom i thrash metalu w swoj…",
+      "image_url": "https://static.pepper.pl/threads/raw/JprSm/1407323_1/re/150x150/qt/55/1407323_1.jpg",
+      "price": "29,96zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Kultura i rozrywka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LP+p%C5%82yta+winylowa+No+Spill",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "29,96zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/polska-manufaktura-bombek-vitbis-cala-torba-bombek-za-10zl-inne-okazje-1407322",
+      "title": "Polska Manufaktura bombek Vitbis - cała torba bombek za 10zł + inne okazje",
+      "link": "https://www.pepper.pl/promocje/polska-manufaktura-bombek-vitbis-cala-torba-bombek-za-10zl-inne-okazje-1407322",
+      "published": "Wed, 02 Dec 2026 16:40:07 +0100",
+      "summary": "10zł W sklepie firmowym polskiego producenta szklanych bombek Vitbis w Złotoryi trwa wyprzedaż ozdób choinkowych w promocyjnych cenach. Najciekawsze oferty na miejscu: Cała torba jednolitych, promocyjnych bombek (~24 szt.) – 10 zł (wychodz…",
+      "image_url": "https://static.pepper.pl/threads/raw/JEUdU/1407322_1/re/150x150/qt/55/1407322_1.jpg",
+      "price": "10zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Polska+Manufaktura+bombek+Vitbis+ca%C5%82a",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "10zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/lego-upominek-male-gwiazdy-betlejemskie-lego-botanicals-40903-przy-zakupach-za-min-625-zl-2x-punkty-lego-insiders-za-wybrane-zestawy-1407321",
+      "title": "Lego: upominek Małe gwiazdy betlejemskie (Lego Botanicals, 40903) przy zakupach za min. 625 zł + 2x punkty Lego Insiders za wybrane zestawy",
+      "link": "https://www.pepper.pl/promocje/lego-upominek-male-gwiazdy-betlejemskie-lego-botanicals-40903-przy-zakupach-za-min-625-zl-2x-punkty-lego-insiders-za-wybrane-zestawy-1407321",
+      "published": "Wed, 02 Dec 2026 16:39:39 +0100",
+      "summary": "LEGO Małe gwiazdy betlejemskie ( 40903 ) Lego Botanicals 18+, 232 elementy Upominek jest dostępny przy zamówieniach składanych online na stronie LEGO.com , zakupach w LEGO® Store, a także zakupach telefonicznych z katalogu LEGO dokonywanyc…",
+      "image_url": "https://static.pepper.pl/threads/raw/iF46m/1407321_1/re/150x150/qt/55/1407321_1.jpg",
+      "price": "625 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "LEGO",
+      "category": "Rodzina i dzieci",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lego+upominek+Ma%C5%82e+gwiazdy+betlejemskie",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "625 zł",
+          "note": "LEGO"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/dysk-ssd-seagate-firecuda-530r-1tb-m2-nvme-pcie-40-74007000-mbs-dram-tlc-1407309",
+      "title": "Dysk SSD Seagate FireCuda 530R 1TB M.2 NVMe PCIe 4.0 (7400/7000 MB/s, DRAM, TLC)",
+      "link": "https://www.pepper.pl/promocje/dysk-ssd-seagate-firecuda-530r-1tb-m2-nvme-pcie-40-74007000-mbs-dram-tlc-1407309",
+      "published": "Wed, 02 Dec 2026 16:36:27 +0100",
+      "summary": "599,76zł - Amazon.pl Bardzo dobra cena jak na obecne stawki za topowy dysk PCIe 4.0 z własną pamięcią DRAM i kośćmi TLC. Najważniejsza specyfikacja: Model: Seagate FireCuda 530R 1TB (ZP1000GM3A063) - wersja bez radiatora Format i interfejs…",
+      "image_url": "https://static.pepper.pl/threads/raw/60u04/1407309_1/re/150x150/qt/55/1407309_1.jpg",
+      "price": "599,76zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Amazon.pl",
@@ -4892,87 +5968,147 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Symulator+myszy+niewykrywalny+symulator+ruchu",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dysk+SSD+Seagate+FireCuda+530R",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-02 13:46",
-          "price": "19,99zł",
+          "date": "2026-12-02 16:03",
+          "price": "599,76zł",
           "note": "Amazon.pl"
         }
       ]
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/wejscie-smoka-enter-the-dragon-bruce-lee-ikony-kina-plyta-blu-ray-1407220",
-      "title": "Wejście smoka / Enter the Dragon - Bruce Lee (Ikony Kina) (płyta Blu-ray)",
-      "link": "https://www.pepper.pl/promocje/wejscie-smoka-enter-the-dragon-bruce-lee-ikony-kina-plyta-blu-ray-1407220",
-      "published": "Wed, 02 Dec 2026 13:57:27 +0100",
-      "summary": "55,64zł - Allegro Aby pomścić śmierć siostry, Lee infiltruje siedzibę i uczestników brutalnego turnieju Hana - zapierających dech w piersiach zawodów, które łączą umiejętności różnych sztuk walki: karate, judo, tae kwon do, tai chi chuan i…",
-      "image_url": "https://static.pepper.pl/threads/raw/AtxAW/1407220_1/re/150x150/qt/55/1407220_1.jpg",
-      "price": "55,64zł",
+      "deal_id": "https://www.pepper.pl/promocje/minicity-berninis-book-nook-miniatura-do-samodzielnego-zlozenia-z-motywem-galerii-sztuki-w-opisie-inny-wzor-za-14403-zl-at-amazon-1407318",
+      "title": "MiniCity Berninis Book Nook - miniatura do samodzielnego złożenia z motywem galerii sztuki / w opisie inny wzór za 144,03 zł @ Amazon",
+      "link": "https://www.pepper.pl/promocje/minicity-berninis-book-nook-miniatura-do-samodzielnego-zlozenia-z-motywem-galerii-sztuki-w-opisie-inny-wzor-za-14403-zl-at-amazon-1407318",
+      "published": "Wed, 02 Dec 2026 16:34:45 +0100",
+      "summary": "145,22zł - Amazon.pl Darmowa dostawa i zwrot dla posiadaczy prime. Wysyłka z: Amazon Sprzedawane przez: Minicity-Design Zwrot do 31 stycznia 2027 r. MiniCity Berninis Book Nook - miniatura do samodzielnego złożenia z motywem galerii sztuki…",
+      "image_url": "https://static.pepper.pl/threads/raw/G0kRh/1407318_1/re/150x150/qt/55/1407318_1.jpg",
+      "price": "145,22zł",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "Allegro",
+      "merchant": "Amazon.pl",
       "category": "Kultura i rozrywka",
       "store_group": "Elektronika i okazje",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wej%C5%9Bcie+smoka+Enter+the+Dragon",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-MiniCity+Berninis+Book+Nook+miniatura",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-02 13:46",
-          "price": "55,64zł",
-          "note": "Allegro"
+          "date": "2026-12-02 16:03",
+          "price": "145,22zł",
+          "note": "Amazon.pl"
         }
       ]
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/colt-canyon-at-switch-1407219",
-      "title": "Colt Canyon @ Switch",
-      "link": "https://www.pepper.pl/promocje/colt-canyon-at-switch-1407219",
-      "published": "Wed, 02 Dec 2026 13:56:44 +0100",
-      "summary": "6zł - Nintendo eShop Gra za £1.19 Chwyć rewolwer i uratuj swojego partnera w klimatycznej i dynamicznej grze typu roguelike. Colt Canyon to dwuwymiarowa strzelanka z grafiką pixelartową, w której zostajesz kowbojem lub jedną z wielu innych…",
-      "image_url": "https://static.pepper.pl/threads/raw/Uff37/1407219_1/re/150x150/qt/55/1407219_1.jpg",
-      "price": "6zł",
+      "deal_id": "https://www.pepper.pl/promocje/maslo-ekstra-laciate-83-cena-1-szt-przy-zakupie-3-at-intermarche-1407317",
+      "title": "Masło ekstra Łaciate 83% cena 1 szt. przy zakupie 3 @Intermarche",
+      "link": "https://www.pepper.pl/promocje/maslo-ekstra-laciate-83-cena-1-szt-przy-zakupie-3-at-intermarche-1407317",
+      "published": "Wed, 02 Dec 2026 16:34:05 +0100",
+      "summary": "2,49zł - Intermarche Oferta tylko niedziele 6.12.2026 z limitem 3 sztuk na kartę/aplikację.",
+      "image_url": "https://static.pepper.pl/threads/raw/IfWmB/1407317_1/re/150x150/qt/55/1407317_1.jpg",
+      "price": "2,49zł",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "Nintendo eShop",
-      "category": "Gaming",
+      "merchant": "Intermarche",
+      "category": "Artykuły spożywcze",
       "store_group": "Elektronika i okazje",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Colt+Canyon",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Mas%C5%82o+ekstra+%C5%81aciate+83+szt",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-02 13:46",
-          "price": "6zł",
-          "note": "Nintendo eShop"
+          "date": "2026-12-02 16:03",
+          "price": "2,49zł",
+          "note": "Intermarche"
         }
       ]
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/lego-76297-marvel-tanczacy-groot-czytaj-opis-1407218",
-      "title": "Lego 76297 marvel tańczący groot czytaj opis",
-      "link": "https://www.pepper.pl/promocje/lego-76297-marvel-tanczacy-groot-czytaj-opis-1407218",
-      "published": "Wed, 02 Dec 2026 13:56:32 +0100",
-      "summary": "135,99zł - InPost W aplikacji inpost,sprzedającym jest jatu cena wychodzi z kodem VONHALSKY jeżeli jeszcze ktoś nie użył,jeżeli jest użyty polecam wymienić pkt i obniżyć cenę,chociaż bez obniżki jest to teraz najniższa cena na rynku.",
-      "image_url": "https://static.pepper.pl/threads/raw/YudN4/1407218_1/re/150x150/qt/55/1407218_1.jpg",
-      "price": "135,99zł",
+      "deal_id": "https://www.pepper.pl/promocje/grill-weglowy-weber-bar-b-kettle-47-cm-i-voucher-50zl-1397977",
+      "title": "Grill węglowy WEBER Bar-B-Kettle 47 cm",
+      "link": "https://www.pepper.pl/promocje/grill-weglowy-weber-bar-b-kettle-47-cm-i-voucher-50zl-1397977",
+      "published": "Wed, 02 Dec 2026 16:30:45 +0100",
+      "summary": "259zł - Amazon.pl Weber Grill Węglowy Weber Bar-B-Kettle (Wersja 2026) w super cenie! Pokrywa i Miska Pokryte Emalią Porcelanową, Powierzchnia do Gotowania 47 cm, Termometr, Popielnik, Stojak Trójnożny i Kółka, Czarno-Srebrny. Opinie o pro…",
+      "image_url": "https://static.pepper.pl/threads/raw/expfD/1397977_1/re/150x150/qt/55/1397977_1.jpg",
+      "price": "259zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Grill+w%C4%99glowy+WEBER+Bar-B-Kettle+47",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "259zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/zestaw-dji-osmo-mobile-8p-advanced-tracking-combo-gimbal-z-modulem-sledzenia-1407297",
+      "title": "Zestaw DJI Osmo Mobile 8P Advanced Tracking Combo | Gimbal z modułem śledzenia",
+      "link": "https://www.pepper.pl/promocje/zestaw-dji-osmo-mobile-8p-advanced-tracking-combo-gimbal-z-modulem-sledzenia-1407297",
+      "published": "Wed, 02 Dec 2026 16:30:00 +0100",
+      "summary": "649zł - Amazon.pl DJI Osmo 8P Advanced Tracking Combo za 649 zł w Amazon.pl. Najniższa aktualnie cena w innych sklepach - 745,74 zł . Darmowa dostawa. CHARAKTERYSTYKA PRODUKTU 3-osiowa stabilizacja i moduł zaawansowanego śledzenia: Dołączo…",
+      "image_url": "https://static.pepper.pl/threads/raw/MZk3i/1407297_1/re/150x150/qt/55/1407297_1.jpg",
+      "price": "649zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestaw+DJI+Osmo+Mobile+8P",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "649zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/lego-40806-piernikowy-at-at-1407003",
+      "title": "LEGO 40806 Piernikowy At-At, możliwe 140.99 zł z kodem",
+      "link": "https://www.pepper.pl/promocje/lego-40806-piernikowy-at-at-1407003",
+      "published": "Wed, 02 Dec 2026 16:28:21 +0100",
+      "summary": "155,99zł - InPost Hejka, ostatnio szukałem ciekawych okazji na LEGO w apce inpostu, co by wykorzystać w fajny sposób ich kodzik na pierwsze zakupy. Właśnie udało mi się dorwać (już chyba można tak nazwać) kultowego AT-AT w piernikowym wyda…",
+      "image_url": "https://static.pepper.pl/threads/raw/tt4xg/1407003_1/re/150x150/qt/55/1407003_1.jpg",
+      "price": "155,99zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "InPost",
@@ -4982,105 +6118,285 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lego+76297+marvel+ta%C5%84cz%C4%85cy+groot",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LEGO+40806+Piernikowy+At-At+mo%C5%BCliwe",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-02 13:46",
-          "price": "135,99zł",
+          "date": "2026-12-02 16:03",
+          "price": "155,99zł",
           "note": "InPost"
         }
       ]
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/buty-meskie-new-balance-327-bezowe-granatowe-w-opisie-r-415-475-1407191",
-      "title": "Buty męskie New Balance 327 – beżowe (granatowe w opisie) | r. 41,5 - 47,5",
-      "link": "https://www.pepper.pl/promocje/buty-meskie-new-balance-327-bezowe-granatowe-w-opisie-r-415-475-1407191",
-      "published": "Wed, 02 Dec 2026 13:56:00 +0100",
-      "summary": "188,99zł - New Balance Buty New Balance MS327CGW za 188,99 zł w New Balance. Darmowa dostawa. Aby uzyskać cenę z oferty, należy po dodaniu produktu do koszyka zastosować kod NBSALE30 . W tej samej cenie dostępna również kolorystyka granato…",
-      "image_url": "https://static.pepper.pl/threads/raw/QL2dt/1407191_1/re/150x150/qt/55/1407191_1.jpg",
-      "price": "188,99zł",
+      "deal_id": "https://www.pepper.pl/promocje/baterie-aa-lr6-varta-ultra-lithium-2-szt-1407316",
+      "title": "Baterie AA LR6 VARTA Ultra Lithium (2 szt.)",
+      "link": "https://www.pepper.pl/promocje/baterie-aa-lr6-varta-ultra-lithium-2-szt-1407316",
+      "published": "Wed, 02 Dec 2026 16:28:05 +0100",
+      "summary": "10,95zł - Avans Dobra cena za jednorazowe baterie litowe 1,5 V (Li/FeS₂) marki Varta Ultra Lithium AA – wychodzi 5,48 zł za sztukę. Warto je kupić bo pracują w ekstremalnych temperaturach (od -40°C do +60°C) – w przeciwieństwie do zwykłych…",
+      "image_url": "https://static.pepper.pl/threads/raw/XqcXT/1407316_1/re/150x150/qt/55/1407316_1.jpg",
+      "price": "10,95zł",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "New Balance",
+      "merchant": "Avans",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Baterie+AA+LR6+VARTA+Ultra",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "10,95zł",
+          "note": "Avans"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/cca-cola-zero-330-ml-paulinka-1407292",
+      "title": "Puszka Coca-cola zero 330 ml Paulinka",
+      "link": "https://www.pepper.pl/promocje/cca-cola-zero-330-ml-paulinka-1407292",
+      "published": "Wed, 02 Dec 2026 16:27:35 +0100",
+      "summary": "0,99zł Coca-Cola zero Sugar. Paulinka wersja mistrzostwa świata przeceniona na 0.99 zł. Jeszcze dużo zgrzewek. Na pewno w sklepie Paulinka m. Kobiernice. Nie wiem czy ogólnopolska. Data ważności 09.01.2027. Idealnie zaopatrzyć się na święt…",
+      "image_url": "https://static.pepper.pl/threads/raw/KPQsB/1407292_1/re/150x150/qt/55/1407292_1.jpg",
+      "price": "0,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Puszka+Coca-cola+zero+330+ml",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "0,99zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/wielofunkcyjna-deska-do-pompek-12-w-1-1407315",
+      "title": "Wielofunkcyjna deska do pompek - 12 w 1",
+      "link": "https://www.pepper.pl/promocje/wielofunkcyjna-deska-do-pompek-12-w-1-1407315",
+      "published": "Wed, 02 Dec 2026 16:23:45 +0100",
+      "summary": "15,99zł - Amazon.pl SKŁADANA DESKA DO POMPEK PUSH-UP BOARD + 2 UCHWYTY Kolorowy system ćwiczeń • wiele ustawień uchwytów • składana konstrukcja • trening w domu Jedna platforma – wiele wariantów pompek i możliwość urozmaicenia codziennego…",
+      "image_url": "https://static.pepper.pl/threads/raw/Mxac7/1407315_1/re/150x150/qt/55/1407315_1.jpg",
+      "price": "15,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Sport i turystyka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wielofunkcyjna+deska+do+pompek+12",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "15,99zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/300zl-na-kolejne-zakupy-przy-zakupie-playstation-5-1407313",
+      "title": "300zł na kolejne zakupy przy zakupie PlayStation 5",
+      "link": "https://www.pepper.pl/promocje/300zl-na-kolejne-zakupy-przy-zakupie-playstation-5-1407313",
+      "published": "Wed, 02 Dec 2026 16:23:44 +0100",
+      "summary": "Carrefour KUP DOWOLNĄ KONSOLĘ PS5 SONY Z APKĄ I ZYSKAJ 300zł NA KOLEJNE ZAKUPY W POSTACI E-BONU Oferta obowiązuje w wybranych Hipermarketach Carrefour. Oferta ważna 6.12.2026 z aktywowanym kuponem w aplikacji Mój Carrefour. Obowiązuje limi…",
+      "image_url": "https://static.pepper.pl/threads/raw/nioHe/1407313_1/re/150x150/qt/55/1407313_1.jpg",
+      "price": "300zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Carrefour",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-na+kolejne+zakupy+przy+zakupie",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "300zł",
+          "note": "Carrefour"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/hamuni-czapka-typu-beanie-z-100-welny-czarna-brokatowa-za-5659-zl-szara-za-5956-zl-w-opisie-at-amazon-1407310",
+      "title": "HAMUNI Czapka typu beanie z 100% wełny: czarna za 56,59 zł, szara za 59,56 zł w opisie @ Amazon",
+      "link": "https://www.pepper.pl/promocje/hamuni-czapka-typu-beanie-z-100-welny-czarna-brokatowa-za-5659-zl-szara-za-5956-zl-w-opisie-at-amazon-1407310",
+      "published": "Wed, 02 Dec 2026 16:18:04 +0100",
+      "summary": "56,59zł - Amazon.pl Darmowa dostawa i zwrot dla posiadaczy prime. Wysyłka z: Amazon Sprzedawane przez: JUMPSTARS Zwrot do 31 stycznia 2027 r. HAMUNI Czapka typu beanie z 100% wełny za 56,59 zł, w innych sklepach od 79,99 zł. Elastyczny spl…",
+      "image_url": "https://static.pepper.pl/threads/raw/lWGU0/1407310_1/re/150x150/qt/55/1407310_1.jpg",
+      "price": "56,59zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
       "category": "Moda",
       "store_group": "Elektronika i okazje",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Buty+m%C4%99skie+New+Balance+327",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HAMUNI+Czapka+typu+beanie+100",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-02 13:46",
-          "price": "188,99zł",
-          "note": "New Balance"
+          "date": "2026-12-02 16:03",
+          "price": "56,59zł",
+          "note": "Amazon.pl"
         }
       ]
     },
     {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/msi-mag-core-liquid-a13-360-argb-3x120mm-1407217",
-      "title": "MSI MAG Core Liquid A13 360 ARGB 3x120mm",
-      "link": "https://www.pepper.pl/promocje/msi-mag-core-liquid-a13-360-argb-3x120mm-1407217",
-      "published": "Wed, 02 Dec 2026 13:55:07 +0100",
-      "summary": "159zł - x-kom grudzien26",
-      "image_url": "https://static.pepper.pl/threads/raw/3DckC/1407217_1/re/150x150/qt/55/1407217_1.jpg",
-      "price": "159zł",
+      "source": "ŁowcyChin.pl",
+      "deal_id": "https://www.lowcychin.pl/?p=224592",
+      "title": "Wielofunkcyjna deska do pilatesu z Polski za $24.98 / ~104zł",
+      "link": "https://www.lowcychin.pl/wielofunkcyjna-deska-do-pilatesu/",
+      "published": "Wed, 02 Dec 2026 14:57:01 +0000",
+      "summary": "Wielofunkcyjna deska do pilatesu, składana 4 w 1, automatyczny mechanizm powrotu, koło do ćwiczeń mięśni brzucha z timerem, do treningu w domu i na siłowni. Cena z wysyłką z Polski: $24.98 / ~104zł Kliknij na obrazek aby przejść do strony…",
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S81f6dd35ac754282b11a120aa18350f4v.jpg",
+      "price": "$24.98",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "x-kom",
-      "category": "Elektronika",
+      "merchant": "Aliexpress.com",
+      "category": "Aliexpress.com",
       "store_group": "Elektronika i okazje",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-MSI+MAG+Core+Liquid+A13",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wielofunkcyjna+deska+do+pilatesu+Polski",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-02 13:46",
-          "price": "159zł",
-          "note": "x-kom"
+          "date": "2026-12-02 16:03",
+          "price": "$24.98",
+          "note": "Aliexpress.com"
         }
       ]
     },
     {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/apple-mac-mini-2024-m4-108-16512-1407212",
-      "title": "Apple Mac Mini 2024 M4 16/512",
-      "link": "https://www.pepper.pl/promocje/apple-mac-mini-2024-m4-108-16512-1407212",
-      "published": "Wed, 02 Dec 2026 13:54:43 +0100",
-      "summary": "3 597,99zł APPLE Mac Mini 2024 z czipem M4 to kompaktowy, a jednocześnie niezwykle wydajny komputer stacjonarny. Oferuje 16 GB RAM, szybki dysk SSD 512 GB, zaawansowane AI, bogaty zestaw portów i ekologiczną, neutralną węglowo konstrukcję.…",
-      "image_url": "https://static.pepper.pl/threads/raw/COntE/1407212_1/re/150x150/qt/55/1407212_1.jpg",
-      "price": "3 597,99zł",
+      "source": "ŁowcyChin.pl",
+      "deal_id": "https://www.lowcychin.pl/?p=224593",
+      "title": "Fotel bujany, relaksujący fotel z wysokim oparciem z Polski za $68.78 / ~286zł",
+      "link": "https://www.lowcychin.pl/fotel-bujany-relaksujacy-fotel-z-wysokim-oparciem/",
+      "published": "Wed, 02 Dec 2026 14:46:35 +0000",
+      "summary": "Fotel bujany, relaksujący fotel z wysokim oparciem, wygodne krzesło do siedzenia w domu z wysokim oparciem, kieszenie boczne do salonu, sypialni, pokoju dziecięcego i komfortowej atmosfery do czytania (brązowy) Cena z wysyłką z Polski: $68…",
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/A3e7ca184152248748388b8cb367c91509.jpg",
+      "price": "$68.78",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "",
-      "category": "Elektronika",
+      "merchant": "Aliexpress.com",
+      "category": "Aliexpress.com",
       "store_group": "Elektronika i okazje",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Apple+Mac+Mini+2024+M4",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Fotel+bujany+relaksuj%C4%85cy+fotel+wysokim",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-02 13:46",
-          "price": "3 597,99zł",
-          "note": "Pepper.pl"
+          "date": "2026-12-02 16:03",
+          "price": "$68.78",
+          "note": "Aliexpress.com"
+        }
+      ]
+    },
+    {
+      "source": "ŁowcyChin.pl",
+      "deal_id": "https://www.lowcychin.pl/?p=224594",
+      "title": "Bieżnia Formill FT50 z Polski za $93.39 / ~389zł",
+      "link": "https://www.lowcychin.pl/formill-ft50/",
+      "published": "Wed, 02 Dec 2026 14:45:42 +0000",
+      "summary": "Formill FT51/FT50/FT52 bieżnia 2 w 1 do chodzenia i biegania, 0,75–2,5 KM, składana bieżnia pod biurko, powierzchnia do biegania 38×95 cm, z podłokietnikami, wyświetlaczem LED, otworem odprowadzającym olej, sprzęt do ćwiczeń do domowego si…",
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S97245f0d0729454e9c96e87c0062a621C.png",
+      "price": "$93.39",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Aliexpress.com",
+      "category": "Aliexpress.com",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Bie%C5%BCnia+Formill+FT50+Polski+93",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "$93.39",
+          "note": "Aliexpress.com"
+        }
+      ]
+    },
+    {
+      "source": "ŁowcyChin.pl",
+      "deal_id": "https://www.lowcychin.pl/?p=217117",
+      "title": "RAMYPOKET Bieżnia Domowa Elektryczna z nachyleniem 9% z Polski za $69.05 / ~288zł",
+      "link": "https://www.lowcychin.pl/ramypoket-bieznia-domowa-elektryczna-z-nachyleniem-9/",
+      "published": "Wed, 02 Dec 2026 14:42:50 +0000",
+      "summary": "RAMYPOKET Bieżnia nachyleniem 9% cichy silnik sterowanie APP potrójny wyświetlacz prędkość walking pad do domu i biura Cena z wysyłką z Polski: $69.05 / ~288zł Kliknij na obrazek aby przejść do strony produktu gdzie możesz dokonać zakupu.…",
+      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/A85aa667c5ee74cefaee83eb0821e30f2w.png",
+      "price": "$69.05",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Aliexpress.com",
+      "category": "Aliexpress.com",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-RAMYPOKET+Bie%C5%BCnia+Domowa+Elektryczna+nachyleniem",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-02 16:03",
+          "price": "$69.05",
+          "note": "Aliexpress.com"
         }
       ]
     },
@@ -5240,126 +6556,6 @@
       ]
     },
     {
-      "source": "ŁowcyChin.pl",
-      "deal_id": "https://www.lowcychin.pl/?p=224575",
-      "title": "Projektor ThundeaL VIDAA TD99W z EU za $280.68 / ~1174zł",
-      "link": "https://www.lowcychin.pl/thundeal-vidaa-td99w/",
-      "published": "Tue, 01 Dec 2026 17:32:59 +0000",
-      "summary": "ThundeaL VIDAA TD99W – projektor 4K Full HD z WiFi, mocą 50 W, obsługą Dolby, przeznaczony do użytku w domu, w kinie, do gier i na zewnątrz, z funkcją automatycznego ustawiania ostrości, ulepszona wersja modelu TD98. Cena z wysyłką z EU: $…",
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S2cd3e4238eca4e34947d964f0e822377U.png",
-      "price": "$280.68",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aliexpress.com",
-      "category": "Aliexpress.com",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Projektor+ThundeaL+VIDAA+TD99W+EU",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-01 17:41",
-          "price": "$280.68",
-          "note": "Aliexpress.com"
-        }
-      ]
-    },
-    {
-      "source": "ŁowcyChin.pl",
-      "deal_id": "https://www.lowcychin.pl/?p=224576",
-      "title": "Sodastream Adapter Quick Connect z Przewodem 2,5m z Polski za $17.8 / ~74zł",
-      "link": "https://www.lowcychin.pl/sodastream-adapter-quick-connect/",
-      "published": "Tue, 01 Dec 2026 17:32:42 +0000",
-      "summary": "Zestaw węża adaptera do napełniania maszyn do wody gazowanej, specjalny do maszyn do sody z systemem „Quick Connect”, ładowanie z zewnętrznego zbiornika CO2, Terra, DUO, Art, Gaia Cena z wysyłką z Polski: $17.8 / ~74zł Kliknij na obrazek a…",
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S344fce7105404824b3abcf5fda3f384dT.jpg",
-      "price": "$17.8",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aliexpress.com",
-      "category": "Aliexpress.com",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Sodastream+Adapter+Quick+Connect+Przewodem",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-01 17:41",
-          "price": "$17.8",
-          "note": "Aliexpress.com"
-        }
-      ]
-    },
-    {
-      "source": "ŁowcyChin.pl",
-      "deal_id": "https://www.lowcychin.pl/?p=224573",
-      "title": "Jsdsolar MPPT Inwerter Solarny Off Grid 4 6.5kw z Polski za $203.36 / ~851zł",
-      "link": "https://www.lowcychin.pl/jsdsolar-mppt-inwerter-solarny-off-grid-4/",
-      "published": "Tue, 01 Dec 2026 15:02:04 +0000",
-      "summary": "Jsdsolar MPPT Inwerter Solarny Off Grid 48V 24V Czysta Sinusoida MPPT 160A 120A 100A System Ładowania Solarnego do Domu Inwerter 12KW 11KW 6.5KW 4KW Wyświetlacz LCD Maks. Napięcie PV 9000W 15000W Wbudowany WiFi RS485 CAN Cena z wysyłką z P…",
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S0c17f3017f594a3f8c763cd026fd5e6ba.jpg",
-      "price": "$203.36",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aliexpress.com",
-      "category": "Aliexpress.com",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Jsdsolar+MPPT+Inwerter+Solarny+Off",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-01 15:37",
-          "price": "$203.36",
-          "note": "Aliexpress.com"
-        }
-      ]
-    },
-    {
-      "source": "ŁowcyChin.pl",
-      "deal_id": "https://www.lowcychin.pl/?p=223330",
-      "title": "SolarPlay Q2501 – przenośna stacja zasilania z EU za $503.39 / ~2106zł",
-      "link": "https://www.lowcychin.pl/q2501-przenosna-stacja-zasilania/",
-      "published": "Tue, 01 Dec 2026 10:17:27 +0000",
-      "summary": "Przenośna stacja zasilania Solarplay 2160 Wh z akumulatorem LiFePO4, 2400 W (pik 4800 W), generator solarny do awaryjnego zasilania domu, na kemping i imprezy w ogrodzie Cena z wysyłką z EU: $503.39 / ~2106zł Kliknij na obrazek aby przejść…",
-      "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7e093d9bfc844bd4a88ed0d578bb54809.jpg",
-      "price": "$503.39",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aliexpress.com",
-      "category": "Aliexpress.com",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SolarPlay+Q2501+przeno%C5%9Bna+stacja+zasilania",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-01 10:58",
-          "price": "$503.39",
-          "note": "Aliexpress.com"
-        }
-      ]
-    },
-    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/bulka-ze-skyrem-80260850000.html",
       "title": "Aldi: Bułka ze skyrem",
@@ -5475,36 +6671,6 @@
         {
           "date": "2026-12-01 13:05",
           "price": "24,99 zł",
-          "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/mieszanka-turystyczna-80251400000.html",
-      "title": "Aldi: Mieszanka turystyczna",
-      "link": "https://www.aldi.pl/produkt-szczegoly/mieszanka-turystyczna-80251400000.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/11_snacking/11-87_nuts-dried-fruits/11-87-01_nuts/pl/80251400000/0/80251400000-0-1-TRADER_MIESZ.TURYSTYCZNA_MIX_200G.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "11,99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Mieszanka+turystyczna",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-01 13:05",
-          "price": "11,99 zł",
           "note": "Aldi.pl"
         }
       ]
@@ -5885,6 +7051,36 @@
         {
           "date": "2026-11-29 23:33",
           "price": "44,90 zł",
+          "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Aldi.pl (Oferty)",
+      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/noga-z-gesi-wolno-gotowana-80259180000.html",
+      "title": "Aldi: Noga z gęsi wolno gotowana",
+      "link": "https://www.aldi.pl/produkt-szczegoly/noga-z-gesi-wolno-gotowana-80259180000.html",
+      "published": "Aktualna oferta Aldi.pl",
+      "summary": "AKCJA • Promocja bezpośrednio ze sklepu Aldi.pl.",
+      "image_url": "https://prd.an-pcm.com/dam/products/06_fresh-meat-fish/06-67_fresh-poultry/06-67-04_fresh-poultry-goods-specialties/pl/80259180000/0/80259180000-0-2-%21NOGA_Z_G%C4%98SI_WOLNO_GOTOWANA_KG.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+      "price": "99,90 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Aldi.pl",
+      "category": "Spożywcze",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Noga+g%C4%99si+wolno+gotowana",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 23:33",
+          "price": "99,90 zł",
           "note": "Aldi.pl"
         }
       ]
@@ -6821,30 +8017,30 @@
     },
     {
       "source": "OBI.pl (Promocje)",
-      "deal_id": "obi:4741062",
-      "title": "OBI Miara zwijana 5 m",
-      "link": "https://www.obi.pl/p/4741062/obi-miara-zwijana-5-m",
+      "deal_id": "obi:5464532",
+      "title": "Armatura Kraków Grzejnik c.o. G500F 1187 W",
+      "link": "https://www.obi.pl/p/5464532/armatura-krakow-grzejnik-c-o-g500f-1187-w",
       "published": "Aktualna promocja OBI.pl",
       "summary": "Promocja w markecie OBI.pl.",
-      "image_url": "https://bilder.obi.pl/5591ab60-8329-4a68-816e-a225eb0fadbf/pr07F/image.jpeg",
-      "price": "15,39 zł",
+      "image_url": "https://bilder.obi.pl/a3690f18-41ed-4de7-8b60-a36d025691f9/pr07F/image.jpeg",
+      "price": "359 zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "OBI.pl",
-      "category": "Narzędzia i urządzenia pomiarowe",
+      "category": "Grzejniki",
       "store_group": "Budowlane i dom",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-OBI+Miara+zwijana",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Armatura+Krak%C3%B3w+Grzejnik+G500F+1187",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-02 06:35",
-          "price": "15,39 zł",
+          "date": "2026-12-02 04:03",
+          "price": "359 zł",
           "note": "OBI.pl"
         }
       ]
@@ -7355,30 +8551,6 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000822637",
-      "title": "EPEE",
-      "link": "https://home.biedronka.pl/epee-interaktywne-misie-episie-pandy-pandek-000000000000822637.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw8276dae8/images/hi-res/822637_93.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-EPEE",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000672298",
       "title": "HOFFEN",
       "link": "https://home.biedronka.pl/hoffen-gofrownica-xxl-hoffen-1400-w-na-4-gofry-czarna-000000000000672298.html",
@@ -7568,6 +8740,210 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000412359",
+      "title": "VILEDA",
+      "link": "https://home.biedronka.pl/vileda-mop-parowy-vileda-steam-plus-1550-w-czarny-000000000000412359.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw3b820099/images/hi-res/412359_92.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-VILEDA",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/fisher-price-wydra---oddychajacy-uspokajacz-maskotka-interaktywna-i6505366",
+      "title": "Fisher-Price, Wydra - oddychający uspokajacz, maskotka interaktywna",
+      "link": "https://www.smyk.com/pl/pl/p/fisher-price-wydra---oddychajacy-uspokajacz-maskotka-interaktywna-i6505366",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/fisher-price-wydra---oddychajacy-uspokajacz-maskotka-interaktywna-6505366.jpg",
+      "price": "119,99 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Fisher-Price+Wydra+oddychaj%C4%85cy+uspokajacz+maskotka",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-01 19:42",
+          "price": "119,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/fisher-price-garnuszek-na-klocuszek-zabawka-edukacyjna-i2072549",
+      "title": "Fisher-Price, Garnuszek na klocuszek, zabawka edukacyjna",
+      "link": "https://www.smyk.com/pl/pl/p/fisher-price-garnuszek-na-klocuszek-zabawka-edukacyjna-i2072549",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/fisher-price-garnuszek-na-klocuszek-zabawka-edukacyjna-2072549.jpg",
+      "price": "99,99 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Fisher-Price+Garnuszek+na+klocuszek+zabawka",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-01 19:42",
+          "price": "99,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/barbie-przyczepa-kempingowa-chelsea-zestaw-z-lalka-i-akcesoriami-i6503680",
+      "title": "Barbie, Przyczepa kempingowa Chelsea, zestaw z lalką i akcesoriami",
+      "link": "https://www.smyk.com/pl/pl/p/barbie-przyczepa-kempingowa-chelsea-zestaw-z-lalka-i-akcesoriami-i6503680",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/barbie-przyczepa-kempingowa-chelsea-zestaw-z-lalka-i-akcesoriami-6503680.jpg",
+      "price": "109,99 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Barbie+Przyczepa+kempingowa+Chelsea+zestaw",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-01 19:42",
+          "price": "109,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/fisher-price-jezdzaca-kaczka-kiwaczka-4w1-zabawka-interaktywna-do-raczkowania-i8368618",
+      "title": "Fisher-Price Jeżdżąca Kaczka kiwaczka 4w1, zabawka interaktywna do raczkowania",
+      "link": "https://www.smyk.com/pl/pl/p/fisher-price-jezdzaca-kaczka-kiwaczka-4w1-zabawka-interaktywna-do-raczkowania-i8368618",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/fisher-price-jezdzaca-kaczka-kiwaczka-4w1-zabawka-interaktywna-do-raczkowania-8368618.jpg",
+      "price": "144,99 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Fisher-Price+Je%C5%BCd%C5%BC%C4%85ca+Kaczka+kiwaczka+4w1",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-01 19:42",
+          "price": "144,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/barbie-supermarket-zestaw-z-lalka-i-akcesoriami-i6331621",
+      "title": "Barbie, Supermarket, zestaw z lalką i akcesoriami",
+      "link": "https://www.smyk.com/pl/pl/p/barbie-supermarket-zestaw-z-lalka-i-akcesoriami-i6331621",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/barbie-supermarket-zestaw-z-lalka-i-akcesoriami-6331621.jpg",
+      "price": "129,99 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Barbie+Supermarket+zestaw+lalk%C4%85+akcesoriami",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-01 19:42",
+          "price": "129,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/barbie-barbie-i-ken-na-wrotkach-lalki-z-akcesoriami-i7818092",
+      "title": "Barbie, Barbie i Ken na wrotkach, lalki z akcesoriami",
+      "link": "https://www.smyk.com/pl/pl/p/barbie-barbie-i-ken-na-wrotkach-lalki-z-akcesoriami-i7818092",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/barbie-barbie-i-ken-na-wrotkach-lalki-z-akcesoriami-7818092.jpg",
+      "price": "102,99 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Barbie+Barbie+Ken+na+wrotkach",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-01 19:42",
+          "price": "102,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
     },
     {
       "source": "Biedronka.pl (Gazetki)",
