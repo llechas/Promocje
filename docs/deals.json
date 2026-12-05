@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 02:25",
+  "updated_at": "2026-12-05 03:32",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -676,6 +676,41 @@
         },
         {
           "date": "2026-12-04 02:58",
+          "price": "34,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100414330",
+      "title": "LIVARNO® Ręcznik kąpielowy frotte",
+      "link": "https://www.lidl.pl/p/livarno-recznik-kapielowy-frotte/p100414330",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp58d904efe06a495f8f200dc27346b0a4.png",
+      "price": "34,99 zł",
+      "old_price": "59,99 zł",
+      "lowest_30d": "59,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Urządzanie/Sypialnia/Artykuły z frotte/Ręczniki kąpielowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 41,
+      "savings_pln": 25.0,
+      "deal_score": 83.25,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+R%C4%99cznik+k%C4%85pielowy+frotte",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "59,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-05 03:32",
           "price": "34,99 zł",
           "note": "Lidl.pl"
         }
@@ -1470,6 +1505,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "199,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "199,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -1564,11 +1604,11 @@
     {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100412933",
-      "title": "LIVARNO® Pościel z flaneli, 160 x 200 cm (Jodła)",
-      "link": "https://www.lidl.pl/p/livarno-posciel-z-flaneli-160-x-200-cm/p100412933001",
+      "title": "LIVARNO® Pościel z flaneli, 160 x 200 cm",
+      "link": "https://www.lidl.pl/p/livarno-posciel-z-flaneli-160-x-200-cm/p100412933",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp204ac6d15d3c480bb64eb5f981eb83ef.png",
+      "image_url": "https://www.lidl.pl/assets/gcp5d03f1afabb94dac850d3cd5d6796fc0.png",
       "price": "52 zł",
       "old_price": "75 zł",
       "lowest_30d": "75 zł",
@@ -1683,46 +1723,6 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100413650",
-      "title": "LIVARNO® Pościel flanelowa, 140 x 200 cm",
-      "link": "https://www.lidl.pl/p/livarno-posciel-flanelowa-140-x-200-cm/p100413650",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpd92c8479093e40bc99e23fc07aaece11.png",
-      "price": "42 zł",
-      "old_price": "60 zł",
-      "lowest_30d": "60 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Urządzanie/Sypialnia/Pościele/Pościel flanelowa",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 30,
-      "savings_pln": 18.0,
-      "deal_score": 60.9,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+Po%C5%9Bciel+flanelowa+140+200",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "60 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "60 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-03 03:24",
-          "price": "42 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100411174",
       "title": "ESMARA® Spodnie flanelowe damskie wide leg premium damskie",
       "link": "https://www.lidl.pl/p/esmara-spodnie-flanelowe-damskie-wide-leg-premium-damskie/p100411174",
@@ -1757,6 +1757,46 @@
         {
           "date": "2026-12-01 01:05",
           "price": "41,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100413650",
+      "title": "LIVARNO® Pościel flanelowa, 140 x 200 cm",
+      "link": "https://www.lidl.pl/p/livarno-posciel-flanelowa-140-x-200-cm/p100413650",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpd92c8479093e40bc99e23fc07aaece11.png",
+      "price": "42 zł",
+      "old_price": "60 zł",
+      "lowest_30d": "60 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Urządzanie/Sypialnia/Pościele/Pościel flanelowa",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 30,
+      "savings_pln": 18.0,
+      "deal_score": 60.9,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+Po%C5%9Bciel+flanelowa+140+200",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "60 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "60 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-03 03:24",
+          "price": "42 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -2497,6 +2537,16 @@
           "date": "2026-12-05 02:25",
           "price": "69,90 zł",
           "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-05 02:25",
+          "price": "69,90zł",
+          "note": "Lidl"
+        },
+        {
+          "date": "2026-12-05 03:32",
+          "price": "69,90 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -2686,46 +2736,6 @@
         {
           "date": "2026-11-30 11:31",
           "price": "119 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100413514",
-      "title": "LEGO BOTANICALS 11504 Skrzydłokwiat",
-      "link": "https://www.lidl.pl/p/lego-botanicals-11504-skrzydlokwiat/p100413514",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp604686fb400b46a58b838f5b9481f37b.png",
-      "price": "173,15 zł",
-      "old_price": "199 zł",
-      "lowest_30d": "199 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dziecko/Zabawki/Klocki",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 12,
-      "savings_pln": 25.85,
-      "deal_score": 25.29,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LEGO+BOTANICALS+11504+Skrzyd%C5%82okwiat",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "199 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "199 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-01 01:05",
-          "price": "173,15 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -3668,16 +3678,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-04 15:52",
-          "price": "105 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-04 16:49",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-04 16:49",
           "price": "105 zł",
           "note": "Pepco.pl"
@@ -3764,6 +3764,16 @@
         },
         {
           "date": "2026-12-05 02:25",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 02:25",
+          "price": "105 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 03:32",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -3793,16 +3803,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-04 16:49",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-04 16:49",
-          "price": "105 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-04 17:50",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -3889,6 +3889,16 @@
         },
         {
           "date": "2026-12-05 02:25",
+          "price": "105 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 03:32",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 03:32",
           "price": "105 zł",
           "note": "Pepco.pl"
         }
@@ -4038,16 +4048,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-04 15:52",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-04 16:49",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-04 16:49",
           "price": "40 zł",
           "note": "Pepco.pl"
@@ -4134,6 +4134,16 @@
         },
         {
           "date": "2026-12-05 02:25",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 02:25",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 03:32",
           "price": "25 zł",
           "note": "Pepco.pl"
         }
@@ -4163,16 +4173,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-04 16:49",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-04 16:49",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-04 17:50",
           "price": "25 zł",
           "note": "Pepco.pl"
@@ -4259,6 +4259,16 @@
         },
         {
           "date": "2026-12-05 02:25",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 03:32",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 03:32",
           "price": "40 zł",
           "note": "Pepco.pl"
         }
@@ -4351,6 +4361,101 @@
           "date": "2026-12-03 08:04",
           "price": "15 zł",
           "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/tommy-cafe-etiopia-dijmmah-kawa-ziarnista-100-arabica-1-lg-1409115",
+      "title": "Tommy Cafe Etiopia Dijmmah Kawa Ziarnista 100% Arabica 1 lg",
+      "link": "https://www.pepper.pl/promocje/tommy-cafe-etiopia-dijmmah-kawa-ziarnista-100-arabica-1-lg-1409115",
+      "published": "Sat, 05 Dec 2026 04:11:44 +0100",
+      "summary": "44zł - InPost",
+      "image_url": "https://static.pepper.pl/threads/raw/VkZdB/1409115_1/re/150x150/qt/55/1409115_1.jpg",
+      "price": "44zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "InPost",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Tommy+Cafe+Etiopia+Dijmmah+Kawa",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-11-29 14:37",
+          "price": "47zł",
+          "note": "InPost"
+        },
+        {
+          "date": "2026-12-05 03:32",
+          "price": "44zł",
+          "note": "InPost"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/karta-graficzna-rtx-5070-ti-zotac-solid-oc-sff-1409114",
+      "title": "Karta graficzna RTX 5070 Ti Zotac Solid OC SFF",
+      "link": "https://www.pepper.pl/promocje/karta-graficzna-rtx-5070-ti-zotac-solid-oc-sff-1409114",
+      "published": "Sat, 05 Dec 2026 04:08:31 +0100",
+      "summary": "4 710,24zł - Empik W momencie wrzutki dostępne 5 sztuk. Sprzedaje firma IT Kubartech. Możliwy cashback z aplikacją zen 5%",
+      "image_url": "https://static.pepper.pl/threads/raw/4jf4J/1409114_1/re/150x150/qt/55/1409114_1.jpg",
+      "price": "4 710,24zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Empik",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Karta+graficzna+RTX+5070+Ti",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 03:32",
+          "price": "4 710,24zł",
+          "note": "Empik"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/toyota-yaris-silnik-hybrydowy-15-vvt-i-h-116-km-e-cvt-4x2-2026-1409113",
+      "title": "Toyota Yaris Silnik hybrydowy 1,5 VVT-i H 116 KM E-CVT (4X2) 2026",
+      "link": "https://www.pepper.pl/promocje/toyota-yaris-silnik-hybrydowy-15-vvt-i-h-116-km-e-cvt-4x2-2026-1409113",
+      "published": "Sat, 05 Dec 2026 03:48:44 +0100",
+      "summary": "87 900zł Toyota Yaris 1.5 VVT-i Hybrid 116 KM z 2026 roku to nowoczesny, pięciodrzwiowy samochód osobowy typu hatchback, należący do segmentu B. Model wyposażony jest w oszczędny napęd hybrydowy, łączący wolnossący silnik benzynowy o pojem…",
+      "image_url": "https://static.pepper.pl/threads/raw/acDQl/1409113_1/re/150x150/qt/55/1409113_1.jpg",
+      "price": "87 900zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Motoryzacja",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Toyota+Yaris+Silnik+hybrydowy+VVT-i",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 03:32",
+          "price": "87 900zł",
+          "note": "Pepper.pl"
         }
       ]
     },
@@ -4570,7 +4675,7 @@
       "title": "Telemarkiem po żabsy",
       "link": "https://www.pepper.pl/promocje/telemarkiem-po-zabsy-1409102",
       "published": "Sat, 05 Dec 2026 00:50:10 +0100",
-      "summary": "Żabka W trybie Delux Ski Jump w aplikacji żabka w strefie gier za najdalszy oddany skok między 5-6 grudnia w trybie FREE dostaniemy 1 żabsa za za każdy metr! Żabsy oddane za sobotnie skoki oraz niedzielne więc 2x!",
+      "summary": "Żabka W trybie Delux Ski Jump w aplikacji żabka w strefie gier za najdalszy oddany skok między 5-6 grudnia w trybie FREE dostaniemy 1 żabsa za za każdy metr! Żabsy oddane za sobotnie skoki oraz niedzielne więc 2x! Jaki zrobimy najdłuższy s…",
       "image_url": "https://static.pepper.pl/threads/raw/jTB4O/1409102_1/re/150x150/qt/55/1409102_1.jpg",
       "price": "",
       "old_price": "",
@@ -4860,6 +4965,16 @@
           "date": "2026-12-05 02:25",
           "price": "69,90zł",
           "note": "Lidl"
+        },
+        {
+          "date": "2026-12-05 03:32",
+          "price": "69,90 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-05 03:32",
+          "price": "69,90zł",
+          "note": "Lidl"
         }
       ]
     },
@@ -5040,96 +5155,6 @@
           "date": "2026-12-04 22:45",
           "price": "5,93zł",
           "note": "Kinguin"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/stanley-1913-quencher-h20-flowstate-kubek-do-picia-089-l-lazure-2584-eur-1409074",
-      "title": "Stanley 1913 Quencher H2.0 FlowState kubek do picia 0,89 l – lazure 25,84 EUR",
-      "link": "https://www.pepper.pl/promocje/stanley-1913-quencher-h20-flowstate-kubek-do-picia-089-l-lazure-2584-eur-1409074",
-      "published": "Fri, 04 Dec 2026 23:40:54 +0100",
-      "summary": "114,98zł - Amazon.de 40 GODZIN ZIMNA Z LODEM: Praca, treningi, wycieczki - będziesz chciał mieć ten kubek Stanley zawsze przy sobie; Dzięki izolacji próżniowej Stanley woda pozostanie zimna przez 9 godzin, 40 godzin z lodem; WYKONANY W 90%…",
-      "image_url": "https://static.pepper.pl/threads/raw/9y9wD/1409074_1/re/150x150/qt/55/1409074_1.jpg",
-      "price": "114,98zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.de",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Stanley+1913+Quencher+H2+FlowState",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-04 22:45",
-          "price": "114,98zł",
-          "note": "Amazon.de"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/maszynka-do-strzyzenia-6-w-1-lub-golarka-rotacyjna-do-glowy-hoffen-1409073",
-      "title": "Maszynka do strzyżenia 6 w 1 lub golarka rotacyjna do głowy Hoffen @Biedronka",
-      "link": "https://www.pepper.pl/promocje/maszynka-do-strzyzenia-6-w-1-lub-golarka-rotacyjna-do-glowy-hoffen-1409073",
-      "published": "Fri, 04 Dec 2026 23:38:19 +0100",
-      "summary": "69,90zł - Biedronka Od poniedziałku 7.12 w wybranych Biedronkach (oraz online na Biedronka Home) pojawiają się dwa budżetowe sprzęty do ogarnięcia fryzury i zarostu od marki Hoffen w cenie 69,90 zł za sztukę. Za niecałe siedem dych dostaje…",
-      "image_url": "https://static.pepper.pl/threads/raw/s2eKS/1409073_1/re/150x150/qt/55/1409073_1.jpg",
-      "price": "69,90zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka",
-      "category": "Zdrowie i uroda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Maszynka+do+strzy%C5%BCenia+lub+golarka",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-04 22:45",
-          "price": "69,90zł",
-          "note": "Biedronka"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/valentino-uomo-born-in-roma-intense-woda-perfumowana-100-ml-1409072",
-      "title": "Valentino Uomo Born In Roma Intense woda perfumowana 100 ml perfumy EDP",
-      "link": "https://www.pepper.pl/promocje/valentino-uomo-born-in-roma-intense-woda-perfumowana-100-ml-1409072",
-      "published": "Fri, 04 Dec 2026 23:37:05 +0100",
-      "summary": "329,99zł - Allegro Sprzedaje Oficjalny sklep Allegro więc pewniaczek Fragrantica Perfumehub",
-      "image_url": "https://static.pepper.pl/threads/raw/DERh6/1409072_1/re/150x150/qt/55/1409072_1.jpg",
-      "price": "329,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Zdrowie i uroda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Valentino+Uomo+Born+In+Roma",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-04 22:45",
-          "price": "329,99zł",
-          "note": "Allegro"
         }
       ]
     },
