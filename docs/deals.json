@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 15:36",
+  "updated_at": "2026-12-05 16:40",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -58,6 +58,36 @@
           "date": "2026-11-29 23:33",
           "price": "8,99 zł",
           "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/letni-plyn-do-spryskiwaczy-car-stuff-baniak-5l-bez-lejka-gratis-w-at-kaufland-1409412",
+      "title": "Letni płyn do spryskiwaczy Car Stuff, baniak 5L bez lejka gratis w @Kaufland",
+      "link": "https://www.pepper.pl/promocje/letni-plyn-do-spryskiwaczy-car-stuff-baniak-5l-bez-lejka-gratis-w-at-kaufland-1409412",
+      "published": "Sat, 05 Dec 2026 17:21:06 +0100",
+      "summary": "3zł - Kaufland Letni płyn do spryskiwaczy Car Stuff, baniak 5L bez lejka gratis w @Kaufland Toruń (y)",
+      "image_url": "https://static.pepper.pl/threads/raw/lKe7h/1409412_1/re/150x150/qt/55/1409412_1.jpg",
+      "price": "3zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Kaufland",
+      "category": "Motoryzacja",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 100,
+      "savings_pln": 0.0,
+      "deal_score": 200.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Letni+p%C5%82yn+do+spryskiwaczy+Car",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 16:40",
+          "price": "3zł",
+          "note": "Kaufland"
         }
       ]
     },
@@ -523,46 +553,6 @@
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:2140450",
-      "title": "Tom Tailor woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Tom-Tailor-Perfectly-Me-woda-perfumowana-dla-kobiet-30-ml,2140450,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 39,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2140450_360_350_1785229084.webp",
-      "price": "38,99 zł",
-      "old_price": "67,99 zł",
-      "lowest_30d": "39,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 43,
-      "savings_pln": 29.0,
-      "deal_score": 87.45,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Tom+Tailor+woda+perfumowana+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "67,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "39,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-04 11:52",
-          "price": "38,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
       "deal_id": "rossmann:138571",
       "title": "Jaguar woda toaletowa dla mężczyzn",
       "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Jaguar-Classic-Black-woda-toaletowa-dla-mezczyzn-100-ml,138571,13274",
@@ -728,6 +718,46 @@
     },
     {
       "source": "Rossmann.pl",
+      "deal_id": "rossmann:2132773",
+      "title": "Eveline Cosmetics konturówka do ust, żelowa, nr 12 Latte Nude",
+      "link": "https://www.rossmann.pl/Produkt/Konturowki-do-ust/Eveline-Cosmetics-Variete-konturowka-do-ust-zelowa-nr-12-Latte-Nude-1-szt,2132773,13015",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 21,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2132773_360_350_1796157155.webp",
+      "price": "12,99 zł",
+      "old_price": "21,99 zł",
+      "lowest_30d": "21,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Makijaż i paznokcie-Usta-Konturówki do ust",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 41,
+      "savings_pln": 9.0,
+      "deal_score": 82.45,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Eveline+Cosmetics+kontur%C3%B3wka+do+ust",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "21,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "21,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-03 20:32",
+          "price": "12,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
       "deal_id": "rossmann:2140449",
       "title": "s.Oliver woda perfumowana dla kobiet",
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/sOliver-Simply-Us-woda-perfumowana-dla-kobiet-30-ml,2140449,13266",
@@ -774,131 +804,6 @@
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 43,99 zł.",
       "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2142038_360_350_1795092085.webp",
-      "price": "32,99 zł",
-      "old_price": "54,99 zł",
-      "lowest_30d": "43,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Makijaż i paznokcie-Zestawy kosmetyków",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 40,
-      "savings_pln": 22.0,
-      "deal_score": 81.1,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Everybody+London+zestaw+kosmetyk%C3%B3w+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-04 00:41",
-          "price": "35,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 00:41",
-          "price": "32,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 02:58",
-          "price": "35,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 02:58",
-          "price": "32,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 04:10",
-          "price": "35,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 04:10",
-          "price": "32,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 05:37",
-          "price": "35,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 05:37",
-          "price": "32,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 06:57",
-          "price": "35,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 08:27",
-          "price": "32,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 09:42",
-          "price": "35,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 10:48",
-          "price": "32,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 11:52",
-          "price": "35,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 11:52",
-          "price": "32,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 13:00",
-          "price": "35,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 13:00",
-          "price": "32,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 16:49",
-          "price": "35,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 16:49",
-          "price": "32,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-05 10:22",
-          "price": "35,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-05 10:22",
-          "price": "32,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2142037",
-      "title": "Everybody London zestaw kosmetyków dla kobiet, pomadka do ust 2,5g + konturówka do ust 1g, Pink Blush",
-      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Everybody-London-zestaw-kosmetykow-dla-kobiet-pomadka-do-ust-2-5g-konturowka-do-ust-1g-Pink-Blus,2142037,20440",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 43,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2142037_360_350_1787827790.webp",
       "price": "32,99 zł",
       "old_price": "54,99 zł",
       "lowest_30d": "43,99 zł",
@@ -1384,6 +1289,46 @@
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 35,99 zł.",
       "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2138475_360_350_1796155449.webp",
+      "price": "29,99 zł",
+      "old_price": "44,99 zł",
+      "lowest_30d": "35,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Pielęgnacja i higiena-Twarz-Zestawy kosmetyków",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 33,
+      "savings_pln": 15.0,
+      "deal_score": 66.75,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Fluff+zestaw+dla+kobiet+balsam",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "44,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "35,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-03 11:00",
+          "price": "29,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2138473",
+      "title": "Fluff zestaw dla kobiet, balsam do ust Strawberry Cheesecake 12ml + peeling do ust Strawberry Cheesecake 30g + brelok + naklejki",
+      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Fluff-Glossy-Cake-Slice-zestaw-dla-kobiet-balsam-do-ust-Strawberry-Cheesecake-12ml-peeling-do-ust,2138473,20441",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 35,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2138473_360_350_1796147016.webp",
       "price": "29,99 zł",
       "old_price": "44,99 zł",
       "lowest_30d": "35,99 zł",
@@ -2487,41 +2432,6 @@
       ]
     },
     {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/mts-rs100d-3avdf-1409360",
-      "title": "Zegarek MTS-RS100D-3AVDF (możliwe 388,55 zł)",
-      "link": "https://www.pepper.pl/promocje/mts-rs100d-3avdf-1409360",
-      "published": "Sat, 05 Dec 2026 15:17:22 +0100",
-      "summary": "409zł - Timestore Casio MTS-RS100D-3AVDF potaniał w Timestore do 409 zł (najniższa cena z 30 dni w tym sklepie: 496,51 zł). Jeśli masz już za sobą zamówienie w Timestore na ten sam adres e-mail, kod LOJALNOSC obniża cenę o kolejne 5% – do…",
-      "image_url": "https://static.pepper.pl/threads/raw/S32L3/1409360_1/re/150x150/qt/55/1409360_1.jpg",
-      "price": "409zł",
-      "old_price": "496,51 zł",
-      "lowest_30d": "",
-      "merchant": "Timestore",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 18,
-      "savings_pln": 87.51,
-      "deal_score": 40.38,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zegarek+MTS-RS100D-3AVDF",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "496,51 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "2026-12-05 14:38",
-          "price": "409zł",
-          "note": "Timestore"
-        }
-      ]
-    },
-    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100410192",
       "title": "PARKSIDE® Zestaw klucza dynamometrycznego, 5-elementowy",
@@ -2738,36 +2648,6 @@
           "date": "2026-12-04 09:42",
           "price": "49,99 zł",
           "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/fargklar-zastawa-stolowa-18szt-1409366",
-      "title": "FÄRGKLAR zastawa stołowa 18szt",
-      "link": "https://www.pepper.pl/promocje/fargklar-zastawa-stolowa-18szt-1409366",
-      "published": "Sat, 05 Dec 2026 15:35:47 +0100",
-      "summary": "79,99zł - IKEA Promocja na zastawę stołową w sklepie Ikea tylko na miejscu w necie wyższa cena, dodatkowo jak macie kartę Ikea family to przy zakupie powyżej 99zl -15% Znaleziono w Warszawa Ikea na Targówku, ale obowiązuje w każdym innym s…",
-      "image_url": "https://static.pepper.pl/threads/raw/2FyMb/1409366_1/re/150x150/qt/55/1409366_1.jpg",
-      "price": "79,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "IKEA",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 15,
-      "savings_pln": 0.0,
-      "deal_score": 30.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-RGKLAR+zastawa+sto%C5%82owa+18szt",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-05 14:38",
-          "price": "79,99zł",
-          "note": "Pepper.pl"
         }
       ]
     },
@@ -3163,31 +3043,31 @@
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/columbia-pouring-adventure-iii-1409376",
-      "title": "Kurtka Columbia Pouring Adventure III €41,33",
-      "link": "https://www.pepper.pl/promocje/columbia-pouring-adventure-iii-1409376",
-      "published": "Sat, 05 Dec 2026 15:48:24 +0100",
-      "summary": "183,92zł - Amazon.de Kurtka przeciwdeszczowa, wodoszczelna dla mężczyzn ok 100zł taniej niż gdzie indziej w tej cenie rozmiar L i S. Darmowa dostawa do punktu odbioru",
-      "image_url": "https://static.pepper.pl/threads/raw/sCsyI/1409376_1/re/150x150/qt/55/1409376_1.jpg",
-      "price": "183,92zł",
+      "deal_id": "https://www.pepper.pl/promocje/biedronka-chipsy-lays-spicy-paprika-130-gram-1409414",
+      "title": "Biedronka Chipsy Lay's Spicy Paprika 130 gram",
+      "link": "https://www.pepper.pl/promocje/biedronka-chipsy-lays-spicy-paprika-130-gram-1409414",
+      "published": "Sat, 05 Dec 2026 17:24:05 +0100",
+      "summary": "0,99zł - Biedronka Cześć, czipsy po 99 groszy Lay's Ostra Papryka w Biedronce. Jeszcze łączą się dziś z okazja 2+1 . Ogólnopolska sprawdzone w innych lokalizacjach w Polsce. Sklep Opatkowice 203, 32-100 Proszowice",
+      "image_url": "https://static.pepper.pl/threads/raw/ifaCn/1409414_1/re/150x150/qt/55/1409414_1.jpg",
+      "price": "0,99zł",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "Amazon.de",
-      "category": "Moda",
+      "merchant": "Biedronka",
+      "category": "Artykuły spożywcze",
       "store_group": "Elektronika i okazje",
       "discount_pct": 0,
-      "savings_pln": 100.0,
-      "deal_score": 5.0,
+      "savings_pln": 0.0,
+      "deal_score": 15.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kurtka+Columbia+Pouring+Adventure+III",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Chipsy+Lay+Spicy+Paprika+130",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-05 15:36",
-          "price": "183,92zł",
-          "note": "Amazon.de"
+          "date": "2026-12-05 16:40",
+          "price": "0,99zł",
+          "note": "Biedronka"
         }
       ]
     },
@@ -3815,16 +3695,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-05 04:50",
-          "price": "105 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-05 05:50",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-05 05:50",
           "price": "105 zł",
           "note": "Pepco.pl"
@@ -3911,6 +3781,16 @@
         },
         {
           "date": "2026-12-05 15:36",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 15:36",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 16:40",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -3940,16 +3820,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-05 05:50",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-05 05:50",
-          "price": "105 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-05 06:52",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4036,6 +3906,16 @@
         },
         {
           "date": "2026-12-05 15:36",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 16:40",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 16:40",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4195,16 +4075,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-05 04:50",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-05 05:50",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-05 05:50",
           "price": "40 zł",
           "note": "Pepco.pl"
@@ -4291,6 +4161,16 @@
         },
         {
           "date": "2026-12-05 15:36",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 15:36",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 16:40",
           "price": "25 zł",
           "note": "Pepco.pl"
         }
@@ -4320,16 +4200,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-05 05:50",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-05 05:50",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-05 06:52",
           "price": "25 zł",
           "note": "Pepco.pl"
@@ -4416,6 +4286,16 @@
         },
         {
           "date": "2026-12-05 15:36",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 16:40",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 16:40",
           "price": "40 zł",
           "note": "Pepco.pl"
         }
@@ -4508,6 +4388,431 @@
           "date": "2026-12-03 08:04",
           "price": "15 zł",
           "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/grand-theft-auto-vi-standard-edition-xbox-series-xs-xbox-live-key-hl-1409417",
+      "title": "Grand Theft Auto VI Standard Edition (Xbox Series X|S) Xbox Live Key (HL) - 53.08 €",
+      "link": "https://www.pepper.pl/promocje/grand-theft-auto-vi-standard-edition-xbox-series-xs-xbox-live-key-hl-1409417",
+      "published": "Sat, 05 Dec 2026 17:34:50 +0100",
+      "summary": "236,21zł - Gameseal Najniższa cena kiedykolwiek na Xbox Series",
+      "image_url": "https://static.pepper.pl/threads/raw/mWPnK/1409417_1/re/150x150/qt/55/1409417_1.jpg",
+      "price": "236,21zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Gameseal",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Grand+Theft+Auto+VI+Standard",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 16:40",
+          "price": "236,21zł",
+          "note": "Gameseal"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/gra-dayz-steam-survival-1409416",
+      "title": "Gra Dayz steam survival",
+      "link": "https://www.pepper.pl/promocje/gra-dayz-steam-survival-1409416",
+      "published": "Sat, 05 Dec 2026 17:32:16 +0100",
+      "summary": "85,49zł - Steam Jak długo będziesz w stanie przetrwać w postapokaliptycznym świecie? Opanowany przez hordy zombie teren, na którym rywalizujesz z innymi ocalałymi o wątłe zasoby. Czy połączysz siły z nieznajomymi? Czy zostaniesz samotnym w…",
+      "image_url": "https://static.pepper.pl/threads/raw/ROfof/1409416_1/re/150x150/qt/55/1409416_1.jpg",
+      "price": "85,49zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Steam",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+Dayz+survival",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 16:40",
+          "price": "85,49zł",
+          "note": "Steam"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/loty-czarterowe-do-colombo-sri-lanka-wylot-612-waw-lub-ktw-powrot-1812-1409413",
+      "title": "Loty czarterowe do Colombo ( Sri Lanka). Wylot 6.12 WAW lub KTW, powrot 18.12",
+      "link": "https://www.pepper.pl/promocje/loty-czarterowe-do-colombo-sri-lanka-wylot-612-waw-lub-ktw-powrot-1812-1409413",
+      "published": "Sat, 05 Dec 2026 17:31:14 +0100",
+      "summary": "1 049zł - Rainbow Świetna opcja dla osób planujących samodzielny wyjazd na Sri Lankę! Rainbow udostępnia bilety na loty czarterowe do Colombo. Termin: 06.12–18.12.2026 (12 dni) ✈️ Wylot 06.12.2026: Warszawa (WAW) → Colombo (CMB): 420 zł/os…",
+      "image_url": "https://static.pepper.pl/threads/raw/FYJHA/1409413_1/re/150x150/qt/55/1409413_1.jpg",
+      "price": "1 049zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Rainbow",
+      "category": "Podróże",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Loty+czarterowe+do+Colombo+Wylot",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 16:40",
+          "price": "1 049zł",
+          "note": "Rainbow"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/gigabyte-x870-aorus-elite-wifi7-1622-fazowy-vrm-do-8000-mhz-ddr5-oc-3-x-pcie-50-1-x-pcie-40-wi-fi-7-25-gbe-lan-usb-4-1409415",
+      "title": "Płyta główna GIGABYTE X870 AORUS Elite WIFI7 , 16+2+2-fazowy VRM, do 8000 MHz DDR5 (OC), 3 x PCIe 5.0 + 1 x PCIe 4.0, Wi-Fi 7 - 226,36€",
+      "link": "https://www.pepper.pl/promocje/gigabyte-x870-aorus-elite-wifi7-1622-fazowy-vrm-do-8000-mhz-ddr5-oc-3-x-pcie-50-1-x-pcie-40-wi-fi-7-25-gbe-lan-usb-4-1409415",
+      "published": "Sat, 05 Dec 2026 17:30:39 +0100",
+      "summary": "1 007,30zł - Amazon.de Płyta główna X870 A ELITE WIFI7 AM5 4DDR5 HDMI/USB-C ATX AMD Socket AM5: obsługuje procesory AMD Ryzen serii 9000 / 8000 / 7000 Rozwiązanie Digital Twin 16+2+2 faz VRM Dual Channel DDR5: 4*DIMM z obsługą modułu pamię…",
+      "image_url": "https://static.pepper.pl/threads/raw/omMvq/1409415_1/re/150x150/qt/55/1409415_1.jpg",
+      "price": "1 007,30zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.de",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-P%C5%82yta+g%C5%82%C3%B3wna+GIGABYTE+X870+AORUS",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 16:40",
+          "price": "1 007,30zł",
+          "note": "Amazon.de"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/ebook-wielkie-dni-malej-floty-jerzy-pertek-1409411",
+      "title": "Ebook Wielkie dni małej floty, Jerzy Pertek",
+      "link": "https://www.pepper.pl/promocje/ebook-wielkie-dni-malej-floty-jerzy-pertek-1409411",
+      "published": "Sat, 05 Dec 2026 17:12:16 +0100",
+      "summary": "12,90zł - Świat Książki Wojenna epopeja polskiej floty na morzach i oceanach. Najlepsza książka o okrętach Marynarki Wojennej II RP. Gdy wybuchła II wojna światowa, Polska nie była morską potęgą. Nasza flota nie mogła powstrzymać hitlerows…",
+      "image_url": "https://static.pepper.pl/threads/raw/oeE1o/1409411_1/re/150x150/qt/55/1409411_1.jpg",
+      "price": "12,90zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Świat Książki",
+      "category": "Kultura i rozrywka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ebook+Wielkie+dni+ma%C5%82ej+floty",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 16:40",
+          "price": "12,90zł",
+          "note": "Świat Książki"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/gra-planszowa-gloomhaven-szczeki-lwa-1409410",
+      "title": "Gra planszowa Gloomhaven szczęki lwa",
+      "link": "https://www.pepper.pl/promocje/gra-planszowa-gloomhaven-szczeki-lwa-1409410",
+      "published": "Sat, 05 Dec 2026 17:08:27 +0100",
+      "summary": "187,99zł - InPost W apce inpost z vonhalskim. Mozna uzyc kodu vonhalsky i obnizyc cene bazowa o 15zl albo uzyć incoinów i obnizyc o 10zł do 187,99",
+      "image_url": "https://static.pepper.pl/threads/raw/H3qYP/1409410_1/re/150x150/qt/55/1409410_1.jpg",
+      "price": "187,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "InPost",
+      "category": "Rodzina i dzieci",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+planszowa+Gloomhaven+szcz%C4%99ki+lwa",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 16:40",
+          "price": "187,99zł",
+          "note": "InPost"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/until-dawn-2-preorder-mozliwe-169-zl-z-allegro-klik-1409409",
+      "title": "Until Dawn 2 preorder PS5 (możliwe 169 zł z Allegro Klik)",
+      "link": "https://www.pepper.pl/promocje/until-dawn-2-preorder-mozliwe-169-zl-z-allegro-klik-1409409",
+      "published": "Sat, 05 Dec 2026 17:08:20 +0100",
+      "summary": "187,19zł - Allegro Polska dystrybucja, najniższa cena na rynku. Do tego można otrzymać natychmiastowy zwrot 10% wartości zamówienia w ramach Allegro Klik.",
+      "image_url": "https://static.pepper.pl/threads/raw/PN8IY/1409409_1/re/150x150/qt/55/1409409_1.jpg",
+      "price": "187,19zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Until+Dawn+preorder",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 16:40",
+          "price": "187,19zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/wyprzedaz-produktow-off-rozne-rodzaje-kaufland-1409408",
+      "title": "Wyprzedaż produktów Off!, różne rodzaje Kaufland",
+      "link": "https://www.pepper.pl/promocje/wyprzedaz-produktow-off-rozne-rodzaje-kaufland-1409408",
+      "published": "Sat, 05 Dec 2026 17:06:35 +0100",
+      "summary": "3zł - Kaufland W Kauflandzie trafiłem na wyprzedaż produktów Off! Było kilka różnych rodzajów w cenach od 3 do 5zł, np Spray Przeciw Komarom i Kleszczom 100ml - 3zł Kids Atomizer Przeciw Komarom i Kleszczom 100ml -5zł Family Care Suchy Aer…",
+      "image_url": "https://static.pepper.pl/threads/raw/qCSAw/1409408_1/re/150x150/qt/55/1409408_1.jpg",
+      "price": "3zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Kaufland",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-produkt%C3%B3w+Off+r%C3%B3%C5%BCne+rodzaje+Kaufland",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 16:40",
+          "price": "3zł",
+          "note": "Kaufland"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/gitara-epiphone-les-paul-melody-maker-e1-sy-1409407",
+      "title": "Gitara Epiphone Les Paul Melody Maker E1 SY",
+      "link": "https://www.pepper.pl/promocje/gitara-epiphone-les-paul-melody-maker-e1-sy-1409407",
+      "published": "Sat, 05 Dec 2026 17:02:42 +0100",
+      "summary": "399zł Epiphone prezentuje model Les Paul SL – najbardziej przystępny model, który wykonany został z topoli i wyposażony jest w dwie ceramiczne przystawki. Dostępny w 6 kolorach.(stara nazwa: Epiphone Les Paul SL Sunset Yellow) Specyfikacja…",
+      "image_url": "https://static.pepper.pl/threads/raw/26Flj/1409407_1/re/150x150/qt/55/1409407_1.jpg",
+      "price": "399zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Kultura i rozrywka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gitara+Epiphone+Les+Paul+Melody",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 16:40",
+          "price": "399zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/soda-oczyszczona-1kg-spozywcza-wodoroweglan-sodu-uniwersalna-jakosc-kol-pol-darmowa-dostawa-1409406",
+      "title": "SODA OCZYSZCZONA 1kg Spożywcza wodorowęglan sodu uniwersalna jakość Kol-Pol. Darmowa dostawa",
+      "link": "https://www.pepper.pl/promocje/soda-oczyszczona-1kg-spozywcza-wodoroweglan-sodu-uniwersalna-jakosc-kol-pol-darmowa-dostawa-1409406",
+      "published": "Sat, 05 Dec 2026 17:00:55 +0100",
+      "summary": "5,49zł - Allegro Soda oczyszczona – wszechstronny składnik do kuchni i domu! ✨ Soda oczyszczona to funkcjonalny produkt, który znajduje szerokie zastosowanie zarówno w kuchni, jak i w codziennych czynnościach domowych. Dzięki swojej wszech…",
+      "image_url": "https://static.pepper.pl/threads/raw/hVJDd/1409406_1/re/150x150/qt/55/1409406_1.jpg",
+      "price": "5,49zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SODA+OCZYSZCZONA+1kg+Spo%C5%BCywcza+wodorow%C4%99glan",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 16:40",
+          "price": "5,49zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/yabbox-go-od-yanosik-1409403",
+      "title": "Yanbox GO od Yanosik",
+      "link": "https://www.pepper.pl/promocje/yabbox-go-od-yanosik-1409403",
+      "published": "Sat, 05 Dec 2026 16:55:32 +0100",
+      "summary": "194,22zł - Amazon.pl YANBOX GO to kompaktowy komunikator drogowy marki Yanosik, który działa bez abonamentu, ale do przesyłania danych wymaga połączenia ze smartfonem przez Bluetooth Produkt Yanbox GO od marki Yanosik, dostępny na Amazon z…",
+      "image_url": "https://static.pepper.pl/threads/raw/S1mAg/1409403_1/re/150x150/qt/55/1409403_1.jpg",
+      "price": "194,22zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Motoryzacja",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Yanbox+GO+Yanosik",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 16:40",
+          "price": "194,22zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/sinsay-kocyk-misie-100x70-1409399",
+      "title": "Sinsay kocyk misie 100x70",
+      "link": "https://www.pepper.pl/promocje/sinsay-kocyk-misie-100x70-1409399",
+      "published": "Sat, 05 Dec 2026 16:50:55 +0100",
+      "summary": "11,99zł - Sinsay • Wymiary: 100 × 70 cm",
+      "image_url": "https://static.pepper.pl/threads/raw/m0YT9/1409399_1/re/150x150/qt/55/1409399_1.jpg",
+      "price": "11,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Sinsay",
+      "category": "Rodzina i dzieci",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Sinsay+kocyk+misie+100x70",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 16:40",
+          "price": "11,99zł",
+          "note": "Sinsay"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/kubki-swiateczne-z-homli-1409398",
+      "title": "Kubki świąteczne z Homli",
+      "link": "https://www.pepper.pl/promocje/kubki-swiateczne-z-homli-1409398",
+      "published": "Sat, 05 Dec 2026 16:49:55 +0100",
+      "summary": "12zł - Homla Uwielbiam te kubki, według mnie warto w tej cenie kupić na świąteczne prezenty.",
+      "image_url": "https://static.pepper.pl/threads/raw/PcThj/1409398_1/re/150x150/qt/55/1409398_1.jpg",
+      "price": "12zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Homla",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kubki+%C5%9Bwi%C4%85teczne+Homli",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 16:40",
+          "price": "12zł",
+          "note": "Homla"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/karta-graficzna-gigabyte-radeon-rx-9070-gre-gaming-oc-12gb-gddr6-192bit-fsr-1409400",
+      "title": "Karta graficzna Gigabyte Radeon RX 9070 GRE GAMING OC 12GB GDDR6 192bit FSR",
+      "link": "https://www.pepper.pl/promocje/karta-graficzna-gigabyte-radeon-rx-9070-gre-gaming-oc-12gb-gddr6-192bit-fsr-1409400",
+      "published": "Sat, 05 Dec 2026 16:49:37 +0100",
+      "summary": "2 999zł - OleOle! Układ graficzny: AMD Radeon RX 9070 GRE Pamięć: 12 GB GDDR6 Rodzaj złącza magistrali: PCI-Express 5.0 x 16 Wymiary: 288 x 132 x 50 mm Porty: DisplayPort 2.1 x 2, HDMI 2.1 x 2 Obsługiwane technologie: AMD Eyefinity, AMD Fi…",
+      "image_url": "https://static.pepper.pl/threads/raw/pKFlx/1409400_1/re/150x150/qt/55/1409400_1.jpg",
+      "price": "2 999zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "OleOle!",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Karta+graficzna+Gigabyte+Radeon+RX",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-04 08:27",
+          "price": "3 947,90zł",
+          "note": "Morele.net"
+        },
+        {
+          "date": "2026-12-05 16:40",
+          "price": "2 999zł",
+          "note": "OleOle!"
         }
       ]
     },
@@ -4687,36 +4992,6 @@
         {
           "date": "2026-12-05 15:36",
           "price": "27zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/columbia-strata-trail-low-wp-meskie-buty-trekkingowe-z-membrana-omni-tech-rozmiary-40-46-1409388",
-      "title": "Columbia Strata Trail Low WP – męskie buty trekkingowe z membraną Omni-TECH, rozmiary 40–46",
-      "link": "https://www.pepper.pl/promocje/columbia-strata-trail-low-wp-meskie-buty-trekkingowe-z-membrana-omni-tech-rozmiary-40-46-1409388",
-      "published": "Sat, 05 Dec 2026 16:15:12 +0100",
-      "summary": "212,79zł - Amazon.pl Solidne buty trekkingowe Columbia w niskiej wersji, przeznaczone zarówno na piesze wycieczki, leśne szlaki, jak i codzienne użytkowanie. Model Strata Trail Low WP wyposażono w wodoodporną i oddychającą membranę Omni-TE…",
-      "image_url": "https://static.pepper.pl/threads/raw/PJXkb/1409388_1/re/150x150/qt/55/1409388_1.jpg",
-      "price": "212,79zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Columbia+Strata+Trail+Low+WP",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-05 15:36",
-          "price": "212,79zł",
           "note": "Amazon.pl"
         }
       ]
@@ -4904,7 +5179,7 @@
     {
       "source": "Pepper.pl",
       "deal_id": "https://www.pepper.pl/promocje/gra-planszowa-kaskadia-gra-niezalezna-jezykowo-bgg-79-1-miejsce-w-kategorii-gier-abstrakcyjnych-i-9-miejsce-wsrod-gier-familijnych-1409377",
-      "title": "Gra planszowa KASKADIA (gra niezależna językowo) - BGG 7.9 - 1. miejsce w kategorii gier abstrakcyjnych i 9. miejsce wśród gier familijnych",
+      "title": "Gra planszowa KASKADIA (zasady gry niezależne językowo) - BGG 7.9 - nr 1. w kategorii gier abstrakcyjnych i nr 9. wśród gier familijnych",
       "link": "https://www.pepper.pl/promocje/gra-planszowa-kaskadia-gra-niezalezna-jezykowo-bgg-79-1-miejsce-w-kategorii-gier-abstrakcyjnych-i-9-miejsce-wsrod-gier-familijnych-1409377",
       "published": "Sat, 05 Dec 2026 15:48:37 +0100",
       "summary": "105,22zł - Amazon.pl Przenieś się do malowniczej krainy w Północnej Ameryce i stwórz pełne życia środowisko Kaskadii. W swojej turze wybierz parę płytki oraz żetonu i dołóż je do swojego rozrastającego się ekosystemu. Ułóż jak największe o…",
@@ -4919,369 +5194,15 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+planszowa+KASKADIA+BGG+miejsce",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+planszowa+KASKADIA+BGG+nr",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-05 15:36",
+          "date": "2026-12-05 16:40",
           "price": "105,22zł",
           "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/gra-turok-ps5ps4-1409375",
-      "title": "Gra Turok PS5/PS4",
-      "link": "https://www.pepper.pl/promocje/gra-turok-ps5ps4-1409375",
-      "published": "Sat, 05 Dec 2026 15:46:51 +0100",
-      "summary": "13,35zł - PlayStation Store Turok na PS4 i PS5 to odnowiona wersja strzelaniny z 1997 roku, działająca na nowym silniku graficznym. Wcielasz się w podróżującego w czasie wojownika, który szuka ośmiu części Chronosceptera rozsianych po Zagi…",
-      "image_url": "https://static.pepper.pl/threads/raw/Wa2iO/1409375_1/re/150x150/qt/55/1409375_1.jpg",
-      "price": "13,35zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "PlayStation Store",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+Turok",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-05 15:36",
-          "price": "13,35zł",
-          "note": "PlayStation Store"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/bodum-kenya-zaparzacz-do-kawy-1-l-8-filizanek-reczna-prasa-francuska-ze-szkla-borokrzemowego-i-stali-nierdzewnej-1409373",
-      "title": "Bodum Kenya zaparzacz do kawy – 1 l / 8 filiżanek – ręczna prasa francuska ze szkła borokrzemowego i stali nierdzewnej",
-      "link": "https://www.pepper.pl/promocje/bodum-kenya-zaparzacz-do-kawy-1-l-8-filizanek-reczna-prasa-francuska-ze-szkla-borokrzemowego-i-stali-nierdzewnej-1409373",
-      "published": "Sat, 05 Dec 2026 15:46:14 +0100",
-      "summary": "37,61zł - Amazon.pl Darmowa dostawa z Amazon prime. • Bodum Kenya: Pełna, aromatyczna przyjemność picia kawy: klasyczna prasa French Press ze stemplem ze stali nierdzewnej i drobnym sitkiem rozwija pełny aromat – bez papierowych filtrów lu…",
-      "image_url": "https://static.pepper.pl/threads/raw/ja0lb/1409373_1/re/150x150/qt/55/1409373_1.jpg",
-      "price": "37,61zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Bodum+Kenya+zaparzacz+do+kawy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-05 15:36",
-          "price": "37,61zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/domki-narzedziowe-ocynkowane-od-999zl-969-bez-okna-domek-narzedziowy-blaszak-dummer-213x131x213cm-pozostale-rozmiary-w-opisie-1409374",
-      "title": "Domki narzędziowe ocynkowane od 999zł (969 bez okna) / Domek narzędziowy blaszak Dummer 213x131x213cm / pozostałe rozmiary w opisie",
-      "link": "https://www.pepper.pl/promocje/domki-narzedziowe-ocynkowane-od-999zl-969-bez-okna-domek-narzedziowy-blaszak-dummer-213x131x213cm-pozostale-rozmiary-w-opisie-1409374",
-      "published": "Sat, 05 Dec 2026 15:46:13 +0100",
-      "summary": "999zł - Meblobranie Najmniejszy: https://www.meblobranie.pl/domek-narzedziowy-blaszak-dummer-213x127x213cm-27m2-antracyt.html I później co raz większe: 213x195cm - 1 199 zł 277cm x 195cm - 1249zł 277x259cm - 1499zł 277x323cm - 1749zł 340x3…",
-      "image_url": "https://static.pepper.pl/threads/raw/aleFi/1409374_1/re/150x150/qt/55/1409374_1.jpg",
-      "price": "999zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Meblobranie",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Domki+narz%C4%99dziowe+ocynkowane+Domek+narz%C4%99dziowy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-05 15:36",
-          "price": "999zł",
-          "note": "Meblobranie"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/hustawka-dziecieca-wewnetrzna-tulano-1409372",
-      "title": "Hustawka dziecieca wewnętrzna Tulano",
-      "link": "https://www.pepper.pl/promocje/hustawka-dziecieca-wewnetrzna-tulano-1409372",
-      "published": "Sat, 05 Dec 2026 15:45:08 +0100",
-      "summary": "79,47zł - Allegro Huśtawka dla dzieci Tulano w kolorze szarym. Gwaracja najniższej ceny na allegro. Ze smartem dawkowa dostawa.",
-      "image_url": "https://static.pepper.pl/threads/raw/jpGMt/1409372_1/re/150x150/qt/55/1409372_1.jpg",
-      "price": "79,47zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Hustawka+dziecieca+wewn%C4%99trzna+Tulano",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-05 15:36",
-          "price": "79,47zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/codziennie-miedzy-1000-a-1500-za-energie-zaplacisz-tylko-50-ceny-taryfy-g11-pge-obrot-sa-od-150327-do-300927-1409371",
-      "title": "Codziennie między 10:00 a 15:00 za energię zapłacisz tylko 50% ceny taryfy G11 PGE Obrót S.A. (od 15.03.27 do 30.09.27)",
-      "link": "https://www.pepper.pl/kupony/codziennie-miedzy-1000-a-1500-za-energie-zaplacisz-tylko-50-ceny-taryfy-g11-pge-obrot-sa-od-150327-do-300927-1409371",
-      "published": "Sat, 05 Dec 2026 15:44:51 +0100",
-      "summary": "ZAPAMIETAJCIE TEN OKRES. Przygotujcie sie na granie w GTA VI (y) Od 15 marca do 30 września 2027 codziennie między 10:00 a 15:00 za energię zapłacisz tylko 50% ceny taryfy G11 PGE Obrót S.A. (y) ✅ 1000 godzin oszczędności ✅ 5 godzin dzienn…",
-      "image_url": "https://www.pepper.pl/assets/img/default-voucher_ee5e5.svg",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Usługi i subskrypcje",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Codziennie+mi%C4%99dzy+10+00+15",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/kirkjubour-njordr-meska-kurtka-softshell-10-000-mm-slupa-wody-inne-modele-i-kolory-w-opisie-1409369",
-      "title": "KIRKJUBØUR „Njordr” męska kurtka SOFTSHELL 10 000 mm słupa wody / inne modele i kolory w opisie",
-      "link": "https://www.pepper.pl/promocje/kirkjubour-njordr-meska-kurtka-softshell-10-000-mm-slupa-wody-inne-modele-i-kolory-w-opisie-1409369",
-      "published": "Sat, 05 Dec 2026 15:39:58 +0100",
-      "summary": "129,95zł - SportRabat Tytułowa dostępna w różnych kolorach: https://www.sportrabat.pl/products/kirkjuboeur-njordr-mezczyzni-kurtka-softshell-10-000-mm-slupa-wody-granatowa-czarna https://www.sportrabat.pl/products/kirkjuboeur-njordr-mezczy…",
-      "image_url": "https://static.pepper.pl/threads/raw/f4Mkr/1409369_1/re/150x150/qt/55/1409369_1.jpg",
-      "price": "129,95zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "SportRabat",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-KIRKJUB+UR+Njordr+m%C4%99ska+kurtka",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-05 15:36",
-          "price": "129,95zł",
-          "note": "SportRabat"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/majesty-gold-hd-at-gog-1409368",
-      "title": "Gra Majesty Gold HD @ GOG",
-      "link": "https://www.pepper.pl/promocje/majesty-gold-hd-at-gog-1409368",
-      "published": "Sat, 05 Dec 2026 15:37:20 +0100",
-      "summary": "8,99zł - GOG W grze wcielamy się w rolę władcy fantastycznego królestwa, a naszym zadaniem jest zapewnienie poddanym dobrobytu i bezpieczeństwa. Aby sprostać wszystkim wyzwaniom musimy zadbać o ustalenie sprawiedliwego prawa, rozbudowę twi…",
-      "image_url": "https://static.pepper.pl/threads/raw/N6fCU/1409368_1/re/150x150/qt/55/1409368_1.jpg",
-      "price": "8,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "GOG",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+Majesty+Gold+HD+GOG",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-05 15:36",
-          "price": "8,99zł",
-          "note": "GOG"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/bose-quietcomfort-ultra-1409367",
-      "title": "Słuchawki Bose QuietComfort Ultra",
-      "link": "https://www.pepper.pl/promocje/bose-quietcomfort-ultra-1409367",
-      "published": "Sat, 05 Dec 2026 15:36:00 +0100",
-      "summary": "499zł - Amazon.pl Słuchawki dokanałowe BOSE QuietComfort Ultra Earbuds Słuchawki dokanałowe BOSE QuietComfort Ultra Earbuds to zaawansowane rozwiązanie dla osób ceniących sobie jakość dźwięku i komfort użytkowania. Dzięki technologii aktyw…",
-      "image_url": "https://static.pepper.pl/threads/raw/usfUv/1409367_1/re/150x150/qt/55/1409367_1.jpg",
-      "price": "499zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-S%C5%82uchawki+Bose+QuietComfort+Ultra",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-05 15:36",
-          "price": "499zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/podkladka-gamingowa-rgb-pod-mysz-klawiature-led-80x30cm-xxl-usb-1409363",
-      "title": "Podkładka gamingowa RGB pod mysz klawiature Led 80x30cm XXL USB",
-      "link": "https://www.pepper.pl/promocje/podkladka-gamingowa-rgb-pod-mysz-klawiature-led-80x30cm-xxl-usb-1409363",
-      "published": "Sat, 05 Dec 2026 15:30:24 +0100",
-      "summary": "26,99zł - Allegro NAJWAŻNIEJSZE ZALETY ✅ Efektowne podświetlenie RGB LED ✅ Duży rozmiar – aż 80 × 30 cm ✅ Miejsce na mysz i pełnowymiarową klawiaturę ✅ Gładka powierzchnia zapewniająca precyzyjne ruchy ✅ Współpracuje z myszami optycznymi i…",
-      "image_url": "https://static.pepper.pl/threads/raw/45NEN/1409363_1/re/150x150/qt/55/1409363_1.jpg",
-      "price": "26,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Podk%C5%82adka+gamingowa+RGB+pod+mysz",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-05 14:38",
-          "price": "26,99zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/kolczyki-motylki-ze-stali-chirurgicznej-kolczyki-zawieszki-bransoletki-stal-chirurgiczna-od-vezzipl-okazja-zbiorcza-1409365",
-      "title": "Kolczyki motylki ze stali chirurgicznej, kolczyki, zawieszki, bransoletki / stal chirurgiczna od Vezzi.pl / okazja zbiorcza",
-      "link": "https://www.pepper.pl/promocje/kolczyki-motylki-ze-stali-chirurgicznej-kolczyki-zawieszki-bransoletki-stal-chirurgiczna-od-vezzipl-okazja-zbiorcza-1409365",
-      "published": "Sat, 05 Dec 2026 15:28:58 +0100",
-      "summary": "39,96zł Dość dobre obniżki od znanej i lubianej marki Vezzi :) Warto zerknąć także na: Kolczyki czarna koniczynka, złoty S204297Z01 19,96 Bransoletka koniczynki, masa perłowa, złoty S106912Z02 31,96 Naszyjnik krzyż, Hematyt, stal S312615S0…",
-      "image_url": "https://static.pepper.pl/threads/raw/QV7ip/1409365_1/re/150x150/qt/55/1409365_1.jpg",
-      "price": "39,96zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kolczyki+motylki+ze+stali+chirurgicznej",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-05 14:38",
-          "price": "39,96zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/hitman-codename-47-za-359-zl-hitman-3-contracts-i-hitman-2-silent-assassin-po-399-zl-blood-money-za-439-zl-absolution-za-719-at-gog-1409364",
-      "title": "Hitman: Codename 47 za 3,59 zł / Hitman 3: Contracts i Hitman 2: Silent Assassin po 3,99 zł /Blood Money za 4,39 zł /Absolution za 7,19 @GOG",
-      "link": "https://www.pepper.pl/promocje/hitman-codename-47-za-359-zl-hitman-3-contracts-i-hitman-2-silent-assassin-po-399-zl-blood-money-za-439-zl-absolution-za-719-at-gog-1409364",
-      "published": "Sat, 05 Dec 2026 15:27:12 +0100",
-      "summary": "3,59zł - GOG Hitman 3: Contracts - 3,99 zł - GOG Hitman 2: Silent Assassin - 3,99 zł - GOG Hitman: Blood Money - 4,39 zł - GOG Hitman: Absolution - 7,19 zł - GOG",
-      "image_url": "https://static.pepper.pl/threads/raw/iv6kS/1409364_1/re/150x150/qt/55/1409364_1.jpg",
-      "price": "3,59zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "GOG",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Hitman+Codename+Hitman+Contracts+Hitman",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-05 14:38",
-          "price": "3,59zł",
-          "note": "GOG"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/klub-korzysci-ca-empik-100pln-1409362",
-      "title": "Klub Korzyści CA - Empik karta podarunkowa 100pln (dla wybranych)",
-      "link": "https://www.pepper.pl/kupony/klub-korzysci-ca-empik-100pln-1409362",
-      "published": "Sat, 05 Dec 2026 15:20:03 +0100",
-      "summary": "Credit Agricole Klubie Korzyści Credit Agricole bon do empiku za 100pln . możliwe że dla wybranych . Łapcie póki jest. To jest karta podarunkowa z Pinem, więc bez MWZ. Można wydać na wszystko pewnie poza doładowaniami i kartami podarunkowy…",
-      "image_url": "https://static.pepper.pl/merchants/raw/avatar/2074_1/re/352x352/qt/60/2074_1.jpg",
-      "price": "100zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Credit Agricole",
-      "category": "Kultura i rozrywka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Klub+Korzy%C5%9Bci+CA+karta+podarunkowa",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-05 14:38",
-          "price": "100zł",
-          "note": "Credit Agricole"
         }
       ]
     },
