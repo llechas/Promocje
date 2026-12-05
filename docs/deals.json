@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 03:32",
+  "updated_at": "2026-12-05 04:50",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -704,6 +704,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "59,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "59,99 zł",
@@ -1483,46 +1488,6 @@
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:2083610",
-      "title": "Dolce & Gabbana woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Dolce-Gabbana-Light-Blue-Intense-woda-perfumowana-dla-kobiet-25-ml,2083610,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 199,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2083610_360_350_1782497653.webp",
-      "price": "139,99 zł",
-      "old_price": "199,99 zł",
-      "lowest_30d": "199,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 30,
-      "savings_pln": 60.0,
-      "deal_score": 63.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dolce+Gabbana+woda+perfumowana+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "199,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "199,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-05 02:25",
-          "price": "139,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
       "deal_id": "rossmann:2143788",
       "title": "Rabanne woda perfumowana dla kobiet",
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Rabanne-Olympea-Solar-woda-perfumowana-dla-kobiet-50-ml,2143788,13266",
@@ -1598,6 +1563,51 @@
           "date": "2026-12-04 05:37",
           "price": "69 zł",
           "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2155860",
+      "title": "Manucurist kalendarz adwentowy z lakierami do paznokci i akcesoriami, 24 elementy",
+      "link": "https://www.rossmann.pl/Produkt/Kalendarze-adwentowe/Manucurist-Time-To-Shine-kalendarz-adwentowy-z-lakierami-do-paznokci-i-akcesoriami-24-elementy-1-,2155860,20086",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 429,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2155860_360_350_1792487622.webp",
+      "price": "399,99 zł",
+      "old_price": "549,99 zł",
+      "lowest_30d": "429,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Kolekcje limitowane-Święta-Kalendarze adwentowe",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 27,
+      "savings_pln": 150.0,
+      "deal_score": 61.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Manucurist+kalendarz+adwentowy+lakierami+do",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "549,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "500,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-02 13:46",
+          "price": "429,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-03 00:45",
+          "price": "399,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -2545,6 +2555,16 @@
         },
         {
           "date": "2026-12-05 03:32",
+          "price": "69,90 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-05 03:32",
+          "price": "69,90zł",
+          "note": "Lidl"
+        },
+        {
+          "date": "2026-12-05 04:50",
           "price": "69,90 zł",
           "note": "Lidl.pl"
         }
@@ -3678,16 +3698,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-04 16:49",
-          "price": "105 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-04 17:50",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-04 17:50",
           "price": "105 zł",
           "note": "Pepco.pl"
@@ -3774,6 +3784,16 @@
         },
         {
           "date": "2026-12-05 03:32",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 03:32",
+          "price": "105 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 04:50",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -3803,16 +3823,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-04 17:50",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-04 17:50",
-          "price": "105 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-04 18:51",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -3899,6 +3909,16 @@
         },
         {
           "date": "2026-12-05 03:32",
+          "price": "105 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 04:50",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 04:50",
           "price": "105 zł",
           "note": "Pepco.pl"
         }
@@ -4048,16 +4068,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-04 16:49",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-04 17:50",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-04 17:50",
           "price": "40 zł",
           "note": "Pepco.pl"
@@ -4144,6 +4154,16 @@
         },
         {
           "date": "2026-12-05 03:32",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 03:32",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 04:50",
           "price": "25 zł",
           "note": "Pepco.pl"
         }
@@ -4173,16 +4193,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-04 17:50",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-04 17:50",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-04 18:51",
           "price": "25 zł",
           "note": "Pepco.pl"
@@ -4269,6 +4279,16 @@
         },
         {
           "date": "2026-12-05 03:32",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 04:50",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-05 04:50",
           "price": "40 zł",
           "note": "Pepco.pl"
         }
@@ -4361,6 +4381,96 @@
           "date": "2026-12-03 08:04",
           "price": "15 zł",
           "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/zakuwarka-przyrzad-do-zakuwania-i-rozkuwania-lancucha-zestaw-neo-10-505-sklep-fixero-i-sklep-neo-1409118",
+      "title": "Zakuwarka - przyrząd do zakuwania i rozkuwania łańcucha - Zestaw NEO 10-505 (sklep Fixero i sklep Neo)",
+      "link": "https://www.pepper.pl/promocje/zakuwarka-przyrzad-do-zakuwania-i-rozkuwania-lancucha-zestaw-neo-10-505-sklep-fixero-i-sklep-neo-1409118",
+      "published": "Sat, 05 Dec 2026 05:09:40 +0100",
+      "summary": "69,99zł - Allegro Promocja w dwóch sklepach na allegro- Fixero oraz w Neo (obydwa to ten sam podmiot gosp.). Wielozadaniowy zestaw narzędzi do zakuwania i rozkuwania łańcucha od marki NEO, polecany do warsztatów motocyklowych, rowerowych i…",
+      "image_url": "https://static.pepper.pl/threads/raw/O9I1P/1409118_1/re/150x150/qt/55/1409118_1.jpg",
+      "price": "69,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zakuwarka+przyrz%C4%85d+do+zakuwania+rozkuwania",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 04:50",
+          "price": "69,99zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/zestaw-router-antena-starlink-standard-kit-lite-v4-80211ax-wi-fi-6-w-cenie-1089-1099zl-oficjalny-sklep-allegro-i-inne-1409117",
+      "title": "Zestaw Router + antena Starlink Standard Kit Lite V4 802.11ax (Wi-Fi 6), w cenie 1089 - 1099zł (oficjalny sklep allegro i inne)",
+      "link": "https://www.pepper.pl/promocje/zestaw-router-antena-starlink-standard-kit-lite-v4-80211ax-wi-fi-6-w-cenie-1089-1099zl-oficjalny-sklep-allegro-i-inne-1409117",
+      "published": "Sat, 05 Dec 2026 04:49:14 +0100",
+      "summary": "1 089zł - Allegro Zestaw (EAN 850049670807) w promocyjnej cenie w oficjalnym sklepie allegro za 1089 zł, ale też w promocji w cenie zaledwie o 10 zł wyższej - 1099zł- w sklepie i w sklepie , należących do jednej grupy (promocja również bez…",
+      "image_url": "https://static.pepper.pl/threads/raw/YQoNz/1409117_1/re/150x150/qt/55/1409117_1.jpg",
+      "price": "1 089zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestaw+Router+antena+Starlink+Standard",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 04:50",
+          "price": "1 089zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/sluchawki-bezprzewodowe-bose-quietcomfort-2-generacji-czarne-1409116",
+      "title": "Słuchawki bezprzewodowe BOSE QuietComfort (2. generacji) – czarne",
+      "link": "https://www.pepper.pl/promocje/sluchawki-bezprzewodowe-bose-quietcomfort-2-generacji-czarne-1409116",
+      "published": "Sat, 05 Dec 2026 04:36:17 +0100",
+      "summary": "1 098,29zł - Amazon.pl Wysyła i sprzedaje Amazon. NOWOCZESNY, ODŚWIEŻONY DESIGN: Nowa odsłona kultowych słuchawek z redukcją szumów. Smuklejsze, opływowe nauszniki oraz regulowany, przesuwany pałąk nadają im wyjątkowo nowoczesny wygląd. WY…",
+      "image_url": "https://static.pepper.pl/threads/raw/Qq4Be/1409116_1/re/150x150/qt/55/1409116_1.jpg",
+      "price": "1 098,29zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-S%C5%82uchawki+bezprzewodowe+BOSE+QuietComfort+czarne",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-05 04:50",
+          "price": "1 098,29zł",
+          "note": "Amazon.pl"
         }
       ]
     },
@@ -4975,6 +5085,16 @@
           "date": "2026-12-05 03:32",
           "price": "69,90zł",
           "note": "Lidl"
+        },
+        {
+          "date": "2026-12-05 04:50",
+          "price": "69,90 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-05 04:50",
+          "price": "69,90zł",
+          "note": "Lidl"
         }
       ]
     },
@@ -5041,10 +5161,10 @@
     {
       "source": "Pepper.pl",
       "deal_id": "https://www.pepper.pl/promocje/domek-letniskowy-mediolan-1-400x500cm-na-at-nowoczesnedomkipl-1409080",
-      "title": "Domek Letniskowy Mediolan 1 (400x500cm) na @nowoczesnedomki.pl",
+      "title": "Domek Letniskowy Mediolan 1 (400x500cm) 20m2, na @nowoczesnedomki.pl",
       "link": "https://www.pepper.pl/promocje/domek-letniskowy-mediolan-1-400x500cm-na-at-nowoczesnedomkipl-1409080",
       "published": "Fri, 04 Dec 2026 23:59:19 +0100",
-      "summary": "27 450zł - Nowoczesne Domki • Wymiary: 4 × 5 m • Konstrukcja z drewna skandynawskiego • Taras z ozdobnymi barierkami • Antresola nad tarasem • Dostęp do antresoli przez drewniane schody • Jedno większe pomieszczenie • Drewniane drzwi główne",
+      "summary": "27 450zł - Nowoczesne Domki Podstawowe informacje o prezentowanym domku: cena dotyczy domku w rozmiarze 4x5m (20m2), domek ma powierzchnię 12m2, taras 8m2, antresola nad tarasem 8m2, okna PCV dwuszybowe rozwierno/uchylne, zdjęcie przedstaw…",
       "image_url": "https://static.pepper.pl/threads/raw/xBb2c/1409080_1/re/150x150/qt/55/1409080_1.jpg",
       "price": "27 450zł",
       "old_price": "",
@@ -5056,105 +5176,15 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Domek+Letniskowy+Mediolan+na+nowoczesnedomki",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Domek+Letniskowy+Mediolan+20m2+na",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-04 23:46",
+          "date": "2026-12-05 04:50",
           "price": "27 450zł",
           "note": "Nowoczesne Domki"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/smartfon-google-pixel-11-pro-obsydian-256-gb-1409079",
-      "title": "Smartfon Google Pixel 11 Pro Obsydian, 256 GB",
-      "link": "https://www.pepper.pl/promocje/smartfon-google-pixel-11-pro-obsydian-256-gb-1409079",
-      "published": "Fri, 04 Dec 2026 23:55:34 +0100",
-      "summary": "3 880zł - Amazon.de Sprzedaż i wysyłka przez Amazon. Cena z bezpłatną dostawą do Polski wynosi 866,10 €. Bezpłatna dostawa działa do paczkomatów InPost i punktów odbioru DHL.",
-      "image_url": "https://static.pepper.pl/threads/raw/lcH1D/1409079_1/re/150x150/qt/55/1409079_1.jpg",
-      "price": "3 880zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.de",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Smartfon+Google+Pixel+11+Pro",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-04 23:46",
-          "price": "3 880zł",
-          "note": "Amazon.de"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/zegarek-timex-command-encounter-45mm-1409076",
-      "title": "Zegarek Timex Command Encounter 45mm",
-      "link": "https://www.pepper.pl/promocje/zegarek-timex-command-encounter-45mm-1409076",
-      "published": "Fri, 04 Dec 2026 23:41:52 +0100",
-      "summary": "299zł - Zegarownia Wytrzymały zegarek z autorskim podświetleniem Indiglo, darmowa wysyłka. Krótki opis: • Niebieski pasek z elastycznego tworzywa • Cyfrowy wyświetlacz z podświetleniem Indiglo • Czas dobowy i światowy • Stoper i timer • 5…",
-      "image_url": "https://static.pepper.pl/threads/raw/7RK5L/1409076_1/re/150x150/qt/55/1409076_1.jpg",
-      "price": "299zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Zegarownia",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zegarek+Timex+Command+Encounter+45mm",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-04 22:45",
-          "price": "299zł",
-          "note": "Zegarownia"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/the-invincible-key-kinguin-1409075",
-      "title": "The Invincible key - Kinguin",
-      "link": "https://www.pepper.pl/promocje/the-invincible-key-kinguin-1409075",
-      "published": "Fri, 04 Dec 2026 23:41:11 +0100",
-      "summary": "5,93zł - Kinguin • Przygodowa gra fabularna • Świat science fiction • Gracz wciela się w astrobiolożkę Yasnę • Akcja rozgrywa się na planecie Regis III • Cel obejmuje poszukiwanie zaginionej załogi • Decyzje gracza wpływają na przebieg his…",
-      "image_url": "https://static.pepper.pl/threads/raw/6orjh/1409075_1/re/150x150/qt/55/1409075_1.jpg",
-      "price": "5,93zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Kinguin",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-The+Invincible+key+Kinguin",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-04 22:45",
-          "price": "5,93zł",
-          "note": "Kinguin"
         }
       ]
     },
@@ -7742,6 +7772,30 @@
       "published": "Oficjalna gazetka Biedronka.pl",
       "summary": "Bezpośrednia gazetka promocyjna ze strony biedronka.pl.",
       "image_url": "https://cdn.biedronka.pl/__2026/T50A/BIEK/310x475.png",
+      "price": "Gazetka",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka.pl",
+      "category": "Gazetki marketowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": true,
+      "ceneo_url": "",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka.pl (Gazetki)",
+      "deal_id": "biedronka-gazetka:j40l5c56k",
+      "title": "Biedronka: Home od 5 12#page=1",
+      "link": "https://www.biedronka.pl/pl/press,id,j40l5c56k,title,home-od-5-12#page=1",
+      "published": "Oficjalna gazetka Biedronka.pl",
+      "summary": "Bezpośrednia gazetka promocyjna ze strony biedronka.pl.",
+      "image_url": "https://cdn.biedronka.pl/__2026/T50A/home_gazetka/2026_T50_HOME_310x475-Recovered.png",
       "price": "Gazetka",
       "old_price": "",
       "lowest_30d": "",
