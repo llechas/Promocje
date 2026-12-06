@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 21:16",
+  "updated_at": "2026-12-06 22:14",
   "deals": [
     {
       "source": "Pepper.pl",
@@ -90,30 +90,6 @@
           "note": "Aldi.pl"
         }
       ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/cityfit-darmowa-wejsciowka-do-31122026r-1410001",
-      "title": "CityFit - darmowa wejściówka do 31.12.2026r.",
-      "link": "https://www.pepper.pl/kupony/cityfit-darmowa-wejsciowka-do-31122026r-1410001",
-      "published": "Sun, 06 Dec 2026 20:52:05 +0100",
-      "summary": "CityFit Do końca roku (31.12) na kod \"STUDIA26\" można wejść za darmo do dowolnego klubu CityFit. Warunek - nie korzystanie przez ostatnie 6 miesięcy z innych kodów rabatowych dla tej sieci Przez 24 godziny możemy odwiedzić dowolną ilość ra…",
-      "image_url": "https://static.pepper.pl/merchants/raw/avatar/2071_1/re/352x352/qt/60/2071_1.jpg",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "CityFit",
-      "category": "Kultura i rozrywka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 100,
-      "savings_pln": 0.0,
-      "deal_score": 200.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CityFit+darmowa+wej%C5%9Bci%C3%B3wka+do+31",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
     },
     {
       "source": "Aldi.pl (Oferty)",
@@ -427,71 +403,6 @@
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:2082422",
-      "title": "Giorgio Armani woda perfumowana dla kobiet, z możliwością ponownego uzupełnienia",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Giorgio-Armani-Si-woda-perfumowana-dla-kobiet-z-mozliwoscia-ponownego-uzupelnienia-50-ml,2082422,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 289,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2082422_360_350_1794479025.webp",
-      "price": "249,99 zł",
-      "old_price": "439,99 zł",
-      "lowest_30d": "289,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 43,
-      "savings_pln": 190.0,
-      "deal_score": 95.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Giorgio+Armani+woda+perfumowana+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "329,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "229,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-04 17:50",
-          "price": "219,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 19:26",
-          "price": "249,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 19:26",
-          "price": "219,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 20:17",
-          "price": "249,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 20:17",
-          "price": "219,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 21:16",
-          "price": "249,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
       "deal_id": "rossmann:2132779",
       "title": "Eveline Cosmetics podkład do twarzy, długotrwały, nr 02 Natural Nude",
       "link": "https://www.rossmann.pl/Produkt/Podklady-do-twarzy/Eveline-Cosmetics-Better-Than-Perfect-podklad-do-twarzy-dlugotrwaly-nr-02-Natural-Nude-30-ml,2132779,12004",
@@ -572,6 +483,46 @@
           "date": "2026-12-06 04:30",
           "price": "49,99 zł",
           "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2091371",
+      "title": "Guess woda toaletowa dla kobiet",
+      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Guess-Seductive-Red-woda-toaletowa-dla-kobiet-75-ml,2091371,13267",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 104,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2091371_360_350_1782419189.webp",
+      "price": "87,99 zł",
+      "old_price": "154,99 zł",
+      "lowest_30d": "104,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy damskie-Wody toaletowe",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 43,
+      "savings_pln": 67.0,
+      "deal_score": 89.35,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Guess+woda+toaletowa+dla+kobiet",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "154,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "104,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 19:26",
+          "price": "87,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -788,6 +739,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "74,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "44,99 zł",
@@ -1267,46 +1223,6 @@
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:2083125",
-      "title": "Yves Saint Laurent woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Yves-Saint-Laurent-Black-Opium-woda-perfumowana-dla-kobiet-50-ml,2083125,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 279,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2083125_360_350_1782909026.webp",
-      "price": "269,99 zł",
-      "old_price": "399,99 zł",
-      "lowest_30d": "279,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 33,
-      "savings_pln": 130.0,
-      "deal_score": 72.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Yves+Saint+Laurent+woda+perfumowana",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "399,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "279,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-04 14:40",
-          "price": "269,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
       "deal_id": "rossmann:328800",
       "title": "Giorgio Armani woda perfumowana dla kobiet, z możliwością ponownego uzupełnienia",
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Giorgio-Armani-Si-woda-perfumowana-dla-kobiet-z-mozliwoscia-ponownego-uzupelnienia-30-ml,328800,13266",
@@ -1371,6 +1287,126 @@
         {
           "date": "2026-12-06 21:16",
           "price": "219,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2133685",
+      "title": "Carolina Herrera woda perfumowana dla kobiet",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Carolina-Herrera-La-Bomba-woda-perfumowana-dla-kobiet-30-ml,2133685,13266",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 209,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2133685_360_350_1782499049.webp",
+      "price": "199,99 zł",
+      "old_price": "299,99 zł",
+      "lowest_30d": "209,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 33,
+      "savings_pln": 100.0,
+      "deal_score": 71.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Carolina+Herrera+woda+perfumowana+dla",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "299,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "299,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-04 09:42",
+          "price": "289,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 09:42",
+          "price": "199,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 10:48",
+          "price": "289,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 10:48",
+          "price": "199,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 11:52",
+          "price": "289,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 11:52",
+          "price": "199,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 13:00",
+          "price": "289,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 13:00",
+          "price": "199,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 14:40",
+          "price": "289,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 14:40",
+          "price": "199,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 15:52",
+          "price": "169,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 15:52",
+          "price": "289,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 15:52",
+          "price": "199,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 16:49",
+          "price": "258,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 16:49",
+          "price": "289,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 17:50",
+          "price": "258,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-04 17:50",
+          "price": "199,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -1596,6 +1632,131 @@
       ]
     },
     {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:210344",
+      "title": "Calvin Klein woda perfumowana dla kobiet",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Calvin-Klein-Beauty-woda-perfumowana-dla-kobiet-100-ml,210344,13266",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 149,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/210344_360_350_1782515119.webp",
+      "price": "99,99 zł",
+      "old_price": "149,99 zł",
+      "lowest_30d": "149,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 33,
+      "savings_pln": 50.0,
+      "deal_score": 68.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Calvin+Klein+woda+perfumowana+dla",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-06 11:16",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 11:16",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 12:12",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 12:12",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 13:30",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 13:30",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 14:23",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 14:23",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 15:13",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 15:13",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 16:15",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 16:15",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 17:14",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 17:14",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 18:09",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 18:09",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 19:26",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 20:17",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 21:16",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-06 22:14",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/maslo-ekstra-4970000.html",
       "title": "Aldi: Masło ekstra",
@@ -1652,6 +1813,41 @@
           "date": "2026-12-06 14:23",
           "price": "5,99 zł",
           "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/smartwatch-samsung-galaxy-watch9-44mm-srebrno-zielony-1409893",
+      "title": "Smartwatch SAMSUNG Galaxy Watch9 44mm Srebrno-zielony",
+      "link": "https://www.pepper.pl/promocje/smartwatch-samsung-galaxy-watch9-44mm-srebrno-zielony-1409893",
+      "published": "Sun, 06 Dec 2026 22:58:53 +0100",
+      "summary": "1 149zł - MediaMarkt Samsung Galaxy Watch 9 (44 mm, Bluetooth) – Srebrno-zielony Cena w promocji: 1299 zł (najniższa cena z 30 dni przed obniżką: 1499 zł) Jak obniżyć cenę do ~1150 zł? Zegarek bierze udział w akcji „50 zł rabatu za każde w…",
+      "image_url": "https://static.pepper.pl/threads/raw/wfkD0/1409893_1/re/150x150/qt/55/1409893_1.jpg",
+      "price": "1 149zł",
+      "old_price": "1499 zł",
+      "lowest_30d": "",
+      "merchant": "MediaMarkt",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 23,
+      "savings_pln": 350.0,
+      "deal_score": 63.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Smartwatch+SAMSUNG+Galaxy+Watch9+44mm",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "1499 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "2026-12-06 22:14",
+          "price": "1 149zł",
+          "note": "MediaMarkt"
         }
       ]
     },
@@ -2044,17 +2240,12 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "3,29 zł",
-          "note": "przed promocją"
-        },
-        {
           "date": "30 dni przed obniżką",
           "price": "3,29 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-11-30 12:55",
+          "date": "2026-12-06 22:14",
           "price": "2,29 zł",
           "note": "Rossmann.pl"
         }
@@ -2096,46 +2287,6 @@
         {
           "date": "2026-12-05 00:56",
           "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2141446",
-      "title": "Sence maska w płachcie, odżywcza",
-      "link": "https://www.rossmann.pl/Produkt/Maseczki/Sence-The-Christmas-Treats-maska-w-plachcie-odzywcza-20-ml,2141446,13053",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 5,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2141446_360_350_1787296472.webp",
-      "price": "4,99 zł",
-      "old_price": "6,99 zł",
-      "lowest_30d": "5,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Pielęgnacja i higiena-Twarz-Pielęgnacja twarzy-Maseczki",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 29,
-      "savings_pln": 2.0,
-      "deal_score": 58.1,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Sence+maska+p%C5%82achcie+od%C5%BCywcza",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "6,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "5,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-06 04:30",
-          "price": "4,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -2829,6 +2980,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "139 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "139 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -3082,31 +3238,31 @@
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/switch-zarzadzalny-ugreen-cm933-najtanszy-na-rynku-1409999",
-      "title": "Switch zarządzalny Ugreen CM933 - najtańszy na rynku - 12,39€",
-      "link": "https://www.pepper.pl/promocje/switch-zarzadzalny-ugreen-cm933-najtanszy-na-rynku-1409999",
-      "published": "Sun, 06 Dec 2026 20:49:23 +0100",
-      "summary": "55,20zł - Amazon.de Najtańszy gigabitowy swich zarządzalny jaki znalazłem. Okazja do końca dnia. Można kupić 4 będzie jeszcze 5% taniej. (pirate) Darmowa dostawa do paczkomatu.",
-      "image_url": "https://static.pepper.pl/threads/raw/IClVR/1409999_1/re/150x150/qt/55/1409999_1.jpg",
-      "price": "55,20zł",
+      "deal_id": "https://www.pepper.pl/promocje/przyneta-wedkarska-wafters-1410036",
+      "title": "Przynęta wędkarska Wafters 8mm - Feeder Bait Halloween 2026 Limitowany",
+      "link": "https://www.pepper.pl/promocje/przyneta-wedkarska-wafters-1410036",
+      "published": "Sun, 06 Dec 2026 22:30:13 +0100",
+      "summary": "0,01zł Przynęta wędkarska Wafters dla Method Feeder, 8 mm. Do każdego zamówienia można dorzucić 1 opakowanie za grosz. Dodatkowo kod \"OKO\" na -10% na zamówienie, jeżeli coś jeszcze będziecie zamawiać.",
+      "image_url": "https://static.pepper.pl/threads/raw/Fe6FB/1410036_1/re/150x150/qt/55/1410036_1.jpg",
+      "price": "0,01zł",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "Amazon.de",
-      "category": "Elektronika",
+      "merchant": "",
+      "category": "Sport i turystyka",
       "store_group": "Elektronika i okazje",
-      "discount_pct": 5,
+      "discount_pct": 10,
       "savings_pln": 0.0,
-      "deal_score": 10.0,
+      "deal_score": 20.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-zarz%C4%85dzalny+Ugreen+CM933+najta%C5%84szy+na",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Przyn%C4%99ta+w%C4%99dkarska+Wafters+8mm+Feeder",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 20:17",
-          "price": "55,20zł",
-          "note": "Amazon.de"
+          "date": "2026-12-06 22:14",
+          "price": "0,01zł",
+          "note": "Pepper.pl"
         }
       ]
     },
@@ -3734,16 +3890,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 11:16",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 12:12",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 12:12",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -3830,6 +3976,16 @@
         },
         {
           "date": "2026-12-06 21:16",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-06 21:16",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-06 22:14",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -3859,16 +4015,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 12:12",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 12:12",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 13:30",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -3955,6 +4101,16 @@
         },
         {
           "date": "2026-12-06 21:16",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-06 22:14",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-06 22:14",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4114,16 +4270,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 11:16",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 12:12",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 12:12",
           "price": "40 zł",
           "note": "Pepco.pl"
@@ -4210,6 +4356,16 @@
         },
         {
           "date": "2026-12-06 21:16",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-06 21:16",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-06 22:14",
           "price": "25 zł",
           "note": "Pepco.pl"
         }
@@ -4239,16 +4395,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 12:12",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 12:12",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 13:30",
           "price": "25 zł",
           "note": "Pepco.pl"
@@ -4335,6 +4481,16 @@
         },
         {
           "date": "2026-12-06 21:16",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-06 22:14",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-06 22:14",
           "price": "40 zł",
           "note": "Pepco.pl"
         }
@@ -4427,6 +4583,216 @@
           "date": "2026-12-03 08:04",
           "price": "15 zł",
           "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/kompresor-bezolejowy-5l-15km-10bar-180lmin-air-boss-stanley-1410040",
+      "title": "Kompresor bezolejowy 5L 1,5KM 10Bar 180L/min AIR-BOSS, Stanley",
+      "link": "https://www.pepper.pl/promocje/kompresor-bezolejowy-5l-15km-10bar-180lmin-air-boss-stanley-1410040",
+      "published": "Sun, 06 Dec 2026 23:02:40 +0100",
+      "summary": "354zł - Allegro Bezolejowy kompresor, który dzięki swoim kompaktowym wymiarom jest łatwy w przenoszeniu. Urządzenie zostało wyposażone w silnik o mocy 1100 W i wydajności 180 litrów na minutę, wbudowany schowek na akcesoria oraz pas na ram…",
+      "image_url": "https://static.pepper.pl/threads/raw/TNhIb/1410040_1/re/150x150/qt/55/1410040_1.jpg",
+      "price": "354zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kompresor+bezolejowy+5L+5KM+10Bar",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-06 22:14",
+          "price": "354zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/cantu-shea-butter-for-natural-hair-krem-definiujacy-i-rozswietlajacy-do-wlosow-340-g-1410039",
+      "title": "Cantu Shea Butter for Natural Hair Krem Definiujący i Rozświetlający do Włosów, 340 g",
+      "link": "https://www.pepper.pl/promocje/cantu-shea-butter-for-natural-hair-krem-definiujacy-i-rozswietlajacy-do-wlosow-340-g-1410039",
+      "published": "Sun, 06 Dec 2026 22:54:50 +0100",
+      "summary": "23,29zł - Amazon.pl Cantu Shea Butter for Natural Hair Krem Definiujący i Rozświetlający do Włosów to produkt dostępny na Amazon za 23,29 zł, który został stworzony z myślą o osobach z kręconymi włosami. Jego głównym zadaniem jest zapewnie…",
+      "image_url": "https://static.pepper.pl/threads/raw/1gSgg/1410039_1/re/150x150/qt/55/1410039_1.jpg",
+      "price": "23,29zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cantu+Shea+Butter+for+Natural",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-06 22:14",
+          "price": "23,29zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/zegarek-meski-lorus-grupa-seiko-rh359ax9-diver-green-sport-wr100-1410038",
+      "title": "Zegarek męski LORUS (grupa Seiko) RH359AX9 - Diver Green Sport WR100",
+      "link": "https://www.pepper.pl/promocje/zegarek-meski-lorus-grupa-seiko-rh359ax9-diver-green-sport-wr100-1410038",
+      "published": "Sun, 06 Dec 2026 22:46:57 +0100",
+      "summary": "242,15zł - Amazon.pl Nowoczesny zegarek w srebrnym kolorze z pewnością sprawdzi się w kolekcji współczesnego mężczyzny. Do produkcji koperty i bransolety wykorzystano stal szlachetną. Lorus Sports RH359AX9 wyposażono w datownik Day Date, s…",
+      "image_url": "https://static.pepper.pl/threads/raw/pwGet/1410038_1/re/150x150/qt/55/1410038_1.jpg",
+      "price": "242,15zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Moda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zegarek+m%C4%99ski+LORUS+RH359AX9+Diver",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-06 22:14",
+          "price": "242,15zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/dominikana-last-wakacje-wczasy-puerto-plata-1409790",
+      "title": "Dominikana last wakacje wczasy Puerto plata, hotel Casa Marina Beach & Reef - 07-14.12",
+      "link": "https://www.pepper.pl/promocje/dominikana-last-wakacje-wczasy-puerto-plata-1409790",
+      "published": "Sun, 06 Dec 2026 22:34:02 +0100",
+      "summary": "3 781zł - Rainbow Mega oferta dla tych którzy mają wolne i spakowane walizki! Cena bardzo dobra, nic tylko lecieć i korzystać :) • Hotel oferuje zajęcia sportowe i animacje • Położony blisko centrum kurortu • W pobliżu znajdują się bary, r…",
+      "image_url": "https://static.pepper.pl/threads/raw/e8PPG/1409790_1/re/150x150/qt/55/1409790_1.jpg",
+      "price": "3 781zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Rainbow",
+      "category": "Podróże",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dominikana+last+wakacje+wczasy+Puerto",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-06 22:14",
+          "price": "3 781zł",
+          "note": "Rainbow"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/gillette-proglide-maszynka-do-golenia-8-sztuk-wkladow-z-5-ostrzami-i-trymerem-1410037",
+      "title": "Gillette ProGlide Maszynka do golenia + 8 sztuk wkładów z 5 ostrzami i trymerem",
+      "link": "https://www.pepper.pl/promocje/gillette-proglide-maszynka-do-golenia-8-sztuk-wkladow-z-5-ostrzami-i-trymerem-1410037",
+      "published": "Sun, 06 Dec 2026 22:33:49 +0100",
+      "summary": "99,99zł - Allegro Gillette ProGlide Maszynka + 8 sztuk wkładów z 5 ostrzami i precyzyjnym trymerem Skorzystaj z kompatybilnej technologii rączki FlexBall, która dobrze dopasowuje się do indywidualnych konturów twarzy, umożliwiając dokładne…",
+      "image_url": "https://static.pepper.pl/threads/raw/lft5w/1410037_1/re/150x150/qt/55/1410037_1.jpg",
+      "price": "99,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gillette+ProGlide+Maszynka+do+golenia",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-06 22:14",
+          "price": "99,99zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/delonghi-dolce-gusto-edg305wr-1410034",
+      "title": "Ekspres kapsułkowy do kawy DeLonghi Dolce Gusto EDG305.WR",
+      "link": "https://www.pepper.pl/promocje/delonghi-dolce-gusto-edg305wr-1410034",
+      "published": "Sun, 06 Dec 2026 22:26:24 +0100",
+      "summary": "99zł - Neonet Oferta dotyczy automatycznego ekspresu kapsułkowego De'Longhi Dolce Gusto Mini Me (EDG305.WR) w sklepie Neonet. Aby obniżyć cenę, należy w koszyku użyć kodu rabatowego: \"ODPAKUJRADOSC15\". Można z niego skorzystać do 24.12.202…",
+      "image_url": "https://static.pepper.pl/threads/raw/qsWTJ/1410034_1/re/150x150/qt/55/1410034_1.jpg",
+      "price": "99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Neonet",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ekspres+kapsu%C5%82kowy+do+kawy+DeLonghi",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-06 22:14",
+          "price": "99zł",
+          "note": "Neonet"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/roborock-saros-20-complete-robot-sprzatajacy-darmowa-dostawa-ze-smart-1410032",
+      "title": "Roborock Saros 20 Complete robot sprzątający, darmowa dostawa z Allegro Smart, Oferta Limitowana sklep OleOle (Allegro)",
+      "link": "https://www.pepper.pl/promocje/roborock-saros-20-complete-robot-sprzatajacy-darmowa-dostawa-ze-smart-1410032",
+      "published": "Sun, 06 Dec 2026 22:17:35 +0100",
+      "summary": "2 660,01zł - Allegro Dodatkowo: 60 monet, Wyzwanie: Zrób zakupy, zgarnij Monety i Bonus - 2 bilety w cenie 1 do Multikina, plus możliwy cashback 95 zł z Allegro Klik (PKO Bank Polski) SpiraFlow™ 2.0 — system samooczyszczania pod ciśnieniem…",
+      "image_url": "https://static.pepper.pl/threads/raw/BHRvs/1410032_1/re/150x150/qt/55/1410032_1.jpg",
+      "price": "2 660,01zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Roborock+Saros+20+Complete+robot",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-06 22:14",
+          "price": "2 660,01zł",
+          "note": "Allegro"
         }
       ]
     },
@@ -4726,36 +5092,6 @@
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/nimm2-smiej-zelki-owocowe-softies-225g-eur114-zestaw-5-za-eur495-zestaw-8-za-eur792-darmowa-dostawa-at-amazonde-1410018",
-      "title": "nimm2 śmiej żelki owocowe softies 225g - €1.14 // zestaw 5 za €4.95 // zestaw 8 za €7.92 (darmowa dostawa) -- @Amazon.de",
-      "link": "https://www.pepper.pl/promocje/nimm2-smiej-zelki-owocowe-softies-225g-eur114-zestaw-5-za-eur495-zestaw-8-za-eur792-darmowa-dostawa-at-amazonde-1410018",
-      "published": "Sun, 06 Dec 2026 21:16:35 +0100",
-      "summary": "5,07zł - Amazon.de Śmiej żelki nimm2 softies w promocji. Zestaw 5 za €4.95 (~22zł) oraz 8 za €7.92 (~35zł) Darmowa dostawa do paczkomatu / punktu odbioru wejdź na stronę amazon.de/-/p…es/ kliknij \" dodaj adres \" kliknij \" lub znajdź punkt…",
-      "image_url": "https://static.pepper.pl/threads/raw/dJ7Wf/1410018_1/re/150x150/qt/55/1410018_1.jpg",
-      "price": "5,07zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.de",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-nimm2+%C5%9Bmiej+%C5%BCelki+owocowe+softies",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-06 21:16",
-          "price": "5,07zł",
-          "note": "Amazon.de"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
       "deal_id": "https://www.pepper.pl/promocje/oppo-find-x9s-12512gb-midnight-grey-1410016",
       "title": "Oppo Find X9S 12/512GB (Midnight Grey)",
       "link": "https://www.pepper.pl/promocje/oppo-find-x9s-12512gb-midnight-grey-1410016",
@@ -5021,186 +5357,6 @@
           "date": "2026-12-06 20:17",
           "price": "10zł",
           "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/elektryczny-rower-gorski-bianchi-e-vertic-fx-91-silnik-bosch-120nm-bateria-800wh-rockshox-lyrik-i-deluxe-select-r-slxl-338989eur-1410005",
-      "title": "Elektryczny rower górski Bianchi E-Vertic FX 9.1 / silnik Bosch 120Nm / bateria 800Wh / RockShox Lyrik i Deluxe Select, r. S/L/XL (3389,89€)",
-      "link": "https://www.pepper.pl/promocje/elektryczny-rower-gorski-bianchi-e-vertic-fx-91-silnik-bosch-120nm-bateria-800wh-rockshox-lyrik-i-deluxe-select-r-slxl-338989eur-1410005",
-      "published": "Sun, 06 Dec 2026 20:57:32 +0100",
-      "summary": "15 085zł - bikestocks Rozmiar S, L i XL Dwa kolory Rower elektryczny BIANCHI E-VERTIC FX 9.1 oferuje moc i kontrolę podczas każdej jazdy dzięki silnikowi Bosch Performance Line CX. Idealny do odkrywania nowych ścieżek dzięki płynnemu wspom…",
-      "image_url": "https://static.pepper.pl/threads/raw/a1oI2/1410005_1/re/150x150/qt/55/1410005_1.jpg",
-      "price": "15 085zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "bikestocks",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Elektryczny+rower+g%C3%B3rski+Bianchi+E-Vertic",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-06 20:17",
-          "price": "15 085zł",
-          "note": "bikestocks"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/swieczki-led-na-klipsie-do-choinki-etopgo-30-sztuk-lancuch-z-timerem-i-8-trybami-usb-lub-baterie-1410004",
-      "title": "Świeczki LED na klipsie do choinki Etopgo, 30 sztuk, łańcuch z timerem i 8 trybami, USB lub baterie",
-      "link": "https://www.pepper.pl/promocje/swieczki-led-na-klipsie-do-choinki-etopgo-30-sztuk-lancuch-z-timerem-i-8-trybami-usb-lub-baterie-1410004",
-      "published": "Sun, 06 Dec 2026 20:54:18 +0100",
-      "summary": "16,99zł - Amazon.pl Świeczki LED na klipsie do choinki — zestaw 30 sztuk Marka: Etopgo Zestaw: 30 bezpłomieniowych świeczek LED na jednym łańcuchu Mocowanie: klipsy zaciskane na gałęziach choinki Tryby świecenia: 8 programów Timer: tak, ła…",
-      "image_url": "https://static.pepper.pl/threads/raw/ufRMk/1410004_1/re/150x150/qt/55/1410004_1.jpg",
-      "price": "16,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-%C5%9Awieczki+LED+na+klipsie+do",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-06 20:17",
-          "price": "16,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/maszynka-do-mielenia-miesa-maestro-mr-852-1000w-at-euro-1410003",
-      "title": "Maszynka do mielenia mięsa Maestro MR-852 1000W @euro",
-      "link": "https://www.pepper.pl/promocje/maszynka-do-mielenia-miesa-maestro-mr-852-1000w-at-euro-1410003",
-      "published": "Sun, 06 Dec 2026 20:53:29 +0100",
-      "summary": "119zł - RTV Euro AGD Dane techniczne Moc maksymalna: 1000 W Sitka: 4 mm, 6 mm Przystawki: nasadka do kebbe, nasadka masarska",
-      "image_url": "https://static.pepper.pl/threads/raw/iNEbv/1410003_1/re/150x150/qt/55/1410003_1.jpg",
-      "price": "119zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "RTV Euro AGD",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Maszynka+do+mielenia+mi%C4%99sa+Maestro",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-06 20:17",
-          "price": "119zł",
-          "note": "RTV Euro AGD"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/monitor-msi-mag-275qf-e20-27-rapid-ips-wqhd-200-hz-hdr-36-miesiecy-gwarancji-at-allegro-1410002",
-      "title": "Monitor MSI MAG 275QF E20 - 27\" - Rapid IPS - WQHD - 200 Hz - HDR - 36 miesięcy gwarancji @allegro",
-      "link": "https://www.pepper.pl/promocje/monitor-msi-mag-275qf-e20-27-rapid-ips-wqhd-200-hz-hdr-36-miesiecy-gwarancji-at-allegro-1410002",
-      "published": "Sun, 06 Dec 2026 20:51:16 +0100",
-      "summary": "484,02zł - Allegro Specyfikacja techniczna: Przeznaczenie produktu: Dla graczy Przekątna ekranu: 27\" Powłoka matrycy: Matowa Rodzaj matrycy: LED, Rapid IPS Typ ekranu: Płaski Monitor bezramkowy: Tak Rozdzielczość ekranu: 2560 x 1440 (WQHD)…",
-      "image_url": "https://static.pepper.pl/threads/raw/xMtS8/1410002_1/re/150x150/qt/55/1410002_1.jpg",
-      "price": "484,02zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Monitor+MSI+MAG+275QF+E20",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-06 20:17",
-          "price": "484,02zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/hotel-5-egipt-all-inclusive-hotel-dream-lagoon-resort-aqua-park-marsa-alam-10-2012-3776zl2os-last-minute-1410000",
-      "title": "hotel 5* Egipt All Inclusive Hotel DREAM LAGOON RESORT & AQUA PARK Marsa Alam 10-20.12 3776zl/2os last minute",
-      "link": "https://www.pepper.pl/promocje/hotel-5-egipt-all-inclusive-hotel-dream-lagoon-resort-aqua-park-marsa-alam-10-2012-3776zl2os-last-minute-1410000",
-      "published": "Sun, 06 Dec 2026 20:49:29 +0100",
-      "summary": "1 888zł - Coral Travel hotel 5* Egipt All Inclusive Hotel DREAM LAGOON RESORT & AQUA PARK Marsa Alam 10-20.12 1888zl za osobe organizator: Coral Travel lot z Warszawy Hotel położony nieopodal pięknej plaży i ciepłego morza. Idealny wybór n…",
-      "image_url": "https://static.pepper.pl/threads/raw/Gn3tp/1410000_1/re/150x150/qt/55/1410000_1.jpg",
-      "price": "1 888zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Coral Travel",
-      "category": "Podróże",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-hotel+Egipt+All+Inclusive+Hotel",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-06 20:17",
-          "price": "1 888zł",
-          "note": "Coral Travel"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/pasek-meski-skorzany-mustang-6-propozycji-1409998",
-      "title": "Pasek męski skórzany Mustang • 6 propozycji -> w tej samej cenie",
-      "link": "https://www.pepper.pl/promocje/pasek-meski-skorzany-mustang-6-propozycji-1409998",
-      "published": "Sun, 06 Dec 2026 20:48:32 +0100",
-      "summary": "49,99zł - YouNeedit.pl Pasek męski skórzany Mustang za 49,99 zł - 6 propozycji. Pasek 40 mm (gł. link) ✓ 5 rozmiarów: 80 do 100 Jeansy i chinosy ✓ klamra klasyczna Pasek 40 mm ✓ 4 rozmiary: 80 do 95 Jeansy, chinosy ✓ klamra klasyczna Pasek…",
-      "image_url": "https://static.pepper.pl/threads/raw/LYqGy/1409998_1/re/150x150/qt/55/1409998_1.jpg",
-      "price": "49,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "YouNeedit.pl",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pasek+m%C4%99ski+sk%C3%B3rzany+Mustang+propozycji",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-06 20:17",
-          "price": "49,99zł",
-          "note": "YouNeedit.pl"
         }
       ]
     },
