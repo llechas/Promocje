@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 02:50",
+  "updated_at": "2026-12-07 03:55",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -1100,28 +1100,53 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "30 dni przed obniżką",
+          "price": "299,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-07 03:55",
+          "price": "199,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:256018",
+      "title": "Lancôme woda perfumowana dla kobiet, z możliwością ponownego uzupełnienia",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Lancome-La-Vie-est-Belle-woda-perfumowana-dla-kobiet-z-mozliwoscia-ponownego-uzupelnienia-30-ml,256018,13266",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 269,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/256018_360_350_1784009964.webp",
+      "price": "179,99 zł",
+      "old_price": "269,99 zł",
+      "lowest_30d": "269,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 33,
+      "savings_pln": 90.0,
+      "deal_score": 70.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lanc+me+woda+perfumowana+dla",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
           "date": "przed promocją",
-          "price": "419,99 zł",
+          "price": "269,99 zł",
           "note": "przed promocją"
         },
         {
           "date": "30 dni przed obniżką",
-          "price": "279,99 zł",
+          "price": "269,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-11-30 17:54",
-          "price": "299,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-03 00:45",
-          "price": "239,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-05 20:39",
-          "price": "199,99 zł",
+          "date": "2026-12-01 17:41",
+          "price": "179,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -1149,16 +1174,6 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
-        {
-          "date": "2026-12-06 13:30",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 14:23",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
         {
           "date": "2026-12-06 14:23",
           "price": "99,99 zł",
@@ -1246,6 +1261,16 @@
         },
         {
           "date": "2026-12-07 02:50",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-07 02:50",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-07 03:55",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1292,127 +1317,42 @@
       ]
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:210344",
-      "title": "Calvin Klein woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Calvin-Klein-Beauty-woda-perfumowana-dla-kobiet-100-ml,210344,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 149,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/210344_360_350_1782515119.webp",
-      "price": "99,99 zł",
-      "old_price": "149,99 zł",
-      "lowest_30d": "149,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100414466",
+      "title": "CIEN Zestaw do manicure i pedicure CMPS 7 G1",
+      "link": "https://www.lidl.pl/p/cien-zestaw-do-manicure-i-pedicure-cmps-7-g1/p100414466",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpbbba209a0de142ada2b5aebcfd782190.png",
+      "price": "39,99 zł",
+      "old_price": "59,99 zł",
+      "lowest_30d": "59,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Zdrowie & uroda/Uroda/Pielęgnacja ciała/Manicure i pedicure",
+      "store_group": "Spożywcze i markety",
       "discount_pct": 33,
-      "savings_pln": 50.0,
-      "deal_score": 68.5,
+      "savings_pln": 20.0,
+      "deal_score": 67.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Calvin+Klein+woda+perfumowana+dla",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CIEN+Zestaw+do+manicure+pedicure",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 14:23",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
+          "date": "przed promocją",
+          "price": "59,99 zł",
+          "note": "przed promocją"
         },
         {
-          "date": "2026-12-06 14:23",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
+          "date": "30 dni przed obniżką",
+          "price": "59,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-06 15:13",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 15:13",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 16:15",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 16:15",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 17:14",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 17:14",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 18:09",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 18:09",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 19:26",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 20:17",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 21:16",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 22:14",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 00:11",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 00:11",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 01:50",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 01:50",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 02:50",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 02:50",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
+          "date": "2026-12-02 04:03",
+          "price": "39,99 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -2002,46 +1942,6 @@
       ]
     },
     {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100412056",
-      "title": "CRIVIT Śniegowce dziecięce",
-      "link": "https://www.lidl.pl/p/crivit-sniegowce-dzieciece/p100412056",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp49d641c2c84942858c307d4178b9014a.jpg",
-      "price": "49,99 zł",
-      "old_price": "66,90 zł",
-      "lowest_30d": "66,90 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda dziecięca/Moda dziewczęca (7-12 lat)/Kozaki",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 25,
-      "savings_pln": 16.91,
-      "deal_score": 50.85,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+%C5%9Aniegowce+dzieci%C4%99ce",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "66,90 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "66,90 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-06 23:11",
-          "price": "49,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/boczek-rolowany-pieczony-36140002.html",
       "title": "Aldi: Boczek rolowany pieczony",
@@ -2403,6 +2303,46 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100411955",
+      "title": "LUPILU® Kombinezon zimowy dla niemowląt i małych dzieci",
+      "link": "https://www.lidl.pl/p/lupilu-kombinezon-zimowy-dla-niemowlat-i-malych-dzieci/p100411955",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp31f6e219832043db9e71d40cd1f60f29.png",
+      "price": "59,90 zł",
+      "old_price": "75,90 zł",
+      "lowest_30d": "75,90 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda dziecięca/Moda dla niemowląt dziewczynki (0-2 lata)/Pajacyki",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 21,
+      "savings_pln": 16.0,
+      "deal_score": 42.8,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+Kombinezon+zimowy+dla+niemowl%C4%85t",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "75,90 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "75,90 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 23:11",
+          "price": "59,90 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100412434",
       "title": "LUPILU® Drewniane akcesoria do sklepu",
       "link": "https://www.lidl.pl/p/lupilu-drewniane-akcesoria-do-sklepu/p100412434",
@@ -2563,40 +2503,40 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100395052",
-      "title": "ESMARA® Rękawiczki zimowe",
-      "link": "https://www.lidl.pl/p/esmara-rekawiczki-zimowe/p100395052",
+      "deal_id": "lidl:100412786",
+      "title": "CIEN Trymer do włosów i brody Series 500",
+      "link": "https://www.lidl.pl/p/cien-trymer-do-wlosow-i-brody-series-500/p100412786",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp65dd185d2dde4141970fdd6c55b56329.jpg",
-      "price": "23,99 zł",
-      "old_price": "29,99 zł",
-      "lowest_30d": "29,99 zł",
+      "image_url": "https://www.lidl.pl/assets/gcp67a5e7e92d5347e6986d54cc53745f43.png",
+      "price": "39,99 zł",
+      "old_price": "49,99 zł",
+      "lowest_30d": "49,99 zł",
       "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda damska/Akcesoria/Rękawiczki",
+      "category": "Kategorie/Zdrowie & uroda/Uroda/Pielęgnacja włosów/Maszynki do strzyżenia włosów",
       "store_group": "Spożywcze i markety",
       "discount_pct": 20,
-      "savings_pln": 6.0,
-      "deal_score": 40.3,
+      "savings_pln": 10.0,
+      "deal_score": 40.5,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+R%C4%99kawiczki+zimowe",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CIEN+Trymer+do+w%C5%82os%C3%B3w+brody",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
           "date": "przed promocją",
-          "price": "29,99 zł",
+          "price": "49,99 zł",
           "note": "przed promocją"
         },
         {
           "date": "30 dni przed obniżką",
-          "price": "29,99 zł",
+          "price": "49,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-06 23:11",
-          "price": "23,99 zł",
+          "date": "2026-12-06 04:30",
+          "price": "39,99 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -3805,16 +3745,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 16:15",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 17:14",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 17:14",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -3901,6 +3831,16 @@
         },
         {
           "date": "2026-12-07 02:50",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 02:50",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 03:55",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -3930,16 +3870,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 17:14",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 17:14",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 18:09",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4026,6 +3956,16 @@
         },
         {
           "date": "2026-12-07 02:50",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 03:55",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 03:55",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4185,16 +4125,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 16:15",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 17:14",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 17:14",
           "price": "40 zł",
           "note": "Pepco.pl"
@@ -4281,6 +4211,16 @@
         },
         {
           "date": "2026-12-07 02:50",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 02:50",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 03:55",
           "price": "25 zł",
           "note": "Pepco.pl"
         }
@@ -4310,16 +4250,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 17:14",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 17:14",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 18:09",
           "price": "25 zł",
           "note": "Pepco.pl"
@@ -4406,6 +4336,16 @@
         },
         {
           "date": "2026-12-07 02:50",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 03:55",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 03:55",
           "price": "40 zł",
           "note": "Pepco.pl"
         }
@@ -4558,6 +4498,156 @@
           "date": "2026-12-07 00:11",
           "price": "50zł",
           "note": "Modivo"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/obudowa-dysku-hddssd-25-benfei-sata-iii-6-gbs-usb-cusb-a-uasp-amazon-1410132",
+      "title": "Obudowa dysku HDD/SSD 2,5\" BENFEI SATA III 6 Gb/s, USB-C/USB-A, UASP – Amazon",
+      "link": "https://www.pepper.pl/promocje/obudowa-dysku-hddssd-25-benfei-sata-iii-6-gbs-usb-cusb-a-uasp-amazon-1410132",
+      "published": "Mon, 07 Dec 2026 04:50:24 +0100",
+      "summary": "32,49zł - Amazon.pl Na Amazonie w dobrej cenie obudowa zewnętrzna BENFEI, która pozwala zamienić standardowy dysk HDD lub SSD 2,5 cala w przenośny dysk zewnętrzny. Przydatne rozwiązanie do wykorzystania starszych dysków z laptopów, tworzen…",
+      "image_url": "https://static.pepper.pl/threads/raw/NOVld/1410132_1/re/150x150/qt/55/1410132_1.jpg",
+      "price": "32,49zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Obudowa+dysku+HDD+SSD+BENFEI",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 03:55",
+          "price": "32,49zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/szklany-spryskiwacz-i-dozownik-oleju-cready-2w1-470-ml-dwa-kolory-amazon-1410131",
+      "title": "Szklany spryskiwacz i dozownik oleju CREADY 2w1 470 ml – dwa kolory | Amazon",
+      "link": "https://www.pepper.pl/promocje/szklany-spryskiwacz-i-dozownik-oleju-cready-2w1-470-ml-dwa-kolory-amazon-1410131",
+      "published": "Mon, 07 Dec 2026 04:40:53 +0100",
+      "summary": "12,99zł - Amazon.pl Na Amazonie w cenie 13,99 zł dostępny jest praktyczny szklany dozownik oleju CREADY o pojemności 470 ml. Urządzenie łączy funkcję klasycznego nalewaka oraz spryskiwacza, dzięki czemu pozwala precyzyjnie kontrolować iloś…",
+      "image_url": "https://static.pepper.pl/threads/raw/Aip8b/1410131_1/re/150x150/qt/55/1410131_1.jpg",
+      "price": "12,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Szklany+spryskiwacz+dozownik+oleju+CREADY",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 03:55",
+          "price": "12,99zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/kultowe-skarpetki-sportowe-eono-8-par-za-2320-zl-290-zl-za-pare-amazon-1410130",
+      "title": "Kultowe skarpetki sportowe Eono – 8 par za 23,20 zł (2,90 zł za parę) | Amazon",
+      "link": "https://www.pepper.pl/promocje/kultowe-skarpetki-sportowe-eono-8-par-za-2320-zl-290-zl-za-pare-amazon-1410130",
+      "published": "Mon, 07 Dec 2026 04:39:16 +0100",
+      "summary": "23,20zł - Amazon.pl Na Amazonie w dobrej cenie dostępne są kultowe skarpetki sportowe Eono. Za zestaw 8 par zapłacimy 23,20 zł, co daje zaledwie 2,90 zł za parę. Skarpetki z wysoką zawartością bawełny, oddychającą strukturą siateczkową ora…",
+      "image_url": "https://static.pepper.pl/threads/raw/5Ghsq/1410130_1/re/150x150/qt/55/1410130_1.jpg",
+      "price": "23,20zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Moda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kultowe+skarpetki+sportowe+Eono+par",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 03:55",
+          "price": "23,20zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/akumulatorowa-dmuchawa-do-lb01-2-x-akusilnik-bezszczotkowy-5014eurwersja-z-1-aku-4253eur-1410129",
+      "title": "Akumulatorowa dmuchawa LB01 (2 x aku),silnik bezszczotkowy-50.14€(wersja z 1 aku-42.53€)",
+      "link": "https://www.pepper.pl/promocje/akumulatorowa-dmuchawa-do-lb01-2-x-akusilnik-bezszczotkowy-5014eurwersja-z-1-aku-4253eur-1410129",
+      "published": "Mon, 07 Dec 2026 03:55:45 +0100",
+      "summary": "224zł - AliExpress Najlepiej wychodzi płacąc w € Wersja z jednym akumulatorem,z kodem PLCS03 albo AFPLDS3 -42.53€ ~190zł Silnik:bezszczotkowy silnik kanałowy (64 mm) o wysokim momencie obrotowym Wydajność: Przepływ powietrza 606 m³/h i ciś…",
+      "image_url": "https://static.pepper.pl/threads/raw/vjHbO/1410129_1/re/150x150/qt/55/1410129_1.jpg",
+      "price": "224zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "AliExpress",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Akumulatorowa+dmuchawa+LB01+silnik+bezszczotkowy-",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 03:55",
+          "price": "224zł",
+          "note": "AliExpress"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/vangelis-blade-runner-plyta-winylowa-w-opisie-enya-watermark-6199-oraz-grammatik-swiatla-miasta-6599-1410128",
+      "title": "Vangelis Blade Runner płyta winylowa. W opisie Enya WATERMARK 61,99 oraz Grammatik Światła Miasta 65,99",
+      "link": "https://www.pepper.pl/promocje/vangelis-blade-runner-plyta-winylowa-w-opisie-enya-watermark-6199-oraz-grammatik-swiatla-miasta-6599-1410128",
+      "published": "Mon, 07 Dec 2026 03:52:25 +0100",
+      "summary": "67,99zł - InPost https://inpost.pl/mobile/nimbus?product_id=9ec78f0c-62da-4045-acca-39b659943eb3&offer_id=f6857fde-74d0-450c-82fb-fc6fd873c084 65,99 https://inpost.pl/mobile/nimbus?offer_id=f9935044-17ca-45ca-a28d-6eee107b2e1e 61,99",
+      "image_url": "https://static.pepper.pl/threads/raw/v4v5b/1410128_1/re/150x150/qt/55/1410128_1.jpg",
+      "price": "67,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "InPost",
+      "category": "Kultura i rozrywka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Vangelis+Blade+Runner+p%C5%82yta+winylowa",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 03:55",
+          "price": "67,99zł",
+          "note": "InPost"
         }
       ]
     },
@@ -5222,156 +5312,6 @@
       ]
     },
     {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/soundcore-bezprzewodowe-sluchawki-douszne-liberty-4-pro-anc-czarny-1410092",
-      "title": "soundcore bezprzewodowe słuchawki douszne Liberty 4 Pro, ANC (czarny)",
-      "link": "https://www.pepper.pl/promocje/soundcore-bezprzewodowe-sluchawki-douszne-liberty-4-pro-anc-czarny-1410092",
-      "published": "Mon, 07 Dec 2026 00:38:45 +0100",
-      "summary": "299zł - Amazon.pl Darmowa dostawa z Amazon prime. • Niezrównana redukcja szumów: Słuchawki z redukcją szumów Liberty 4 Pro posiadają 7 czujników - 6 dźwięku i 1 barometryczny ciśnienia - aby wychwytywać niechciany hałas z każdej strony. Ci…",
-      "image_url": "https://static.pepper.pl/threads/raw/kVVwO/1410092_1/re/150x150/qt/55/1410092_1.jpg",
-      "price": "299zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-soundcore+bezprzewodowe+s%C5%82uchawki+douszne+Liberty",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "299zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/anker-prime-ladowarka-usb-c-200-w-stacja-ladowania-gan-200-w-z-6-portami-1410091",
-      "title": "Anker Prime ładowarka USB-C 200 W, stacja ładowania GaN 200 W z 6 portami",
-      "link": "https://www.pepper.pl/promocje/anker-prime-ladowarka-usb-c-200-w-stacja-ladowania-gan-200-w-z-6-portami-1410091",
-      "published": "Mon, 07 Dec 2026 00:37:20 +0100",
-      "summary": "208,05zł - Amazon.pl Darmowa dostawa z Amazon prime. • Niezwykle wydajna stacja ładująca: Ładuj aż sześć urządzeń jednocześnie, oszczędzając czas i energię dzięki potężnej stacji ładującej Anker Prime o mocy 200 W. • Każde złącze USB-C ma…",
-      "image_url": "https://static.pepper.pl/threads/raw/pCM15/1410091_1/re/150x150/qt/55/1410091_1.jpg",
-      "price": "208,05zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Anker+Prime+%C5%82adowarka+USB-C+200",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "208,05zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/workpro-mlot-kowalski-168-kg-mlot-kowalski-z-trzonkiem-z-wlokna-szklanego-trzonek-31-cm-glowica-ze-stali-kutej-ergonomiczny-uchwyt-1410090",
-      "title": "Workpro Młot kowalski 1,68 kg, Młot kowalski z trzonkiem z włókna szklanego, trzonek 31 cm, głowica ze stali kutej, ergonomiczny uchwyt",
-      "link": "https://www.pepper.pl/promocje/workpro-mlot-kowalski-168-kg-mlot-kowalski-z-trzonkiem-z-wlokna-szklanego-trzonek-31-cm-glowica-ze-stali-kutej-ergonomiczny-uchwyt-1410090",
-      "published": "Mon, 07 Dec 2026 00:35:40 +0100",
-      "summary": "59,99zł - Amazon.pl Darmowa dostawa z Amazon prime. • Bardzo wytrzymała głowica młotka: Kuta z wysokiej jakości stali. Powierzchnie uderzeniowe są poddawane obróbce cieplnej i osiągają twardość HRC 50-58, co jest idealne do rozbijania mały…",
-      "image_url": "https://static.pepper.pl/threads/raw/nWdrY/1410090_1/re/150x150/qt/55/1410090_1.jpg",
-      "price": "59,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Workpro+M%C5%82ot+kowalski+68+kg",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "59,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/workpro-mlot-kowalski-168-kg-mlot-kowalski-z-trzonkiem-z-wlokna-szklanego-trzonek-31-cm-glowica-ze-stali-kutej-ergonomiczny-uchwyt-1410089",
-      "title": "Workpro Młot kowalski 1,68 kg, Młot kowalski z trzonkiem z włókna szklanego, trzonek 31 cm, głowica ze stali kutej, ergonomiczny uchwyt",
-      "link": "https://www.pepper.pl/promocje/workpro-mlot-kowalski-168-kg-mlot-kowalski-z-trzonkiem-z-wlokna-szklanego-trzonek-31-cm-glowica-ze-stali-kutej-ergonomiczny-uchwyt-1410089",
-      "published": "Mon, 07 Dec 2026 00:29:39 +0100",
-      "summary": "59,99zł - Amazon.pl Darmowa dostawa z Amazon prime. • Bardzo wytrzymała głowica młotka: Kuta z wysokiej jakości stali. Powierzchnie uderzeniowe są poddawane obróbce cieplnej i osiągają twardość HRC 50-58, co jest idealne do rozbijania mały…",
-      "image_url": "https://static.pepper.pl/threads/raw/0qgb9/1410089_1/re/150x150/qt/55/1410089_1.jpg",
-      "price": "59,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Workpro+M%C5%82ot+kowalski+68+kg",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "59,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/hugo-boss-boss-the-scent-absolute-100ml-perfumy-dla-mezczyzn-1410088",
-      "title": "Hugo Boss Boss The Scent Absolute 100ml perfumy dla mężczyzn",
-      "link": "https://www.pepper.pl/promocje/hugo-boss-boss-the-scent-absolute-100ml-perfumy-dla-mezczyzn-1410088",
-      "published": "Mon, 07 Dec 2026 00:28:11 +0100",
-      "summary": "192,85zł - Notino • Woda perfumowana dla mężczyzn • Zapach ambrowo-owocowy • Nuty imbiru, owoców maninka, korzeni monardy i wetywerii • Perfumiarz: Bruno Jovanovic https://www.fragrantica.pl/perfumy/Hugo-Boss/Boss-The-Scent-Absolute-56295.…",
-      "image_url": "https://static.pepper.pl/threads/raw/mqQKn/1410088_1/re/150x150/qt/55/1410088_1.jpg",
-      "price": "192,85zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Notino",
-      "category": "Zdrowie i uroda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Hugo+Boss+Boss+The+Scent",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "192,85zł",
-          "note": "Notino"
-        }
-      ]
-    },
-    {
       "source": "ŁowcyChin.pl",
       "deal_id": "https://www.lowcychin.pl/?p=201399",
       "title": "Odkurzacz na mokro ILIFE W90 Pro z Polski za $92.01 / ~385zł",
@@ -5668,51 +5608,6 @@
           "date": "2026-12-07 00:11",
           "price": "$31.75",
           "note": "Aliexpress.com"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100413321",
-      "title": "LIVARNO® Pościel z mikrowłókna satynowego, 160 x 200 cm",
-      "link": "https://www.lidl.pl/p/livarno-posciel-z-mikrowlokna-satynowego-160-x-200-cm/p100413321",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp63f9b67afead444d8455676e215d3303.png",
-      "price": "38,99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Urządzanie/Sypialnia/Pościele/Pościel z mikrowłókna",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+Po%C5%9Bciel+mikrow%C5%82%C3%B3kna+satynowego+160",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "36,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "36,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-03 00:45",
-          "price": "26,99 zł",
-          "note": "Lidl.pl"
-        },
-        {
-          "date": "2026-12-06 23:11",
-          "price": "38,99 zł",
-          "note": "Lidl.pl"
         }
       ]
     },
