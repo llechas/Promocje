@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 01:50",
+  "updated_at": "2026-12-07 02:50",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -1150,16 +1150,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 12:12",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 13:30",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-06 13:30",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
@@ -1246,6 +1236,16 @@
         },
         {
           "date": "2026-12-07 01:50",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-07 01:50",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-07 02:50",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1315,16 +1315,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 13:30",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 13:30",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-06 14:23",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
@@ -1411,6 +1401,16 @@
         },
         {
           "date": "2026-12-07 01:50",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-07 02:50",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-07 02:50",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
         }
@@ -2042,46 +2042,6 @@
       ]
     },
     {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100412440",
-      "title": "SILVERCREST® Młynek do kawy, 180 W",
-      "link": "https://www.lidl.pl/p/silvercrest-mlynek-do-kawy-180-w/p100412440",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpf14f4f95b9c143029346ecc9027b0106.png",
-      "price": "29,99 zł",
-      "old_price": "39,99 zł",
-      "lowest_30d": "39,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Kawa & więcej/Akcesoria do kawy/Młynki do kawy",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 25,
-      "savings_pln": 10.0,
-      "deal_score": 50.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+M%C5%82ynek+do+kawy+180",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "39,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "39,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-04 23:46",
-          "price": "29,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/boczek-rolowany-pieczony-36140002.html",
       "title": "Aldi: Boczek rolowany pieczony",
@@ -2637,6 +2597,61 @@
         {
           "date": "2026-12-06 23:11",
           "price": "23,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100414081",
+      "title": "NIKE Koszulka męska Park",
+      "link": "https://www.lidl.pl/p/nike-koszulka-meska-park/p100414081",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpbd286f75313242408858346e85d6eeb1.png",
+      "price": "57,77 zł",
+      "old_price": "69,99 zł",
+      "lowest_30d": "69,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda męska/Odzież sportowa/Sportowe T-Shirty & topy",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 17,
+      "savings_pln": 12.22,
+      "deal_score": 34.61,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-NIKE+Koszulka+m%C4%99ska+Park",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "69,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "69,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-01 05:40",
+          "price": "54,90 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-01 08:03",
+          "price": "55,35 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-02 06:35",
+          "price": "54,90 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-07 02:50",
+          "price": "57,77 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -3790,16 +3805,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 15:13",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 16:15",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 16:15",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -3886,6 +3891,16 @@
         },
         {
           "date": "2026-12-07 01:50",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 01:50",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 02:50",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -3915,16 +3930,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 16:15",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 16:15",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 17:14",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4011,6 +4016,16 @@
         },
         {
           "date": "2026-12-07 01:50",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 02:50",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 02:50",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4170,16 +4185,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 15:13",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 16:15",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 16:15",
           "price": "40 zł",
           "note": "Pepco.pl"
@@ -4266,6 +4271,16 @@
         },
         {
           "date": "2026-12-07 01:50",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 01:50",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 02:50",
           "price": "25 zł",
           "note": "Pepco.pl"
         }
@@ -4295,16 +4310,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 16:15",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 16:15",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 17:14",
           "price": "25 zł",
           "note": "Pepco.pl"
@@ -4391,6 +4396,16 @@
         },
         {
           "date": "2026-12-07 01:50",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 02:50",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 02:50",
           "price": "40 zł",
           "note": "Pepco.pl"
         }
@@ -4548,31 +4563,181 @@
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/kocham-skakac-30zl-rabatu-za-455-incoinow-skakanie-130-minut-lub-150zl-rabatu-za-1500-incoinow-urodziny-z-pakietem-premium-1410083",
-      "title": "Kocham Skakać - 30zł rabatu za 455 InCoinów (skakanie 130 minut) lub 150zł rabatu za 1500 InCoinów (Urodziny z pakietem premium)",
-      "link": "https://www.pepper.pl/promocje/kocham-skakac-30zl-rabatu-za-455-incoinow-skakanie-130-minut-lub-150zl-rabatu-za-1500-incoinow-urodziny-z-pakietem-premium-1410083",
-      "published": "Mon, 07 Dec 2026 00:22:10 +0100",
-      "summary": "Z reguły ciężko jest zużyć InCoiny na coś sensownego - może czasem na zniżkę w Decathlon czy zniżkę na nadanie czegoś paczkomatem. Dziś jednak, przez przypadek, szukając zniżek na bilet do Kocham Skakać w Warszawie, trafiłem na opcję wymia…",
-      "image_url": "https://static.pepper.pl/threads/raw/MS0Ch/1410083_1/re/150x150/qt/55/1410083_1.jpg",
-      "price": "30zł",
+      "deal_id": "https://www.pepper.pl/promocje/finish-kapsulki-do-zmywarki-ultimate-plus-powerball-lemon-xxl-120-sztuk-064-zlszt-1410127",
+      "title": "Finish Kapsułki do zmywarki Ultimate Plus Powerball lemon XXL 120 sztuk 0,64 zł/szt.",
+      "link": "https://www.pepper.pl/promocje/finish-kapsulki-do-zmywarki-ultimate-plus-powerball-lemon-xxl-120-sztuk-064-zlszt-1410127",
+      "published": "Mon, 07 Dec 2026 03:38:28 +0100",
+      "summary": "77,37zł - Allegro Darmowa dostawa dla posiadaczy Allegro Smart",
+      "image_url": "https://static.pepper.pl/threads/raw/84x6C/1410127_1/re/150x150/qt/55/1410127_1.jpg",
+      "price": "77,37zł",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "",
-      "category": "Rodzina i dzieci",
+      "merchant": "Allegro",
+      "category": "Artykuły spożywcze",
       "store_group": "Elektronika i okazje",
       "discount_pct": 0,
-      "savings_pln": 30.0,
-      "deal_score": 1.5,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kocham+Skaka%C4%87+455+InCoin%C3%B3w+lub",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Finish+Kapsu%C5%82ki+do+zmywarki+Ultimate",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-07 00:11",
-          "price": "30zł",
+          "date": "2026-12-07 02:50",
+          "price": "77,37zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/wilczy-szaniec-sekrety-tajnej-kwatery-hitlera-na-mazurach-e-book-felix-bohr-1410126",
+      "title": "Wilczy Szaniec. Sekrety tajnej kwatery Hitlera na Mazurach (e-book) Felix Bohr",
+      "link": "https://www.pepper.pl/promocje/wilczy-szaniec-sekrety-tajnej-kwatery-hitlera-na-mazurach-e-book-felix-bohr-1410126",
+      "published": "Mon, 07 Dec 2026 03:34:21 +0100",
+      "summary": "12,90zł - Świat Książki Poznaj kulisy funkcjonowania legendarnej kwatery Hitlera, w której ważyły się losy Europy. W czasie II wojny światowej w odciętym od świata kompleksie leśnym pod Kętrzynem znajdowało się jedno z kluczowych nazistows…",
+      "image_url": "https://static.pepper.pl/threads/raw/iZHZA/1410126_1/re/150x150/qt/55/1410126_1.jpg",
+      "price": "12,90zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Świat Książki",
+      "category": "Kultura i rozrywka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wilczy+Szaniec+Sekrety+tajnej+kwatery",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 02:50",
+          "price": "12,90zł",
+          "note": "Świat Książki"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/lotniczka-opowiesc-o-janinie-lewandowskiej-jedynej-kobiecie-zamordowanej-w-katyniu-ebook-1410125",
+      "title": "Lotniczka Opowieść o Janinie Lewandowskiej, jedynej kobiecie zamordowanej w Katyniu ebook",
+      "link": "https://www.pepper.pl/promocje/lotniczka-opowiesc-o-janinie-lewandowskiej-jedynej-kobiecie-zamordowanej-w-katyniu-ebook-1410125",
+      "published": "Mon, 07 Dec 2026 03:32:19 +0100",
+      "summary": "10zł - Publio Oparta na faktach historia Janiny Lewandowskiej – jedynej kobiety zamordowanej w Katyniu. Przez lata los córki generała Józefa Dowbor-Muśnickiego obrastał w mity, uproszczenia i półprawdy. Agata Puścikowska sięga do dokumentó…",
+      "image_url": "https://static.pepper.pl/threads/raw/E3wi8/1410125_1/re/150x150/qt/55/1410125_1.jpg",
+      "price": "10zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Publio",
+      "category": "Kultura i rozrywka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lotniczka+Opowie%C5%9B%C4%87+Janinie+Lewandowskiej+jedynej",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 02:50",
+          "price": "10zł",
+          "note": "Publio"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/mg-cyberster-510-hp-77-kwh-32s-0-100-kmh-2026-1410124",
+      "title": "MG CYBERSTER 510 HP 77 kWh 3,2s 0-100 km/h 2026",
+      "link": "https://www.pepper.pl/promocje/mg-cyberster-510-hp-77-kwh-32s-0-100-kmh-2026-1410124",
+      "published": "Mon, 07 Dec 2026 03:27:08 +0100",
+      "summary": "279 900zł MG Cyberster to dwuosobowy, w pełni elektryczny samochód sportowy typu roadster, wyposażony w elektrycznie składany dach materiałowy oraz charakterystyczne drzwi otwierane do góry. Samochód występuje w dwóch wersjach napędowych:…",
+      "image_url": "https://static.pepper.pl/threads/raw/7xuZf/1410124_1/re/150x150/qt/55/1410124_1.jpg",
+      "price": "279 900zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Motoryzacja",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+CYBERSTER+510+HP+77",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 02:50",
+          "price": "279 900zł",
           "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/honda-hrv-15-hybryda-ehev-135-km-automat-2027-1410123",
+      "title": "Honda HRV 1,5 hybryda eHEV 135 KM automat. 2027",
+      "link": "https://www.pepper.pl/promocje/honda-hrv-15-hybryda-ehev-135-km-automat-2027-1410123",
+      "published": "Mon, 07 Dec 2026 03:19:16 +0100",
+      "summary": "120 400zł Honda HR-V 2027 to nowoczesny SUV wyposażony w hybrydowy układ napędowy 1.5 i-MMD e:HEV o pojemności skokowej 1498 cm³. Silnik spalinowy jest czterocylindrową jednostką benzynową o mocy 107 KM przy 6400 obr./min i maksymalnym mom…",
+      "image_url": "https://static.pepper.pl/threads/raw/eU3Iw/1410123_1/re/150x150/qt/55/1410123_1.jpg",
+      "price": "120 400zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Motoryzacja",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Honda+HRV+hybryda+eHEV+135",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 02:50",
+          "price": "120 400zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/anker-kabel-usb-c-240w-18-m-pleciony-certyfikat-usb-if-1410121",
+      "title": "Anker kabel USB-C 240W 1,8 m pleciony, certyfikat USB-IF",
+      "link": "https://www.pepper.pl/promocje/anker-kabel-usb-c-240w-18-m-pleciony-certyfikat-usb-if-1410121",
+      "published": "Mon, 07 Dec 2026 03:10:01 +0100",
+      "summary": "21,99zł - Amazon.pl Kabel firmy Anker typu USB-C - USB-C o długości 1,8 m. Maks. 240W. Certyfikat USB-IF. Przesył danych 480Mbps (USB 2.0). Bezpłatna dostawa z Prime (lub przy zamówieniach powyżej 65 zł). Informacje o tym produkcie Ładowan…",
+      "image_url": "https://static.pepper.pl/threads/raw/iIF2Y/1410121_1/re/150x150/qt/55/1410121_1.jpg",
+      "price": "21,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Anker+kabel+USB-C+240W+pleciony",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 02:50",
+          "price": "21,99zł",
+          "note": "Amazon.pl"
         }
       ]
     },
@@ -5203,156 +5368,6 @@
           "date": "2026-12-07 00:11",
           "price": "192,85zł",
           "note": "Notino"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/ladowarka-anker-nano-100w-biala-gan-kabel-usb-c-18-m-dostawa-na-1612-1410085",
-      "title": "Ładowarka Anker Nano 100w biała GaN + kabel USB-C 1,8 m (dostawa na 16.12)",
-      "link": "https://www.pepper.pl/promocje/ladowarka-anker-nano-100w-biala-gan-kabel-usb-c-18-m-dostawa-na-1612-1410085",
-      "published": "Mon, 07 Dec 2026 00:26:33 +0100",
-      "summary": "75,04zł - Amazon.pl Ponownie dostępna - oferta wyprzedała się na BF, teraz trzeba czekać tydzień na dostawę. Anker Nano Charger 100W – ładowarka USB-C z kablem Podstawowe informacje Producent: Anker Model: A2679 Seria: Anker Nano Moc maksy…",
-      "image_url": "https://static.pepper.pl/threads/raw/pJ874/1410085_1/re/150x150/qt/55/1410085_1.jpg",
-      "price": "75,04zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-%C5%81adowarka+Anker+Nano+100w+bia%C5%82a",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "75,04zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/yngwie-malmsteen-hell-or-high-water-czerwony-winyl-1lp-1410086",
-      "title": "Yngwie Malmsteen - Hell or High Water (czerwony winyl 1LP)",
-      "link": "https://www.pepper.pl/promocje/yngwie-malmsteen-hell-or-high-water-czerwony-winyl-1lp-1410086",
-      "published": "Mon, 07 Dec 2026 00:26:32 +0100",
-      "summary": "119,21zł - Amazon.pl Mistrz powraca. Oto najnowszy album Yngwiego, wydany zaledwie niecały miesiąc temu. Na Amazonie od ręki dostępne 6 sztuk, a będzie więcej. Kolejna najlepsza z Allegro. Krążek utrzymany jest w typowym dla artysty neokla…",
-      "image_url": "https://static.pepper.pl/threads/raw/OvG85/1410086_1/re/150x150/qt/55/1410086_1.jpg",
-      "price": "119,21zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Kultura i rozrywka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Yngwie+Malmsteen+Hell+or+High",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "119,21zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/ikea-kod-rabatowy-75zl-przy-250-1410084",
-      "title": "Ikea Kod rabatowy 75zł przy 250",
-      "link": "https://www.pepper.pl/promocje/ikea-kod-rabatowy-75zl-przy-250-1410084",
-      "published": "Mon, 07 Dec 2026 00:25:23 +0100",
-      "summary": "75zł Dostałem na maila kod rabatowy 75 zł przy zakupach na kwotę 250 zł . W weekend wykorzystałem 50zl przy 150 zł \"Mamy nadzieję, że Twoje ostatnie zakupy były udane, ale to nie koniec niespodzianek, bo przygotowaliśmy dla Ciebie kolejny…",
-      "image_url": "https://static.pepper.pl/threads/raw/H1lii/1410084_1/re/150x150/qt/55/1410084_1.jpg",
-      "price": "75zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ikea+Kod+przy+250",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "75zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/silvercrest-akumulator-24-v-4-ah-sa-24-40-a1-1410082",
-      "title": "SILVERCREST Akumulator 24 V / 4 Ah SA 24 4.0 A1",
-      "link": "https://www.pepper.pl/promocje/silvercrest-akumulator-24-v-4-ah-sa-24-40-a1-1410082",
-      "published": "Mon, 07 Dec 2026 00:19:46 +0100",
-      "summary": "87,20zł - Lidl • Napięcie: 24 V • Pojemność: 4 Ah SILVERCREST® Akumulator 24 V / 4 Ah SA 24 4.0 A1",
-      "image_url": "https://static.pepper.pl/threads/raw/N6T3o/1410082_1/re/150x150/qt/55/1410082_1.jpg",
-      "price": "87,20zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Akumulator+24+Ah+SA",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "87,20zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/lego-icons-10333-wladca-pierscieni-barad-dur-1410081",
-      "title": "LEGO Icons 10333 Władca pierścieni: Barad-dûr",
-      "link": "https://www.pepper.pl/promocje/lego-icons-10333-wladca-pierscieni-barad-dur-1410081",
-      "published": "Mon, 07 Dec 2026 00:18:51 +0100",
-      "summary": "1 741,94zł - Amazon.de Filmowa dekoracja do domu lub biura Cena w EUR: 391,73 Cena katalogowa: 1999.99 zł Procent ceny katalogowej: 87% Liczba elementów: 5471 / Minifigurki: 0 Cena za element: 0.32 zł Rok wydania: 2024 / Wiek: 18+ Model LE…",
-      "image_url": "https://static.pepper.pl/threads/raw/YH8Kp/1410081_1/re/150x150/qt/55/1410081_1.jpg",
-      "price": "1 741,94zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.de",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LEGO+Icons+10333+W%C5%82adca+pier%C5%9Bcieni",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "1 741,94zł",
-          "note": "Amazon.de"
         }
       ]
     },
@@ -7083,30 +7098,6 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000438424",
-      "title": "MG HOME",
-      "link": "https://home.biedronka.pl/mg-home-zestaw-garnkow-mg-home-verso-10-elementow-z-wkladem-do-gotowania-na-parze-000000000000438424.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw859a41be/images/hi-res/438424_9.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000822437",
       "title": "DREAME",
       "link": "https://home.biedronka.pl/dreame-robot-sprzatajacy-dreame-l40s-pro-ultra-z-funkcja-mopowania-i-samoczyszczenia-bialy-000000000000822437.html",
@@ -7124,6 +7115,30 @@
       "deal_score": 0.0,
       "is_leaflet": false,
       "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000438424",
+      "title": "MG HOME",
+      "link": "https://home.biedronka.pl/mg-home-zestaw-garnkow-mg-home-verso-10-elementow-z-wkladem-do-gotowania-na-parze-000000000000438424.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw859a41be/images/hi-res/438424_9.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7179,12 +7194,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000822418",
-      "title": "NAC",
-      "link": "https://home.biedronka.pl/nac-regal-warsztatowy-180-x-90-x-40-cm-nac-czarny-000000000000822418.html",
+      "deal_id": "biedronka-home:000000000000759107",
+      "title": "SAM COOK",
+      "link": "https://home.biedronka.pl/sam-cook-termorobot-wi-fi-sam-cook-psc-11%2fb1-1400-w-z-akcesoriami-000000000000759107.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw872d413d/images/hi-res/822418_8.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw9ddd29ea/images/hi-res/759107_99996.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7195,7 +7210,31 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-NAC",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SAM+COOK",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000559937",
+      "title": "GREENOTE",
+      "link": "https://home.biedronka.pl/greenote-odkurzacz-pionowy-greenote-gsc50-bezprzewodowy-23-kpa-szary-000000000000559937.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw6245a87c/images/hi-res/559937_9.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-GREENOTE",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7227,12 +7266,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000672624",
+      "deal_id": "biedronka-home:000000000000594639",
       "title": "DREAME",
-      "link": "https://home.biedronka.pl/dreame-robot-sprzatajacy-dreame-l10s-pro-ultra-pureheat-z-funkcja-mopowania-i-samoczyszczenia-bialy-000000000000672624.html",
+      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-dreame-u10-bezprzewodowy-19-kpa-z-akcesoriami-000000000000594639.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwbb841feb/images/hi-res/672624_99995.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw8f06f3a9/images/hi-res/594639_9.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7244,6 +7283,78 @@
       "deal_score": 0.0,
       "is_leaflet": false,
       "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000973141",
+      "title": "CHODZIEŻ",
+      "link": "https://home.biedronka.pl/chodziez-zestaw-obiadowy-z-porcelany-na-6-osob-chodziez-maria-teresa-18-elementow-bialy-000000000000973141.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw4c177888/images/hi-res/973141_92.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CHODZIE%C5%BB",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000582414",
+      "title": "PRIME3",
+      "link": "https://home.biedronka.pl/prime3-robot-planetarny-prime3-ssm61-2000-w-5-l-3-koncowki-000000000000582414.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw10e1c058/images/hi-res/582414_8.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PRIME3",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000822418",
+      "title": "NAC",
+      "link": "https://home.biedronka.pl/nac-regal-warsztatowy-180-x-90-x-40-cm-nac-czarny-000000000000822418.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw872d413d/images/hi-res/822418_8.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-NAC",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7299,84 +7410,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000759107",
-      "title": "SAM COOK",
-      "link": "https://home.biedronka.pl/sam-cook-termorobot-wi-fi-sam-cook-psc-11%2fb1-1400-w-z-akcesoriami-000000000000759107.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw9ddd29ea/images/hi-res/759107_99996.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SAM+COOK",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000973141",
-      "title": "CHODZIEŻ",
-      "link": "https://home.biedronka.pl/chodziez-zestaw-obiadowy-z-porcelany-na-6-osob-chodziez-maria-teresa-18-elementow-bialy-000000000000973141.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw4c177888/images/hi-res/973141_92.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CHODZIE%C5%BB",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000597722",
-      "title": "HOFFEN EXPERT",
-      "link": "https://home.biedronka.pl/hoffen-expert-air-fryer-frytkownica-dwukomorowa-hoffen-expert-2400-w-35-l-i-6-l-czarna-000000000000597722.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwaee494e1/images/hi-res/597722_5MOOD.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN+EXPERT",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000594639",
+      "deal_id": "biedronka-home:000000000000672624",
       "title": "DREAME",
-      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-dreame-u10-bezprzewodowy-19-kpa-z-akcesoriami-000000000000594639.html",
+      "link": "https://home.biedronka.pl/dreame-robot-sprzatajacy-dreame-l10s-pro-ultra-pureheat-z-funkcja-mopowania-i-samoczyszczenia-bialy-000000000000672624.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw8f06f3a9/images/hi-res/594639_9.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwbb841feb/images/hi-res/672624_99995.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7395,12 +7434,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000559937",
-      "title": "GREENOTE",
-      "link": "https://home.biedronka.pl/greenote-odkurzacz-pionowy-greenote-gsc50-bezprzewodowy-23-kpa-szary-000000000000559937.html",
+      "deal_id": "biedronka-home:000000000000600595",
+      "title": "HOFFEN EXPERT",
+      "link": "https://home.biedronka.pl/hoffen-expert-suszarka-do-wlosow-z-jonizacja-hoffen-expert-1600-w-fioletowa-000000000000600595.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw6245a87c/images/hi-res/559937_9.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwc1bfae93/images/hi-res/600595_92.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7411,7 +7450,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-GREENOTE",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN+EXPERT",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7443,36 +7482,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000687516",
-      "title": "AMW",
-      "link": "https://home.biedronka.pl/amw-koldra-puchowa-160-x-200-cm-amw-kacze-puch-i-pierze-rozowa-000000000000687516.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwb5aca053/images/hi-res/687516_6MOOD2.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-AMW",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000600595",
+      "deal_id": "biedronka-home:000000000000600597",
       "title": "HOFFEN EXPERT",
-      "link": "https://home.biedronka.pl/hoffen-expert-suszarka-do-wlosow-z-jonizacja-hoffen-expert-1600-w-fioletowa-000000000000600595.html",
+      "link": "https://home.biedronka.pl/hoffen-expert-szczotka-do-wlosow-hoffen-expert-jonizujaca-z-mikropradami-ems-i-masazem-fioletowa-000000000000600597.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwc1bfae93/images/hi-res/600595_92.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw1e4bcbce/images/hi-res/600597_8.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7515,12 +7530,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000600597",
-      "title": "HOFFEN EXPERT",
-      "link": "https://home.biedronka.pl/hoffen-expert-szczotka-do-wlosow-hoffen-expert-jonizujaca-z-mikropradami-ems-i-masazem-fioletowa-000000000000600597.html",
+      "deal_id": "biedronka-home:000000000000687516",
+      "title": "AMW",
+      "link": "https://home.biedronka.pl/amw-koldra-puchowa-160-x-200-cm-amw-kacze-puch-i-pierze-rozowa-000000000000687516.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw1e4bcbce/images/hi-res/600597_8.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwb5aca053/images/hi-res/687516_6MOOD2.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7531,103 +7546,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN+EXPERT",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000817964",
-      "title": "PHILIPS",
-      "link": "https://home.biedronka.pl/philips-ekspres-cisnieniowy-automatyczny-philips-ep2223%2f40-15-barow-1500-w-bialy-000000000000817964.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw7cba20fc/images/hi-res/817964_4ZOOM.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PHILIPS",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000582414",
-      "title": "PRIME3",
-      "link": "https://home.biedronka.pl/prime3-robot-planetarny-prime3-ssm61-2000-w-5-l-3-koncowki-000000000000582414.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw10e1c058/images/hi-res/582414_8.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PRIME3",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000582107",
-      "title": "IBOX",
-      "link": "https://home.biedronka.pl/ibox-alkomat-elektrochemiczny-ibox-hr01-000000000000582107.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwe88ae864/images/hi-res/582107_4ZOOM.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-IBOX",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000764589",
-      "title": "DREAME",
-      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-dreame-r20-ultra-24-kpa-z-akcesoriami-000000000000764589.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwea1512ad/images/hi-res/764589_9994.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-AMW",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7659,12 +7578,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000719881",
-      "title": "AMBITION",
-      "link": "https://home.biedronka.pl/ambition-zestaw-obiadowy-ambition-verge-na-6-osob-18-elementow-bialy-000000000000719881.html",
+      "deal_id": "biedronka-home:000000000000748419",
+      "title": "HOFFEN",
+      "link": "https://home.biedronka.pl/hoffen-blender-reczny-3-w-1-hoffen-expert-z-wyswietlaczem-1000-w-czarny-000000000000748419.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw8044ff14/images/hi-res/719881_7.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwb2dcba7a/images/hi-res/748419_6MOOD2.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7675,7 +7594,79 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-AMBITION",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000597722",
+      "title": "HOFFEN EXPERT",
+      "link": "https://home.biedronka.pl/hoffen-expert-air-fryer-frytkownica-dwukomorowa-hoffen-expert-2400-w-35-l-i-6-l-czarna-000000000000597722.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwaee494e1/images/hi-res/597722_5MOOD.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN+EXPERT",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000764589",
+      "title": "DREAME",
+      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-dreame-r20-ultra-24-kpa-z-akcesoriami-000000000000764589.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwea1512ad/images/hi-res/764589_9994.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000817964",
+      "title": "PHILIPS",
+      "link": "https://home.biedronka.pl/philips-ekspres-cisnieniowy-automatyczny-philips-ep2223%2f40-15-barow-1500-w-bialy-000000000000817964.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw7cba20fc/images/hi-res/817964_4ZOOM.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PHILIPS",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7755,12 +7746,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000412359",
-      "title": "VILEDA",
-      "link": "https://home.biedronka.pl/vileda-mop-parowy-vileda-steam-plus-1550-w-czarny-000000000000412359.html",
+      "deal_id": "biedronka-home:000000000000676586",
+      "title": "HUSLOG",
+      "link": "https://home.biedronka.pl/huslog-maszynka-do-mielenia-miesa-huslog-1200-w-000000000000676586.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw3b820099/images/hi-res/412359_92.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw8ef248d8/images/hi-res/676586_5MOOD.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7771,7 +7762,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-VILEDA",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HUSLOG",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7779,12 +7770,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000748419",
-      "title": "HOFFEN",
-      "link": "https://home.biedronka.pl/hoffen-blender-reczny-3-w-1-hoffen-expert-z-wyswietlaczem-1000-w-czarny-000000000000748419.html",
+      "deal_id": "biedronka-home:000000000000822959",
+      "title": "SCANDIC",
+      "link": "https://home.biedronka.pl/scandic-posciel-bawelniana-160-x-200-cm-scandic-swiateczny-motyw-czerwona-000000000000822959.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwb2dcba7a/images/hi-res/748419_6MOOD2.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw597e472d/images/hi-res/822959_3SIDE.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7795,7 +7786,31 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SCANDIC",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000764831",
+      "title": "DREAME",
+      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-mopujacy-dreame-g12-pro-25-kpa-z-funkcja-samoczyszczenia-i-suszenia-000000000000764831.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw8672712c/images/hi-res/764831_996.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
