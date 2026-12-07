@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 00:11",
+  "updated_at": "2026-12-07 01:50",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -28,6 +28,36 @@
           "date": "2026-12-06 23:11",
           "price": "29,99 zł",
           "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/hyperx-omen-15-gb0096nwx-153-180hz-r5-240-16gb-ram-512gb-dysk-ssd-rtx5050-1410113",
+      "title": "55W karta graficzna! Ram w 1 kości! HyperX OMEN 15-gb0096nwx 15,3\" 180Hz R5 240 16GB RAM 512GB Dysk SSD RTX5050",
+      "link": "https://www.pepper.pl/promocje/hyperx-omen-15-gb0096nwx-153-180hz-r5-240-16gb-ram-512gb-dysk-ssd-rtx5050-1410113",
+      "published": "Mon, 07 Dec 2026 01:40:59 +0100",
+      "summary": "3 599zł - RTV Euro AGD Laptop gamingowy HyperX OMEN 15-gb0096nwx 15,3\" 180Hz R5 240 16GB RAM 512GB Dysk SSD RTX5050 DLSS4 Czarny Bez ładowarki ale za to słuchawki za 1zł. Chyba możliwość 3 raty gratis.",
+      "image_url": "https://static.pepper.pl/threads/raw/HMZo9/1410113_1/re/150x150/qt/55/1410113_1.jpg",
+      "price": "3 599zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "RTV Euro AGD",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 100,
+      "savings_pln": 0.0,
+      "deal_score": 200.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-55W+karta+graficzna+Ram+ko%C5%9Bci",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 01:50",
+          "price": "3 599zł",
+          "note": "RTV Euro AGD"
         }
       ]
     },
@@ -67,6 +97,46 @@
         {
           "date": "2026-12-06 04:30",
           "price": "329 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100409183",
+      "title": "SILVERCREST® Zgrzewarka próżniowa SVEB 160 C4",
+      "link": "https://www.lidl.pl/p/silvercrest-zgrzewarka-prozniowa-sveb-160-c4/p100409183",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp0a6d38c9ca0e488c8ad530bddd1eb7da.png",
+      "price": "99 zł",
+      "old_price": "198 zł",
+      "lowest_30d": "198 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Zgrzewarki próżniowe & folie",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 50,
+      "savings_pln": 99.0,
+      "deal_score": 104.95,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Zgrzewarka+pr%C3%B3%C5%BCniowa+SVEB+160",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "198 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "198 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-04 23:46",
+          "price": "99 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -358,46 +428,6 @@
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:2091371",
-      "title": "Guess woda toaletowa dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Guess-Seductive-Red-woda-toaletowa-dla-kobiet-75-ml,2091371,13267",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 104,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2091371_360_350_1782419189.webp",
-      "price": "87,99 zł",
-      "old_price": "154,99 zł",
-      "lowest_30d": "104,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody toaletowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 43,
-      "savings_pln": 67.0,
-      "deal_score": 89.35,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Guess+woda+toaletowa+dla+kobiet",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "154,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "104,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-06 19:26",
-          "price": "87,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
       "deal_id": "rossmann:2076966",
       "title": "Lattafa woda perfumowana dla kobiet",
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Lattafa-Yara-Tous-woda-perfumowana-dla-kobiet-100-ml,2076966,13266",
@@ -564,6 +594,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "89,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "64,99 zł",
@@ -893,41 +928,6 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100395096",
-      "title": "SILVERCREST® Opiekacz do kanapek typu panini »SPM 2000 E2«",
-      "link": "https://www.lidl.pl/p/silvercrest-opiekacz-do-kanapek-typu-panini-spm-2000-e2/p100395096",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpd6dab6aaa6814716bfe0fb6efb266ba4.jpg",
-      "price": "129 zł",
-      "old_price": "199 zł",
-      "lowest_30d": "199 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Grille kontaktowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 35,
-      "savings_pln": 70.0,
-      "deal_score": 73.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Opiekacz+do+kanapek+typu",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "30 dni przed obniżką",
-          "price": "199 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-07 00:11",
-          "price": "129 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100407848",
       "title": "SILVERCREST® Odkurzacz piorący SPR 450 A1",
       "link": "https://www.lidl.pl/p/silvercrest-odkurzacz-pioracy-spr-450-a1/p100407848",
@@ -949,6 +949,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "259 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "259 zł",
@@ -1145,16 +1150,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 11:16",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 12:12",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-06 12:12",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
@@ -1243,6 +1238,16 @@
           "date": "2026-12-07 00:11",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-07 00:11",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-07 01:50",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -1269,6 +1274,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "199,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "139,99 zł",
@@ -1305,16 +1315,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 12:12",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-06 12:12",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-06 13:30",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
@@ -1401,6 +1401,16 @@
         },
         {
           "date": "2026-12-07 00:11",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-07 01:50",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-07 01:50",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1872,6 +1882,46 @@
       ]
     },
     {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2141446",
+      "title": "Sence maska w płachcie, odżywcza",
+      "link": "https://www.rossmann.pl/Produkt/Maseczki/Sence-The-Christmas-Treats-maska-w-plachcie-odzywcza-20-ml,2141446,13053",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 5,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2141446_360_350_1787296472.webp",
+      "price": "4,99 zł",
+      "old_price": "6,99 zł",
+      "lowest_30d": "5,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Pielęgnacja i higiena-Twarz-Pielęgnacja twarzy-Maseczki",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 29,
+      "savings_pln": 2.0,
+      "deal_score": 58.1,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Sence+maska+p%C5%82achcie+od%C5%BCywcza",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "6,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "5,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 04:30",
+          "price": "4,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100412921",
       "title": "LUPILU® Płyty budowlane, zestaw 6 szt.",
@@ -2306,6 +2356,16 @@
         },
         {
           "date": "2026-12-06 23:11",
+          "price": "69,90 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-07 00:11",
+          "price": "69,90zł",
+          "note": "Lidl"
+        },
+        {
+          "date": "2026-12-07 01:50",
           "price": "69,90 zł",
           "note": "Lidl.pl"
         }
@@ -3730,16 +3790,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 14:23",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 15:13",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 15:13",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -3826,6 +3876,16 @@
         },
         {
           "date": "2026-12-07 00:11",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 00:11",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 01:50",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -3855,16 +3915,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 15:13",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 15:13",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 16:15",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -3951,6 +4001,16 @@
         },
         {
           "date": "2026-12-07 00:11",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 01:50",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 01:50",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4110,16 +4170,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 14:23",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 15:13",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 15:13",
           "price": "40 zł",
           "note": "Pepco.pl"
@@ -4206,6 +4256,16 @@
         },
         {
           "date": "2026-12-07 00:11",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 00:11",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 01:50",
           "price": "25 zł",
           "note": "Pepco.pl"
         }
@@ -4235,16 +4295,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-06 15:13",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-06 15:13",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-06 16:15",
           "price": "25 zł",
           "note": "Pepco.pl"
@@ -4331,6 +4381,16 @@
         },
         {
           "date": "2026-12-07 00:11",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 01:50",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-07 01:50",
           "price": "40 zł",
           "note": "Pepco.pl"
         }
@@ -4518,6 +4578,276 @@
     },
     {
       "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/6-par-trwalych-porzadnych-skarpet-z-grubszym-spodem-i-oddychajacym-wierzchem-1410119",
+      "title": "6 par trwałych, porządnych skarpet z grubszym spodem i oddychajacym wierzchem",
+      "link": "https://www.pepper.pl/promocje/6-par-trwalych-porzadnych-skarpet-z-grubszym-spodem-i-oddychajacym-wierzchem-1410119",
+      "published": "Mon, 07 Dec 2026 02:12:31 +0100",
+      "summary": "19,99zł - Amazon.pl Bardzo fajne skarpety w obniżonej cenie. Użytkuję 2 komplety od wielu, wielu miesięcy i muszę przyznać, że są bardzo wygodne i ponadprzeciętnie trwałe. Inne \"tanie, a dobre\" (np. CAT, Lee Cooper) dawno się po takim czas…",
+      "image_url": "https://static.pepper.pl/threads/raw/Cy9ft/1410119_1/re/150x150/qt/55/1410119_1.jpg",
+      "price": "19,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Moda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-par+trwa%C5%82ych+porz%C4%85dnych+skarpet+grubszym",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 01:50",
+          "price": "19,99zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/gearelec-8-kw-nagrzewnica-postojowa-diesel-1224-v-z-aplikacja-pilot-4230eur-1410117",
+      "title": "Gearelec 8 kW nagrzewnica postojowa diesel 12/24 V z aplikacją +pilot-42.30€",
+      "link": "https://www.pepper.pl/promocje/gearelec-8-kw-nagrzewnica-postojowa-diesel-1224-v-z-aplikacja-pilot-4230eur-1410117",
+      "published": "Mon, 07 Dec 2026 02:11:33 +0100",
+      "summary": "189zł - AliExpress Najlepiej wychodzi płacąc w € Przenośna nagrzewnica powietrza na olej napędowy. Ma wyświetlacz LCD. Pracą można sterować za pomocą pilota,albo przez aplikację. -deklarowana moc grzewcza 8 kW -paliwo: olej napędowy -zasil…",
+      "image_url": "https://static.pepper.pl/threads/raw/ZlW7I/1410117_1/re/150x150/qt/55/1410117_1.jpg",
+      "price": "189zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "AliExpress",
+      "category": "Motoryzacja",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gearelec+kW+nagrzewnica+postojowa+diesel",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 01:50",
+          "price": "189zł",
+          "note": "AliExpress"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/philips-oneblade-intimate-qp193022-1410114",
+      "title": "PHILIPS ONEBLADE INTIMATE QP1930/22",
+      "link": "https://www.pepper.pl/promocje/philips-oneblade-intimate-qp193022-1410114",
+      "published": "Mon, 07 Dec 2026 01:41:35 +0100",
+      "summary": "79,89zł - Hebe 1 ostrza SkinProtect Do włosów dowolnej długości Wskaźnik wymiany ostrza 1 nakładana nasadka do ciała Do użytku na mokro/na sucho, akumulator Chłopy też mogą używać (y) Wymienne 2x ostrza 89,99zł https://www.hebe.pl/philips-…",
+      "image_url": "https://static.pepper.pl/threads/raw/HafP1/1410114_1/re/150x150/qt/55/1410114_1.jpg",
+      "price": "79,89zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Hebe",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PHILIPS+ONEBLADE+INTIMATE+QP1930+22",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 01:50",
+          "price": "79,89zł",
+          "note": "Hebe"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/lacoste-l1212-silver-grey-woda-perfumowana-100ml-1410111",
+      "title": "Lacoste L.12.12 Silver Grey Woda perfumowana 100ml",
+      "link": "https://www.pepper.pl/promocje/lacoste-l1212-silver-grey-woda-perfumowana-100ml-1410111",
+      "published": "Mon, 07 Dec 2026 01:25:34 +0100",
+      "summary": "119,76zł - Notino Silver Grey marki Lacoste Fragrances to nowy męski zapach z 2025 roku, który należy do rodziny kompozycji aromatyczno-fougère. Zgodnie z kultowym stylem Lacoste, zapach jest czysty, sportowy i elegancki, przeznaczony dla…",
+      "image_url": "https://static.pepper.pl/threads/raw/plNt5/1410111_1/re/150x150/qt/55/1410111_1.jpg",
+      "price": "119,76zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Notino",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lacoste+12+12+Silver+Grey",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 01:50",
+          "price": "119,76zł",
+          "note": "Notino"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/plecakndo-samolotu-petersen-40x25x2-czarny-empik-do-salonu-dostawa-0-zl-1410110",
+      "title": "Plecak do samolotu Peterson 40x25x20, czarny | EMPIK do salonu dostawa 0 zł",
+      "link": "https://www.pepper.pl/promocje/plecakndo-samolotu-petersen-40x25x2-czarny-empik-do-salonu-dostawa-0-zl-1410110",
+      "published": "Mon, 07 Dec 2026 01:22:52 +0100",
+      "summary": "39,99zł - Empik W Empik plecak do samolotu Peterson 40x25x20 za 39.99 zł Ze Smart wysyłka do salonu za 0 zł. Darmowy kurier/InPost dla zamowienia od 40 zł Sprzedaje Empik. Opis: Lekki plecak podręczny do samolotu z praktyczną organizacją i…",
+      "image_url": "https://static.pepper.pl/threads/raw/fQYaF/1410110_1/re/150x150/qt/55/1410110_1.jpg",
+      "price": "39,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Empik",
+      "category": "Moda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Plecak+do+samolotu+Peterson+40x25x20",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 01:50",
+          "price": "39,99zł",
+          "note": "Empik"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/przy-zakupie-4-gum-ortho-plyn-do-plukania-jamy-ustnej-dla-osob-z-aparatem-ortodontycznym-300-ml-1410108",
+      "title": "[PRZY ZAKUPIE 4] GUM Ortho, płyn do płukania jamy ustnej dla osób z aparatem ortodontycznym 300 ml",
+      "link": "https://www.pepper.pl/promocje/przy-zakupie-4-gum-ortho-plyn-do-plukania-jamy-ustnej-dla-osob-z-aparatem-ortodontycznym-300-ml-1410108",
+      "published": "Mon, 07 Dec 2026 01:20:02 +0100",
+      "summary": "14,69zł Przy wyszukaniu frazy w sklepie inpost w aplikacji \"Deante Gum Ortho 300\" wyskakuje oferta płynu za 17,19zł za sztukę. Przy zakupie 4 mamy darmową dostawę. Po wpisaniu kodu \"PREZENT\" dostajemy -10zł znizki. Finalnie za sztuke wycho…",
+      "image_url": "https://static.pepper.pl/threads/raw/iPD7T/1410108_1/re/150x150/qt/55/1410108_1.jpg",
+      "price": "14,69zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-GUM+Ortho+p%C5%82yn+do+p%C5%82ukania",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 01:50",
+          "price": "14,69zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/bezprzewodowe-sluchawki-gamingowe-baseus-gh02-z-mikrofonem-sluchawki-nauszne-1410107",
+      "title": "Bezprzewodowe słuchawki gamingowe Baseus GH02 z mikrofonem, słuchawki nauszne, czarne",
+      "link": "https://www.pepper.pl/promocje/bezprzewodowe-sluchawki-gamingowe-baseus-gh02-z-mikrofonem-sluchawki-nauszne-1410107",
+      "published": "Mon, 07 Dec 2026 01:18:01 +0100",
+      "summary": "180,42zł - AliExpress Obniżka w koszyku po automatycznym dodaniu kodu sklepu + należy wpisać kupon świąteczny PLCS03. Klasycznie przy połączeniu z Lety Shop lub Zenem może wyjść taniej :) Osobista polecajka dobrych słuchawek w jeszcze leps…",
+      "image_url": "https://static.pepper.pl/threads/raw/CclOt/1410107_1/re/150x150/qt/55/1410107_1.jpg",
+      "price": "180,42zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "AliExpress",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Bezprzewodowe+s%C5%82uchawki+gamingowe+Baseus+GH02",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 01:50",
+          "price": "180,42zł",
+          "note": "AliExpress"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/dziedzictwo-hogwartu-cyfrowa-edycja-deluxe-pc-steam-1410106",
+      "title": "Dziedzictwo Hogwartu: Cyfrowa Edycja Deluxe PC [STEAM]",
+      "link": "https://www.pepper.pl/promocje/dziedzictwo-hogwartu-cyfrowa-edycja-deluxe-pc-steam-1410106",
+      "published": "Mon, 07 Dec 2026 01:15:42 +0100",
+      "summary": "30,90zł - Steam Dziedzictwo Hogwartu: Cyfrowa Edycja Deluxe PC [STEAM] „Dziedzictwo Hogwartu” to fabularna gra akcji z otwartym światem osadzona w świecie przedstawionym w serii książek o Harrym Potterze. Odkrywaj i badaj fantastyczne zwie…",
+      "image_url": "https://static.pepper.pl/threads/raw/76zEs/1410106_1/re/150x150/qt/55/1410106_1.jpg",
+      "price": "30,90zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Steam",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dziedzictwo+Hogwartu+Cyfrowa+Edycja+Deluxe",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 01:50",
+          "price": "30,90zł",
+          "note": "Steam"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/hugo-boss-hugo-deep-red-75ml-woda-perfumowana-dla-kobiet-1410105",
+      "title": "hugo boss hugo deep red 75ml, woda perfumowana dla kobiet",
+      "link": "https://www.pepper.pl/promocje/hugo-boss-hugo-deep-red-75ml-woda-perfumowana-dla-kobiet-1410105",
+      "published": "Mon, 07 Dec 2026 01:13:52 +0100",
+      "summary": "80,85zł - Notino hugo boss hugo deep red woda perfumowana dla kobiet, 75ml, z kodem promo Nuty zapachowe: nuta głowy: czarna porzeczka, czerwona pomarańcza, klementynka, gruszka, mandarynka. nutami serca: frezja, imbir, nasiona hibiskusa,…",
+      "image_url": "https://static.pepper.pl/threads/raw/9Ii2z/1410105_1/re/150x150/qt/55/1410105_1.jpg",
+      "price": "80,85zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Notino",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-hugo+boss+hugo+deep+red",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-07 01:50",
+          "price": "80,85zł",
+          "note": "Notino"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
       "deal_id": "https://www.pepper.pl/promocje/eafc-12v24-20a10a-ladowarka-automatyczny-prostownik-2079eur-1410104",
       "title": "EAFC 12V/24 20A/10A - ładowarka, automatyczny prostownik-20.79€",
       "link": "https://www.pepper.pl/promocje/eafc-12v24-20a10a-ladowarka-automatyczny-prostownik-2079eur-1410104",
@@ -4552,7 +4882,7 @@
       "title": "Solido S1807601 1:18 1993 Toyota Supra Mk.4 (A80)",
       "link": "https://www.pepper.pl/promocje/solido-s1807601-118-1993-toyota-supra-mk4-a80-1410103",
       "published": "Mon, 07 Dec 2026 01:02:28 +0100",
-      "summary": "180,60zł - Amazon.pl Wymiary produktu18gł. x 8szer. x 6wys. cm",
+      "summary": "180,60zł - Amazon.pl Wymiary produktu18gł. x 8szer. x 6wys. cm Model Solido S1807601 przedstawia miniaturową wersję Toyoty Supra Mk.4 z 1993 roku , oferowaną na Amazonie za 180,60. Ten kolekcjonerski samochód w skali 1:18 jest doskonałym p…",
       "image_url": "https://static.pepper.pl/threads/raw/33a7m/1410103_1/re/150x150/qt/55/1410103_1.jpg",
       "price": "180,60zł",
       "old_price": "",
@@ -5023,321 +5353,6 @@
           "date": "2026-12-07 00:11",
           "price": "1 741,94zł",
           "note": "Amazon.de"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/sluchawki-bezprzewodowe-tws-soundcore-r60i-nc-czarny-1410080",
-      "title": "Słuchawki bezprzewodowe (TWS) SOUNDCORE R60i NC | czarne i białe",
-      "link": "https://www.pepper.pl/promocje/sluchawki-bezprzewodowe-tws-soundcore-r60i-nc-czarny-1410080",
-      "published": "Mon, 07 Dec 2026 00:18:50 +0100",
-      "summary": "119zł - MediaMarkt SOUNDCORE R60i NC Czarny za 119 zł Białe też za 119 zł :) W Ceneo od 179 zł Darmowa dostawa :) Dane o produkcie: Typ konstrukcji: Douszne (dokanałowe) Kompatybilność: Smartfony, tablety, laptopy, komputery pc, inne urząd…",
-      "image_url": "https://static.pepper.pl/threads/raw/lte7r/1410080_1/re/150x150/qt/55/1410080_1.jpg",
-      "price": "119zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "MediaMarkt",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-S%C5%82uchawki+bezprzewodowe+SOUNDCORE+R60i+NC",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "119zł",
-          "note": "MediaMarkt"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-performance-akumulatorowa-wiertarko-wkretarka-12-v-pbspa-12-e4-bez-akumulatora-i-bez-ladowarki-1410079",
-      "title": "PARKSIDE PERFORMANCE Akumulatorowa wiertarko-wkrętarka 12 V PBSPA 12 E4 (bez akumulatora i bez ładowarki)",
-      "link": "https://www.pepper.pl/promocje/parkside-performance-akumulatorowa-wiertarko-wkretarka-12-v-pbspa-12-e4-bez-akumulatora-i-bez-ladowarki-1410079",
-      "published": "Mon, 07 Dec 2026 00:18:28 +0100",
-      "summary": "89zł - Lidl PARKSIDE PERFORMANCE® Akumulatorowa wiertarko-wkrętarka 12 V PBSPA 12 E4 (bez akumulatora i bez ładowarki)",
-      "image_url": "https://static.pepper.pl/threads/raw/Ye7rr/1410079_1/re/150x150/qt/55/1410079_1.jpg",
-      "price": "89zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+PERFORMANCE+Akumulatorowa+wiertarko-wkr%C4%99tarka+12",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "89zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/songmics-mala-suszarka-do-naczyn-ociekacz-ze-stali-nierdzewnej-1410077",
-      "title": "SONGMICS mała suszarka do naczyń, ociekacz ze stali nierdzewnej",
-      "link": "https://www.pepper.pl/promocje/songmics-mala-suszarka-do-naczyn-ociekacz-ze-stali-nierdzewnej-1410077",
-      "published": "Mon, 07 Dec 2026 00:15:50 +0100",
-      "summary": "35,99zł - Amazon.pl Darmowa dostawa z Amazon prime. • Stal Nierdzewna i PP: Wykonana ze szczotkowanej stali nierdzewnej i tworzywa PP, ta suszarka do naczyń jest odporna na rdzę, olej i odciski palców, co umożliwia łatwe czyszczenie • Komp…",
-      "image_url": "https://static.pepper.pl/threads/raw/RQzA9/1410077_1/re/150x150/qt/55/1410077_1.jpg",
-      "price": "35,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SONGMICS+ma%C5%82a+suszarka+do+naczy%C5%84",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "35,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/songmics-wozek-na-kolkach-stalowy-3-poziomowy-45-x-31-x-775-cm-1410076",
-      "title": "SONGMICS Wózek na Kółkach, Stalowy, 3-Poziomowy, 45 x 31 x 77,5 cm",
-      "link": "https://www.pepper.pl/promocje/songmics-wozek-na-kolkach-stalowy-3-poziomowy-45-x-31-x-775-cm-1410076",
-      "published": "Mon, 07 Dec 2026 00:15:21 +0100",
-      "summary": "71,39zł - Amazon.pl Darmowa dostawa z Amazon prime. • Łatwe i płynne przemieszczanie: Wyposażony w 4 kółka i 2 metalowe uchwyty, wózek płynnie przesuwa się po pomieszczeniach. 2 blokowane hamulce zapewniają, że pozostaje na miejscu, zapobi…",
-      "image_url": "https://static.pepper.pl/threads/raw/bnsla/1410076_1/re/150x150/qt/55/1410076_1.jpg",
-      "price": "71,39zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SONGMICS+W%C3%B3zek+na+K%C3%B3%C5%82kach+Stalowy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "71,39zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/simpletaste-mlynek-do-soli-i-pieprzu-elektryczny-mlynek-do-soli-i-pieprzu-ladowany-przez-usb-zestaw-2-mlynkow-do-przypraw-z-ceramicznym-1410075",
-      "title": "SIMPLETASTE Młynek do soli i pieprzu, elektryczny młynek do soli i pieprzu, ładowany przez USB, zestaw 2 młynków do przypraw z ceramicznym",
-      "link": "https://www.pepper.pl/promocje/simpletaste-mlynek-do-soli-i-pieprzu-elektryczny-mlynek-do-soli-i-pieprzu-ladowany-przez-usb-zestaw-2-mlynkow-do-przypraw-z-ceramicznym-1410075",
-      "published": "Mon, 07 Dec 2026 00:14:54 +0100",
-      "summary": "59,99zł - Amazon.pl Darmowa dostawa z Amazon prime. • Młynki do pieprzu można ładować przez USB C, a pełne naładowanie pozwala na długi czas pracy • Wykonany z ceramiki mechanizm mielący można bezstopniowo regulować od grubego do drobnego…",
-      "image_url": "https://static.pepper.pl/threads/raw/0Wg4y/1410075_1/re/150x150/qt/55/1410075_1.jpg",
-      "price": "59,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SIMPLETASTE+M%C5%82ynek+do+soli+pieprzu",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "59,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/cready-czarny-spray-oleju-kuchennego-470ml-1410074",
-      "title": "CREADY Czarny Spray Oleju Kuchennego 470ml",
-      "link": "https://www.pepper.pl/promocje/cready-czarny-spray-oleju-kuchennego-470ml-1410074",
-      "published": "Mon, 07 Dec 2026 00:14:23 +0100",
-      "summary": "12,99zł - Amazon.pl Darmowa dostawa z Amazon prime. • ⭐ Łatwy w użyciu i czyszczeniu ⭐ Wystarczy nacisnąć pompkę spryskiwacza, aby uzyskać bardziej równomierne rozpylenie i kontrolować ilość oleju podczas gotowania. Przezroczysta butelka p…",
-      "image_url": "https://static.pepper.pl/threads/raw/94OOu/1410074_1/re/150x150/qt/55/1410074_1.jpg",
-      "price": "12,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CREADY+Czarny+Spray+Oleju+Kuchennego",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "12,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/lego-icons-11384-szczeniak-golden-retriever-1410073",
-      "title": "LEGO Icons 11384 Szczeniak golden retriever",
-      "link": "https://www.pepper.pl/promocje/lego-icons-11384-szczeniak-golden-retriever-1410073",
-      "published": "Mon, 07 Dec 2026 00:13:59 +0100",
-      "summary": "389zł - Allegro Figurka szczeniaka golden retrievera dla miłośników zwierząt Cena katalogowa: 599.99 zł Procent ceny katalogowej: 65% Liczba elementów: 2102 / Minifigurki: 0 Cena za element: 0.19 zł Rok wydania: 2026 / Wiek: 18+ Zestaw z f…",
-      "image_url": "https://static.pepper.pl/threads/raw/n5m1H/1410073_1/re/150x150/qt/55/1410073_1.jpg",
-      "price": "389zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LEGO+Icons+11384+Szczeniak+golden",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "389zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/kawa-ziarnista-brazylia-1kg-100-arabica-swiezo-palona-do-ekspresu-1410072",
-      "title": "Kawa ziarnista Brazylia 1kg 100% Arabica Świeżo Palona do ekspresu",
-      "link": "https://www.pepper.pl/promocje/kawa-ziarnista-brazylia-1kg-100-arabica-swiezo-palona-do-ekspresu-1410072",
-      "published": "Mon, 07 Dec 2026 00:13:47 +0100",
-      "summary": "59,99zł - Allegro Brazil Monte Carmelo to 100% Arabica o łagodnym, czekoladowo-orzechowym profilu. Idealna do codziennej czarnej kawy, espresso i cappuccino. Nuty smakowe: karmel, czekolada, orzechy Kwasowość: niska Gorycz: niska Intensywn…",
-      "image_url": "https://static.pepper.pl/threads/raw/tnJX5/1410072_1/re/150x150/qt/55/1410072_1.jpg",
-      "price": "59,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kawa+ziarnista+Brazylia+1kg+100",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "59,99zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/zestaw-wkretakow-i-bitow-amazon-basics-z-grzechotka-i-precyzyjnych-srubokretow-do-elektroniki-73-czesciowy-kolor-czarny-1410071",
-      "title": "Zestaw wkrętaków i bitów Amazon Basics z grzechotką i precyzyjnych śrubokrętów do elektroniki (73-częściowy, kolor czarny)",
-      "link": "https://www.pepper.pl/promocje/zestaw-wkretakow-i-bitow-amazon-basics-z-grzechotka-i-precyzyjnych-srubokretow-do-elektroniki-73-czesciowy-kolor-czarny-1410071",
-      "published": "Mon, 07 Dec 2026 00:12:39 +0100",
-      "summary": "49,64zł - Amazon.pl Amazon Basics Zestaw za 49,64 zł Standardowo ~70 zł Dostawa od 8,99 zł (darmowa od 65 zł lub z Prime) :) 73-częściowy zestaw kluczy z grzechotką i śrubokrętów do łatwego dokręcania i odkręcania elementów złącznych; prec…",
-      "image_url": "https://static.pepper.pl/threads/raw/b7YDm/1410071_1/re/150x150/qt/55/1410071_1.jpg",
-      "price": "49,64zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestaw+wkr%C4%99tak%C3%B3w+bit%C3%B3w+Basics+grzechotk%C4%85",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 00:11",
-          "price": "49,64zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-butelka-ze-sprayem-na-sprezone-powietrze-pdsf-10-a1-wielokrotnego-napelniania-1410070",
-      "title": "PARKSIDE Butelka ze sprayem na sprężone powietrze PDSF 10 A1, wielokrotnego napełniania",
-      "link": "https://www.pepper.pl/promocje/parkside-butelka-ze-sprayem-na-sprezone-powietrze-pdsf-10-a1-wielokrotnego-napelniania-1410070",
-      "published": "Mon, 07 Dec 2026 00:11:44 +0100",
-      "summary": "69,90zł - Lidl • Możliwość wielokrotnego napełniania PARKSIDE® Butelka ze sprayem na sprężone powietrze PDSF 10 A1, wielokrotnego napełniania",
-      "image_url": "https://static.pepper.pl/threads/raw/s3kub/1410070_1/re/150x150/qt/55/1410070_1.jpg",
-      "price": "69,90zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Butelka+ze+sprayem+na",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "89,90 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "89,90 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-06 23:11",
-          "price": "69,90 zł",
-          "note": "Lidl.pl"
-        },
-        {
-          "date": "2026-12-07 00:11",
-          "price": "69,90zł",
-          "note": "Lidl"
         }
       ]
     },
@@ -7067,316 +7082,6 @@
       "price_history": []
     },
     {
-      "source": "OBI.pl (Promocje)",
-      "deal_id": "obi:7341613",
-      "title": "LUX-Tools Zestaw narzędzi akumulatorowych 3w1 20V 2,0 Ah",
-      "link": "https://www.obi.pl/p/7341613/lux-tools-zestaw-narzedzi-akumulatorowych-3w1-20v-2-0-ah",
-      "published": "Aktualna promocja OBI.pl",
-      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 369 zł.",
-      "image_url": "https://bilder.obi.pl/bb657dcd-4614-4ac9-be9c-faaebbaaecbe/pr07F/image.jpeg",
-      "price": "",
-      "old_price": "369 zł",
-      "lowest_30d": "369 zł",
-      "merchant": "OBI.pl",
-      "category": "Wkrętarki",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUX-Tools+Zestaw+narz%C4%99dzi+akumulatorowych+3w1",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "369 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "369 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-01 03:28",
-          "price": "313,65 zł",
-          "note": "OBI.pl"
-        }
-      ]
-    },
-    {
-      "source": "OBI.pl (Promocje)",
-      "deal_id": "obi:6590319",
-      "title": "LUX-TOOLS Pilarka tarczowa A-KS-20/150 20V 150 mm",
-      "link": "https://www.obi.pl/p/6590319/lux-tools-pilarka-tarczowa-a-ks-20-150-20v-150-mm",
-      "published": "Aktualna promocja OBI.pl",
-      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 175,99 zł.",
-      "image_url": "https://bilder.obi.pl/f5c119b9-1cf8-4925-88d1-88b83ab55f29/pr07F/image.jpeg",
-      "price": "",
-      "old_price": "175,99 zł",
-      "lowest_30d": "175,99 zł",
-      "merchant": "OBI.pl",
-      "category": "Pilarki tarczowe ręczne",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUX-TOOLS+Pilarka+tarczowa+A-KS-20+150",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "175,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "175,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-01 21:48",
-          "price": "149,59 zł",
-          "note": "OBI.pl"
-        }
-      ]
-    },
-    {
-      "source": "OBI.pl (Promocje)",
-      "deal_id": "obi:7084445",
-      "title": "Lux-Tools Narzędzie wielofunkcyjne 20V",
-      "link": "https://www.obi.pl/p/7084445/lux-tools-narzedzie-wielofunkcyjne-20v",
-      "published": "Aktualna promocja OBI.pl",
-      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 129 zł.",
-      "image_url": "https://bilder.obi.pl/1e3241ab-7569-4a30-afde-bee5c6cde6d9/pr07F/image.jpeg",
-      "price": "",
-      "old_price": "129 zł",
-      "lowest_30d": "129 zł",
-      "merchant": "OBI.pl",
-      "category": "Urządzenia wielofunkcyjne",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lux-Tools+Narz%C4%99dzie+wielofunkcyjne+20V",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "129 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "129 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-01 03:28",
-          "price": "109,65 zł",
-          "note": "OBI.pl"
-        }
-      ]
-    },
-    {
-      "source": "OBI.pl (Promocje)",
-      "deal_id": "obi:7647480",
-      "title": "Midea Klimatyzator Split Porta 12 000 BTU z funkcją chłodzenia i grzania",
-      "link": "https://www.obi.pl/p/7647480/midea-klimatyzator-split-porta-12-000-btu-z-funkcja-chlodzenia-i-grzania",
-      "published": "Aktualna promocja OBI.pl",
-      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 3999 zł.",
-      "image_url": "https://bilder.obi.pl/8100734a-bbf0-45c6-bcf9-7ea477098ec6/pr07F/image.jpeg",
-      "price": "",
-      "old_price": "3999 zł",
-      "lowest_30d": "3999 zł",
-      "merchant": "OBI.pl",
-      "category": "Klimatyzatory",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Midea+Klimatyzator+Split+Porta+12",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "3999 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "3999 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-01 19:42",
-          "price": "3899 zł",
-          "note": "OBI.pl"
-        }
-      ]
-    },
-    {
-      "source": "OBI.pl (Promocje)",
-      "deal_id": "obi:7316128",
-      "title": "OBI Basic Box Wkrętak akumulatorowy 3,6 V + 56 bitów",
-      "link": "https://www.obi.pl/p/7316128/obi-basic-box-wkretak-akumulatorowy-3-6-v-56-bitow",
-      "published": "Aktualna promocja OBI.pl",
-      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 59 zł.",
-      "image_url": "https://bilder.obi.pl/22e8850e-8fe3-47f2-b531-f7cd5f5738e6/pr07F/image.jpeg",
-      "price": "",
-      "old_price": "59 zł",
-      "lowest_30d": "59 zł",
-      "merchant": "OBI.pl",
-      "category": "Wkrętarki",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-OBI+Basic+Box+Wkr%C4%99tak+akumulatorowy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "59 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "59 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-01 03:28",
-          "price": "50,15 zł",
-          "note": "OBI.pl"
-        }
-      ]
-    },
-    {
-      "source": "OBI.pl (Promocje)",
-      "deal_id": "obi:6415111",
-      "title": "LUX-TOOLS Zestaw startowy - akumulator 20V 2Ah + ładowarka",
-      "link": "https://www.obi.pl/p/6415111/lux-tools-zestaw-startowy-akumulator-20v-2ah-ladowarka",
-      "published": "Aktualna promocja OBI.pl",
-      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 99,99 zł.",
-      "image_url": "https://bilder.obi.pl/3fb433de-d840-4ab4-a9e1-84ee1e62a240/pr07F/image.jpeg",
-      "price": "",
-      "old_price": "99,99 zł",
-      "lowest_30d": "99,99 zł",
-      "merchant": "OBI.pl",
-      "category": "Akumulatory do elektronarzędzi",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUX-TOOLS+Zestaw+startowy+akumulator+20V",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "99,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "99,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-01 01:05",
-          "price": "67,99 zł",
-          "note": "OBI.pl"
-        }
-      ]
-    },
-    {
-      "source": "OBI.pl (Promocje)",
-      "deal_id": "obi:6422018",
-      "title": "LUX-TOOLS Wyrzynarka A-ST-20 akumulatorowa 20 V - bez akumulatora",
-      "link": "https://www.obi.pl/p/6422018/lux-tools-wyrzynarka-a-st-20-akumulatorowa-20-v-bez-akumulatora",
-      "published": "Aktualna promocja OBI.pl",
-      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 144,99 zł.",
-      "image_url": "https://bilder.obi.pl/5c6aa2ba-9307-4975-852d-904c71e98cc3/pr07F/image.jpeg",
-      "price": "",
-      "old_price": "144,99 zł",
-      "lowest_30d": "144,99 zł",
-      "merchant": "OBI.pl",
-      "category": "Wyrzynarki i piły szablaste",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUX-TOOLS+Wyrzynarka+A-ST-20+akumulatorowa+20",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "144,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "144,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-03 05:46",
-          "price": "123,24 zł",
-          "note": "OBI.pl"
-        }
-      ]
-    },
-    {
-      "source": "OBI.pl (Promocje)",
-      "deal_id": "obi:7084437",
-      "title": "LUX-Tools Klucz udarowy A-SSR-20 20V",
-      "link": "https://www.obi.pl/p/7084437/lux-tools-klucz-udarowy-a-ssr-20-20v",
-      "published": "Aktualna promocja OBI.pl",
-      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 205 zł.",
-      "image_url": "https://bilder.obi.pl/97e36d5c-1e8f-4d87-aa4a-0ae17790c9f5/pr07F/image.jpeg",
-      "price": "",
-      "old_price": "205 zł",
-      "lowest_30d": "205 zł",
-      "merchant": "OBI.pl",
-      "category": "Klucz udarowy",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUX-Tools+Klucz+udarowy+A-SSR-20+20V",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "30 dni przed obniżką",
-          "price": "205 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        }
-      ]
-    },
-    {
       "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000438424",
       "title": "MG HOME",
@@ -8445,7 +8150,9 @@
       "price_history": []
     }
   ],
-  "errors": [],
+  "errors": [
+    "OBI.pl (Promocje) (https://www.obi.pl/technika/c/876): HTTP Error 404: Not Found"
+  ],
   "config": {
     "keywords": [],
     "sources": [
