@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 03:28",
+  "updated_at": "2026-12-08 04:35",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -67,7 +67,7 @@
       "title": "Akumulatory Parkside Performance drugi 50% taniej przy zakupie 2 sztuk 2x8Ah=298,5 zł, 2x4Ah=193,5, 2x12Ah=448,5 zł Kaufland od 10.12.2026",
       "link": "https://www.pepper.pl/promocje/akumulatory-parkside-performance-drugi-50-taniej-przy-zakupie-2-sztuk-2x8ah2985-zl-2x4ah1935-2x12ah4485-zl-1410875",
       "published": "Tue, 08 Dec 2026 03:41:11 +0100",
-      "summary": "298,50zł Od czwartku w Kauflandzie rusza promocja na akumulatory parkside performance, drugi tańszy produkt 50% taniej przy zakupie dwóch sztuk, więc przy zakupie dwóch: - 4Ah smart jedna wychodzi 96,75 zł - 8Ah jedna wychodzi 149,5 zł - 1…",
+      "summary": "298,50zł Od czwartku w Kauflandzie rusza promocja na akumulatory parkside performance, drugi tańszy produkt 50% taniej przy zakupie dwóch sztuk, więc kupując dwa: - 4Ah smart jedna sztuka wychodzi 96,75 zł - 8Ah smart jedna sztuka wychodzi…",
       "image_url": "https://static.pepper.pl/threads/raw/Vp6ee/1410875_1/re/150x150/qt/55/1410875_1.jpg",
       "price": "298,50zł",
       "old_price": "",
@@ -195,6 +195,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "119,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "119,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -269,6 +274,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "49,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "49,99 zł",
@@ -643,111 +653,6 @@
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:2121603",
-      "title": "French Avenue woda perfumowana unisex",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/French-Avenue-Vulcan-Feu-woda-perfumowana-unisex-100-ml,2121603,13279",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 119,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2121603_360_350_1782515173.webp",
-      "price": "104,99 zł",
-      "old_price": "179,99 zł",
-      "lowest_30d": "119,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy unisex-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 42,
-      "savings_pln": 75.0,
-      "deal_score": 87.75,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-French+Avenue+woda+perfumowana+unisex",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "179,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "104,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-03 00:45",
-          "price": "87,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-03 00:45",
-          "price": "104,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-03 03:24",
-          "price": "87,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-03 03:24",
-          "price": "104,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-03 05:46",
-          "price": "87,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-03 05:46",
-          "price": "104,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 02:58",
-          "price": "87,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 02:58",
-          "price": "104,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 04:10",
-          "price": "87,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 04:10",
-          "price": "104,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 05:37",
-          "price": "87,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 05:37",
-          "price": "104,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 06:57",
-          "price": "87,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-04 06:57",
-          "price": "104,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
       "deal_id": "rossmann:138571",
       "title": "Jaguar woda toaletowa dla mężczyzn",
       "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Jaguar-Classic-Black-woda-toaletowa-dla-mezczyzn-100-ml,138571,13274",
@@ -782,6 +687,46 @@
         {
           "date": "2026-12-07 00:11",
           "price": "51,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2078518",
+      "title": "Beauty of Joseon krem do twarzy, SPF 50+ PA++++, Rice + Probiotics",
+      "link": "https://www.rossmann.pl/Produkt/Kosmetyki-z-SPF/Beauty-of-Joseon-krem-do-twarzy-SPF-50-PA-Rice-Probiotics-50-ml,2078518,19372",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 44,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2078518_360_350_1782438454.webp",
+      "price": "43,99 zł",
+      "old_price": "74,99 zł",
+      "lowest_30d": "44,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Pielęgnacja i higiena-Twarz-Pielęgnacja twarzy-Kosmetyki z SPF",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 41,
+      "savings_pln": 31.0,
+      "deal_score": 83.55,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Beauty+of+Joseon+krem+do",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "74,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "44,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 21:16",
+          "price": "43,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -1070,6 +1015,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "299 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "299 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -1104,6 +1054,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "299,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "299,99 zł",
@@ -1290,16 +1245,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-07 14:20",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 16:52",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-07 16:52",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
@@ -1386,6 +1331,16 @@
         },
         {
           "date": "2026-12-08 03:28",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-08 03:28",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-08 04:35",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1466,131 +1421,6 @@
         },
         {
           "date": "2026-12-04 05:37",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:210344",
-      "title": "Calvin Klein woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Calvin-Klein-Beauty-woda-perfumowana-dla-kobiet-100-ml,210344,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 149,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/210344_360_350_1782515119.webp",
-      "price": "99,99 zł",
-      "old_price": "149,99 zł",
-      "lowest_30d": "149,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 33,
-      "savings_pln": 50.0,
-      "deal_score": 68.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Calvin+Klein+woda+perfumowana+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-07 16:52",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 16:52",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 17:54",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 17:54",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 18:55",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 18:55",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 20:26",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 20:26",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 21:28",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 21:28",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 22:32",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 22:32",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 23:47",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 23:47",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-08 00:48",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-08 00:48",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-08 02:14",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-08 02:14",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-08 03:28",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-08 03:28",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1696,6 +1526,16 @@
         },
         {
           "date": "2026-12-08 03:28",
+          "price": "349,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-08 03:28",
+          "price": "259,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-08 04:35",
           "price": "349,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1998,6 +1838,16 @@
           "date": "2026-12-08 03:28",
           "price": "259,99 zł",
           "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-08 04:35",
+          "price": "349,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-08 04:35",
+          "price": "259,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -2163,46 +2013,6 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100412921",
-      "title": "LUPILU® Płyty budowlane, zestaw 6 szt.",
-      "link": "https://www.lidl.pl/p/lupilu-plyty-budowlane-zestaw-6-szt/p100412921",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp0136389a3cad47feb97ac86f13702d28.jpg",
-      "price": "24,99 zł",
-      "old_price": "33,99 zł",
-      "lowest_30d": "33,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dziecko/Zabawki/Klocki",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 26,
-      "savings_pln": 9.0,
-      "deal_score": 52.45,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+P%C5%82yty+budowlane+zestaw+szt",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "33,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "33,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-06 23:11",
-          "price": "24,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100414637",
       "title": "ESMARA® Jeansy damskie flare",
       "link": "https://www.lidl.pl/p/esmara-jeansy-damskie-flare/p100414637",
@@ -2225,6 +2035,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "79,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "79,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2239,11 +2054,11 @@
     {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100410657",
-      "title": "ESMARA® Kapcie damskie ze skóry jagnięcej (Czarny, 36)",
-      "link": "https://www.lidl.pl/p/esmara-kapcie-damskie-ze-skory-jagniecej/p100410657001",
+      "title": "ESMARA® Kapcie damskie ze skóry jagnięcej",
+      "link": "https://www.lidl.pl/p/esmara-kapcie-damskie-ze-skory-jagniecej/p100410657",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp1b7033edf73f4783b0f55d4def34217f.png",
+      "image_url": "https://www.lidl.pl/assets/gcp4040dda3f6bc4a9796a495f8456a69a8.jpg",
       "price": "59,99 zł",
       "old_price": "79,99 zł",
       "lowest_30d": "79,99 zł",
@@ -2299,6 +2114,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "59,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "59,99 zł",
@@ -2593,6 +2413,46 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100411996",
+      "title": "LUPILU® Kombinezon zimowy dla niemowląt i małych dzieci",
+      "link": "https://www.lidl.pl/p/lupilu-kombinezon-zimowy-dla-niemowlat-i-malych-dzieci/p100411996",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpb621c142808d4de49426bed510f8ae2e.jpg",
+      "price": "59,90 zł",
+      "old_price": "75,90 zł",
+      "lowest_30d": "75,90 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda dziecięca/Moda dziewczęca (2-6 lat)/Pajacyki",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 21,
+      "savings_pln": 16.0,
+      "deal_score": 42.8,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+Kombinezon+zimowy+dla+niemowl%C4%85t",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "75,90 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "75,90 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 23:11",
+          "price": "59,90 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100412434",
       "title": "LUPILU® Drewniane akcesoria do sklepu",
       "link": "https://www.lidl.pl/p/lupilu-drewniane-akcesoria-do-sklepu/p100412434",
@@ -2734,6 +2594,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "99,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "99,99 zł",
@@ -3048,6 +2913,46 @@
           "date": "2026-12-06 23:11",
           "price": "59,99 zł",
           "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2084234",
+      "title": "Ziaja zestaw kosmetyków dla kobiet, żel pod prysznic 160ml + pianka do mycia 250ml + krem do rąk 50ml + mgiełka do ciała 100ml;",
+      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Ziaja-Korzenny-Piernik-zestaw-kosmetykow-dla-kobiet-zel-pod-prysznic-160ml-pianka-do-mycia-250ml-,2084234,20442",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 54,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2084234_360_350_1796142742.webp",
+      "price": "48,99 zł",
+      "old_price": "54,99 zł",
+      "lowest_30d": "54,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Pielęgnacja i higiena-Ciało-Zestawy kosmetyków",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 11,
+      "savings_pln": 6.0,
+      "deal_score": 22.3,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ziaja+zestaw+kosmetyk%C3%B3w+dla+kobiet",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "54,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "54,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-03 00:45",
+          "price": "48,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -3795,16 +3700,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-07 15:37",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-07 16:52",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-07 16:52",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -3891,6 +3786,16 @@
         },
         {
           "date": "2026-12-08 03:28",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-08 03:28",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-08 04:35",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -3920,16 +3825,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-07 16:52",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-07 16:52",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-07 17:54",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4016,6 +3911,16 @@
         },
         {
           "date": "2026-12-08 03:28",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-08 04:35",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-08 04:35",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4175,16 +4080,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-07 15:37",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-07 16:52",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-07 16:52",
           "price": "40 zł",
           "note": "Pepco.pl"
@@ -4271,6 +4166,16 @@
         },
         {
           "date": "2026-12-08 03:28",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-08 03:28",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-08 04:35",
           "price": "25 zł",
           "note": "Pepco.pl"
         }
@@ -4300,16 +4205,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-07 16:52",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-07 16:52",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-07 17:54",
           "price": "25 zł",
           "note": "Pepco.pl"
@@ -4396,6 +4291,16 @@
         },
         {
           "date": "2026-12-08 03:28",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-08 04:35",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-08 04:35",
           "price": "40 zł",
           "note": "Pepco.pl"
         }

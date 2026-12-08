@@ -2794,6 +2794,16 @@
       "date": "2026-12-08 03:28",
       "price": "259,99 zł",
       "note": "Rossmann.pl"
+    },
+    {
+      "date": "2026-12-08 04:35",
+      "price": "349,99 zł",
+      "note": "Rossmann.pl"
+    },
+    {
+      "date": "2026-12-08 04:35",
+      "price": "259,99 zł",
+      "note": "Rossmann.pl"
     }
   ],
   "livarno pościel z mikrowłókna satynowego 160": [
@@ -2905,16 +2915,6 @@
   ],
   "pepco zabawkowy sklep z półkami": [
     {
-      "date": "2026-12-07 16:52",
-      "price": "120 zł",
-      "note": "Pepco.pl"
-    },
-    {
-      "date": "2026-12-07 16:52",
-      "price": "150 zł",
-      "note": "Pepco.pl"
-    },
-    {
       "date": "2026-12-07 17:54",
       "price": "120 zł",
       "note": "Pepco.pl"
@@ -3001,6 +3001,16 @@
     },
     {
       "date": "2026-12-08 03:28",
+      "price": "150 zł",
+      "note": "Pepco.pl"
+    },
+    {
+      "date": "2026-12-08 04:35",
+      "price": "120 zł",
+      "note": "Pepco.pl"
+    },
+    {
+      "date": "2026-12-08 04:35",
       "price": "150 zł",
       "note": "Pepco.pl"
     }
@@ -3165,11 +3175,6 @@
   "calvin klein woda perfumowana dla kobiet": [
     {
       "date": "2026-12-07 16:52",
-      "price": "134,99 zł",
-      "note": "Rossmann.pl"
-    },
-    {
-      "date": "2026-12-07 16:52",
       "price": "99,99 zł",
       "note": "Rossmann.pl"
     },
@@ -3261,6 +3266,11 @@
     {
       "date": "2026-12-08 03:28",
       "price": "99,99 zł",
+      "note": "Rossmann.pl"
+    },
+    {
+      "date": "2026-12-08 04:35",
+      "price": "134,99 zł",
       "note": "Rossmann.pl"
     }
   ],
@@ -3645,16 +3655,6 @@
   ],
   "pepco bluza dziewczęca niebieska stitch": [
     {
-      "date": "2026-12-07 16:52",
-      "price": "25 zł",
-      "note": "Pepco.pl"
-    },
-    {
-      "date": "2026-12-07 16:52",
-      "price": "40 zł",
-      "note": "Pepco.pl"
-    },
-    {
       "date": "2026-12-07 17:54",
       "price": "25 zł",
       "note": "Pepco.pl"
@@ -3741,6 +3741,16 @@
     },
     {
       "date": "2026-12-08 03:28",
+      "price": "40 zł",
+      "note": "Pepco.pl"
+    },
+    {
+      "date": "2026-12-08 04:35",
+      "price": "25 zł",
+      "note": "Pepco.pl"
+    },
+    {
+      "date": "2026-12-08 04:35",
       "price": "40 zł",
       "note": "Pepco.pl"
     }
@@ -20355,6 +20365,11 @@
   ],
   "cien urządzenie do oczyszczania wodorowego twarzy": [
     {
+      "date": "przed promocją",
+      "price": "119,99 zł",
+      "note": "przed promocją"
+    },
+    {
       "date": "30 dni przed obniżką",
       "price": "119,99 zł",
       "note": "Najniższa z 30 dni (Omnibus)"
@@ -20366,6 +20381,11 @@
     }
   ],
   "crivit koszulka funkcyjna damska": [
+    {
+      "date": "przed promocją",
+      "price": "49,99 zł",
+      "note": "przed promocją"
+    },
     {
       "date": "30 dni przed obniżką",
       "price": "49,99 zł",
@@ -20379,6 +20399,11 @@
   ],
   "cien suszarka do włosów z funkcją": [
     {
+      "date": "przed promocją",
+      "price": "299 zł",
+      "note": "przed promocją"
+    },
+    {
       "date": "30 dni przed obniżką",
       "price": "299 zł",
       "note": "Najniższa z 30 dni (Omnibus)"
@@ -20390,6 +20415,11 @@
     }
   ],
   "guess bluza damska rozpinana": [
+    {
+      "date": "przed promocją",
+      "price": "299,99 zł",
+      "note": "przed promocją"
+    },
     {
       "date": "30 dni przed obniżką",
       "price": "299,99 zł",
@@ -20403,6 +20433,11 @@
   ],
   "esmara jeansy damskie flare": [
     {
+      "date": "przed promocją",
+      "price": "79,99 zł",
+      "note": "przed promocją"
+    },
+    {
       "date": "30 dni przed obniżką",
       "price": "79,99 zł",
       "note": "Najniższa z 30 dni (Omnibus)"
@@ -20415,6 +20450,11 @@
   ],
   "esmara jeansy damskie": [
     {
+      "date": "przed promocją",
+      "price": "59,99 zł",
+      "note": "przed promocją"
+    },
+    {
       "date": "30 dni przed obniżką",
       "price": "59,99 zł",
       "note": "Najniższa z 30 dni (Omnibus)"
@@ -20426,6 +20466,11 @@
     }
   ],
   "esmara kurtka damska ze sztucznego futra": [
+    {
+      "date": "przed promocją",
+      "price": "99,99 zł",
+      "note": "przed promocją"
+    },
     {
       "date": "30 dni przed obniżką",
       "price": "99,99 zł",
