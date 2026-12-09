@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 02:17",
+  "updated_at": "2026-12-09 03:50",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -187,6 +187,41 @@
         {
           "date": "2026-12-06 04:30",
           "price": "329 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412142",
+      "title": "CRIVIT Kask narciarski i snowboardowy",
+      "link": "https://www.lidl.pl/p/crivit-kask-narciarski-i-snowboardowy/p100412142",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp452a1a8fc8d04a268f7e16785feb4c95.png",
+      "price": "109,50 zł",
+      "old_price": "219 zł",
+      "lowest_30d": "219 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Sport i wypoczynek/Dyscypliny sportowe/Sporty zimowe/Kaski narciarskie & snowboardowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 50,
+      "savings_pln": 109.5,
+      "deal_score": 105.47,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Kask+narciarski+snowboardowy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "219 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-09 03:50",
+          "price": "109,50 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -558,6 +593,51 @@
     },
     {
       "source": "Rossmann.pl",
+      "deal_id": "rossmann:2133374",
+      "title": "Giorgio Armani woda perfumowana, dla mężczyzn",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Giorgio-Armani-Emporio-Armani-Stronger-With-You-Intensely-woda-perfumowana-dla-mezczyzn-100-ml,2133374,13273",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 269,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2133374_360_350_1782513700.webp",
+      "price": "229,99 zł",
+      "old_price": "399,99 zł",
+      "lowest_30d": "269,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy męskie-Wody perfumowane",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 43,
+      "savings_pln": 170.0,
+      "deal_score": 94.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Giorgio+Armani+woda+perfumowana+dla",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "369,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "369,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-08 08:25",
+          "price": "259,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-09 03:50",
+          "price": "229,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
       "deal_id": "rossmann:2133684",
       "title": "Carolina Herrera woda perfumowana dla kobiet",
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Carolina-Herrera-La-Bomba-woda-perfumowana-dla-kobiet-50-ml,2133684,13266",
@@ -857,46 +937,6 @@
       ]
     },
     {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100414401",
-      "title": "GUESS T-shirt damski",
-      "link": "https://www.lidl.pl/p/guess-t-shirt-damski/p100414401",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp4e7d24fe7b294f13a5bd0778f323da76.png",
-      "price": "89,99 zł",
-      "old_price": "159,99 zł",
-      "lowest_30d": "159,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda damska/T-Shirty & topy/T-Shirty",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 43,
-      "savings_pln": 70.0,
-      "deal_score": 89.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-GUESS+T-shirt+damski",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "159,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "159,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-06 23:11",
-          "price": "89,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:2076965",
       "title": "Lattafa woda perfumowana dla kobiet",
@@ -1012,46 +1052,6 @@
         {
           "date": "2026-12-04 11:52",
           "price": "38,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:138571",
-      "title": "Jaguar woda toaletowa dla mężczyzn",
-      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Jaguar-Classic-Black-woda-toaletowa-dla-mezczyzn-100-ml,138571,13274",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 64,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/138571_360_350_1782202735.webp",
-      "price": "51,99 zł",
-      "old_price": "89,99 zł",
-      "lowest_30d": "64,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy męskie-Wody toaletowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 42,
-      "savings_pln": 38.0,
-      "deal_score": 85.9,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Jaguar+woda+toaletowa+dla+m%C4%99%C5%BCczyzn",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "89,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "64,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-07 00:11",
-          "price": "51,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -1367,6 +1367,46 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100407848",
+      "title": "SILVERCREST® Odkurzacz piorący SPR 450 A1",
+      "link": "https://www.lidl.pl/p/silvercrest-odkurzacz-pioracy-spr-450-a1/p100407848",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpf0139d9f6e274e5aa43ad183d16e51ee.jpg",
+      "price": "169 zł",
+      "old_price": "259 zł",
+      "lowest_30d": "259 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Kuchnia/Sprzątanie/Urządzenia czyszczące",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 34,
+      "savings_pln": 90.0,
+      "deal_score": 72.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Odkurzacz+pior%C4%85cy+SPR+450",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "259 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "259 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-07 00:11",
+          "price": "169 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:2083125",
       "title": "Yves Saint Laurent woda perfumowana dla kobiet",
@@ -1389,21 +1429,6 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
-        {
-          "date": "2026-12-08 16:37",
-          "price": "429,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-08 17:48",
-          "price": "199,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-08 17:48",
-          "price": "429,99 zł",
-          "note": "Rossmann.pl"
-        },
         {
           "date": "2026-12-08 18:46",
           "price": "199,99 zł",
@@ -1486,6 +1511,21 @@
         },
         {
           "date": "2026-12-09 02:17",
+          "price": "269,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-09 02:17",
+          "price": "199,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-09 02:17",
+          "price": "429,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-09 03:50",
           "price": "269,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1532,46 +1572,6 @@
       ]
     },
     {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100414385",
-      "title": "GUESS Bluza męska rozpinana z kapturem",
-      "link": "https://www.lidl.pl/p/guess-bluza-meska-rozpinana-z-kapturem/p100414385",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp6e2158ff4d104a9d9a1673cb1a5f697b.png",
-      "price": "199,99 zł",
-      "old_price": "299,99 zł",
-      "lowest_30d": "299,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda męska/T-Shirty & bluzy dresowe/Bluzy dresowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 33,
-      "savings_pln": 100.0,
-      "deal_score": 71.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-GUESS+Bluza+m%C4%99ska+rozpinana+kapturem",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "299,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "299,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-08 22:46",
-          "price": "199,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:2083124",
       "title": "Yves Saint Laurent woda perfumowana dla kobiet",
@@ -1595,21 +1595,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-08 17:48",
-          "price": "199,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-08 17:48",
-          "price": "429,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-08 18:46",
-          "price": "199,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-08 18:46",
           "price": "429,99 zł",
           "note": "Rossmann.pl"
@@ -1691,6 +1676,21 @@
         },
         {
           "date": "2026-12-09 02:17",
+          "price": "199,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-09 02:17",
+          "price": "429,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-09 03:50",
+          "price": "269,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-09 03:50",
           "price": "199,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1950,6 +1950,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "69,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "54,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2055,21 +2060,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-08 17:48",
-          "price": "429,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-08 18:46",
-          "price": "199,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-08 18:46",
-          "price": "429,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-08 19:56",
           "price": "199,99 zł",
           "note": "Rossmann.pl"
@@ -2151,6 +2141,21 @@
         },
         {
           "date": "2026-12-09 02:17",
+          "price": "429,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-09 03:50",
+          "price": "269,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-09 03:50",
+          "price": "199,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-09 03:50",
           "price": "429,99 zł",
           "note": "Rossmann.pl"
         }
@@ -2219,11 +2224,6 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "89,99 zł",
-          "note": "przed promocją"
-        },
         {
           "date": "30 dni przed obniżką",
           "price": "69,99 zł",
@@ -2306,6 +2306,21 @@
         },
         {
           "date": "2026-12-09 02:17",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-09 02:17",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-09 02:17",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-09 03:50",
           "price": "49 zł",
           "note": "Smyk.com"
         }
@@ -2660,16 +2675,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "89,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "69,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
           "date": "2026-12-07 15:37",
           "price": "49 zł",
           "note": "Smyk.com"
@@ -2751,6 +2756,21 @@
         },
         {
           "date": "2026-12-09 02:17",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-09 02:17",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-09 03:50",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-09 03:50",
           "price": "64 zł",
           "note": "Smyk.com"
         }
@@ -2780,21 +2800,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "89,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "69,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-07 15:37",
-          "price": "49 zł",
-          "note": "Smyk.com"
-        },
-        {
           "date": "2026-12-07 15:37",
           "price": "64 zł",
           "note": "Smyk.com"
@@ -2876,6 +2881,21 @@
         },
         {
           "date": "2026-12-09 02:17",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-09 03:50",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-09 03:50",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-09 03:50",
           "price": "57 zł",
           "note": "Smyk.com"
         }
@@ -3065,6 +3085,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "39,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "39,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -3073,6 +3098,46 @@
           "date": "2026-12-09 02:17",
           "price": "29 zł",
           "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412921",
+      "title": "LUPILU® Płyty budowlane, zestaw 6 szt.",
+      "link": "https://www.lidl.pl/p/lupilu-plyty-budowlane-zestaw-6-szt/p100412921",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp0136389a3cad47feb97ac86f13702d28.jpg",
+      "price": "24,99 zł",
+      "old_price": "33,99 zł",
+      "lowest_30d": "33,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dziecko/Zabawki/Klocki",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 26,
+      "savings_pln": 9.0,
+      "deal_score": 52.45,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+P%C5%82yty+budowlane+zestaw+szt",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "33,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "33,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 23:11",
+          "price": "24,99 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -3238,40 +3303,40 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100410958",
-      "title": "LUPILU® Zestaw drewnianych produktów spożywczych",
-      "link": "https://www.lidl.pl/p/lupilu-zestaw-drewnianych-produktow-spozywczych/p100410958",
+      "deal_id": "lidl:100411552",
+      "title": "SILVERCREST® Elektryczny młynek do soli lub pieprzu (biała)",
+      "link": "https://www.lidl.pl/p/silvercrest-elektryczny-mlynek-do-soli-lub-pieprzu/p100411552002",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp3718539a6d6b46be9035d9e6925df734.jpg",
-      "price": "14,99 zł",
-      "old_price": "19,99 zł",
-      "lowest_30d": "19,99 zł",
+      "image_url": "https://www.lidl.pl/assets/gcp528ef0b4ab2d49fda5282805f8984b98.png",
+      "price": "17,24 zł",
+      "old_price": "22,99 zł",
+      "lowest_30d": "22,99 zł",
       "merchant": "Lidl.pl",
-      "category": "Kategorie/Dziecko/Zabawki/Zabawki drewniane",
+      "category": "Kategorie/Dom & Kuchnia/Akcesoria kuchenne/Młynki do przypraw",
       "store_group": "Spożywcze i markety",
       "discount_pct": 25,
-      "savings_pln": 5.0,
-      "deal_score": 50.25,
+      "savings_pln": 5.75,
+      "deal_score": 50.29,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+Zestaw+drewnianych+produkt%C3%B3w+spo%C5%BCywczych",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Elektryczny+m%C5%82ynek+do+soli",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
           "date": "przed promocją",
-          "price": "19,99 zł",
+          "price": "22,99 zł",
           "note": "przed promocją"
         },
         {
           "date": "30 dni przed obniżką",
-          "price": "19,99 zł",
+          "price": "22,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-06 23:11",
-          "price": "14,99 zł",
+          "date": "2026-12-08 00:48",
+          "price": "17,24 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -3548,6 +3613,41 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100414636",
+      "title": "CRIVIT Kurtka narciarska damska Freeride",
+      "link": "https://www.lidl.pl/p/crivit-kurtka-narciarska-damska-freeride/p100414636",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp0dfb209ab4654ef9a8631a98d6ac444b.jpg",
+      "price": "199 zł",
+      "old_price": "249 zł",
+      "lowest_30d": "249 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Odzież sportowa damska/Kurtki i bluzy narciarskie i snowbordowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 20,
+      "savings_pln": 50.0,
+      "deal_score": 42.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Kurtka+narciarska+damska+Freeride",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "249 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-09 03:50",
+          "price": "199 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100412434",
       "title": "LUPILU® Drewniane akcesoria do sklepu",
       "link": "https://www.lidl.pl/p/lupilu-drewniane-akcesoria-do-sklepu/p100412434",
@@ -3668,80 +3768,35 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100413838",
-      "title": "ESMARA® Kurtka damska ze sztucznego futra",
-      "link": "https://www.lidl.pl/p/esmara-kurtka-damska-ze-sztucznego-futra/p100413838",
+      "deal_id": "lidl:100396002",
+      "title": "CRIVIT Spodnie narciarskie damskie",
+      "link": "https://www.lidl.pl/p/crivit-spodnie-narciarskie-damskie/p100396002",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp211f8235a99d475a8d02d770ac215ae3.png",
-      "price": "79,99 zł",
-      "old_price": "99,99 zł",
-      "lowest_30d": "99,99 zł",
+      "image_url": "https://www.lidl.pl/assets/gcp9cd9247b38ac457a9f016edc9d985a48.jpg",
+      "price": "87,20 zł",
+      "old_price": "109 zł",
+      "lowest_30d": "109 zł",
       "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda damska/Kurtki & płaszcze/Kurtki przejściowe",
+      "category": "Kategorie/Moda/Moda damska/Odzież sportowa damska/Spodnie narciarskie i snowbordowe",
       "store_group": "Spożywcze i markety",
       "discount_pct": 20,
-      "savings_pln": 20.0,
-      "deal_score": 41.0,
+      "savings_pln": 21.8,
+      "deal_score": 41.09,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+Kurtka+damska+ze+sztucznego",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Spodnie+narciarskie+damskie",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "99,99 zł",
-          "note": "przed promocją"
-        },
-        {
           "date": "30 dni przed obniżką",
-          "price": "99,99 zł",
+          "price": "109 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-08 03:28",
-          "price": "79,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100411917",
-      "title": "CRIVIT Dziecięca kurtka narciarska",
-      "link": "https://www.lidl.pl/p/crivit-dziecieca-kurtka-narciarska/p100411917",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpa3379f6636a04bf18dae985b4d8704b6.png",
-      "price": "71,99 zł",
-      "old_price": "89,99 zł",
-      "lowest_30d": "89,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda dziecięca/Odzież sportowa chłopięca (7-12 lat)/Ski & Snowboard odzież góra",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 20,
-      "savings_pln": 18.0,
-      "deal_score": 40.9,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Dzieci%C4%99ca+kurtka+narciarska",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "89,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "89,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-06 23:11",
-          "price": "71,99 zł",
+          "date": "2026-12-09 03:50",
+          "price": "87,20 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -3781,6 +3836,41 @@
         },
         {
           "date": "2026-12-06 04:30",
+          "price": "39,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100411501",
+      "title": "CRIVIT Gogle narciarskie i snowboardowe dla dzieci",
+      "link": "https://www.lidl.pl/p/crivit-gogle-narciarskie-i-snowboardowe-dla-dzieci/p100411501",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp00b9b6d8c47741b1a53366c05c27c99c.png",
+      "price": "39,99 zł",
+      "old_price": "49,99 zł",
+      "lowest_30d": "49,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda dziecięca/Odzież sportowa dziewczęca (7-12 lat)/Ski & Snowboard bielizna",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 20,
+      "savings_pln": 10.0,
+      "deal_score": 40.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Gogle+narciarskie+snowboardowe+dla",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "49,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-09 03:50",
           "price": "39,99 zł",
           "note": "Lidl.pl"
         }
@@ -3943,51 +4033,6 @@
           "date": "2026-12-06 20:17",
           "price": "49,99 zł",
           "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100412007",
-      "title": "LUPILU® Kolejka drewniana plac budowy / Kolejka drewniana park rozrywki",
-      "link": "https://www.lidl.pl/p/lupilu-kolejka-drewniana-plac-budowy-kolejka-drewniana-park-rozrywki/p100412007",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpc64831e6b17b4a91bc75d35b07b6201f.jpg",
-      "price": "99 zł",
-      "old_price": "119 zł",
-      "lowest_30d": "119 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dziecko/Zabawki/Zestawy do sklejania & modelowania",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 16,
-      "savings_pln": 20.0,
-      "deal_score": 33.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+Kolejka+drewniana+plac+budowy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "139 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "139 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-06 21:16",
-          "price": "119 zł",
-          "note": "Lidl.pl"
-        },
-        {
-          "date": "2026-12-06 23:11",
-          "price": "99 zł",
-          "note": "Lidl.pl"
         }
       ]
     },
@@ -4307,46 +4352,6 @@
         {
           "date": "2026-12-07 14:20",
           "price": "269 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100397477",
-      "title": "VILEDA Mop płaski H2PrO ONE",
-      "link": "https://www.lidl.pl/p/vileda-mop-plaski-h2pro-one/p100397477",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp6440e08dfb3948d9b5c1ccc144986675.jpg",
-      "price": "129,99 zł",
-      "old_price": "144,99 zł",
-      "lowest_30d": "144,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Kuchnia/Sprzątanie/Urządzenia czyszczące/Mopy podłogowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 10,
-      "savings_pln": 15.0,
-      "deal_score": 20.75,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-VILEDA+Mop+p%C5%82aski+H2PrO+ONE",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "144,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "144,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-07 15:37",
-          "price": "129,99 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -5158,6 +5163,16 @@
           "date": "2026-12-09 02:17",
           "price": "120 zł",
           "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-09 02:17",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-09 03:50",
+          "price": "120 zł",
+          "note": "Pepco.pl"
         }
       ]
     },
@@ -5251,6 +5266,16 @@
         },
         {
           "date": "2026-12-09 02:17",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-09 03:50",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-09 03:50",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -5443,6 +5468,16 @@
           "date": "2026-12-09 02:17",
           "price": "25 zł",
           "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-09 02:17",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-09 03:50",
+          "price": "25 zł",
+          "note": "Pepco.pl"
         }
       ]
     },
@@ -5516,6 +5551,16 @@
         },
         {
           "date": "2026-12-09 02:17",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-09 03:50",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-09 03:50",
           "price": "40 zł",
           "note": "Pepco.pl"
         }
@@ -5637,6 +5682,66 @@
         {
           "date": "2026-12-09 00:55",
           "price": "27,93zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/popdeer-pd-ja3-5000-a-urzadzenie-rozruchowerozrusznik-4-w-1-wysylka-z-polski-1411623",
+      "title": "POPDEER PD-JA3 5000 A - urządzenie rozruchowe/rozrusznik 4 w 1 [wysyłka z Polski]",
+      "link": "https://www.pepper.pl/promocje/popdeer-pd-ja3-5000-a-urzadzenie-rozruchowerozrusznik-4-w-1-wysylka-z-polski-1411623",
+      "published": "Wed, 09 Dec 2026 04:28:37 +0100",
+      "summary": "119,59zł - AliExpress Wielofunkcyjne urządzenie awaryjne łączące rozrusznik samochodowy, kompresor powietrza, powerbank i latarkę LED. ✅ Model: PD-JA3 ✅ Prąd szczytowy: 5000 A ✅ Obsługa pojazdów 12 V ✅ Silniki benzynowe: do 10 l ✅ Silniki…",
+      "image_url": "https://static.pepper.pl/threads/raw/hInIV/1411623_1/re/150x150/qt/55/1411623_1.jpg",
+      "price": "119,59zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "AliExpress",
+      "category": "Motoryzacja",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-POPDEER+PD-JA3+5000+urz%C4%85dzenie+rozruchowe",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-09 03:50",
+          "price": "119,59zł",
+          "note": "AliExpress"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/solido-model-samochodu-skala-118-ford-puma-rally-wrc-25zl-na-przyszle-zakupy-1411622",
+      "title": "Solido Model samochodu skala 1:18 Ford Puma Rally WRC 25zł na przyszłe zakupy",
+      "link": "https://www.pepper.pl/promocje/solido-model-samochodu-skala-118-ford-puma-rally-wrc-25zl-na-przyszle-zakupy-1411622",
+      "published": "Wed, 09 Dec 2026 03:36:50 +0100",
+      "summary": "207,61zł - Amazon.pl Obserwowałem ten model i cena nie chciała zejść poniżej 250 ziko. Teraz blisko dwóch stówek, dodatkowo łapie się w promocje w której Amazon daje 25zł na przyszłe zakupy:) Marka Solido Forma pojazdu zabawkowego Samochód…",
+      "image_url": "https://static.pepper.pl/threads/raw/GKjK3/1411622_1/re/150x150/qt/55/1411622_1.jpg",
+      "price": "207,61zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Motoryzacja",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Solido+Model+samochodu+skala+18",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-09 03:50",
+          "price": "207,61zł",
           "note": "Amazon.pl"
         }
       ]
@@ -6417,66 +6522,6 @@
         {
           "date": "2026-12-08 23:48",
           "price": "6,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/nivea-creme-smooth-kremowy-zel-pod-prysznic-do-ciala-z-maslem-shea-500-ml-1411586",
-      "title": "NIVEA Creme Smooth Kremowy żel pod prysznic do ciała z masłem shea 500 ml",
-      "link": "https://www.pepper.pl/promocje/nivea-creme-smooth-kremowy-zel-pod-prysznic-do-ciala-z-maslem-shea-500-ml-1411586",
-      "published": "Wed, 09 Dec 2026 00:11:22 +0100",
-      "summary": "7,78zł - Amazon.pl Darmowa dostawa z Amazon prime. • Formuła żelu pod prysznic z odżywczym masłem shea • Kremowa konsystencja żelu do mycia ciała pielęgnuje i zapewnia uczucie miękkiej i gładkiej skóry • Żel pod prysznic NIVEA Creme Smooth…",
-      "image_url": "https://static.pepper.pl/threads/raw/LD3lH/1411586_1/re/150x150/qt/55/1411586_1.jpg",
-      "price": "7,78zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Zdrowie i uroda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-NIVEA+Creme+Smooth+Kremowy+%C5%BCel",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-08 23:48",
-          "price": "7,78zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/butter-squishy-antystresowy-gniotek-w-ksztalcie-masla-1411585",
-      "title": "Butter Squishy – antystresowy gniotek w kształcie masła",
-      "link": "https://www.pepper.pl/promocje/butter-squishy-antystresowy-gniotek-w-ksztalcie-masla-1411585",
-      "published": "Wed, 09 Dec 2026 00:10:42 +0100",
-      "summary": "9,34zł - Amazon.pl Antystresowy gniotek o wyglądzie masła – zabawny produkt do wyciskania w stylu margaryny zaprasza do wyciskania, ugniatania i ściskania i zapewnia przyjemne zajęcie w międzyczasie. Idealne do biura, szkoły i na co dzień…",
-      "image_url": "https://static.pepper.pl/threads/raw/NBAPl/1411585_1/re/150x150/qt/55/1411585_1.jpg",
-      "price": "9,34zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Butter+Squishy+antystresowy+gniotek+kszta%C5%82cie",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-08 23:48",
-          "price": "9,34zł",
           "note": "Amazon.pl"
         }
       ]
@@ -8238,41 +8283,6 @@
     },
     {
       "source": "OBI.pl (Promocje)",
-      "deal_id": "obi:6415111",
-      "title": "LUX-TOOLS Zestaw startowy - akumulator 20V 2Ah + ładowarka",
-      "link": "https://www.obi.pl/p/6415111/lux-tools-zestaw-startowy-akumulator-20v-2ah-ladowarka",
-      "published": "Aktualna promocja OBI.pl",
-      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 99,99 zł.",
-      "image_url": "https://bilder.obi.pl/3fb433de-d840-4ab4-a9e1-84ee1e62a240/pr07F/image.jpeg",
-      "price": "",
-      "old_price": "99,99 zł",
-      "lowest_30d": "99,99 zł",
-      "merchant": "OBI.pl",
-      "category": "Akumulatory do elektronarzędzi",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUX-TOOLS+Zestaw+startowy+akumulator+20V",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "99,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "99,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        }
-      ]
-    },
-    {
-      "source": "OBI.pl (Promocje)",
       "deal_id": "obi:7316128",
       "title": "OBI Basic Box Wkrętak akumulatorowy 3,6 V + 56 bitów",
       "link": "https://www.obi.pl/p/7316128/obi-basic-box-wkretak-akumulatorowy-3-6-v-56-bitow",
@@ -8337,6 +8347,41 @@
         {
           "date": "30 dni przed obniżką",
           "price": "129 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        }
+      ]
+    },
+    {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:6415111",
+      "title": "LUX-TOOLS Zestaw startowy - akumulator 20V 2Ah + ładowarka",
+      "link": "https://www.obi.pl/p/6415111/lux-tools-zestaw-startowy-akumulator-20v-2ah-ladowarka",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 99,99 zł.",
+      "image_url": "https://bilder.obi.pl/3fb433de-d840-4ab4-a9e1-84ee1e62a240/pr07F/image.jpeg",
+      "price": "",
+      "old_price": "99,99 zł",
+      "lowest_30d": "99,99 zł",
+      "merchant": "OBI.pl",
+      "category": "Akumulatory do elektronarzędzi",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUX-TOOLS+Zestaw+startowy+akumulator+20V",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "99,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "99,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         }
       ]
@@ -8434,6 +8479,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "144,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "144,99 zł",
