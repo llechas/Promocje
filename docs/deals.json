@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 16:22",
+  "updated_at": "2026-12-11 17:57",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -110,6 +110,30 @@
           "note": "Lidl.pl"
         }
       ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/kupony/ubrania-i-buty-50-na-drugi-tanszy-produkt-dla-wszystkich-lub-70-na-drugi-tanszy-produkt-dla-klubowiczow-smyk-1413683",
+      "title": "Ubrania i buty: -50% na drugi tańszy produkt dla wszystkich lub -70% na drugi tańszy produkt dla klubowiczów SMYK",
+      "link": "https://www.pepper.pl/kupony/ubrania-i-buty-50-na-drugi-tanszy-produkt-dla-wszystkich-lub-70-na-drugi-tanszy-produkt-dla-klubowiczow-smyk-1413683?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ubrania-i-buty-50-na-drugi-tanszy-produkt-dla-wszystkich-lub-70-na-drugi-tanszy-produkt-dla-klubowiczow-smyk-1413683",
+      "published": "Fri, 11 Dec 2026 18:21:53 +0100",
+      "summary": "Smyk Wybrane ubrania i buty: -50% na drugi tańszy produkt dla wszystkich lub -70% na drugi tańszy produkt dla klubowiczów SMYK W sklepach i online do 13.12.2026. Promocja łączy sie z wyprzedaza. Regulamin na stronie.",
+      "image_url": "https://static.pepper.pl/merchants/raw/avatar/43_2/re/352x352/qt/60/43_2.jpg",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Smyk",
+      "category": "Moda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 70,
+      "savings_pln": 0.0,
+      "deal_score": 140.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ubrania+buty+-50+na+drugi",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
     },
     {
       "source": "Dino (Promocje)",
@@ -347,6 +371,46 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412672",
+      "title": "CRIVIT Koszulka funkcyjna damska",
+      "link": "https://www.lidl.pl/p/crivit-koszulka-funkcyjna-damska/p100412672",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpba93f34d383542ab946cc294eda81bfe.jpg",
+      "price": "24,99 zł",
+      "old_price": "49,99 zł",
+      "lowest_30d": "49,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Odzież sportowa damska/Topy i t-shirty sportowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 50,
+      "savings_pln": 25.0,
+      "deal_score": 101.25,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Koszulka+funkcyjna+damska",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "49,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "49,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-08 03:28",
+          "price": "24,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/jaja-sciolkowe-l-41980001.html",
       "title": "Aldi: Jaja ściółkowe L",
@@ -462,6 +526,46 @@
         {
           "date": "2026-12-06 23:11",
           "price": "23 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412693",
+      "title": "CRIVIT Termoaktywne legginsy sportowe damskie",
+      "link": "https://www.lidl.pl/p/crivit-termoaktywne-legginsy-sportowe-damskie/p100412693",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp444b7b6e23ff4f088829b70f60946417.jpg",
+      "price": "22,50 zł",
+      "old_price": "44,99 zł",
+      "lowest_30d": "44,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Odzież sportowa damska/Spodnie sportowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 49,
+      "savings_pln": 22.49,
+      "deal_score": 99.12,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Termoaktywne+legginsy+sportowe+damskie",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "44,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "44,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-11 03:08",
+          "price": "22,50 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -678,76 +782,6 @@
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:190719",
-      "title": "Calvin Klein woda toaletowa dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Calvin-Klein-CK-IN2U-woda-toaletowa-dla-kobiet-150-ml,190719,13267",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 84,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/190719_360_350_1781524260.webp",
-      "price": "83,99 zł",
-      "old_price": "149,99 zł",
-      "lowest_30d": "84,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody toaletowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 44,
-      "savings_pln": 66.0,
-      "deal_score": 91.3,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Calvin+Klein+woda+toaletowa+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "149,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "84,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-09 15:12",
-          "price": "83,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-09 15:12",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-09 17:03",
-          "price": "83,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-09 17:03",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-09 18:36",
-          "price": "83,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-09 18:36",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 03:13",
-          "price": "83,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
       "deal_id": "rossmann:2132779",
       "title": "Eveline Cosmetics podkład do twarzy, długotrwały, nr 02 Natural Nude",
       "link": "https://www.rossmann.pl/Produkt/Podklady-do-twarzy/Eveline-Cosmetics-Better-Than-Perfect-podklad-do-twarzy-dlugotrwaly-nr-02-Natural-Nude-30-ml,2132779,12004",
@@ -863,6 +897,46 @@
           "date": "2026-12-06 23:11",
           "price": "89,99 zł",
           "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2091371",
+      "title": "Guess woda toaletowa dla kobiet",
+      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Guess-Seductive-Red-woda-toaletowa-dla-kobiet-75-ml,2091371,13267",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 104,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2091371_360_350_1782419189.webp",
+      "price": "87,99 zł",
+      "old_price": "154,99 zł",
+      "lowest_30d": "104,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy damskie-Wody toaletowe",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 43,
+      "savings_pln": 67.0,
+      "deal_score": 89.35,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Guess+woda+toaletowa+dla+kobiet",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "154,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "104,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 19:26",
+          "price": "87,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -1002,46 +1076,6 @@
         {
           "date": "2026-12-09 22:57",
           "price": "38,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:138571",
-      "title": "Jaguar woda toaletowa dla mężczyzn",
-      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Jaguar-Classic-Black-woda-toaletowa-dla-mezczyzn-100-ml,138571,13274",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 64,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/138571_360_350_1782202735.webp",
-      "price": "51,99 zł",
-      "old_price": "89,99 zł",
-      "lowest_30d": "64,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy męskie-Wody toaletowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 42,
-      "savings_pln": 38.0,
-      "deal_score": 85.9,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Jaguar+woda+toaletowa+dla+m%C4%99%C5%BCczyzn",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "89,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "64,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-07 00:11",
-          "price": "51,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -1480,16 +1514,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-10 22:44",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 23:58",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-10 23:58",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
@@ -1576,6 +1600,16 @@
         },
         {
           "date": "2026-12-11 16:22",
+          "price": "174,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-11 16:22",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-11 17:57",
           "price": "174,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1770,16 +1804,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-10 23:58",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 23:58",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-11 01:16",
           "price": "174,99 zł",
           "note": "Rossmann.pl"
@@ -1867,6 +1891,141 @@
         {
           "date": "2026-12-11 16:22",
           "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-11 17:57",
+          "price": "174,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-11 17:57",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:210344",
+      "title": "Calvin Klein woda perfumowana dla kobiet",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Calvin-Klein-Beauty-woda-perfumowana-dla-kobiet-100-ml,210344,13266",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 149,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/210344_360_350_1782515119.webp",
+      "price": "99,99 zł",
+      "old_price": "149,99 zł",
+      "lowest_30d": "149,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 33,
+      "savings_pln": 50.0,
+      "deal_score": 68.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Calvin+Klein+woda+perfumowana+dla",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-08 19:56",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-10 15:15",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-10 16:59",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-10 18:23",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-10 19:57",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-10 19:57",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-10 21:02",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-10 21:02",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-10 22:44",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-10 22:44",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-10 23:58",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-10 23:58",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-11 01:16",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-11 09:21",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-11 11:04",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-11 12:52",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-11 14:38",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-11 14:38",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-11 16:22",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-11 17:57",
+          "price": "99,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -2228,27 +2387,33 @@
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/dywaniki-eva-na-evamatspl-30-na-swieta-dodatkowe-5-z-kodem-taniejo5-1413608",
-      "title": "Dywaniki EVA na evamats.pl -30% na święta + dodatkowe -5% z kodem TANIEJO5",
-      "link": "https://www.pepper.pl/kupony/dywaniki-eva-na-evamatspl-30-na-swieta-dodatkowe-5-z-kodem-taniejo5-1413608?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=dywaniki-eva-na-evamatspl-30-na-swieta-dodatkowe-5-z-kodem-taniejo5-1413608",
-      "published": "Fri, 11 Dec 2026 16:46:47 +0100",
-      "summary": "Siema, wrzucam, bo może komuś się przyda przed zimą Evamats ma teraz świąteczną promkę do -30% na dywaniki EVA, a do tego jest kod TANIEJO5 , który daje jeszcze 5% i normalnie łączy się z promocją. Kod wpisuje się dopiero w podsumowaniu za…",
-      "image_url": "https://www.pepper.pl/assets/img/default-voucher_ee5e5.svg",
-      "price": "",
+      "deal_id": "https://www.pepper.pl/promocje/trymer-philips-mg793515-multigroom-16-el-all-in-one-z-serii-7000-do-twarzy-glowy-i-ciala-1413685",
+      "title": "Trymer Philips MG7935/15 Multigroom 15 el. All-in-One z serii 7000: do twarzy, głowy i ciała",
+      "link": "https://www.pepper.pl/promocje/trymer-philips-mg793515-multigroom-16-el-all-in-one-z-serii-7000-do-twarzy-glowy-i-ciala-1413685?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=trymer-philips-mg793515-multigroom-16-el-all-in-one-z-serii-7000-do-twarzy-glowy-i-ciala-1413685",
+      "published": "Fri, 11 Dec 2026 18:28:32 +0100",
+      "summary": "139,30zł - Philips Najtaniej co tu dużo pisać (onion) Aby uzyskać tę cenę, musisz zdobyć kod -15%, a następnie wymienić go na zniżkę -30% na stronie voucherzavoucher.pl . , Miedzy innymi od tych partnerów T-Mobile , Generali , Credit Agric…",
+      "image_url": "https://static.pepper.pl/threads/raw/aJPFG/1413685_1/re/150x150/qt/55/1413685_1.jpg",
+      "price": "139,30zł",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "",
-      "category": "Motoryzacja",
+      "merchant": "Philips",
+      "category": "Zdrowie i uroda",
       "store_group": "Elektronika i okazje",
       "discount_pct": 30,
       "savings_pln": 0.0,
       "deal_score": 60.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dywaniki+EVA+na+evamats+pl",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Trymer+Philips+MG7935+15+Multigroom",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
-      "price_history": []
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "139,30zł",
+          "note": "Philips"
+        }
+      ]
     },
     {
       "source": "Aldi.pl (Oferty)",
@@ -2412,46 +2577,6 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100410657",
-      "title": "ESMARA® Kapcie damskie ze skóry jagnięcej (Czarny, 36)",
-      "link": "https://www.lidl.pl/p/esmara-kapcie-damskie-ze-skory-jagniecej/p100410657001",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp1b7033edf73f4783b0f55d4def34217f.png",
-      "price": "59,99 zł",
-      "old_price": "79,99 zł",
-      "lowest_30d": "79,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda damska/Obuwie/Kapcie",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 25,
-      "savings_pln": 20.0,
-      "deal_score": 51.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+Kapcie+damskie+ze+sk%C3%B3ry",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "79,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "79,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-06 23:11",
-          "price": "59,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100411223",
       "title": "ESMARA® Jeansy damskie",
       "link": "https://www.lidl.pl/p/esmara-jeansy-damskie/p100411223",
@@ -2533,11 +2658,11 @@
     {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100410958",
-      "title": "LUPILU® Zestaw drewnianych produktów spożywczych",
-      "link": "https://www.lidl.pl/p/lupilu-zestaw-drewnianych-produktow-spozywczych/p100410958",
+      "title": "LUPILU® Zestaw drewnianych produktów spożywczych (Owoce)",
+      "link": "https://www.lidl.pl/p/lupilu-zestaw-drewnianych-produktow-spozywczych/p100410958002",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp3718539a6d6b46be9035d9e6925df734.jpg",
+      "image_url": "https://www.lidl.pl/assets/gcpea35de9a78584bcfbb07d4ff3cf03745.png",
       "price": "14,99 zł",
       "old_price": "19,99 zł",
       "lowest_30d": "19,99 zł",
@@ -2564,7 +2689,7 @@
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-06 23:11",
+          "date": "2026-12-09 15:12",
           "price": "14,99 zł",
           "note": "Lidl.pl"
         }
@@ -2607,46 +2732,6 @@
           "date": "2026-12-06 23:11",
           "price": "8,99 zł",
           "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100411509",
-      "title": "SILVERCREST® Wyciskarka do cytrusów Retro",
-      "link": "https://www.lidl.pl/p/silvercrest-wyciskarka-do-cytrusow-retro/p100411509",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp3abf642d94da457c9f1e71d889467e78.jpg",
-      "price": "71,18 zł",
-      "old_price": "94,90 zł",
-      "lowest_30d": "94,90 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Kuchnia/Akcesoria kuchenne/Wyciskarki",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 24,
-      "savings_pln": 23.72,
-      "deal_score": 49.19,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Wyciskarka+do+cytrus%C3%B3w+Retro",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "94,90 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "94,90 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-11 03:08",
-          "price": "71,18 zł",
-          "note": "Lidl.pl"
         }
       ]
     },
@@ -2727,41 +2812,6 @@
           "date": "2026-12-06 23:11",
           "price": "99 zł",
           "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/nike-performance-koszulka-sportowa-za-65-zl-23-od-najnizszej-z-30-dni-1413645",
-      "title": "Nike Performance Koszulka sportowa za 65 zł (-23% od najniższej z 30 dni)",
-      "link": "https://www.pepper.pl/promocje/nike-performance-koszulka-sportowa-za-65-zl-23-od-najnizszej-z-30-dni-1413645?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nike-performance-koszulka-sportowa-za-65-zl-23-od-najnizszej-z-30-dni-1413645",
-      "published": "Fri, 11 Dec 2026 17:04:59 +0100",
-      "summary": "65zł - Zalando Cena: 65 zł w Zalando. Najniższa cena z 30 dni przed obniżką: 84 zł, teraz taniej o 23%. Dostawa: darmowa. W innych sklepach: Skąpiec od 375 zł. Wcześniej na Pepperze: 102,95 zł (22.10.2026, 133°), 164,90 zł (09.09.2026, 98°…",
-      "image_url": "https://static.pepper.pl/threads/raw/Wc6ox/1413645_1/re/150x150/qt/55/1413645_1.jpg",
-      "price": "65zł",
-      "old_price": "84 zł",
-      "lowest_30d": "",
-      "merchant": "Zalando",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 23,
-      "savings_pln": 19.0,
-      "deal_score": 46.95,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Nike+Performance+Koszulka+sportowa",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "84 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "2026-12-11 16:22",
-          "price": "65zł",
-          "note": "Zalando"
         }
       ]
     },
@@ -3196,6 +3246,36 @@
       ]
     },
     {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/nowy-opel-corsa-edition-2026-12-turbo-100-km-6mt-led-10-carplayaa-do-8-lat-gwarancji-za-62-900-zl-1413651",
+      "title": "Nowy Opel Corsa Edition (2026) 1.2 Turbo 100 KM 6MT – LED, 10\" CarPlay/AA, do 8 lat gwarancji za 62 900 zł",
+      "link": "https://www.pepper.pl/promocje/nowy-opel-corsa-edition-2026-12-turbo-100-km-6mt-led-10-carplayaa-do-8-lat-gwarancji-za-62-900-zl-1413651?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nowy-opel-corsa-edition-2026-12-turbo-100-km-6mt-led-10-carplayaa-do-8-lat-gwarancji-za-62-900-zl-1413651",
+      "published": "Fri, 11 Dec 2026 18:13:26 +0100",
+      "summary": "62 900zł - OTOMOTO Cena: 62 900 zł brutto Cena regularna (wg cennika wyprzedażowego z opcjami): 73 100 zł brutto (rabat: 10 200 zł / ok. -14%) Wyliczenie według oficjalnego cennika Opla (nr 05/2026 z 05.11.2026 r.): Baza Corsa Edition 1.2…",
+      "image_url": "https://static.pepper.pl/threads/raw/4WHED/1413651_1/re/150x150/qt/55/1413651_1.jpg",
+      "price": "62 900zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "OTOMOTO",
+      "category": "Motoryzacja",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 14,
+      "savings_pln": 0.0,
+      "deal_score": 28.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Nowy+Opel+Corsa+Edition+Turbo",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "62 900zł",
+          "note": "OTOMOTO"
+        }
+      ]
+    },
+    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100414084",
       "title": "LIVARNO® Szlafrok unisex",
@@ -3444,16 +3524,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-10 22:44",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-10 23:58",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-10 23:58",
           "price": "30 zł",
           "note": "Pepco.pl"
@@ -3540,6 +3610,16 @@
         },
         {
           "date": "2026-12-11 16:22",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-11 16:22",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-11 17:57",
           "price": "35 zł",
           "note": "Pepco.pl"
         }
@@ -3569,16 +3649,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-10 23:58",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-10 23:58",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-11 01:16",
           "price": "35 zł",
           "note": "Pepco.pl"
@@ -3665,6 +3735,16 @@
         },
         {
           "date": "2026-12-11 16:22",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-11 17:57",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-11 17:57",
           "price": "30 zł",
           "note": "Pepco.pl"
         }
@@ -4024,16 +4104,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-10 22:44",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-10 23:58",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-10 23:58",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -4120,6 +4190,16 @@
         },
         {
           "date": "2026-12-11 16:22",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-11 16:22",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-11 17:57",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -4149,16 +4229,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-10 23:58",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-10 23:58",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-11 01:16",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4245,6 +4315,16 @@
         },
         {
           "date": "2026-12-11 16:22",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-11 17:57",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-11 17:57",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4424,16 +4504,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-10 22:44",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-10 23:58",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-10 23:58",
           "price": "40 zł",
           "note": "Pepco.pl"
@@ -4520,6 +4590,16 @@
         },
         {
           "date": "2026-12-11 16:22",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-11 16:22",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-11 17:57",
           "price": "25 zł",
           "note": "Pepco.pl"
         }
@@ -4549,16 +4629,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-10 23:58",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-10 23:58",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-11 01:16",
           "price": "25 zł",
           "note": "Pepco.pl"
@@ -4645,6 +4715,16 @@
         },
         {
           "date": "2026-12-11 16:22",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-11 17:57",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-11 17:57",
           "price": "40 zł",
           "note": "Pepco.pl"
         }
@@ -4712,451 +4792,13 @@
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/wiedzmin-edycja-rozszerzona-za-449-zl-wiedzmin-gra-przygodowa-i-wiedzmin-2-zabojcy-krolow-edycja-rozszerzona-po-599-zl-at-gog-1413655",
-      "title": "Wiedźmin - Edycja Rozszerzona za 4,49 zł / Wiedźmin Gra Przygodowa i Wiedźmin 2: Zabójcy Królów - Edycja Rozszerzona po 5,99 zł @ GOG",
-      "link": "https://www.pepper.pl/promocje/wiedzmin-edycja-rozszerzona-za-449-zl-wiedzmin-gra-przygodowa-i-wiedzmin-2-zabojcy-krolow-edycja-rozszerzona-po-599-zl-at-gog-1413655?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=wiedzmin-edycja-rozszerzona-za-449-zl-wiedzmin-gra-przygodowa-i-wiedzmin-2-zabojcy-krolow-edycja-rozszerzona-po-599-zl-at-gog-1413655",
-      "published": "Fri, 11 Dec 2026 17:20:17 +0100",
-      "summary": "4,49zł - GOG Wiedźmin Gra Przygodowa - 5,99 zł - GOG Wiedźmin 2: Zabójcy Królów - Edycja Rozszerzona - 5,99 zł - GOG Wiedźmin - Edycja Rozszerzona Wiedźmin to gra role-playing osadzona w mrocznym świecie fantasy, w którym granica pomiędzy…",
-      "image_url": "https://static.pepper.pl/threads/raw/zF5H0/1413655_1/re/150x150/qt/55/1413655_1.jpg",
-      "price": "4,49zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "GOG",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wied%C5%BAmin+Edycja+Rozszerzona+Wied%C5%BAmin+Gra",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "4,49zł",
-          "note": "GOG"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/wiedzmin-3-dziki-gon-remaster-at-gog-1413654",
-      "title": "Wiedźmin 3: Dziki Gon – Remaster @ GOG",
-      "link": "https://www.pepper.pl/promocje/wiedzmin-3-dziki-gon-remaster-at-gog-1413654?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=wiedzmin-3-dziki-gon-remaster-at-gog-1413654",
-      "published": "Fri, 11 Dec 2026 17:18:32 +0100",
-      "summary": "59,99zł - GOG Wiedźmin 3: Dziki Gon – Remaster to odświeżenie wielokrotnie nagradzanej gry role-playing, która wprowadza szereg usprawnień i nowych funkcji. Wciel się w legendarnego pogromcę potworów Geralta z Rivii i przemierzaj ogarnięte…",
-      "image_url": "https://static.pepper.pl/threads/raw/SZ0sH/1413654_1/re/150x150/qt/55/1413654_1.jpg",
-      "price": "59,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "GOG",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wied%C5%BAmin+Dziki+Gon+Remaster+GOG",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "59,99zł",
-          "note": "GOG"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/stacja-dokujaca-satechi-thunderbolt-4-at-ibood-1413652",
-      "title": "Stacja dokująca Satechi Thunderbolt 4 @ iBood",
-      "link": "https://www.pepper.pl/promocje/stacja-dokujaca-satechi-thunderbolt-4-at-ibood-1413652?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=stacja-dokujaca-satechi-thunderbolt-4-at-ibood-1413652",
-      "published": "Fri, 11 Dec 2026 17:16:24 +0100",
-      "summary": "546,45zł - iBOOD Stacja dokująca Satechi Thunderbolt 4 za 546,45 zł w iBood Dostawa do Polski 29,95 zł Ceneo 1084 zł - https://www.ceneo.pl/127264437 Amaozn 903 zł - https://www.amazon.pl/SATECHI-Dokuj%C4%85ca-Thunderbolt-Ethernet-czytnik/…",
-      "image_url": "https://static.pepper.pl/threads/raw/G7B8S/1413652_1/re/150x150/qt/55/1413652_1.jpg",
-      "price": "546,45zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "iBOOD",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Stacja+dokuj%C4%85ca+Satechi+Thunderbolt+iBood",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "546,45zł",
-          "note": "iBOOD"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/forest-vitamin-suplementy-witaminy-mineraly-1413650",
-      "title": "Forest vitamin - suplementy, witaminy, minerały",
-      "link": "https://www.pepper.pl/kupony/forest-vitamin-suplementy-witaminy-mineraly-1413650?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=forest-vitamin-suplementy-witaminy-mineraly-1413650",
-      "published": "Fri, 11 Dec 2026 17:15:02 +0100",
-      "summary": "Jak ktoś chce uzupełnić swoje zasoby suplementów, witamin to ma okazję do końca roku: Opis ze strony: Ekologiczne suplementy diety, które w szybki i wygodny sposób zamówisz w naszym sklepie internetowym, to najwyższej jakości produkty poch…",
-      "image_url": "https://www.pepper.pl/assets/img/default-voucher_ee5e5.svg",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Forest+vitamin+suplementy+witaminy+minera%C5%82y",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/moza-r3-pedaly-skrzynia-biegow-1413643",
-      "title": "Kierownica Moza R3 + pedały + skrzynia biegów",
-      "link": "https://www.pepper.pl/promocje/moza-r3-pedaly-skrzynia-biegow-1413643?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=moza-r3-pedaly-skrzynia-biegow-1413643",
-      "published": "Fri, 11 Dec 2026 17:13:13 +0100",
-      "summary": "1 119zł - Allegro Chyba najlepsze oferta mozy R3 jaką na chwilę obecną można znaleźć. Zwłaszcza że sama skrzynia bez promki kosztuje ok 600 zł",
-      "image_url": "https://static.pepper.pl/threads/raw/v69TE/1413643_1/re/150x150/qt/55/1413643_1.jpg",
-      "price": "1 119zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kierownica+Moza+R3+peda%C5%82y+skrzynia",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "1 119zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/assassins-creed-origins-gold-edition-steam-gift-globalny-1413641",
-      "title": "Gra Assassin's Creed Origins Gold Edition - Steam Gift - GLOBALNY",
-      "link": "https://www.pepper.pl/promocje/assassins-creed-origins-gold-edition-steam-gift-globalny-1413641?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=assassins-creed-origins-gold-edition-steam-gift-globalny-1413641",
-      "published": "Fri, 11 Dec 2026 17:11:53 +0100",
-      "summary": "24,33zł - G2A Uwaga: Zjedź paskiem niżej i wybierz najtańszego sprzedawcę. Edycja Gold zawiera podstawową wersję gry, przepustkę sezonową i pakiet Deluxe: - Rozszerzenie Ukryci - Rozszerzenie Klątwa faraonów - Pakiet Rzymskiego Centuriona:…",
-      "image_url": "https://static.pepper.pl/threads/raw/uSUnp/1413641_1/re/150x150/qt/55/1413641_1.jpg",
-      "price": "24,33zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "G2A",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+Assassin+Creed+Origins+Gold",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "24,33zł",
-          "note": "G2A"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/mizuno-damski-dres-sportowy-komplet-rozne-kolory-1413649",
-      "title": "Mizuno - damski dres sportowy (komplet, różne kolory)",
-      "link": "https://www.pepper.pl/promocje/mizuno-damski-dres-sportowy-komplet-rozne-kolory-1413649?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mizuno-damski-dres-sportowy-komplet-rozne-kolory-1413649",
-      "published": "Fri, 11 Dec 2026 17:11:03 +0100",
-      "summary": "44,09zł - Sportano Specyfikacja produktu: Zestaw: bluza i spodnie Kolor: blue/navy Materiał: poliester Technologia Hinomoto® 360-degree Oddychający, szybkoschnący materiał Bluza zapinana na całej długości zamkiem Długie rękawy i nogawki Ki…",
-      "image_url": "https://static.pepper.pl/threads/raw/9iAJ0/1413649_1/re/150x150/qt/55/1413649_1.jpg",
-      "price": "44,09zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Sportano",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Mizuno+damski+dres+sportowy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "44,09zł",
-          "note": "Sportano"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/heroes-of-might-and-magic-iii-at-epic-games-1413648",
-      "title": "Gra Heroes of Might and Magic III Complete @ Epic Games",
-      "link": "https://www.pepper.pl/promocje/heroes-of-might-and-magic-iii-at-epic-games-1413648?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=heroes-of-might-and-magic-iii-at-epic-games-1413648",
-      "published": "Fri, 11 Dec 2026 17:09:34 +0100",
-      "summary": "9,97zł - Epic Games To jest oryginalna wersja gry z roku 1999. Pakiet zawiera oryginalne Heroes Of Might And Magic III oraz dwa rozszerzenia: Ostrze Armagedonu i Cień śmierci. Zamordowany przez zdrajców i wskrzeszony przez nekromantów jako…",
-      "image_url": "https://static.pepper.pl/threads/raw/hJVNg/1413648_1/re/150x150/qt/55/1413648_1.jpg",
-      "price": "9,97zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Epic Games",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+Heroes+of+Might+and",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "9,97zł",
-          "note": "Epic Games"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/darmowa-dostawa-zooplus-od-29zl-paczka-orlen-do-1412-1413647",
-      "title": "Darmowa dostawa ZOOPLUS od 29zl paczka Orlen do 14.12",
-      "link": "https://www.pepper.pl/kupony/darmowa-dostawa-zooplus-od-29zl-paczka-orlen-do-1412-1413647?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=darmowa-dostawa-zooplus-od-29zl-paczka-orlen-do-1412-1413647",
-      "published": "Fri, 11 Dec 2026 17:07:39 +0100",
-      "summary": "zooplus Darmowa dostawa ZOOPLUS od 29zl paczka Orlen do 14.12 Specyfikacja produktu: Sklep zoologiczny online Oferuje karmę dla psów i kotów Oferuje akcesoria dla zwierząt, w tym drapaki i obroże",
-      "image_url": "https://static.pepper.pl/merchants/raw/avatar/310_2/re/352x352/qt/60/310_2.jpg",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "zooplus",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Darmowa+dostawa+ZOOPLUS+29zl+paczka",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/blik-place-pozniej-50-zl-zwrotu-za-wydanie-min-100-zl-w-mediamarkt-dla-wszystkich-1413646",
-      "title": "Blik Płacę Później: 50 zł zwrotu za wydanie min. 100 zł w MediaMarkt (dla wszystkich)",
-      "link": "https://www.pepper.pl/promocje/blik-place-pozniej-50-zl-zwrotu-za-wydanie-min-100-zl-w-mediamarkt-dla-wszystkich-1413646?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=blik-place-pozniej-50-zl-zwrotu-za-wydanie-min-100-zl-w-mediamarkt-dla-wszystkich-1413646",
-      "published": "Fri, 11 Dec 2026 17:05:17 +0100",
-      "summary": "100zł - MediaMarkt Zyskaj do 50 zł w promocji z MediaMarkt i BLIK Zrób zakupy w MediaMarkt za minimum 100 zł do kwoty maksymalnie 2500 zł i skorzystaj z opcji płatności BLIK Płacę Później. Możliwość skorzystania z metody płatności BLIK Pła…",
-      "image_url": "https://static.pepper.pl/threads/raw/6qPff/1413646_1/re/150x150/qt/55/1413646_1.jpg",
-      "price": "100zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "MediaMarkt",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Blik+P%C5%82ac%C4%99+P%C3%B3%C5%BAniej+zwrotu+wydanie",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "100zł",
-          "note": "MediaMarkt"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/zestawienie-torby-i-plecaki-np-silver-monkey-trippack-plecak-na-laptopa-156-za-79-zl-wiecej-w-opisie-at-x-kom-1413550",
-      "title": "Zestawienie torby i plecaki (np. Silver Monkey TripPack plecak na laptopa 15,6\" za 79 zł) więcej w opisie @ x-kom",
-      "link": "https://www.pepper.pl/promocje/zestawienie-torby-i-plecaki-np-silver-monkey-trippack-plecak-na-laptopa-156-za-79-zl-wiecej-w-opisie-at-x-kom-1413550?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zestawienie-torby-i-plecaki-np-silver-monkey-trippack-plecak-na-laptopa-156-za-79-zl-wiecej-w-opisie-at-x-kom-1413550",
-      "published": "Fri, 11 Dec 2026 17:02:00 +0100",
-      "summary": "79zł - x-kom W x-kom znajdziecie torby i plecaki Silver Monkey w obniżonych cenach. Aby skorzystać z promocji należy użyć kodu rabatowego: grudzien53 Możliwe jeszcze -50 zł PayPo https://start.paypo.pl/ Przykłady: Silver Monkey TripPack pl…",
-      "image_url": "https://static.pepper.pl/threads/raw/OvEx7/1413550_1/re/150x150/qt/55/1413550_1.jpg",
-      "price": "79zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "x-kom",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestawienie+torby+plecaki+wi%C4%99cej+opisie",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "79zł",
-          "note": "x-kom"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/laweczka-do-cwiczen-treningowa-regulowana-skladana-trex-sport-tx-150b-at-allegro-1413642",
-      "title": "Ławeczka do ćwiczeń treningowa regulowana składana Trex Sport TX-150B @ Allegro",
-      "link": "https://www.pepper.pl/promocje/laweczka-do-cwiczen-treningowa-regulowana-skladana-trex-sport-tx-150b-at-allegro-1413642?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=laweczka-do-cwiczen-treningowa-regulowana-skladana-trex-sport-tx-150b-at-allegro-1413642",
-      "published": "Fri, 11 Dec 2026 17:00:42 +0100",
-      "summary": "169zł - Allegro Ławeczka do ćwiczeń treningowa regulowana składana Trex Sport TX-150B za 169 zł w sklepie Trex Sport na Allegro Darmowa dostawa Smart Na stronie oficjalnej 254 zł - https://trexsport.com/pl/lawka-treningowa-regulowana-sklad…",
-      "image_url": "https://static.pepper.pl/threads/raw/UBpe6/1413642_1/re/150x150/qt/55/1413642_1.jpg",
-      "price": "169zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-%C5%81aweczka+do+%C4%87wicze%C5%84+treningowa+regulowana",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "169zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/arnomed-zelowe-kompresy-chlodzaco-rozgrzewajace-rozmiar-m-lub-l-12x20-cm-2-szt-rozmiar-xl-1229-cm-2-szt-1299-zl-1413640",
-      "title": "ARNOMED Żelowe kompresy chłodząco-rozgrzewające (rozmiar M lub L 12x20 cm – 2 szt.) / (rozmiar XL 12×29 cm – 2 szt.) 12,99 zł",
-      "link": "https://www.pepper.pl/promocje/arnomed-zelowe-kompresy-chlodzaco-rozgrzewajace-rozmiar-m-lub-l-12x20-cm-2-szt-rozmiar-xl-1229-cm-2-szt-1299-zl-1413640?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=arnomed-zelowe-kompresy-chlodzaco-rozgrzewajace-rozmiar-m-lub-l-12x20-cm-2-szt-rozmiar-xl-1229-cm-2-szt-1299-zl-1413640",
-      "published": "Fri, 11 Dec 2026 16:59:08 +0100",
-      "summary": "10,99zł - Amazon.pl Przydatna sprawa na allegro czy innych sklepach wiele drożej + wysyłka. Wielorazowe kompresy żelowe 2w1 marki ARNOMED do stosowania na zimno (po schłodzeniu w zamrażarce) lub na ciepło (po podgrzaniu w mikrofalówce bądź…",
-      "image_url": "https://static.pepper.pl/threads/raw/WF6oB/1413640_1/re/150x150/qt/55/1413640_1.jpg",
-      "price": "10,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Zdrowie i uroda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-ARNOMED+%C5%BBelowe+kompresy+ch%C5%82odz%C4%85co-rozgrzewaj%C4%85ce",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "10,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/dell-pro-tower-ultra-5-2358gb512win11p-dvd-1413638",
-      "title": "Komputer Dell Pro Tower Ultra 5-235/8GB/512/Win11P DVD",
-      "link": "https://www.pepper.pl/promocje/dell-pro-tower-ultra-5-2358gb512win11p-dvd-1413638?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=dell-pro-tower-ultra-5-2358gb512win11p-dvd-1413638",
-      "published": "Fri, 11 Dec 2026 16:55:56 +0100",
-      "summary": "1 549zł - x-kom Dell Pro Tower Ultra to stacja robocza zaprojektowana z myślą o wydajności i niezawodności. Zastosowanie sztucznej inteligencji oraz nowoczesnych technologii sprawia, że jest idealnym rozwiązaniem dla profesjonalistów oraz…",
-      "image_url": "https://static.pepper.pl/threads/raw/T2Xi5/1413638_1/re/150x150/qt/55/1413638_1.jpg",
-      "price": "1 549zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "x-kom",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Komputer+Dell+Pro+Tower+Ultra",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "1 549zł",
-          "note": "x-kom"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/bose-quietcomfort-1413637",
-      "title": "Słuchawki Bose QuietComfort",
-      "link": "https://www.pepper.pl/promocje/bose-quietcomfort-1413637?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bose-quietcomfort-1413637",
-      "published": "Fri, 11 Dec 2026 16:55:39 +0100",
-      "summary": "420zł - Amazon.pl Tylko kolor szaroniebieski w tej cenie. Słuchawki Bose QuietComfort, dostępne na Amazon za 420,00, oferują legendarną redukcję szumów , która łączy aktywne i pasywne technologie, pozwalając użytkownikowi na pełne zanurzen…",
-      "image_url": "https://static.pepper.pl/threads/raw/aq4xG/1413637_1/re/150x150/qt/55/1413637_1.jpg",
-      "price": "420zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-S%C5%82uchawki+Bose+QuietComfort",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "420zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/xxl-swiateczne-torebki-prezentowe-30-x-26-x-15-1413635",
-      "title": "12 sztuk XXL Świąteczne torebki prezentowe 30 x 26 x 15",
-      "link": "https://www.pepper.pl/promocje/xxl-swiateczne-torebki-prezentowe-30-x-26-x-15-1413635?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=xxl-swiateczne-torebki-prezentowe-30-x-26-x-15-1413635",
-      "published": "Fri, 11 Dec 2026 16:50:31 +0100",
-      "summary": "13,39zł - Amazon.pl 12 torebek świątecznych w super cenie Na Amazonie za 13.39 można znaleźć zestaw 12 świątecznych torebek prezentowych o wymiarach 30 x 26 x 15 cm. To doskonały wybór dla tych, którzy planują obdarować kilka osób w okresi…",
-      "image_url": "https://static.pepper.pl/threads/raw/426kO/1413635_1/re/150x150/qt/55/1413635_1.jpg",
-      "price": "13,39zł",
+      "deal_id": "https://www.pepper.pl/promocje/cylinder-sodastream-1413705",
+      "title": "Cylinder SodaStream",
+      "link": "https://www.pepper.pl/promocje/cylinder-sodastream-1413705?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=cylinder-sodastream-1413705",
+      "published": "Fri, 11 Dec 2026 18:49:56 +0100",
+      "summary": "66,62zł - Amazon.pl Nabój do SodaStream. Sprzedaje Amazon. Dodatkowa promocja za wydanie 150zł wpadnie kupon na 25zł na przyszłe zakupy.",
+      "image_url": "https://static.pepper.pl/threads/raw/pCzGN/1413705_1/re/150x150/qt/55/1413705_1.jpg",
+      "price": "66,62zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Amazon.pl",
@@ -5166,267 +4808,237 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-12+sztuk+XXL+%C5%9Awi%C4%85teczne+torebki",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cylinder+SodaStream",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-11 16:22",
-          "price": "13,39zł",
+          "date": "2026-12-11 17:57",
+          "price": "66,62zł",
           "note": "Amazon.pl"
         }
       ]
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/switch-switch-2-dispatch-napisy-pl-deluxe-edition-za-117-zl-at-eshop-1413634",
-      "title": "[ Switch / Switch 2 ] DISPATCH (napisy PL) | Deluxe Edition za 117 zł @ eShop",
-      "link": "https://www.pepper.pl/promocje/switch-switch-2-dispatch-napisy-pl-deluxe-edition-za-117-zl-at-eshop-1413634?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=switch-switch-2-dispatch-napisy-pl-deluxe-edition-za-117-zl-at-eshop-1413634",
-      "published": "Fri, 11 Dec 2026 16:50:06 +0100",
-      "summary": "87,75zł - Nintendo eShop DISPATCH na konsole Nintendo za 87,75 zł w eShopie Gra posiada polskie napisy! Nintendo Switch - https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Dispatch-2991429.html Nintendo Switch 2 - http…",
-      "image_url": "https://static.pepper.pl/threads/raw/lZdDQ/1413634_1/re/150x150/qt/55/1413634_1.jpg",
-      "price": "87,75zł",
+      "deal_id": "https://www.pepper.pl/kupony/znizka-20-zl-w-restauracjach-mcdonalds-na-stronie-pysznepl-lub-w-aplikacji-przy-minimalnej-kwocie-zamowenia-60-zl-obeiazuje-do-311226-1413698",
+      "title": "Zniżka -20 zł w restauracjach McDonald's na stronie pyszne.pl lub w aplikacji przy minimalnej kwocie zamówenia 60 zł. Obowiązuje do 31.12.26",
+      "link": "https://www.pepper.pl/kupony/znizka-20-zl-w-restauracjach-mcdonalds-na-stronie-pysznepl-lub-w-aplikacji-przy-minimalnej-kwocie-zamowenia-60-zl-obeiazuje-do-311226-1413698?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=znizka-20-zl-w-restauracjach-mcdonalds-na-stronie-pysznepl-lub-w-aplikacji-przy-minimalnej-kwocie-zamowenia-60-zl-obeiazuje-do-311226-1413698",
+      "published": "Fri, 11 Dec 2026 18:49:22 +0100",
+      "summary": "Pyszne.pl Kupon - 20 zł (ALLMAK) na stronie pyszne.pl lub w aplikacji w restauracji McDonald's przy minimalnej kwocie zamówenia 60 zł. Liczba kodów ograniczona. Obowiązuje do 31.12.2026 r.",
+      "image_url": "https://static.pepper.pl/merchants/raw/avatar/239_2/re/352x352/qt/60/239_2.jpg",
+      "price": "20zł",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "Nintendo eShop",
-      "category": "Gaming",
+      "merchant": "Pyszne.pl",
+      "category": "Usługi i subskrypcje",
       "store_group": "Elektronika i okazje",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-DISPATCH+Deluxe+Edition+eShop",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zni%C5%BCka+restauracjach+McDonald+na+stronie",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-11 16:22",
-          "price": "87,75zł",
-          "note": "Nintendo eShop"
+          "date": "2026-12-11 17:57",
+          "price": "20zł",
+          "note": "Pyszne.pl"
         }
       ]
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/motul-8100-x-clean-efe-c2c3-5w30-5l-50501-long-life-04-1413633",
-      "title": "Motul 8100 X-Clean EFE C2/C3 5W30 5L 505.01 Long life 04",
-      "link": "https://www.pepper.pl/promocje/motul-8100-x-clean-efe-c2c3-5w30-5l-50501-long-life-04-1413633?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=motul-8100-x-clean-efe-c2c3-5w30-5l-50501-long-life-04-1413633",
-      "published": "Fri, 11 Dec 2026 16:49:05 +0100",
-      "summary": "174,03zł - Allegro Motul 8100 X-Clean EFE C2/C3 5W30 5L W 100% syntetyczny olej silnikowy – Mid SAPS ACEA C2 & C3 – specjalnie opracowany w celu zmniejszenia zużycia paliwa (FE) oraz maksymalnej ochrony silnika. Przeznaczony do najnowszych…",
-      "image_url": "https://static.pepper.pl/threads/raw/Eqx0N/1413633_1/re/150x150/qt/55/1413633_1.jpg",
-      "price": "174,03zł",
+      "deal_id": "https://www.pepper.pl/promocje/klawiatura-magnetyczna-keychron-c3he-b75-linear-magnetic-switch-keychron-ultra-fast-lime-1413704",
+      "title": "Klawiatura magnetyczna Keychron C3HE-B75 (Linear Magnetic Switch Keychron Ultra-Fast Lime)",
+      "link": "https://www.pepper.pl/promocje/klawiatura-magnetyczna-keychron-c3he-b75-linear-magnetic-switch-keychron-ultra-fast-lime-1413704?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=klawiatura-magnetyczna-keychron-c3he-b75-linear-magnetic-switch-keychron-ultra-fast-lime-1413704",
+      "published": "Fri, 11 Dec 2026 18:47:33 +0100",
+      "summary": "229zł - RTV Euro AGD Keychron C3HE-B75 Ultra-Fast Lime Czarny za 229 zł Kod: RWKR1114122026C W Ceneo od 329,00 zł Darmowa dostawa :) Dane o produkcie: Typ: magnetyczna Rodzaj klawiatury: przewodowa Typ podłączenia: USB Pasuje do: Komputer…",
+      "image_url": "https://static.pepper.pl/threads/raw/ggpl0/1413704_1/re/150x150/qt/55/1413704_1.jpg",
+      "price": "229zł",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Motoryzacja",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Motul+8100+X-Clean+EFE+C2",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "174,03zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/dewalt-dt60302-qz-zestaw-wiertel-udarowych-sds-plus-6-elementow-1413632",
-      "title": "Dewalt DT60302-QZ Zestaw Wierteł Udarowych SDS-Plus 6 Elementów",
-      "link": "https://www.pepper.pl/promocje/dewalt-dt60302-qz-zestaw-wiertel-udarowych-sds-plus-6-elementow-1413632?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=dewalt-dt60302-qz-zestaw-wiertel-udarowych-sds-plus-6-elementow-1413632",
-      "published": "Fri, 11 Dec 2026 16:48:12 +0100",
-      "summary": "24,43zł - Amazon.pl Materiał Węglik Rodzaj wykończenia Bez powłoki Rodzaj trzpienia SDS-Plus Marka DEWALT Wymiary elementu dł. x szer. x wys 37 x 37 x 185 mm Zestaw wierteł udarowych Dewalt DT60302-QZ, dostępny na Amazon za 24,43, to solid…",
-      "image_url": "https://static.pepper.pl/threads/raw/IrzOd/1413632_1/re/150x150/qt/55/1413632_1.jpg",
-      "price": "24,43zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dewalt+DT60302-QZ+Zestaw+Wierte%C5%82+Udarowych",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "24,43zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/dying-light-the-beast-1413630",
-      "title": "Dying Light: The Beast Steam PC",
-      "link": "https://www.pepper.pl/promocje/dying-light-the-beast-1413630?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=dying-light-the-beast-1413630",
-      "published": "Fri, 11 Dec 2026 16:44:34 +0100",
-      "summary": "103,49zł - Steam STAŃ SIĘ BESTIĄ. PRZETRWAJ NOC. Oto przerażający nowy rozdział uniwersum Dying Light. Jako Kyle Crane odkrywaj ogromną i nieprzewidywalną dzicz, poznaj śmiertelną ewolucję zarażonych i naucz się kontrolować bestialskie moc…",
-      "image_url": "https://static.pepper.pl/threads/raw/wCHtF/1413630_1/re/150x150/qt/55/1413630_1.jpg",
-      "price": "103,49zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Steam",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dying+Light+The+Beast+PC",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "103,49zł",
-          "note": "Steam"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/grand-theft-auto-v-enhanced-1413629",
-      "title": "Gra Grand Theft Auto V Enhanced Steam",
-      "link": "https://www.pepper.pl/promocje/grand-theft-auto-v-enhanced-1413629?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=grand-theft-auto-v-enhanced-1413629",
-      "published": "Fri, 11 Dec 2026 16:43:30 +0100",
-      "summary": "64,50zł - Steam Zagraj w bestsellerowe Grand Theft Auto V i Grand Theft Auto Online — ulepszone z myślą o platformach najnowszej generacji, które oferują olśniewającą grafikę, szybsze wczytywanie, dźwięk przestrzenny, ekskluzywną zawartość…",
-      "image_url": "https://static.pepper.pl/threads/raw/pQAjW/1413629_1/re/150x150/qt/55/1413629_1.jpg",
-      "price": "64,50zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Steam",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+Grand+Theft+Auto+Enhanced",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "64,50zł",
-          "note": "Steam"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/slepnac-od-swiatel-jakub-zulczyk-ebook-1413628",
-      "title": "Ślepnąc od świateł - Jakub Żulczyk - ebook",
-      "link": "https://www.pepper.pl/promocje/slepnac-od-swiatel-jakub-zulczyk-ebook-1413628?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=slepnac-od-swiatel-jakub-zulczyk-ebook-1413628",
-      "published": "Fri, 11 Dec 2026 16:43:17 +0100",
-      "summary": "12,90zł - Świat Książki Wydawca: Świat Książki Formaty: ePub, Mobi \"Ślepnąc od świateł\" to fascynująca, mroczna odyseja przez nocne życie Warszawy, która wciąga czytelnika w świat, gdzie granice między dobrem a złem zacierają się w blasku…",
-      "image_url": "https://static.pepper.pl/threads/raw/g5HgF/1413628_1/re/150x150/qt/55/1413628_1.jpg",
-      "price": "12,90zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Świat Książki",
-      "category": "Kultura i rozrywka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-%C5%9Alepn%C4%85c+%C5%9Bwiate%C5%82+Jakub+%C5%BBulczyk+ebook",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "12,90zł",
-          "note": "Świat Książki"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/laptop-acemagic-rx16-core7-358h-24gb-ram-1tb-nvme-1413619",
-      "title": "Laptop ACEMAGIC RX16 / CORE X7 358H / 24GB RAM / 1TB NVMe €749",
-      "link": "https://www.pepper.pl/promocje/laptop-acemagic-rx16-core7-358h-24gb-ram-1tb-nvme-1413619?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=laptop-acemagic-rx16-core7-358h-24gb-ram-1tb-nvme-1413619",
-      "published": "Fri, 11 Dec 2026 16:41:14 +0100",
-      "summary": "3 366zł • Procesor Intel Core Ultra X7 358H • Układ graficzny Intel Arc B390 • NPU o mocy 50 TOPS • Ekran 16 cali, format 16:10 • 24 GB pamięci LPDDR5 • Dysk SSD 1 TB PCIe 4.0 • Wi-Fi 7 Z kodem ACERX16MIKY wychodzi finalnie 3400zł. Pomimo…",
-      "image_url": "https://static.pepper.pl/threads/raw/HmkkR/1413619_1/re/150x150/qt/55/1413619_1.jpg",
-      "price": "3 366zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
+      "merchant": "RTV Euro AGD",
       "category": "Elektronika",
       "store_group": "Elektronika i okazje",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Laptop+ACEMAGIC+RX16+CORE+X7",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Klawiatura+magnetyczna+Keychron+C3HE-B75",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-11 16:22",
-          "price": "3 366zł",
+          "date": "2026-12-11 17:57",
+          "price": "229zł",
+          "note": "RTV Euro AGD"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/album-instax-mini-black-1413703",
+      "title": "Album Instax Mini Black",
+      "link": "https://www.pepper.pl/promocje/album-instax-mini-black-1413703?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=album-instax-mini-black-1413703",
+      "published": "Fri, 11 Dec 2026 18:47:16 +0100",
+      "summary": "7,70zł Oryginalny Album na Zdjęcia Instax- Elastyczny Album na 32 Zdjęcia Odkryj oryginalny album na zdjęcia Instax Mini wykonany z elastycznego, przezroczystego plastiku. Pojemność 32 zdjęcia w rozmiarze Mini. Zapewnij swoim zdjęciom eleg…",
+      "image_url": "https://static.pepper.pl/threads/raw/AHyh8/1413703_1/re/150x150/qt/55/1413703_1.jpg",
+      "price": "7,70zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Album+Instax+Mini+Black",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "7,70zł",
           "note": "Pepper.pl"
         }
       ]
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/4-pary-rekawiczek-bez-palcow-czarne-1413627",
-      "title": "4 pary rękawiczek bez palców - czarne",
-      "link": "https://www.pepper.pl/promocje/4-pary-rekawiczek-bez-palcow-czarne-1413627?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=4-pary-rekawiczek-bez-palcow-czarne-1413627",
-      "published": "Fri, 11 Dec 2026 16:40:11 +0100",
-      "summary": "15,99zł - Amazon.pl 4 pary rękawiczek bez palców - czarne Materiał bawełna Długość 16.5cm Produkt dostępny na Amazon za 15.99 to zestaw 4 par czarnych rękawiczek bez palców , które doskonale sprawdzą się w codziennym użytkowaniu. Dzięki sw…",
-      "image_url": "https://static.pepper.pl/threads/raw/J6Nbq/1413627_1/re/150x150/qt/55/1413627_1.jpg",
-      "price": "15,99zł",
+      "deal_id": "https://www.pepper.pl/promocje/seat-leon-sportstourer-style-15-tsi-115km-fiord-blue-2026-1413702",
+      "title": "SEAT Leon Sportstourer Style 1.5 TSI 115KM Fiord-blue 2026",
+      "link": "https://www.pepper.pl/promocje/seat-leon-sportstourer-style-15-tsi-115km-fiord-blue-2026-1413702?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=seat-leon-sportstourer-style-15-tsi-115km-fiord-blue-2026-1413702",
+      "published": "Fri, 11 Dec 2026 18:44:10 +0100",
+      "summary": "101 900zł SEAT Leon Sportstourer w bazowej wersji Style to przestronne, rodzinne kombi segmentu C, które wyróżnia się na tle konkurencji dynamiczną sylwetką i bogatym wyposażeniem podstawowym. Niemetalizowany, akrylowy lakier Fiord Blue (k…",
+      "image_url": "https://static.pepper.pl/threads/raw/X0TFB/1413702_1/re/150x150/qt/55/1413702_1.jpg",
+      "price": "101 900zł",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Moda",
+      "merchant": "",
+      "category": "Motoryzacja",
       "store_group": "Elektronika i okazje",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-pary+r%C4%99kawiczek+bez+palc%C3%B3w+czarne",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SEAT+Leon+Sportstourer+Style+TSI",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-11 16:22",
-          "price": "15,99zł",
+          "date": "2026-12-11 17:57",
+          "price": "101 900zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/prada-lhomme-leau-100ml-1413700",
+      "title": "Prada L'Homme L'Eau Woda toaletowa 100ml",
+      "link": "https://www.pepper.pl/promocje/prada-lhomme-leau-100ml-1413700?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=prada-lhomme-leau-100ml-1413700",
+      "published": "Fri, 11 Dec 2026 18:41:08 +0100",
+      "summary": "268,80zł - Flaconi Prada L'Homme L'Eau 100ml w bardzo dobrej cenie. Fragrantica",
+      "image_url": "https://static.pepper.pl/threads/raw/jocLb/1413700_1/re/150x150/qt/55/1413700_1.jpg",
+      "price": "268,80zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Flaconi",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Prada+Homme+Eau+Woda+toaletowa",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "268,80zł",
+          "note": "Flaconi"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/bahco-zestaw-xxl-wkretakow-z-izolacja-vde-ergo-slim-1413699",
+      "title": "BAHCO Zestaw XXL 12 wkrętaków z izolacją VDE ERGO Slim",
+      "link": "https://www.pepper.pl/promocje/bahco-zestaw-xxl-wkretakow-z-izolacja-vde-ergo-slim-1413699?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bahco-zestaw-xxl-wkretakow-z-izolacja-vde-ergo-slim-1413699",
+      "published": "Fri, 11 Dec 2026 18:40:56 +0100",
+      "summary": "273,56zł - Amazon.pl Z GNC za 451,77 zł. https://allegro.pl/produkt/zestaw-wkretakow-izolowanych-ergo-bahco-be-9878sl-1f12d5fb-d8c0-46ce-b543-3bb073c2a699 W kartonowym pudełku 12 szt. Wkrętaków Ergo Dringers odizolowane od izolowanej pręta…",
+      "image_url": "https://static.pepper.pl/threads/raw/3lPUl/1413699_1/re/150x150/qt/55/1413699_1.jpg",
+      "price": "273,56zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-BAHCO+Zestaw+XXL+12+wkr%C4%99tak%C3%B3w",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "273,56zł",
           "note": "Amazon.pl"
         }
       ]
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/brennenstuhl-super-solid-listwa-zasilajaca-z-8-gniazdami-z-kabel-25m-1413626",
-      "title": "Brennenstuhl Super-Solid listwa zasilająca z 8 gniazdami z kabel 2,5m",
-      "link": "https://www.pepper.pl/promocje/brennenstuhl-super-solid-listwa-zasilajaca-z-8-gniazdami-z-kabel-25m-1413626?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=brennenstuhl-super-solid-listwa-zasilajaca-z-8-gniazdami-z-kabel-25m-1413626",
-      "published": "Fri, 11 Dec 2026 16:39:25 +0100",
-      "summary": "71,35zł - Amazon.pl Listwa zasilajaca z 8 stykami ochronnymi z kablem o dlugosci 2,5m H05VV-F 3G1,5 i zwiekszona ochrona styków Listwa zasilajaca z wylacznikami z praktycznymi oczkami mocujacymi do montazu na scianie i gumowymi nózkami dla…",
-      "image_url": "https://static.pepper.pl/threads/raw/cc3mc/1413626_1/re/150x150/qt/55/1413626_1.jpg",
-      "price": "71,35zł",
+      "deal_id": "https://www.pepper.pl/promocje/subwoofer-sonos-sub-4-odnowiony-bialy-i-czarny-1413697",
+      "title": "Subwoofer Sonos Sub 4 odnowiony biały i czarny",
+      "link": "https://www.pepper.pl/promocje/subwoofer-sonos-sub-4-odnowiony-bialy-i-czarny-1413697?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=subwoofer-sonos-sub-4-odnowiony-bialy-i-czarny-1413697",
+      "published": "Fri, 11 Dec 2026 18:40:16 +0100",
+      "summary": "2 999zł - Sonos Subwoofer Sonosa Sub 4 odnowiony, wysyłka od producenta, z Holandii. Na moment dodawania okazji dostępny jest czarny i biały. Używam tego modelu i generuje przyjemny, miękki bas, dobrze uzupełnia zestaw przestrzenny Sonosa.…",
+      "image_url": "https://static.pepper.pl/threads/raw/1fAzx/1413697_1/re/150x150/qt/55/1413697_1.jpg",
+      "price": "2 999zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Sonos",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Subwoofer+Sonos+Sub+odnowiony+bia%C5%82y",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "2 999zł",
+          "note": "Sonos"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/bezprzewodowe-sluchawki-sennheiser-accentum-i-btd-600-bluetooth-dongle-50-accu-hybrydowa-anc-i-adapter-usb-ausb-c-czarnymiedziany-1413695",
+      "title": "Bezprzewodowe słuchawki SENNHEISER Accentum i BTD 600 Bluetooth dongle - 50 accu, hybrydowa ANC i adapter USB-A/USB-C - Czarny/Miedziany",
+      "link": "https://www.pepper.pl/promocje/bezprzewodowe-sluchawki-sennheiser-accentum-i-btd-600-bluetooth-dongle-50-accu-hybrydowa-anc-i-adapter-usb-ausb-c-czarnymiedziany-1413695?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bezprzewodowe-sluchawki-sennheiser-accentum-i-btd-600-bluetooth-dongle-50-accu-hybrydowa-anc-i-adapter-usb-ausb-c-czarnymiedziany-1413695",
+      "published": "Fri, 11 Dec 2026 18:36:00 +0100",
+      "summary": "443,99zł - Amazon.pl Bardzo dobra oferta na SENNHEISER Accentum i BTD 600 Bluetooth dongle w komplecie. Cena SENNHEISER Accentum to ca 400-450pln w zalezności od koloru. Cena SENNHEISER BTD 600 Bluetooth dongle to 150+pln. Opis i dane tech…",
+      "image_url": "https://static.pepper.pl/threads/raw/FhMwp/1413695_1/re/150x150/qt/55/1413695_1.jpg",
+      "price": "443,99zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Amazon.pl",
@@ -5436,87 +5048,57 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Brennenstuhl+Super-Solid+listwa+zasilaj%C4%85ca+gniazdami",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Bezprzewodowe+s%C5%82uchawki+SENNHEISER+Accentum+BTD",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-11 16:22",
-          "price": "71,35zł",
+          "date": "2026-12-11 17:57",
+          "price": "443,99zł",
           "note": "Amazon.pl"
         }
       ]
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/zencom-zen-kupon-za-zmiane-planu-50zl-allegrozalando-1413597",
-      "title": "Zen.com Zen Kupon za zmianę planu -50zł Allegro/Zalando",
-      "link": "https://www.pepper.pl/kupony/zencom-zen-kupon-za-zmiane-planu-50zl-allegrozalando-1413597?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zencom-zen-kupon-za-zmiane-planu-50zl-allegrozalando-1413597",
-      "published": "Fri, 11 Dec 2026 16:38:22 +0100",
-      "summary": "Zen.com Na maila od zen.com przyszedł mi kupon na zakupy w Allegro bądź Zalando na -50zł. Czasy świetności zen już minęły co wszyscy wiemy xd ja to tylko tu zostawiam. Sprawdźcie swoje skrzynki mailowe Treść maila: Oto Twój kupon za zmianę…",
-      "image_url": "https://static.pepper.pl/merchants/raw/avatar/2140_1/re/352x352/qt/60/2140_1.jpg",
-      "price": "50zł",
+      "deal_id": "https://www.pepper.pl/promocje/soundbar-lg-s95tr-915-kan-810w-1413694",
+      "title": "Soundbar LG S95TR 9.1.5 kan. 810W",
+      "link": "https://www.pepper.pl/promocje/soundbar-lg-s95tr-915-kan-810w-1413694?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=soundbar-lg-s95tr-915-kan-810w-1413694",
+      "published": "Fri, 11 Dec 2026 18:35:50 +0100",
+      "summary": "2 999zł - Sferis • 9.1.5 kanałów • Moc wyjściowa RMS: 810 W • Dekodery: DTS Digital Surround, DTS-HD HR, DTS-HD Master Audio, DTS:X, Dolby Atmos, Dolby Digital, Dolby Digital Plus, Dolby TrueHD LG Soundbar S95TR to zaawansowane urządzenie…",
+      "image_url": "https://static.pepper.pl/threads/raw/S2irY/1413694_1/re/150x150/qt/55/1413694_1.jpg",
+      "price": "2 999zł",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "Zen.com",
-      "category": "Finanse i ubezpieczenia",
+      "merchant": "Sferis",
+      "category": "Elektronika",
       "store_group": "Elektronika i okazje",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zen+com+Zen+Kupon+zmian%C4%99",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Soundbar+LG+S95TR+kan+810W",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-11 16:22",
-          "price": "50zł",
-          "note": "Zen.com"
+          "date": "2026-12-11 17:57",
+          "price": "2 999zł",
+          "note": "Sferis"
         }
       ]
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/lego-botanicals-10342-bukiet-rozowych-kwiatow-1413624",
-      "title": "LEGO Botanicals 10342 - bukiet różowych kwiatów",
-      "link": "https://www.pepper.pl/promocje/lego-botanicals-10342-bukiet-rozowych-kwiatow-1413624?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lego-botanicals-10342-bukiet-rozowych-kwiatow-1413624",
-      "published": "Fri, 11 Dec 2026 16:36:44 +0100",
-      "summary": "169,99zł - Allegro Zestaw zawiera 15 łodyg z kwiatami do zbudowania, w tym stokrotki, chabry, eukaliptusy, kwiaty bzu, róże, jaskry, storczyki, dzwonek i dalię",
-      "image_url": "https://static.pepper.pl/threads/raw/pcou9/1413624_1/re/150x150/qt/55/1413624_1.jpg",
-      "price": "169,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LEGO+Botanicals+10342+bukiet+r%C3%B3%C5%BCowych",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "169,99zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/pilarka-lancuchowa-makita-uc3550a-elektryczna-1413620",
-      "title": "Pilarka łańcuchowa Makita UC3550A elektryczna",
-      "link": "https://www.pepper.pl/promocje/pilarka-lancuchowa-makita-uc3550a-elektryczna-1413620?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pilarka-lancuchowa-makita-uc3550a-elektryczna-1413620",
-      "published": "Fri, 11 Dec 2026 16:34:57 +0100",
-      "summary": "670,08zł - Allegro Długo czaiłem się na ten model w dobrej cenie i wczoraj się udało. Może komuś się przyda. Mam nadzieję, że będzie lepszy od zielonego Parkside. To moja pierwsza wstawka więc proszę o wyrozumiałość. Elektryczna pilarka ła…",
-      "image_url": "https://static.pepper.pl/threads/raw/trcOn/1413620_1/re/150x150/qt/55/1413620_1.jpg",
-      "price": "670,08zł",
+      "deal_id": "https://www.pepper.pl/promocje/grill-gazowy-31-122kw-zeliwny-ruszt-palnik-boczny-1413693",
+      "title": "Grill gazowy 3+1 12,2kW żeliwny ruszt palnik boczny",
+      "link": "https://www.pepper.pl/promocje/grill-gazowy-31-122kw-zeliwny-ruszt-palnik-boczny-1413693?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=grill-gazowy-31-122kw-zeliwny-ruszt-palnik-boczny-1413693",
+      "published": "Fri, 11 Dec 2026 18:35:29 +0100",
+      "summary": "555,75zł - Allegro Najważniejsze cechy i zalety Układ 3+1 – 3 palniki główne oraz dodatkowy palnik boczny umożliwiają przygotowanie kilku potraw jednocześnie. Moc całkowita 12,2 kW – zapewnia sprawne nagrzewanie grilla i wydajne grillowani…",
+      "image_url": "https://static.pepper.pl/threads/raw/hUAKJ/1413693_1/re/150x150/qt/55/1413693_1.jpg",
+      "price": "555,75zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Allegro",
@@ -5526,15 +5108,495 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pilarka+%C5%82a%C5%84cuchowa+Makita+UC3550A+elektryczna",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Grill+gazowy+3%2B1+12+2kW",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-11 16:22",
-          "price": "670,08zł",
+          "date": "2026-12-11 17:57",
+          "price": "555,75zł",
           "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/glosnik-sonos-era-300-odnowiony-za-1549zl-atmos-1413692",
+      "title": "Glosnik Sonos Era 300 odnowiony atmos",
+      "link": "https://www.pepper.pl/promocje/glosnik-sonos-era-300-odnowiony-za-1549zl-atmos-1413692?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=glosnik-sonos-era-300-odnowiony-za-1549zl-atmos-1413692",
+      "published": "Fri, 11 Dec 2026 18:34:15 +0100",
+      "summary": "1 549zł - Sonos Glosnik Sonos Era 300 w dobrej, obniżonej cenie. Odnowione przez producenta, wysyłane z Holandii. Jako jedyny głośnik od Sonosa obsługuje dolby Atmos jako tyły. Nie znalazłem tańszej oferty. Są to odnowione głośniki, ale ja…",
+      "image_url": "https://static.pepper.pl/threads/raw/4jCVF/1413692_1/re/150x150/qt/55/1413692_1.jpg",
+      "price": "1 549zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Sonos",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Glosnik+Sonos+Era+300+odnowiony",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "1 549zł",
+          "note": "Sonos"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/apple-watch-se-3-gps-44mm-starlight-aluminium-case-with-starlight-sport-band-ml-1413691",
+      "title": "Apple Watch SE 3 GPS 44mm Starlight Aluminium Case with Starlight Sport Band - M/L",
+      "link": "https://www.pepper.pl/promocje/apple-watch-se-3-gps-44mm-starlight-aluminium-case-with-starlight-sport-band-ml-1413691?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=apple-watch-se-3-gps-44mm-starlight-aluminium-case-with-starlight-sport-band-ml-1413691",
+      "published": "Fri, 11 Dec 2026 18:30:47 +0100",
+      "summary": "999zł - iSpot Cechy WYJĄTKOWE FUNKCJE DLA TWOJEGO ZDROWIA – Funkcja monitorowania temperatury4 umożliwia pełniejsze analizy zdrowia w aplikacji Parametry życiowe1 oraz oszacowanie czasu owulacji na podstawie wcześniejszych danych. Każdego…",
+      "image_url": "https://static.pepper.pl/threads/raw/5f5mv/1413691_1/re/150x150/qt/55/1413691_1.jpg",
+      "price": "999zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "iSpot",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Apple+Watch+SE+GPS+44mm",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "999zł",
+          "note": "iSpot"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/godzilla-destroy-all-monsters-melee-remastered-ps5-1413690",
+      "title": "Godzilla: Destroy All Monsters Melee Remastered - PS5",
+      "link": "https://www.pepper.pl/promocje/godzilla-destroy-all-monsters-melee-remastered-ps5-1413690?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=godzilla-destroy-all-monsters-melee-remastered-ps5-1413690",
+      "published": "Fri, 11 Dec 2026 18:30:43 +0100",
+      "summary": "111,96zł - Amazon.pl Informacje o tym produkcie Oryginalna bijatyka arenowa Godzilla z 2002 roku, zremasterowan 12 kaiju do wyboru, z których każdy ma unikalnie brutalny zestaw ruchów 8 lokacji, w tym odtworzone miasta z rzeczywistego świa…",
+      "image_url": "https://static.pepper.pl/threads/raw/KQtS5/1413690_1/re/150x150/qt/55/1413690_1.jpg",
+      "price": "111,96zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Godzilla+Destroy+All+Monsters+Melee",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "111,96zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/alcatel-epure-premium-bezprzewodowy-telefon-stacjonarny-dect-z-automatyczna-sekretarka-1413689",
+      "title": "ALCATEL Epure Premium - Bezprzewodowy telefon stacjonarny DECT z automatyczną sekretarką",
+      "link": "https://www.pepper.pl/promocje/alcatel-epure-premium-bezprzewodowy-telefon-stacjonarny-dect-z-automatyczna-sekretarka-1413689?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=alcatel-epure-premium-bezprzewodowy-telefon-stacjonarny-dect-z-automatyczna-sekretarka-1413689",
+      "published": "Fri, 11 Dec 2026 18:26:37 +0100",
+      "summary": "228,20zł - Amazon.pl WSZECHSTRONNA PODSTAWA VINTAGE : Podstawa telefonu stacjonarnego ePure Premium wyświetla datę, godzinę, tożsamość dzwoniącego* i wiadomości. Odrzucaj połączenia jednym dotknięciem. Wygodny i intuicyjny do zarządzania k…",
+      "image_url": "https://static.pepper.pl/threads/raw/2hKo1/1413689_1/re/150x150/qt/55/1413689_1.jpg",
+      "price": "228,20zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-ALCATEL+Epure+Premium+Bezprzewodowy+telefon",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "228,20zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/memo-paris-madurai-woda-perfumowana-30-ml-1413688",
+      "title": "Memo Paris Madurai Woda perfumowana 30 ml",
+      "link": "https://www.pepper.pl/promocje/memo-paris-madurai-woda-perfumowana-30-ml-1413688?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=memo-paris-madurai-woda-perfumowana-30-ml-1413688",
+      "published": "Fri, 11 Dec 2026 18:25:19 +0100",
+      "summary": "286,76zł - E-Glamour Memo Paris Madurai Woda perfumowana 30 ml.Unisex. W nowej szacie graficznej. Dla wielbicielek jaśminu. Ocena na fragrantica.pl 4.06 Link Nuty zapachowe",
+      "image_url": "https://static.pepper.pl/threads/raw/M9mAt/1413688_1/re/150x150/qt/55/1413688_1.jpg",
+      "price": "286,76zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "E-Glamour",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Memo+Paris+Madurai+Woda+perfumowana",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "286,76zł",
+          "note": "E-Glamour"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/sluchawki-sennheiser-accentum-i-btd-600-bluetooth-dongle-czarnymiedziany-1413687",
+      "title": "Słuchawki Sennheiser Accentum i BTD 600 Bluetooth dongle, Czarny/Miedziany | w opisie sam BTD 600",
+      "link": "https://www.pepper.pl/promocje/sluchawki-sennheiser-accentum-i-btd-600-bluetooth-dongle-czarnymiedziany-1413687?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sluchawki-sennheiser-accentum-i-btd-600-bluetooth-dongle-czarnymiedziany-1413687",
+      "published": "Fri, 11 Dec 2026 18:25:19 +0100",
+      "summary": "443,99zł - Amazon.pl Wysyła i sprzedaje Amazon. SENNHEISER Consumer Audio Gmbh Btd 600 700248 Klucz Sprzętowy Bluetooth, Czarny - 132,99 zł Realistyczny dźwięk w domu lub w podróży: Ciesz się zaprojektowanym z precyzją dźwiękiem stereo HD,…",
+      "image_url": "https://static.pepper.pl/threads/raw/Ex22P/1413687_1/re/150x150/qt/55/1413687_1.jpg",
+      "price": "443,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-S%C5%82uchawki+Sennheiser+Accentum+BTD+600",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "443,99zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/koncowki-do-szczoteczki-philips-sonicare-premium-gum-care-hx905487-4szt-bialy-1413681",
+      "title": "Końcówki do szczoteczki PHILIPS SONICARE Premium Gum Care HX9054/87 4szt. Biały",
+      "link": "https://www.pepper.pl/promocje/koncowki-do-szczoteczki-philips-sonicare-premium-gum-care-hx905487-4szt-bialy-1413681?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=koncowki-do-szczoteczki-philips-sonicare-premium-gum-care-hx905487-4szt-bialy-1413681",
+      "published": "Fri, 11 Dec 2026 18:24:35 +0100",
+      "summary": "89zł - Amazon.pl Końcówki do szczoteczki PHILIPS SONICARE Premium Gum Care HX9054/87 4szt. Biały Końcówki do szczoteczki PHILIPS SONICARE Premium Gum Care HX9054/87 to zaawansowane akcesoria, które poprawiają zdrowie dziąseł oraz skuteczno…",
+      "image_url": "https://static.pepper.pl/threads/raw/c8IL0/1413681_1/re/150x150/qt/55/1413681_1.jpg",
+      "price": "89zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ko%C5%84c%C3%B3wki+do+szczoteczki+PHILIPS+SONICARE",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-06 11:16",
+          "price": "89zł",
+          "note": "MediaMarkt"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/davidoff-cool-water-parfum-perfumy-dla-mezczyzn-100-ml-1413684",
+      "title": "Davidoff Cool Water Parfum - Perfumy dla mężczyzn 100 ml",
+      "link": "https://www.pepper.pl/promocje/davidoff-cool-water-parfum-perfumy-dla-mezczyzn-100-ml-1413684?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=davidoff-cool-water-parfum-perfumy-dla-mezczyzn-100-ml-1413684",
+      "published": "Fri, 11 Dec 2026 18:22:04 +0100",
+      "summary": "122zł - Tagomago Fragrantica",
+      "image_url": "https://static.pepper.pl/threads/raw/89D6j/1413684_1/re/150x150/qt/55/1413684_1.jpg",
+      "price": "122zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Tagomago",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Davidoff+Cool+Water+Parfum+Perfumy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "122zł",
+          "note": "Tagomago"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/monitor-lg-27tq615s-pz-smart-tv-1413682",
+      "title": "Monitor LG 27TQ615S-PZ Smart TV",
+      "link": "https://www.pepper.pl/promocje/monitor-lg-27tq615s-pz-smart-tv-1413682?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=monitor-lg-27tq615s-pz-smart-tv-1413682",
+      "published": "Fri, 11 Dec 2026 18:20:28 +0100",
+      "summary": "815,65zł - Morele.net • Monitor LED z tunerem telewizyjnym • Ekran IPS o przekątnej 27 cali • Rozdzielczość Full HD 1920 × 1080 • Szerokie kąty widzenia w pionie i poziomie • System webOS • Połączenie Wi‑Fi • Przesyłanie obrazu przez AirPl…",
+      "image_url": "https://static.pepper.pl/threads/raw/AtuF2/1413682_1/re/150x150/qt/55/1413682_1.jpg",
+      "price": "815,65zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Morele.net",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Monitor+LG+27TQ615S-PZ+Smart+TV",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "815,65zł",
+          "note": "Morele.net"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/marshall-minor-iv-tws-czarny-mozliwe-200-przy-zakupie-z-paypo-por-az-pierwszy-1413679",
+      "title": "Słuchawki Marshall Minor IV TWS (12 mm, 30+h pracy, 7h na słuchawkach, IPX4)(możliwe 200 przy zakupie z PayPo poraz pierwszy)",
+      "link": "https://www.pepper.pl/promocje/marshall-minor-iv-tws-czarny-mozliwe-200-przy-zakupie-z-paypo-por-az-pierwszy-1413679?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=marshall-minor-iv-tws-czarny-mozliwe-200-przy-zakupie-z-paypo-por-az-pierwszy-1413679",
+      "published": "Fri, 11 Dec 2026 18:19:35 +0100",
+      "summary": "249,90zł - x-kom Poniżej instrukcja jak uzyskać cenę 200 złotych przy wykorzystaniu PayPo po raz pierwszy (na stronie płatności PayPo należy użyć kodu XKOM50):",
+      "image_url": "https://static.pepper.pl/threads/raw/sVRkl/1413679_1/re/150x150/qt/55/1413679_1.jpg",
+      "price": "249,90zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "x-kom",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-S%C5%82uchawki+Marshall+Minor+IV+TWS",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "249,90zł",
+          "note": "x-kom"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/transport-tycoon-deluxe-hl-at-gog-1413677",
+      "title": "Gra Transport Tycoon Deluxe @GoG",
+      "link": "https://www.pepper.pl/promocje/transport-tycoon-deluxe-hl-at-gog-1413677?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=transport-tycoon-deluxe-hl-at-gog-1413677",
+      "published": "Fri, 11 Dec 2026 18:18:29 +0100",
+      "summary": "11,99zł - GOG Pamiętacie Transport Tycoon Deluxe? To kultowa strategia ekonomiczna, w której budujemy własne imperium transportowe i zarządzamy przewozem pasażerów oraz towarów. W grze możemy rozwijać: Transport kolejowy – budowanie torów,…",
+      "image_url": "https://static.pepper.pl/threads/raw/Vy2QM/1413677_1/re/150x150/qt/55/1413677_1.jpg",
+      "price": "11,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "GOG",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+Transport+Tycoon+Deluxe+GoG",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "11,99zł",
+          "note": "GOG"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/zestaw-do-czyszczenia-lancuchow-rowerowych-10-sztuk-1413676",
+      "title": "Zestaw do czyszczenia łańcuchów rowerowych, 10 sztuk",
+      "link": "https://www.pepper.pl/promocje/zestaw-do-czyszczenia-lancuchow-rowerowych-10-sztuk-1413676?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zestaw-do-czyszczenia-lancuchow-rowerowych-10-sztuk-1413676",
+      "published": "Fri, 11 Dec 2026 18:18:24 +0100",
+      "summary": "21,99zł - Amazon.pl 10 sztuk zestawu do czyszczenia rowerów: W zestawie znajduje się 10 sztuk zestawu do czyszczenia rowerów, szczotka do opon *1, szczotka do piast *1, szczotka do łańcucha *2, szczotka druciana *2, szczotka nylonowa *1, s…",
+      "image_url": "https://static.pepper.pl/threads/raw/Khh7v/1413676_1/re/150x150/qt/55/1413676_1.jpg",
+      "price": "21,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Sport i turystyka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestaw+do+czyszczenia+%C5%82a%C5%84cuch%C3%B3w+rowerowych",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "21,99zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/sodastream-little-heroes-205-l-dwupak-butelek-za-5179-zl-1413672",
+      "title": "SodaStream Little Heroes 2×0,5 l – dwupak butelek za 51,79 zł",
+      "link": "https://www.pepper.pl/promocje/sodastream-little-heroes-205-l-dwupak-butelek-za-5179-zl-1413672?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sodastream-little-heroes-205-l-dwupak-butelek-za-5179-zl-1413672",
+      "published": "Fri, 11 Dec 2026 18:15:16 +0100",
+      "summary": "51,79zł - Allegro Fajny zestaw dwóch oryginalnych butelek SodaStream z kolekcji Little Heroes – z motywem liska i szopa. Cena: 51,79 zł z Allegro Smart! 2 butelki po 0,5 l Bez BPA Kolorowe, dziecięce wzory Oryginalny produkt SodaStream Dla…",
+      "image_url": "https://static.pepper.pl/threads/raw/IE4Pu/1413672_1/re/150x150/qt/55/1413672_1.jpg",
+      "price": "51,79zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SodaStream+Little+Heroes+dwupak+butelek",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "51,79zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/baseus-zwijany-kabel-usb-c-na-usb-c-60-w-1-m-1413675",
+      "title": "Baseus Zwijany kabel USB C na USB C, 60 W, 1 m",
+      "link": "https://www.pepper.pl/promocje/baseus-zwijany-kabel-usb-c-na-usb-c-60-w-1-m-1413675?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=baseus-zwijany-kabel-usb-c-na-usb-c-60-w-1-m-1413675",
+      "published": "Fri, 11 Dec 2026 18:15:05 +0100",
+      "summary": "18,04zł - Amazon.pl Kabel do szybkiego ładowania 60 W Let's C: ten kabel USB C zapewnia błyskawiczne ładowanie o mocy 60 W dla laptopów, tabletów i smartfonów. W pełni zwijany kabel: pożegnaj się z plątaniną kabli i nieuporządkowanymi łado…",
+      "image_url": "https://static.pepper.pl/threads/raw/qmhop/1413675_1/re/150x150/qt/55/1413675_1.jpg",
+      "price": "18,04zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Baseus+Zwijany+kabel+USB+na",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "18,04zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/pan-tu-nie-stal-demoludy-1413674",
+      "title": "Pan tu nie stał!: Demoludy dodatek do gry",
+      "link": "https://www.pepper.pl/promocje/pan-tu-nie-stal-demoludy-1413674?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pan-tu-nie-stal-demoludy-1413674",
+      "published": "Fri, 11 Dec 2026 18:14:31 +0100",
+      "summary": "10,04zł - Empik Gracze przenoszą się do czasów PRL-u. Na półkach brakuje wielu towarów, które są dostępne u socjalistycznych sąsiadów. Wystarczy trochę sprytu i gotowości do podjęcia ryzyka, by sprowadzić je do Polski. Aby tego dokonać, gr…",
+      "image_url": "https://static.pepper.pl/threads/raw/dMcqM/1413674_1/re/150x150/qt/55/1413674_1.jpg",
+      "price": "10,04zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Empik",
+      "category": "Rodzina i dzieci",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pan+tu+nie+sta%C5%82+Demoludy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "10,04zł",
+          "note": "Empik"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/girlanda-z-perel-25-m-6-mm-polokragle-dekoracyjne-koraliki-1413673",
+      "title": "Girlanda z pereł 25 m – 6 mm, półokrągłe, dekoracyjne koraliki",
+      "link": "https://www.pepper.pl/promocje/girlanda-z-perel-25-m-6-mm-polokragle-dekoracyjne-koraliki-1413673?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=girlanda-z-perel-25-m-6-mm-polokragle-dekoracyjne-koraliki-1413673",
+      "published": "Fri, 11 Dec 2026 18:10:58 +0100",
+      "summary": "25,55zł - Amazon.pl 【Wysokiej jakości, trwałe materiały】: Wykonane z odpornych na promieniowanie UV sztucznych pereł z tworzywa sztucznego (6 mm półkolista średnica) z odpornym na złamania żywicowym rdzeniem i półmatowym lakierem tylnym. T…",
+      "image_url": "https://static.pepper.pl/threads/raw/E7QfM/1413673_1/re/150x150/qt/55/1413673_1.jpg",
+      "price": "25,55zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Girlanda+pere%C5%82+25+mm+p%C3%B3%C5%82okr%C4%85g%C5%82e",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-11 17:57",
+          "price": "25,55zł",
+          "note": "Amazon.pl"
         }
       ]
     },
