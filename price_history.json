@@ -1,69 +1,4 @@
 {
-  "cien trymer do włosów i brody": [
-    {
-      "date": "przed promocją",
-      "price": "49,99 zł",
-      "note": "przed promocją"
-    },
-    {
-      "date": "30 dni przed obniżką",
-      "price": "49,99 zł",
-      "note": "Najniższa z 30 dni (Omnibus)"
-    },
-    {
-      "date": "2026-12-06 04:30",
-      "price": "39,99 zł",
-      "note": "Lidl.pl"
-    }
-  ],
-  "crivit damska koszulka funkcyjna do tenisa": [
-    {
-      "date": "przed promocją",
-      "price": "19,99 zł",
-      "note": "przed promocją"
-    },
-    {
-      "date": "30 dni przed obniżką",
-      "price": "19,99 zł",
-      "note": "Najniższa z 30 dni (Omnibus)"
-    },
-    {
-      "date": "2026-12-06 04:30",
-      "price": "17,99 zł",
-      "note": "Lidl.pl"
-    }
-  ],
-  "raczki nakładki antyposlizgowe na buty 40": [
-    {
-      "date": "2026-12-06 04:30",
-      "price": "30,99zł",
-      "note": "Allegro"
-    }
-  ],
-  "fisher price fioletowa małpka usypianka przytulanka": [
-    {
-      "date": "przed promocją",
-      "price": "155,99 zł",
-      "note": "przed promocją"
-    },
-    {
-      "date": "30 dni przed obniżką",
-      "price": "155,99 zł",
-      "note": "Najniższa z 30 dni (Omnibus)"
-    },
-    {
-      "date": "2026-12-06 04:30",
-      "price": "69,99 zł",
-      "note": "Smyk.com"
-    }
-  ],
-  "żarówki yzzyzz led e14 do lodówki": [
-    {
-      "date": "2026-12-06 05:30",
-      "price": "14,43zł",
-      "note": "Amazon.pl"
-    }
-  ],
   "latarka akumulatorowa hotut 450 lm lampa": [
     {
       "date": "2026-12-06 05:30",
@@ -3643,16 +3578,6 @@
   ],
   "dolce gabbana woda toaletowa dla kobiet": [
     {
-      "date": "2026-12-11 12:52",
-      "price": "174,99 zł",
-      "note": "Rossmann.pl"
-    },
-    {
-      "date": "2026-12-11 12:52",
-      "price": "134,99 zł",
-      "note": "Rossmann.pl"
-    },
-    {
       "date": "2026-12-11 14:38",
       "price": "174,99 zł",
       "note": "Rossmann.pl"
@@ -3739,6 +3664,16 @@
     },
     {
       "date": "2026-12-12 01:03",
+      "price": "134,99 zł",
+      "note": "Rossmann.pl"
+    },
+    {
+      "date": "2026-12-12 03:01",
+      "price": "174,99 zł",
+      "note": "Rossmann.pl"
+    },
+    {
+      "date": "2026-12-12 03:01",
       "price": "134,99 zł",
       "note": "Rossmann.pl"
     }
@@ -11030,16 +10965,6 @@
   ],
   "calvin klein woda perfumowana dla kobiet": [
     {
-      "date": "2026-12-11 01:16",
-      "price": "134,99 zł",
-      "note": "Rossmann.pl"
-    },
-    {
-      "date": "2026-12-11 09:21",
-      "price": "99,99 zł",
-      "note": "Rossmann.pl"
-    },
-    {
       "date": "2026-12-11 11:04",
       "price": "134,99 zł",
       "note": "Rossmann.pl"
@@ -11126,6 +11051,16 @@
     },
     {
       "date": "2026-12-12 01:03",
+      "price": "99,99 zł",
+      "note": "Rossmann.pl"
+    },
+    {
+      "date": "2026-12-12 03:01",
+      "price": "134,99 zł",
+      "note": "Rossmann.pl"
+    },
+    {
+      "date": "2026-12-12 03:01",
       "price": "99,99 zł",
       "note": "Rossmann.pl"
     }
@@ -20507,6 +20442,41 @@
       "date": "2026-12-12 01:03",
       "price": "555zł",
       "note": "Ceneo"
+    }
+  ],
+  "parkside performance zestaw bitów impact 40": [
+    {
+      "date": "2026-12-12 03:01",
+      "price": "39,99zł",
+      "note": "Lidl"
+    }
+  ],
+  "parkside performance akumulatorowa zakrętarka udarowa 20": [
+    {
+      "date": "2026-12-12 03:01",
+      "price": "149zł",
+      "note": "Lidl"
+    }
+  ],
+  "wielofunkcyjna suszarka do włosów babyliss air": [
+    {
+      "date": "2026-12-12 03:01",
+      "price": "119,99zł",
+      "note": "Amazon.pl"
+    }
+  ],
+  "lampki sople 850 led zewnętrzne białe": [
+    {
+      "date": "2026-12-12 03:01",
+      "price": "129,90zł",
+      "note": "Allegro"
+    }
+  ],
+  "giantarm filament tpu 1 75 1kg": [
+    {
+      "date": "2026-12-12 03:01",
+      "price": "37,99zł",
+      "note": "Amazon.pl"
     }
   ]
 }
