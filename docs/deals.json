@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 04:55",
+  "updated_at": "2026-12-12 06:18",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -227,46 +227,6 @@
       ]
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2147484",
-      "title": "Fluff'libu zestaw dla kobiet, krem do twarzy 10ml + figurka kolekcjonerska, Blind Box",
-      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Flufflibu-Winter-Edition-zestaw-dla-kobiet-krem-do-twarzy-10ml-figurka-kolekcjonerska-Blind-Box,2147484,20441",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 79,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2147484_360_350_1792568091.webp",
-      "price": "39,99 zł",
-      "old_price": "79,99 zł",
-      "lowest_30d": "79,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Pielęgnacja i higiena-Twarz-Zestawy kosmetyków",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 50,
-      "savings_pln": 40.0,
-      "deal_score": 102.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Fluff+libu+zestaw+dla+kobiet",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "79,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "79,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-11 19:04",
-          "price": "39,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/jaja-sciolkowe-l-41980001.html",
       "title": "Aldi: Jaja ściółkowe L",
@@ -450,6 +410,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "22,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "22,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -458,91 +423,6 @@
           "date": "2026-12-12 04:55",
           "price": "11,50 zł",
           "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2143788",
-      "title": "Rabanne woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Rabanne-Olympea-Solar-woda-perfumowana-dla-kobiet-50-ml,2143788,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 249,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2143788_360_350_1784710362.webp",
-      "price": "199,99 zł",
-      "old_price": "349,99 zł",
-      "lowest_30d": "249,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 43,
-      "savings_pln": 150.0,
-      "deal_score": 93.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Rabanne+woda+perfumowana+dla+kobiet",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "349,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "349,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-07 17:54",
-          "price": "249,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 19:57",
-          "price": "199,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2088913",
-      "title": "L'Oréal Paris mgiełka utrwalająca makijaż",
-      "link": "https://www.rossmann.pl/Produkt/Utrwalacze-do-makijazu/LOreal-Paris-Infaillible-3-Second-mgielka-utrwalajaca-makijaz-75-ml,2088913,21031",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 55,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2088913_360_350_1782112852.webp",
-      "price": "29,99 zł",
-      "old_price": "55,99 zł",
-      "lowest_30d": "55,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Makijaż i paznokcie-Twarz-Utrwalacze do makijażu",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 46,
-      "savings_pln": 26.0,
-      "deal_score": 93.3,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Or+al+Paris+mgie%C5%82ka+utrwalaj%C4%85ca",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "55,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "55,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-07 21:28",
-          "price": "29,99 zł",
-          "note": "Rossmann.pl"
         }
       ]
     },
@@ -627,176 +507,6 @@
       ]
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:256018",
-      "title": "Lancôme woda perfumowana dla kobiet, z możliwością ponownego uzupełnienia",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Lancome-La-Vie-est-Belle-woda-perfumowana-dla-kobiet-z-mozliwoscia-ponownego-uzupelnienia-30-ml,256018,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 179,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/256018_360_350_1784009964.webp",
-      "price": "154,99 zł",
-      "old_price": "269,99 zł",
-      "lowest_30d": "179,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 43,
-      "savings_pln": 115.0,
-      "deal_score": 91.75,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lanc+me+woda+perfumowana+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "269,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "269,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-07 22:32",
-          "price": "179,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-09 23:54",
-          "price": "154,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2132779",
-      "title": "Eveline Cosmetics podkład do twarzy, długotrwały, nr 02 Natural Nude",
-      "link": "https://www.rossmann.pl/Produkt/Podklady-do-twarzy/Eveline-Cosmetics-Better-Than-Perfect-podklad-do-twarzy-dlugotrwaly-nr-02-Natural-Nude-30-ml,2132779,12004",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 43,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2132779_360_350_1778501012.webp",
-      "price": "23,99 zł",
-      "old_price": "43,99 zł",
-      "lowest_30d": "43,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Makijaż i paznokcie-Twarz-Podkłady do twarzy",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 45,
-      "savings_pln": 20.0,
-      "deal_score": 91.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Eveline+Cosmetics+podk%C5%82ad+do+twarzy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "43,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "43,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-08 18:46",
-          "price": "23,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2132778",
-      "title": "Eveline Cosmetics podkład do twarzy, długotrwały, nr 01 Light Ivory",
-      "link": "https://www.rossmann.pl/Produkt/Podklady-do-twarzy/Eveline-Cosmetics-Better-Than-Perfect-podklad-do-twarzy-dlugotrwaly-nr-01-Light-Ivory-30-ml,2132778,12004",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 43,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2132778_360_350_1778493260.webp",
-      "price": "23,99 zł",
-      "old_price": "43,99 zł",
-      "lowest_30d": "43,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Makijaż i paznokcie-Twarz-Podkłady do twarzy",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 45,
-      "savings_pln": 20.0,
-      "deal_score": 91.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Eveline+Cosmetics+podk%C5%82ad+do+twarzy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "43,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "43,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-08 18:46",
-          "price": "23,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:403357",
-      "title": "Guess woda toaletowa dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Guess-Seductive-Red-woda-toaletowa-dla-kobiet-50-ml,403357,13267",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 73,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/403357_360_350_1782499396.webp",
-      "price": "72,99 zł",
-      "old_price": "129,99 zł",
-      "lowest_30d": "73,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody toaletowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 44,
-      "savings_pln": 57.0,
-      "deal_score": 90.85,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Guess+woda+toaletowa+dla+kobiet",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "154,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "104,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-06 19:26",
-          "price": "87,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 23:54",
-          "price": "72,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100414401",
       "title": "GUESS T-shirt damski",
@@ -833,86 +543,6 @@
           "date": "2026-12-06 23:11",
           "price": "89,99 zł",
           "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2076966",
-      "title": "Lattafa woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Lattafa-Yara-Tous-woda-perfumowana-dla-kobiet-100-ml,2076966,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 109,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2076966_360_350_1782526717.webp",
-      "price": "62,99 zł",
-      "old_price": "109,99 zł",
-      "lowest_30d": "109,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 43,
-      "savings_pln": 47.0,
-      "deal_score": 88.35,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lattafa+woda+perfumowana+dla+kobiet",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "109,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "109,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-08 19:56",
-          "price": "62,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2140450",
-      "title": "Tom Tailor woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Tom-Tailor-Perfectly-Me-woda-perfumowana-dla-kobiet-30-ml,2140450,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 39,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2140450_360_350_1785229084.webp",
-      "price": "38,99 zł",
-      "old_price": "67,99 zł",
-      "lowest_30d": "39,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 43,
-      "savings_pln": 29.0,
-      "deal_score": 87.45,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Tom+Tailor+woda+perfumowana+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "67,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "39,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-09 22:57",
-          "price": "38,99 zł",
-          "note": "Rossmann.pl"
         }
       ]
     },
@@ -1037,46 +667,6 @@
       ]
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:418459",
-      "title": "La Rive woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/La-Rive-Her-Choice-woda-perfumowana-dla-kobiet-100-ml,418459,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 18,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/418459_360_350_1782443053.webp",
-      "price": "16,99 zł",
-      "old_price": "27,99 zł",
-      "lowest_30d": "18,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 39,
-      "savings_pln": 11.0,
-      "deal_score": 78.55,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-La+Rive+woda+perfumowana+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "27,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "18,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-06 11:16",
-          "price": "16,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100411231",
       "title": "ESMARA® Skarpetki termiczne damskie lub męskie, 2 pary",
@@ -1197,261 +787,6 @@
       ]
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:328800",
-      "title": "Giorgio Armani woda perfumowana dla kobiet, z możliwością ponownego uzupełnienia",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Giorgio-Armani-Si-woda-perfumowana-dla-kobiet-z-mozliwoscia-ponownego-uzupelnienia-30-ml,328800,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 229,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/328800_360_350_1793794099.webp",
-      "price": "219,99 zł",
-      "old_price": "329,99 zł",
-      "lowest_30d": "229,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 33,
-      "savings_pln": 110.0,
-      "deal_score": 71.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Giorgio+Armani+woda+perfumowana+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "329,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "229,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-10 11:29",
-          "price": "219,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:109950",
-      "title": "Rabanne woda toaletowa dla mężczyzn",
-      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Rabanne-1-Million-woda-toaletowa-dla-mezczyzn-50-ml,109950,13260",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 299,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/109950_360_350_1782293878.webp",
-      "price": "199,99 zł",
-      "old_price": "299,99 zł",
-      "lowest_30d": "299,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Mężczyzna-Perfumy męskie-Wody toaletowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 33,
-      "savings_pln": 100.0,
-      "deal_score": 71.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Rabanne+woda+toaletowa+dla+m%C4%99%C5%BCczyzn",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "299,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "299,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-07 03:55",
-          "price": "199,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 06:45",
-          "price": "239,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 08:31",
-          "price": "199,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 10:03",
-          "price": "239,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 10:03",
-          "price": "199,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 21:28",
-          "price": "239,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-07 21:28",
-          "price": "199,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-08 12:59",
-          "price": "239,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-08 19:56",
-          "price": "199,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-09 18:36",
-          "price": "239,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-09 21:32",
-          "price": "199,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:397267",
-      "title": "Dolce & Gabbana woda toaletowa dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Dolce-Gabbana-Light-Blue-woda-toaletowa-dla-kobiet-50-ml,397267,13267",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 184,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/397267_360_350_1782522757.webp",
-      "price": "174,99 zł",
-      "old_price": "259,99 zł",
-      "lowest_30d": "184,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody toaletowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 33,
-      "savings_pln": 85.0,
-      "deal_score": 70.25,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dolce+Gabbana+woda+toaletowa+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 14:38",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 16:22",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 16:22",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 17:57",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 17:57",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 19:04",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 19:04",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 20:43",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 20:43",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 21:55",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 21:55",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 22:55",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 22:55",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 23:54",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 23:54",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 01:03",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 01:03",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 03:01",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 03:01",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 04:55",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/szynka-konserwowa-15460000.html",
       "title": "Aldi: Szynka konserwowa",
@@ -1493,381 +828,6 @@
           "date": "2026-12-11 23:54",
           "price": "9,35 zł",
           "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:117836",
-      "title": "Calvin Klein woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Calvin-Klein-Euphoria-woda-perfumowana-dla-kobiet-50-ml,117836,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 199,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/117836_360_350_1792486564.webp",
-      "price": "134,99 zł",
-      "old_price": "199,99 zł",
-      "lowest_30d": "199,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 33,
-      "savings_pln": 65.0,
-      "deal_score": 69.25,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Calvin+Klein+woda+perfumowana+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 12:52",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 14:38",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 14:38",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 16:22",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 17:57",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 19:04",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 19:04",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 20:43",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 20:43",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 21:55",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 21:55",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 22:55",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 22:55",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 23:54",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 23:54",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 01:03",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 01:03",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 03:01",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 03:01",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 04:55",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:417606",
-      "title": "Dolce & Gabbana woda toaletowa dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Dolce-Gabbana-Light-Blue-woda-toaletowa-dla-kobiet-25-ml,417606,13267",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 139,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/417606_360_350_1782499416.webp",
-      "price": "134,99 zł",
-      "old_price": "199,99 zł",
-      "lowest_30d": "139,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody toaletowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 33,
-      "savings_pln": 65.0,
-      "deal_score": 69.25,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dolce+Gabbana+woda+toaletowa+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 16:22",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 16:22",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 17:57",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 17:57",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 19:04",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 19:04",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 20:43",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 20:43",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 21:55",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 21:55",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 22:55",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 22:55",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 23:54",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 23:54",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 01:03",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 01:03",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 03:01",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 03:01",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 04:55",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 04:55",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:210344",
-      "title": "Calvin Klein woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Calvin-Klein-Beauty-woda-perfumowana-dla-kobiet-100-ml,210344,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 149,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/210344_360_350_1782515119.webp",
-      "price": "99,99 zł",
-      "old_price": "149,99 zł",
-      "lowest_30d": "149,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 33,
-      "savings_pln": 50.0,
-      "deal_score": 68.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Calvin+Klein+woda+perfumowana+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 14:38",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 14:38",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 16:22",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 17:57",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 19:04",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 19:04",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 20:43",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 20:43",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 21:55",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 21:55",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 22:55",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 22:55",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 23:54",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 23:54",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 01:03",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 01:03",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 03:01",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 03:01",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 04:55",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 04:55",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
         }
       ]
     },
@@ -1932,141 +892,6 @@
       ]
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2082426",
-      "title": "Yves Saint Laurent woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Yves-Saint-Laurent-Black-Opium-woda-perfumowana-dla-kobiet-90-ml,2082426,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 599,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2082426_360_350_1782900736.webp",
-      "price": "429,99 zł",
-      "old_price": "599,99 zł",
-      "lowest_30d": "599,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 28,
-      "savings_pln": 170.0,
-      "deal_score": 64.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Yves+Saint+Laurent+woda+perfumowana",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "399,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "199,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-10 03:13",
-          "price": "169,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 03:13",
-          "price": "269,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 03:13",
-          "price": "429,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 05:13",
-          "price": "169,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 05:13",
-          "price": "269,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 05:13",
-          "price": "429,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 07:11",
-          "price": "269,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 07:11",
-          "price": "429,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 09:35",
-          "price": "269,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 09:35",
-          "price": "429,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 11:29",
-          "price": "269,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 11:29",
-          "price": "429,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2155860",
-      "title": "Manucurist kalendarz adwentowy z lakierami do paznokci i akcesoriami, 24 elementy",
-      "link": "https://www.rossmann.pl/Produkt/Kalendarze-adwentowe/Manucurist-Time-To-Shine-kalendarz-adwentowy-z-lakierami-do-paznokci-i-akcesoriami-24-elementy-1-,2155860,20086",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 429,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2155860_360_350_1792487622.webp",
-      "price": "399,99 zł",
-      "old_price": "549,99 zł",
-      "lowest_30d": "429,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Kolekcje limitowane-Święta-Kalendarze adwentowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 27,
-      "savings_pln": 150.0,
-      "deal_score": 61.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Manucurist+kalendarz+adwentowy+lakierami+do",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "549,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "429,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-09 09:30",
-          "price": "399,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100413826",
       "title": "CIEN Wielofunkcyjne urządzenie do stylizacji włosów, 1500 W",
@@ -2103,46 +928,6 @@
           "date": "2026-12-06 23:11",
           "price": "249 zł",
           "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2106010",
-      "title": "Prada woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Prada-Paradoxe-woda-perfumowana-dla-kobiet-30-ml,2106010,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 359,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2106010_360_350_1782451778.webp",
-      "price": "259,99 zł",
-      "old_price": "359,99 zł",
-      "lowest_30d": "359,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 28,
-      "savings_pln": 100.0,
-      "deal_score": 61.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Prada+woda+perfumowana+dla+kobiet",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "359,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "359,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-08 18:46",
-          "price": "259,99 zł",
-          "note": "Rossmann.pl"
         }
       ]
     },
@@ -2369,6 +1154,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "25,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "25,99 zł",
@@ -2915,6 +1705,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "49,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "49,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2923,106 +1718,6 @@
           "date": "2026-12-12 04:55",
           "price": "39,99 zł",
           "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2143847",
-      "title": "Bielenda zestaw dla kobiet, serum do twarzy 30ml + pianka-mus do mycia twarzy 130g + kapcie",
-      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Bielenda-Cherry-Plump-zestaw-dla-kobiet-serum-do-twarzy-30ml-pianka-mus-do-mycia-twarzy-130g-ka,2143847,20441",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 59,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2143847_360_350_1784544654.webp",
-      "price": "49,99 zł",
-      "old_price": "59,99 zł",
-      "lowest_30d": "59,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Pielęgnacja i higiena-Twarz-Zestawy kosmetyków",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 17,
-      "savings_pln": 10.0,
-      "deal_score": 34.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Bielenda+zestaw+dla+kobiet+serum",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "59,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "59,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-06 20:17",
-          "price": "49,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/kubek-termiczny-400ml-fuori-bialy-1413819",
-      "title": "Kubek termiczny 400ml FUORI biały",
-      "link": "https://www.pepper.pl/promocje/kubek-termiczny-400ml-fuori-bialy-1413819?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kubek-termiczny-400ml-fuori-bialy-1413819",
-      "published": "Sat, 12 Dec 2026 00:16:13 +0100",
-      "summary": "32,45zł • Pojemność: 400 ml • Do przechowywania kawy i herbaty Polska firma. Cenę kubka można dodatkowo obniżyć o -10% zapisując się do newlettera, wtedy otrzymamy kod. Finalnie cena wynosi więc 29,20zł. Po zakupie otrzymamy kod -15% na za…",
-      "image_url": "https://static.pepper.pl/threads/raw/Pm4sX/1413819_1/re/150x150/qt/55/1413819_1.jpg",
-      "price": "32,45zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 15,
-      "savings_pln": 0.0,
-      "deal_score": 30.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kubek+termiczny+400ml+FUORI+bia%C5%82y",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 23:54",
-          "price": "32,45zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/15-na-stoly-i-krzesla-do-jadalni-przy-zakupach-za-min-499-zl-1413810",
-      "title": "-15% na stoły i krzesła do jadalni przy zakupach za min. 499 zł",
-      "link": "https://www.pepper.pl/kupony/15-na-stoly-i-krzesla-do-jadalni-przy-zakupach-za-min-499-zl-1413810?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=15-na-stoly-i-krzesla-do-jadalni-przy-zakupach-za-min-499-zl-1413810",
-      "published": "Sat, 12 Dec 2026 00:01:12 +0100",
-      "summary": "IKEA -15% na stoły i krzesła do jadalni przy zakupach za min. 499 zł Czas trwania promocji: od 12.12.2026 do 13.12.2026 lub do wyczerpania zapasów towarów objętych promocją. Miejsce przeprowadzenia promocji – Sklepy stacjonarne IKEA na ter…",
-      "image_url": "https://static.pepper.pl/merchants/raw/avatar/39_3/re/352x352/qt/60/39_3.jpg",
-      "price": "499 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "IKEA",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 15,
-      "savings_pln": 0.0,
-      "deal_score": 30.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj--15+na+sto%C5%82y+krzes%C5%82a+do",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 23:54",
-          "price": "499 zł",
-          "note": "IKEA"
         }
       ]
     },
@@ -3108,46 +1803,6 @@
           "date": "2026-12-06 23:11",
           "price": "8,49 zł",
           "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:66173",
-      "title": "Alouette papier toaletowy, 3-warstwowy",
-      "link": "https://www.rossmann.pl/Produkt/Papiery-toaletowe/Alouette-Classic-papier-toaletowy-3-warstwowy-16-szt,66173,19236",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 21,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/66173_360_350_1796112656.webp",
-      "price": "18,99 zł",
-      "old_price": "21,99 zł",
-      "lowest_30d": "21,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Dom i ogród-Artykuły papierowe-Papiery toaletowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 14,
-      "savings_pln": 3.0,
-      "deal_score": 28.15,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Alouette+papier+toaletowy+3-warstwowy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "21,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "21,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-10 01:09",
-          "price": "18,99 zł",
-          "note": "Rossmann.pl"
         }
       ]
     },
@@ -3268,6 +1923,281 @@
           "date": "2026-12-11 03:08",
           "price": "34,99 zł",
           "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/kartusze-gazowy-alpen-camping-28x-kartusz-430szt-smart-1413851",
+      "title": "Kartusze gazowe Alpen Camping 28x, kartusz ~4,30/szt SMART",
+      "link": "https://www.pepper.pl/promocje/kartusze-gazowy-alpen-camping-28x-kartusz-430szt-smart-1413851?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kartusze-gazowy-alpen-camping-28x-kartusz-430szt-smart-1413851",
+      "published": "Sat, 12 Dec 2026 07:10:40 +0100",
+      "summary": "120,58zł - Allegro Dobra cena za kartusze gazowe. Śledzę ceny i jest naprawdę znośna, warto uzupełnić. 4,30PLN/szt 227g, 400ml. Proszę pamiętać o zmniejszonej wydajności tych kartuszy w niższych, ujemnych temperaturach. Darmowa dostawa sma…",
+      "image_url": "https://static.pepper.pl/threads/raw/cLRIE/1413851_1/re/150x150/qt/55/1413851_1.jpg",
+      "price": "120,58zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Sport i turystyka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kartusze+gazowe+Alpen+Camping+28x",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-12 06:18",
+          "price": "120,58zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/skechers-sneakersy-get-connected-12615bkrg-czarny-rox-35-42-1413859",
+      "title": "Skechers Sneakersy Get Connected 12615/BKRG Czarny Rox. 35-42",
+      "link": "https://www.pepper.pl/promocje/skechers-sneakersy-get-connected-12615bkrg-czarny-rox-35-42-1413859?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=skechers-sneakersy-get-connected-12615bkrg-czarny-rox-35-42-1413859",
+      "published": "Sat, 12 Dec 2026 07:08:51 +0100",
+      "summary": "161,99zł - eobuwie Wykonane z przewiewnych, tekstylnych materiałów, gwarantują wygodę oraz lekkość podczas codziennego użytkowania. Sznurowane zapięcie pozwala na idealne dopasowanie do stopy. Wkładka z pianki Memory Foam dostosowuje się d…",
+      "image_url": "https://static.pepper.pl/threads/raw/udPsx/1413859_1/re/150x150/qt/55/1413859_1.jpg",
+      "price": "161,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "eobuwie",
+      "category": "Moda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Skechers+Sneakersy+Get+Connected+12615",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-12 06:18",
+          "price": "161,99zł",
+          "note": "eobuwie"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/falownik-deye-sun-12k-sg05lp3-eu-sm2-1413832",
+      "title": "Falownik Deye SUN 12K-SG05LP3-EU-SM2",
+      "link": "https://www.pepper.pl/promocje/falownik-deye-sun-12k-sg05lp3-eu-sm2-1413832?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=falownik-deye-sun-12k-sg05lp3-eu-sm2-1413832",
+      "published": "Sat, 12 Dec 2026 07:06:39 +0100",
+      "summary": "6 913,20zł - Allegro Przeglądając falowniki natknąłem się na Deye 12 KW. Gwarancja najniższej ceny. W sumie warto jeśli znajdziecie taniej to jeszcze od allegro ugracie parę groszy.",
+      "image_url": "https://static.pepper.pl/threads/raw/6m3Z1/1413832_1/re/150x150/qt/55/1413832_1.jpg",
+      "price": "6 913,20zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Falownik+Deye+SUN+12K-SG05LP3-EU-SM2",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-12 06:18",
+          "price": "6 913,20zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/albania-riwiera-albanska-vlyora-4-dni-sniadanie-w-le-palazzine-hotel-4-za-519-zlos-z-lotem-wylot-z-warszawy-2027-01-15-2027-01-18-1413858",
+      "title": "Albania, Riwiera Albańska, Vlyora - 4 dni Śniadanie w Le Palazzine Hotel 4* za 519 zł/os. z lotem. Wylot z Warszawy (2027-01-15 - 2027-01-18",
+      "link": "https://www.pepper.pl/promocje/albania-riwiera-albanska-vlyora-4-dni-sniadanie-w-le-palazzine-hotel-4-za-519-zlos-z-lotem-wylot-z-warszawy-2027-01-15-2027-01-18-1413858?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=albania-riwiera-albanska-vlyora-4-dni-sniadanie-w-le-palazzine-hotel-4-za-519-zlos-z-lotem-wylot-z-warszawy-2027-01-15-2027-01-18-1413858",
+      "published": "Sat, 12 Dec 2026 07:03:55 +0100",
+      "summary": "519zł - eSky.pl Hotel: Le Palazzine Hotel 4*, Albania, Riwiera Albańska, Vlyora. Termin: 2027-01-15 - 2027-01-18 (3 nocy). Wyżywienie: Śniadanie. Wylot: z Warszawy. Cena: 519 zł za osobę, czyli 173 zł za noc. Pakiet lot + hotel w eSky.pl.…",
+      "image_url": "https://static.pepper.pl/threads/raw/c8Qsf/1413858_1/re/150x150/qt/55/1413858_1.jpg",
+      "price": "519zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "eSky.pl",
+      "category": "Podróże",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Albania+Riwiera+Alba%C5%84ska+Vlyora+dni",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-12 06:18",
+          "price": "519zł",
+          "note": "eSky.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/gucci-guilty-elixir-pour-homme-60ml-1413857",
+      "title": "Gucci Guilty Elixir Pour Homme 60ml",
+      "link": "https://www.pepper.pl/promocje/gucci-guilty-elixir-pour-homme-60ml-1413857?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gucci-guilty-elixir-pour-homme-60ml-1413857",
+      "published": "Sat, 12 Dec 2026 06:55:54 +0100",
+      "summary": "283,87zł - Flaconi Charakter zapachowy: uwodzicielski, męski, elegancki • Nota zapachowa: delikatnie kwiatowy, korzenny, drzewno-orientalny • Noty bazowe: Ambrofix • Nota serca: Masło irysowe • Nota głowy: Absolutny kwiat pomarańczy Afryka…",
+      "image_url": "https://static.pepper.pl/threads/raw/KxKTZ/1413857_1/re/150x150/qt/55/1413857_1.jpg",
+      "price": "283,87zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Flaconi",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gucci+Guilty+Elixir+Pour+Homme",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-10 15:15",
+          "price": "293,08zł",
+          "note": "Flaconi"
+        },
+        {
+          "date": "2026-12-12 06:18",
+          "price": "283,87zł",
+          "note": "Flaconi"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/markery-akwarelowe-w-pudelku-48-sztuk-at-action-1413856",
+      "title": "Markery akwarelowe w pudełku 48 sztuk @action",
+      "link": "https://www.pepper.pl/promocje/markery-akwarelowe-w-pudelku-48-sztuk-at-action-1413856?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=markery-akwarelowe-w-pudelku-48-sztuk-at-action-1413856",
+      "published": "Sat, 12 Dec 2026 06:52:11 +0100",
+      "summary": "14,95zł - Action Opis Z podwójną końcówką: szeroką i cienką Z poręcznym pojemnikiem 48 podwójnych kolorowych markerów Twórz kolorowe rysunki i kreatywne projekty z markerami akwarelowymi. Zestaw zawiera 48 markerów z cienką i szeroką końcó…",
+      "image_url": "https://static.pepper.pl/threads/raw/2sgmP/1413856_1/re/150x150/qt/55/1413856_1.jpg",
+      "price": "14,95zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Action",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Markery+akwarelowe+pude%C5%82ku+48+sztuk",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-12 06:18",
+          "price": "14,95zł",
+          "note": "Action"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/gra-roots-of-pacha-na-nintendo-switch-wersja-cyfrowa-1413855",
+      "title": "Gra Roots of Pacha na Nintendo Switch (Wersja Cyfrowa)",
+      "link": "https://www.pepper.pl/promocje/gra-roots-of-pacha-na-nintendo-switch-wersja-cyfrowa-1413855?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gra-roots-of-pacha-na-nintendo-switch-wersja-cyfrowa-1413855",
+      "published": "Sat, 12 Dec 2026 06:45:26 +0100",
+      "summary": "51,74zł - Nintendo eShop Gra Roots of Pacha na Nintendo Switch (Wersja Cyfrowa) Zostań częścią kwitnącej społeczności epoki kamienia łupanego. Odkrywaj „idee”, udomowiaj rośliny, zaprzyjaźnij się ze zwierzętami i przyczyń się do rozwoju sw…",
+      "image_url": "https://static.pepper.pl/threads/raw/Z0uMW/1413855_1/re/150x150/qt/55/1413855_1.jpg",
+      "price": "51,74zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Nintendo eShop",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+Roots+of+Pacha+na",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-12 06:18",
+          "price": "51,74zł",
+          "note": "Nintendo eShop"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/zestaw-8-precyzyjnych-peset-antystatycznych-esd-ainiv-ze-stali-nierdzewnej-1413853",
+      "title": "Zestaw 8 precyzyjnych pęset antystatycznych ESD Ainiv ze stali nierdzewnej",
+      "link": "https://www.pepper.pl/promocje/zestaw-8-precyzyjnych-peset-antystatycznych-esd-ainiv-ze-stali-nierdzewnej-1413853?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zestaw-8-precyzyjnych-peset-antystatycznych-esd-ainiv-ze-stali-nierdzewnej-1413853",
+      "published": "Sat, 12 Dec 2026 06:31:04 +0100",
+      "summary": "17,99zł - Amazon.pl Na Amazonie zestaw 8 precyzyjnych pęset Ainiv za 17,99 zł, co daje zaledwie 2,25 zł za sztukę. Darmowa dostawa z Amazon Prime. Bardzo praktyczny komplet do naprawy elektroniki, telefonów, komputerów, zegarków, modelarst…",
+      "image_url": "https://static.pepper.pl/threads/raw/18jUG/1413853_1/re/150x150/qt/55/1413853_1.jpg",
+      "price": "17,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestaw+precyzyjnych+p%C4%99set+antystatycznych+ESD",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-12 06:18",
+          "price": "17,99zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/fiskars-szpadel-prosty-solid-117cm-at-dostepne-tez-widly-za-6044-zl-apka-erli-1413852",
+      "title": "FISKARS Szpadel prosty SOLID 117cm @ Dostępne też widły za 60,44 zł Apka ERLI",
+      "link": "https://www.pepper.pl/promocje/fiskars-szpadel-prosty-solid-117cm-at-dostepne-tez-widly-za-6044-zl-apka-erli-1413852?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=fiskars-szpadel-prosty-solid-117cm-at-dostepne-tez-widly-za-6044-zl-apka-erli-1413852",
+      "published": "Sat, 12 Dec 2026 06:18:06 +0100",
+      "summary": "54,74zł - Erli Widły gospodarcze z drewnianym trzonkiem FISKARS F1070675 za 60,44 zł https://erli.pl/produkt/widly-gospodarcze-z-drewnianym-trzonkiem-fiskars-f1070675,347730877?utm_source=sharebtna Szpadel prosty Fiskars Długość: 1170 mm G…",
+      "image_url": "https://static.pepper.pl/threads/raw/07Aq4/1413852_1/re/150x150/qt/55/1413852_1.jpg",
+      "price": "54,74zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Erli",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-FISKARS+Szpadel+prosty+SOLID+117cm",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-12 06:18",
+          "price": "54,74zł",
+          "note": "Erli"
         }
       ]
     },
@@ -3892,216 +2822,6 @@
           "date": "2026-12-11 23:54",
           "price": "9,99zł",
           "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/decathlon-pelny-serwis-nart-taniej-o-20-zl-tylko-1212-1413818",
-      "title": "Decathlon: pełny serwis nart taniej o 20 zł tylko 12.12 (dotyczy każdej pary nart dostarczonej przez klienta do punktu serwisowego)",
-      "link": "https://www.pepper.pl/promocje/decathlon-pelny-serwis-nart-taniej-o-20-zl-tylko-1212-1413818?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=decathlon-pelny-serwis-nart-taniej-o-20-zl-tylko-1212-1413818",
-      "published": "Sat, 12 Dec 2026 00:15:20 +0100",
-      "summary": "100zł - Decathlon Twoja świąteczna oferta na dziś to serwis nart - Pakiet 500 w cenie Pakietu 100! Oszczędzasz 20 zł i za 100 zł zgarniasz rozszerzony serwis swojego sprzętu. Pakiet 500 to kompletny serwis zapewniający optymalny poślizg i…",
-      "image_url": "https://static.pepper.pl/threads/raw/MV2xU/1413818_1/re/150x150/qt/55/1413818_1.jpg",
-      "price": "100zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Decathlon",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Decathlon+pe%C5%82ny+serwis+nart+12",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 23:54",
-          "price": "100zł",
-          "note": "Decathlon"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/realme-16-pro-12512-333eur-1413817",
-      "title": "Realme 16 Pro + 12/512 (333€)",
-      "link": "https://www.pepper.pl/promocje/realme-16-pro-12512-333eur-1413817?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=realme-16-pro-12512-333eur-1413817",
-      "published": "Sat, 12 Dec 2026 00:11:00 +0100",
-      "summary": "1 498zł - AliExpress Na 11 listopada było znacznie lepiej, ale jak na dziś, ta cena jest OK. Ja kupiłem dziś wyraźnie drożej wersję global :( Może ktoś skorzysta Przed chwilą sprawdzałem kody i działają.",
-      "image_url": "https://static.pepper.pl/threads/raw/kAJRA/1413817_1/re/150x150/qt/55/1413817_1.jpg",
-      "price": "1 498zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "AliExpress",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Realme+16+Pro+12+512",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 23:54",
-          "price": "1 498zł",
-          "note": "AliExpress"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-performance-zestaw-wkretakow-do-pobijania-1413816",
-      "title": "PARKSIDE PERFORMANCE Zestaw wkrętaków do pobijania",
-      "link": "https://www.pepper.pl/promocje/parkside-performance-zestaw-wkretakow-do-pobijania-1413816?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parkside-performance-zestaw-wkretakow-do-pobijania-1413816",
-      "published": "Sat, 12 Dec 2026 00:08:14 +0100",
-      "summary": "59,99zł - Lidl PARKSIDE PERFORMANCE® Zestaw wkrętaków do pobijania",
-      "image_url": "https://static.pepper.pl/threads/raw/Llmpq/1413816_1/re/150x150/qt/55/1413816_1.jpg",
-      "price": "59,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+PERFORMANCE+Zestaw+wkr%C4%99tak%C3%B3w+do",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 23:54",
-          "price": "59,99zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/burger-drwala-1413814",
-      "title": "Burger drwala",
-      "link": "https://www.pepper.pl/promocje/burger-drwala-1413814?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=burger-drwala-1413814",
-      "published": "Sat, 12 Dec 2026 00:05:51 +0100",
-      "summary": "22,90zł Oferta dostępna w aplikacji Mc Donald. Promocyjna cena dotyczy : - klasyczny - z żurawiną - z kurczakiem - na ostro",
-      "image_url": "https://static.pepper.pl/threads/raw/5RZsL/1413814_1/re/150x150/qt/55/1413814_1.jpg",
-      "price": "22,90zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Burger+drwala",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 23:54",
-          "price": "22,90zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-performance-akumulatorowa-grzechotka-20-v-z-akumulatorem-i-ladowarka-1413813",
-      "title": "PARKSIDE PERFORMANCE Akumulatorowa grzechotka 20 V (z akumulatorem i ładowarką)",
-      "link": "https://www.pepper.pl/promocje/parkside-performance-akumulatorowa-grzechotka-20-v-z-akumulatorem-i-ladowarka-1413813?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parkside-performance-akumulatorowa-grzechotka-20-v-z-akumulatorem-i-ladowarka-1413813",
-      "published": "Sat, 12 Dec 2026 00:04:12 +0100",
-      "summary": "259zł - Lidl • Zasilanie akumulatorowe • Napięcie: 20 V • W zestawie akumulator i ładowarka",
-      "image_url": "https://static.pepper.pl/threads/raw/rqfMk/1413813_1/re/150x150/qt/55/1413813_1.jpg",
-      "price": "259zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+PERFORMANCE+Akumulatorowa+grzechotka+20",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 23:54",
-          "price": "259zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-odkurzacz-do-pracy-na-mokro-i-sucho-pwd-30-c1-1413812",
-      "title": "PARKSIDE Odkurzacz do pracy na mokro i sucho PWD 30 C1",
-      "link": "https://www.pepper.pl/promocje/parkside-odkurzacz-do-pracy-na-mokro-i-sucho-pwd-30-c1-1413812?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parkside-odkurzacz-do-pracy-na-mokro-i-sucho-pwd-30-c1-1413812",
-      "published": "Sat, 12 Dec 2026 00:03:23 +0100",
-      "summary": "289zł - Lidl PARKSIDE® Odkurzacz do pracy na mokro i sucho PWD 30 C1",
-      "image_url": "https://static.pepper.pl/threads/raw/17smZ/1413812_1/re/150x150/qt/55/1413812_1.jpg",
-      "price": "289zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Odkurzacz+do+pracy+na",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 23:54",
-          "price": "289zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-performance-zacisk-jednoreczny-lub-zestaw-zaciskow-jednorecznych-1413811",
-      "title": "PARKSIDE PERFORMANCE Zacisk jednoręczny lub zestaw zacisków jednoręcznych",
-      "link": "https://www.pepper.pl/promocje/parkside-performance-zacisk-jednoreczny-lub-zestaw-zaciskow-jednorecznych-1413811?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parkside-performance-zacisk-jednoreczny-lub-zestaw-zaciskow-jednorecznych-1413811",
-      "published": "Sat, 12 Dec 2026 00:02:17 +0100",
-      "summary": "39,90zł - Lidl PARKSIDE PERFORMANCE® Zacisk jednoręczny lub zestaw zacisków jednoręcznych",
-      "image_url": "https://static.pepper.pl/threads/raw/WzPeS/1413811_1/re/150x150/qt/55/1413811_1.jpg",
-      "price": "39,90zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+PERFORMANCE+Zacisk+jednor%C4%99czny+lub",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 23:54",
-          "price": "39,90zł",
-          "note": "Lidl"
         }
       ]
     },
@@ -6337,96 +5057,6 @@
       "price_history": []
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:235164",
-      "title": "Isana płatki kosmetyczne",
-      "link": "https://www.rossmann.pl/Produkt/Waciki/Isana-platki-kosmetyczne-140-szt,235164,13172",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/235164_360_350_1796159284.webp",
-      "price": "3,69 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Rossmann.pl",
-      "category": "Pielęgnacja i higiena-Artykuły higieniczne-Waciki",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Isana+p%C5%82atki+kosmetyczne",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-08 19:56",
-          "price": "3,69 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2127648",
-      "title": "OnlyBio mgiełka do włosów i ciała, perfumowana",
-      "link": "https://www.rossmann.pl/Produkt/Mgielki-zapachowe/OnlyBio-Warm-milk-bath-39C-mgielka-do-wlosow-i-ciala-perfumowana-100-ml,2127648,13268",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2127648_360_350_1796144330.webp",
-      "price": "34,99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Mgiełki zapachowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-OnlyBio+mgie%C5%82ka+do+w%C5%82os%C3%B3w+cia%C5%82a",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-09 00:55",
-          "price": "34,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2125235",
-      "title": "OnlyBio Hair In Balance krem do włosów, ekstremalnie wygładzający, lustrzany efekt tafli",
-      "link": "https://www.rossmann.pl/Produkt/Odzywki-do-wlosow/OnlyBio-Hair-In-Balance-Gloss-krem-do-wlosow-ekstremalnie-wygladzajacy-lustrzany-efekt-tafli-150-,2125235,13183",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2125235_360_350_1782363780.webp",
-      "price": "24,99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Rossmann.pl",
-      "category": "Włosy-Pielęgnacja włosów-Odżywki i maski do włosów-Odżywki do włosów",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-OnlyBio+Hair+In+Balance+krem",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-08 19:56",
-          "price": "24,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
       "source": "Biedronka.pl (Gazetki)",
       "deal_id": "biedronka-gazetka:j3wxi88xu",
       "title": "Biedronka: Hity i inspiracje od 05 12#page=1",
@@ -6765,6 +5395,7 @@
   ],
   "errors": [
     "OBI.pl (Promocje) (https://www.obi.pl/technika/c/876): HTTP Error 404: Not Found",
+    "Rossmann.pl (https://www.rossmann.pl/promocje): HTTP Error 403: Forbidden",
     "Pepco.pl (https://pepco.pl/): HTTP Error 403: Forbidden"
   ],
   "config": {
