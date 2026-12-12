@@ -1,56 +1,4 @@
 {
-  "latarka akumulatorowa hotut 450 lm lampa": [
-    {
-      "date": "2026-12-06 05:30",
-      "price": "12zł",
-      "note": "Amazon.pl"
-    }
-  ],
-  "salvatore ferragamo uomo signature woda perfumowana": [
-    {
-      "date": "2026-12-06 05:30",
-      "price": "132,40zł",
-      "note": "Notino"
-    }
-  ],
-  "frytki za 6 groszy berlin doner": [
-    {
-      "date": "2026-12-06 06:51",
-      "price": "0,06zł",
-      "note": "Pepper.pl"
-    }
-  ],
-  "loty warszawa modlin rzym ciampino włochy": [
-    {
-      "date": "2026-12-06 06:51",
-      "price": "175,61zł",
-      "note": "Ryanair"
-    },
-    {
-      "date": "2026-12-06 15:13",
-      "price": "180,04zł",
-      "note": "Ryanair"
-    },
-    {
-      "date": "2026-12-11 07:04",
-      "price": "141,85zł",
-      "note": "Ryanair"
-    }
-  ],
-  "parkside zestaw kluczy nasadowych i bitów": [
-    {
-      "date": "2026-12-06 06:51",
-      "price": "34,99zł",
-      "note": "Lidl"
-    }
-  ],
-  "tommy cafe brazylia santos kawa ziarnista": [
-    {
-      "date": "2026-12-06 06:51",
-      "price": "50,99zł",
-      "note": "InPost"
-    }
-  ],
   "specialized tarmac sl8 expert ultegra di2": [
     {
       "date": "2026-12-06 06:51",
@@ -3578,16 +3526,6 @@
   ],
   "dolce gabbana woda toaletowa dla kobiet": [
     {
-      "date": "2026-12-11 14:38",
-      "price": "174,99 zł",
-      "note": "Rossmann.pl"
-    },
-    {
-      "date": "2026-12-11 14:38",
-      "price": "134,99 zł",
-      "note": "Rossmann.pl"
-    },
-    {
       "date": "2026-12-11 16:22",
       "price": "174,99 zł",
       "note": "Rossmann.pl"
@@ -3674,6 +3612,16 @@
     },
     {
       "date": "2026-12-12 03:01",
+      "price": "134,99 zł",
+      "note": "Rossmann.pl"
+    },
+    {
+      "date": "2026-12-12 04:55",
+      "price": "174,99 zł",
+      "note": "Rossmann.pl"
+    },
+    {
+      "date": "2026-12-12 04:55",
       "price": "134,99 zł",
       "note": "Rossmann.pl"
     }
@@ -10965,16 +10913,6 @@
   ],
   "calvin klein woda perfumowana dla kobiet": [
     {
-      "date": "2026-12-11 11:04",
-      "price": "134,99 zł",
-      "note": "Rossmann.pl"
-    },
-    {
-      "date": "2026-12-11 12:52",
-      "price": "99,99 zł",
-      "note": "Rossmann.pl"
-    },
-    {
       "date": "2026-12-11 14:38",
       "price": "134,99 zł",
       "note": "Rossmann.pl"
@@ -11061,6 +10999,16 @@
     },
     {
       "date": "2026-12-12 03:01",
+      "price": "99,99 zł",
+      "note": "Rossmann.pl"
+    },
+    {
+      "date": "2026-12-12 04:55",
+      "price": "134,99 zł",
+      "note": "Rossmann.pl"
+    },
+    {
+      "date": "2026-12-12 04:55",
       "price": "99,99 zł",
       "note": "Rossmann.pl"
     }
@@ -20477,6 +20425,63 @@
       "date": "2026-12-12 03:01",
       "price": "37,99zł",
       "note": "Amazon.pl"
+    }
+  ],
+  "crivit komin wielofunkcyjny": [
+    {
+      "date": "30 dni przed obniżką",
+      "price": "22,99 zł",
+      "note": "Najniższa z 30 dni (Omnibus)"
+    },
+    {
+      "date": "2026-12-12 04:55",
+      "price": "11,50 zł",
+      "note": "Lidl.pl"
+    }
+  ],
+  "livarno ręcznik frotte 70 x 140": [
+    {
+      "date": "30 dni przed obniżką",
+      "price": "25,99 zł",
+      "note": "Najniższa z 30 dni (Omnibus)"
+    },
+    {
+      "date": "2026-12-12 04:55",
+      "price": "18,99 zł",
+      "note": "Lidl.pl"
+    }
+  ],
+  "cien trymer do włosów i brody": [
+    {
+      "date": "30 dni przed obniżką",
+      "price": "49,99 zł",
+      "note": "Najniższa z 30 dni (Omnibus)"
+    },
+    {
+      "date": "2026-12-12 04:55",
+      "price": "39,99 zł",
+      "note": "Lidl.pl"
+    }
+  ],
+  "woda perfumowana zousz gold oud dla": [
+    {
+      "date": "2026-12-12 04:55",
+      "price": "100zł",
+      "note": "Amazon.pl"
+    }
+  ],
+  "elf dekoracyjny z materiału jumi 45": [
+    {
+      "date": "2026-12-12 04:55",
+      "price": "19zł",
+      "note": "Castorama"
+    }
+  ],
+  "w góry 101 miejsc na pograniczu": [
+    {
+      "date": "2026-12-12 04:55",
+      "price": "14,99zł",
+      "note": "Woblink"
     }
   ]
 }

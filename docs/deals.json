@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 03:01",
+  "updated_at": "2026-12-12 04:55",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -28,6 +28,86 @@
           "date": "2026-12-06 23:11",
           "price": "29,99 zł",
           "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412687",
+      "title": "CRIVIT Koszulka funkcyjna damska lub męska",
+      "link": "https://www.lidl.pl/p/crivit-koszulka-funkcyjna-damska-lub-meska/p100412687",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp8648c9e6d42b41808e100f202eab20d5.jpg",
+      "price": "22,50 zł",
+      "old_price": "139 zł",
+      "lowest_30d": "139 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda męska/Odzież sportowa/Sportowe T-Shirty & topy",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 83,
+      "savings_pln": 116.5,
+      "deal_score": 171.82,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Koszulka+funkcyjna+damska+lub",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "139 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "139 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-10 03:13",
+          "price": "22,50 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412654",
+      "title": "CRIVIT Szalik, kominiarka lub rękawiczki",
+      "link": "https://www.lidl.pl/p/crivit-szalik-kominiarka-lub-rekawiczki/p100412654",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp7ca8cf57235b4829b6a049e58d590529.png",
+      "price": "17,59 zł",
+      "old_price": "85,90 zł",
+      "lowest_30d": "85,90 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Odzież sportowa damska/Akcesoria sportowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 79,
+      "savings_pln": 68.31,
+      "deal_score": 161.42,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Szalik+kominiarka+lub+r%C4%99kawiczki",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "85,90 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "85,90 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-11 03:08",
+          "price": "17,59 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -63,6 +143,86 @@
           "date": "2026-12-10 09:35",
           "price": "1,99 zł",
           "note": "Dino"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412142",
+      "title": "CRIVIT Kask narciarski i snowboardowy",
+      "link": "https://www.lidl.pl/p/crivit-kask-narciarski-i-snowboardowy/p100412142",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp452a1a8fc8d04a268f7e16785feb4c95.png",
+      "price": "109,50 zł",
+      "old_price": "219 zł",
+      "lowest_30d": "219 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Sport i wypoczynek/Dyscypliny sportowe/Sporty zimowe/Kaski narciarskie & snowboardowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 50,
+      "savings_pln": 109.5,
+      "deal_score": 105.47,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Kask+narciarski+snowboardowy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "219 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "219 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-09 03:50",
+          "price": "109,50 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100414512",
+      "title": "CIEN Masażer do twarzy Gua Sha",
+      "link": "https://www.lidl.pl/p/cien-masazer-do-twarzy-gua-sha/p100414512",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp7518a340e4d141c3910ae0fc88a83d35.png",
+      "price": "59,99 zł",
+      "old_price": "119,99 zł",
+      "lowest_30d": "119,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Zdrowie & uroda/Wellness/Masaże/Masażery",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 50,
+      "savings_pln": 60.0,
+      "deal_score": 103.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CIEN+Masa%C5%BCer+do+twarzy+Gua",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "119,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "119,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-07 23:47",
+          "price": "59,99 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -187,6 +347,121 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100410761",
+      "title": "SILVERCREST® Waga kuchenna z wyświetlaczem cyfrowym",
+      "link": "https://www.lidl.pl/p/silvercrest-waga-kuchenna-z-wyswietlaczem-cyfrowym/p100410761",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp52bd4a51860049cc8a016b7c63858973.jpg",
+      "price": "23 zł",
+      "old_price": "45,99 zł",
+      "lowest_30d": "45,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Wagi kuchenne & miarki",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 49,
+      "savings_pln": 22.99,
+      "deal_score": 99.15,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Waga+kuchenna+wy%C5%9Bwietlaczem+cyfrowym",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "45,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "45,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 23:11",
+          "price": "23 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412693",
+      "title": "CRIVIT Termoaktywne legginsy sportowe damskie",
+      "link": "https://www.lidl.pl/p/crivit-termoaktywne-legginsy-sportowe-damskie/p100412693",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp444b7b6e23ff4f088829b70f60946417.jpg",
+      "price": "22,50 zł",
+      "old_price": "44,99 zł",
+      "lowest_30d": "44,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Odzież sportowa damska/Spodnie sportowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 49,
+      "savings_pln": 22.49,
+      "deal_score": 99.12,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Termoaktywne+legginsy+sportowe+damskie",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "44,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "44,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-11 03:08",
+          "price": "22,50 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412718",
+      "title": "CRIVIT Komin wielofunkcyjny",
+      "link": "https://www.lidl.pl/p/crivit-komin-wielofunkcyjny/p100412718",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp2fdb8374ea62475eab4304837b8eee44.png",
+      "price": "11,50 zł",
+      "old_price": "22,99 zł",
+      "lowest_30d": "22,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Odzież sportowa damska/Akcesoria sportowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 49,
+      "savings_pln": 11.49,
+      "deal_score": 98.57,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Komin+wielofunkcyjny",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "22,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-12 04:55",
+          "price": "11,50 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:2143788",
       "title": "Rabanne woda perfumowana dla kobiet",
@@ -268,6 +543,56 @@
           "date": "2026-12-07 21:28",
           "price": "29,99 zł",
           "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100410478",
+      "title": "LUPILU® Drewniane akcesoria kuchenne",
+      "link": "https://www.lidl.pl/p/lupilu-drewniane-akcesoria-kuchenne/p100410478",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp214c8a29bb7348c9a11ddb081803749b.jpg",
+      "price": "14,99 zł",
+      "old_price": "27,99 zł",
+      "lowest_30d": "27,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dziecko/Zabawki/Gry dla dzieci",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 46,
+      "savings_pln": 13.0,
+      "deal_score": 92.65,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+Drewniane+akcesoria+kuchenne",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "27,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "27,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-07 15:37",
+          "price": "14,99 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-08 21:43",
+          "price": "14,99zł",
+          "note": "Lidl"
+        },
+        {
+          "date": "2026-12-08 21:43",
+          "price": "14,99 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -472,6 +797,46 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100414401",
+      "title": "GUESS T-shirt damski",
+      "link": "https://www.lidl.pl/p/guess-t-shirt-damski/p100414401",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp4e7d24fe7b294f13a5bd0778f323da76.png",
+      "price": "89,99 zł",
+      "old_price": "159,99 zł",
+      "lowest_30d": "159,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/T-Shirty & topy/T-Shirty",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 43,
+      "savings_pln": 70.0,
+      "deal_score": 89.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-GUESS+T-shirt+damski",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "159,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "159,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 23:11",
+          "price": "89,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:2076966",
       "title": "Lattafa woda perfumowana dla kobiet",
@@ -632,6 +997,46 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100409481",
+      "title": "ESMARA MEN Męska kamizelka pikowana",
+      "link": "https://www.lidl.pl/p/esmara-men-meska-kamizelka-pikowana/p100409481",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp686f5a3765c641868900453485cc59ce.jpg",
+      "price": "27,59 zł",
+      "old_price": "45,99 zł",
+      "lowest_30d": "45,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda męska/Kurtki & płaszcze/Kamizelki",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 40,
+      "savings_pln": 18.4,
+      "deal_score": 80.92,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+MEN+M%C4%99ska+kamizelka+pikowana",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "45,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "45,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-11 03:08",
+          "price": "27,59 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:418459",
       "title": "La Rive woda perfumowana dla kobiet",
@@ -668,6 +1073,86 @@
           "date": "2026-12-06 11:16",
           "price": "16,99 zł",
           "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100411231",
+      "title": "ESMARA® Skarpetki termiczne damskie lub męskie, 2 pary",
+      "link": "https://www.lidl.pl/p/esmara-skarpetki-termiczne-damskie-lub-meskie-2-pary/p100411231",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpab4e48bbab294c6fa85c7b41cd222eb6.png",
+      "price": "10,19 zł",
+      "old_price": "16,98 zł",
+      "lowest_30d": "16,98 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Bielizna/Skarpetki",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 39,
+      "savings_pln": 6.79,
+      "deal_score": 78.34,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+Skarpetki+termiczne+damskie+lub",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "16,98 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "16,98 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-10 03:13",
+          "price": "10,19 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100413352",
+      "title": "SILVERCREST® Gofrownica SWE 1750 A1",
+      "link": "https://www.lidl.pl/p/silvercrest-gofrownica-swe-1750-a1/p100413352",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp065cc0aa53374471b5482e83fb2f5fed.png",
+      "price": "189 zł",
+      "old_price": "299 zł",
+      "lowest_30d": "299 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Gofrownice & urządzenia do robienia wafli",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 36,
+      "savings_pln": 110.0,
+      "deal_score": 77.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Gofrownica+SWE+1750+A1",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "299 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "299 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-09 23:54",
+          "price": "189 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -865,16 +1350,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-11 12:52",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 14:38",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-11 14:38",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
@@ -961,6 +1436,16 @@
         },
         {
           "date": "2026-12-12 03:01",
+          "price": "174,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-12 03:01",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-12 04:55",
           "price": "174,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1035,16 +1520,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-11 09:21",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 11:04",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-11 12:52",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
@@ -1131,6 +1606,16 @@
         },
         {
           "date": "2026-12-12 03:01",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-12 03:01",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-12 04:55",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1160,16 +1645,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-11 14:38",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 14:38",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-11 16:22",
           "price": "174,99 zł",
           "note": "Rossmann.pl"
@@ -1256,6 +1731,16 @@
         },
         {
           "date": "2026-12-12 03:01",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-12 04:55",
+          "price": "174,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-12 04:55",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1285,16 +1770,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-11 11:04",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-11 12:52",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-11 14:38",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
@@ -1381,6 +1856,16 @@
         },
         {
           "date": "2026-12-12 03:01",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-12 04:55",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-12 04:55",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1582,6 +2067,46 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100413826",
+      "title": "CIEN Wielofunkcyjne urządzenie do stylizacji włosów, 1500 W",
+      "link": "https://www.lidl.pl/p/cien-wielofunkcyjne-urzadzenie-do-stylizacji-wlosow-1500-w/p100413826",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpf9d6037bbed64027a40eac934a14954e.png",
+      "price": "249 zł",
+      "old_price": "349 zł",
+      "lowest_30d": "349 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Zdrowie & uroda/Uroda/Pielęgnacja włosów/Lokówki do włosów",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 28,
+      "savings_pln": 100.0,
+      "deal_score": 61.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CIEN+Wielofunkcyjne+urz%C4%85dzenie+do+stylizacji",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "349 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "349 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 23:11",
+          "price": "249 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:2106010",
       "title": "Prada woda perfumowana dla kobiet",
@@ -1618,6 +2143,86 @@
           "date": "2026-12-08 18:46",
           "price": "259,99 zł",
           "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:800013941",
+      "title": "SILVERCREST® Zestaw 2 elektrycznych młynków do soli i pieprzu",
+      "link": "https://www.lidl.pl/p/silvercrest-zestaw-2-elektrycznych-mlynkow-do-soli-i-pieprzu/p800013941",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpfe2229183b4548d9a492930206a708cc.jpg",
+      "price": "37,22 zł",
+      "old_price": "53,18 zł",
+      "lowest_30d": "53,18 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Kuchnia/Akcesoria kuchenne/Młynki do przypraw",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 30,
+      "savings_pln": 15.96,
+      "deal_score": 60.8,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Zestaw+elektrycznych+m%C5%82ynk%C3%B3w+do",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "53,18 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "53,18 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-07 08:31",
+          "price": "37,22 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100413792",
+      "title": "ESMARA® Spódnico-spodnie damskie z imitacji skóry",
+      "link": "https://www.lidl.pl/p/esmara-spodnico-spodnie-damskie-z-imitacji-skory/p100413792",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp45033da16c6646b281d23b52bc5871a0.png",
+      "price": "34,99 zł",
+      "old_price": "49,99 zł",
+      "lowest_30d": "49,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Spodnie/Szorty & bermudy",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 30,
+      "savings_pln": 15.0,
+      "deal_score": 60.75,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+Sp%C3%B3dnico-spodnie+damskie+imitacji+sk%C3%B3ry",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "49,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "49,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 23:11",
+          "price": "34,99 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -1702,6 +2307,161 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100409164",
+      "title": "SILVERCREST® Podwójna frytkownica beztłuszczowa Air Fryer, 2470 W, czarna",
+      "link": "https://www.lidl.pl/p/silvercrest-podwojna-frytkownica-beztluszczowa-air-fryer-2470-w-czarna/p100409164",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp6e609945d0074e919407d0ec2228d9c7.png",
+      "price": "299 zł",
+      "old_price": "399 zł",
+      "lowest_30d": "399 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Frytkownice",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 25,
+      "savings_pln": 100.0,
+      "deal_score": 55.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Podw%C3%B3jna+frytkownica+bezt%C5%82uszczowa+Air",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "399 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "399 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-11 03:08",
+          "price": "299 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100409924",
+      "title": "LIVARNO® Ręcznik frotte, 70 x 140 cm",
+      "link": "https://www.lidl.pl/p/livarno-recznik-frotte-70-x-140-cm/p100409924",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpb96c8576ccb84676a2b4b08648a7311c.png",
+      "price": "18,99 zł",
+      "old_price": "25,99 zł",
+      "lowest_30d": "25,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Urządzanie/Sypialnia/Artykuły z frotte/Ręczniki kąpielowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 26,
+      "savings_pln": 7.0,
+      "deal_score": 52.35,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+R%C4%99cznik+frotte+70+140",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "25,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-12 04:55",
+          "price": "18,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100414637",
+      "title": "ESMARA® Jeansy damskie flare",
+      "link": "https://www.lidl.pl/p/esmara-jeansy-damskie-flare/p100414637",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp912cc2e5c01541b1a74c48c099833ba1.png",
+      "price": "59,99 zł",
+      "old_price": "79,99 zł",
+      "lowest_30d": "79,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Dżinsy/Szerokie",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 25,
+      "savings_pln": 20.0,
+      "deal_score": 51.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+Jeansy+damskie+flare",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "79,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "79,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-08 03:28",
+          "price": "59,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100411223",
+      "title": "ESMARA® Jeansy damskie",
+      "link": "https://www.lidl.pl/p/esmara-jeansy-damskie/p100411223",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp716a3dc440804dfb88b64966af2a0997.jpg",
+      "price": "44,99 zł",
+      "old_price": "59,99 zł",
+      "lowest_30d": "59,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Dżinsy",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 25,
+      "savings_pln": 15.0,
+      "deal_score": 50.75,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+Jeansy+damskie",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "59,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "59,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-08 03:28",
+          "price": "44,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/boczek-rolowany-pieczony-36140002.html",
       "title": "Aldi: Boczek rolowany pieczony",
@@ -1738,6 +2498,46 @@
           "date": "2026-12-06 23:11",
           "price": "29,90 zł",
           "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100410958",
+      "title": "LUPILU® Zestaw drewnianych produktów spożywczych",
+      "link": "https://www.lidl.pl/p/lupilu-zestaw-drewnianych-produktow-spozywczych/p100410958",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp3718539a6d6b46be9035d9e6925df734.jpg",
+      "price": "14,99 zł",
+      "old_price": "19,99 zł",
+      "lowest_30d": "19,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dziecko/Zabawki/Zabawki drewniane",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 25,
+      "savings_pln": 5.0,
+      "deal_score": 50.25,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+Zestaw+drewnianych+produkt%C3%B3w+spo%C5%BCywczych",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "19,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "19,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 23:11",
+          "price": "14,99 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -1782,6 +2582,86 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100411509",
+      "title": "SILVERCREST® Wyciskarka do cytrusów Retro",
+      "link": "https://www.lidl.pl/p/silvercrest-wyciskarka-do-cytrusow-retro/p100411509",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp3abf642d94da457c9f1e71d889467e78.jpg",
+      "price": "71,18 zł",
+      "old_price": "94,90 zł",
+      "lowest_30d": "94,90 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Kuchnia/Akcesoria kuchenne/Wyciskarki",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 24,
+      "savings_pln": 23.72,
+      "deal_score": 49.19,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Wyciskarka+do+cytrus%C3%B3w+Retro",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "94,90 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "94,90 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-11 03:08",
+          "price": "71,18 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100414650",
+      "title": "LUPILU® Zabawkowa Kasa i Kawiarnia, z efektami świetlnymi i dźwiękowymi",
+      "link": "https://www.lidl.pl/p/lupilu-zabawkowa-kasa-i-kawiarnia-z-efektami-swietlnymi-i-dzwiekowymi/p100414650",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpc0bb50f84a14436483494a99c642123f.jpg",
+      "price": "49,99 zł",
+      "old_price": "65,90 zł",
+      "lowest_30d": "65,90 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dziecko/Zabawki/Kuchnie dziecięce i lady sklepowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 24,
+      "savings_pln": 15.91,
+      "deal_score": 48.8,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+Zabawkowa+Kasa+Kawiarnia+efektami",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "65,90 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "65,90 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 23:11",
+          "price": "49,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/mandarynki-62230000.html",
       "title": "Aldi: Mandarynki",
@@ -1822,6 +2702,46 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412969",
+      "title": "LEXIBOOK Laptop dla dzieci Stitch lub Spiderman",
+      "link": "https://www.lidl.pl/p/lexibook-laptop-dla-dzieci-stitch-lub-spiderman/p100412969",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpebab6716653346a792a7fa6ac0630f25.jpg",
+      "price": "99 zł",
+      "old_price": "129 zł",
+      "lowest_30d": "129 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Multimedia/Biuro i komputer/Laptopy i Notebooki",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 23,
+      "savings_pln": 30.0,
+      "deal_score": 47.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LEXIBOOK+Laptop+dla+dzieci+Stitch",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "129 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "129 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 23:11",
+          "price": "99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Dino (Promocje)",
       "deal_id": "dino:szynka wieprzowa bez kości, schłodzona",
       "title": "Dino: Szynka wieprzowa bez kości, schłodzona",
@@ -1848,6 +2768,161 @@
           "date": "2026-12-06 20:17",
           "price": "13,99 zł",
           "note": "Dino"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412434",
+      "title": "LUPILU® Drewniane akcesoria do sklepu",
+      "link": "https://www.lidl.pl/p/lupilu-drewniane-akcesoria-do-sklepu/p100412434",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp7732d5f879ff46f5b3fa74af9262675c.png",
+      "price": "24,99 zł",
+      "old_price": "31,99 zł",
+      "lowest_30d": "31,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dziecko/Zabawki/Gry dla dzieci",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 21,
+      "savings_pln": 7.0,
+      "deal_score": 42.35,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+Drewniane+akcesoria+do+sklepu",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "31,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "31,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 23:11",
+          "price": "24,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100406375",
+      "title": "NIKE Spodnie dresowe Park26 męskie",
+      "link": "https://www.lidl.pl/p/nike-spodnie-dresowe-park26-meskie/p100406375",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpab053832a28f4b7ca01d7f05a4d24f88.jpg",
+      "price": "120,88 zł",
+      "old_price": "151,30 zł",
+      "lowest_30d": "151,30 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda męska/Dresy domowe/Spodnie dresowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 20,
+      "savings_pln": 30.42,
+      "deal_score": 41.52,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-NIKE+Spodnie+dresowe+Park26+m%C4%99skie",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "151,30 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "151,30 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-08 09:41",
+          "price": "120,88 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100396002",
+      "title": "CRIVIT Spodnie narciarskie damskie",
+      "link": "https://www.lidl.pl/p/crivit-spodnie-narciarskie-damskie/p100396002",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp9cd9247b38ac457a9f016edc9d985a48.jpg",
+      "price": "87,20 zł",
+      "old_price": "109 zł",
+      "lowest_30d": "109 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Odzież sportowa damska/Spodnie narciarskie i snowbordowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 20,
+      "savings_pln": 21.8,
+      "deal_score": 41.09,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Spodnie+narciarskie+damskie",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "109 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "109 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-09 03:50",
+          "price": "87,20 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412786",
+      "title": "CIEN Trymer do włosów i brody Series 500",
+      "link": "https://www.lidl.pl/p/cien-trymer-do-wlosow-i-brody-series-500/p100412786",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp67a5e7e92d5347e6986d54cc53745f43.png",
+      "price": "39,99 zł",
+      "old_price": "49,99 zł",
+      "lowest_30d": "49,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Zdrowie & uroda/Uroda/Pielęgnacja włosów/Maszynki do strzyżenia włosów",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 20,
+      "savings_pln": 10.0,
+      "deal_score": 40.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CIEN+Trymer+do+w%C5%82os%C3%B3w+brody",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "49,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-12 04:55",
+          "price": "39,99 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -2075,6 +3150,240 @@
           "note": "Rossmann.pl"
         }
       ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100414084",
+      "title": "LIVARNO® Szlafrok unisex",
+      "link": "https://www.lidl.pl/p/livarno-szlafrok-unisex/p100414084",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp4067c24cbff149838145035bc2e27381.png",
+      "price": "39,99 zł",
+      "old_price": "44,99 zł",
+      "lowest_30d": "44,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Bielizna nocna & szlafroki/Szlafroki",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 11,
+      "savings_pln": 5.0,
+      "deal_score": 22.25,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+Szlafrok+unisex",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "44,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "44,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-06 23:11",
+          "price": "39,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100397477",
+      "title": "VILEDA Mop płaski H2PrO ONE",
+      "link": "https://www.lidl.pl/p/vileda-mop-plaski-h2pro-one/p100397477",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp6440e08dfb3948d9b5c1ccc144986675.jpg",
+      "price": "129,99 zł",
+      "old_price": "144,99 zł",
+      "lowest_30d": "144,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Kuchnia/Sprzątanie/Urządzenia czyszczące/Mopy podłogowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 10,
+      "savings_pln": 15.0,
+      "deal_score": 20.75,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-VILEDA+Mop+p%C5%82aski+H2PrO+ONE",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "144,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "144,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-07 15:37",
+          "price": "129,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412953",
+      "title": "CIEN Waga diagnostyczna HG15016, z funkcją step-on",
+      "link": "https://www.lidl.pl/p/cien-waga-diagnostyczna-hg15016-z-funkcja-step-on/p100412953",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp27c4edbf9da344edae311099c444f50a.png",
+      "price": "34,99 zł",
+      "old_price": "38,99 zł",
+      "lowest_30d": "38,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Zdrowie & uroda/Zdrowie/Wagi łazienkowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 10,
+      "savings_pln": 4.0,
+      "deal_score": 20.2,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CIEN+Waga+diagnostyczna+HG15016+funkcj%C4%85",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "38,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "38,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-11 03:08",
+          "price": "34,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/woda-perfumowana-zousz-gold-oud-dla-mezczyzn-50-ml-oud-z-malina-i-cynamonem-1413850",
+      "title": "Woda perfumowana ZOUSZ Gold Oud dla mężczyzn, 50 ml, oud z maliną i cynamonem",
+      "link": "https://www.pepper.pl/promocje/woda-perfumowana-zousz-gold-oud-dla-mezczyzn-50-ml-oud-z-malina-i-cynamonem-1413850?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=woda-perfumowana-zousz-gold-oud-dla-mezczyzn-50-ml-oud-z-malina-i-cynamonem-1413850",
+      "published": "Sat, 12 Dec 2026 05:46:31 +0100",
+      "summary": "100zł - Amazon.pl ZOUSZ Gold Oud — woda perfumowana dla mężczyzn, 50 ml Marka: ZOUSZ (Wielka Brytania) Typ: woda perfumowana (eau de parfum) Pojemność: 50 ml Nuty zapachowe: oud, malina, cynamon, piżmo Charakter: ziemisty, drewniany, otula…",
+      "image_url": "https://static.pepper.pl/threads/raw/FInrK/1413850_1/re/150x150/qt/55/1413850_1.jpg",
+      "price": "100zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Woda+perfumowana+ZOUSZ+Gold+Oud",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-12 04:55",
+          "price": "100zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/elf-dekoracyjny-z-materialu-jumi-45-cm-1413849",
+      "title": "Elf dekoracyjny z materiału Jumi 45 cm, stoi samodzielnie",
+      "link": "https://www.pepper.pl/promocje/elf-dekoracyjny-z-materialu-jumi-45-cm-1413849?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=elf-dekoracyjny-z-materialu-jumi-45-cm-1413849",
+      "published": "Sat, 12 Dec 2026 05:37:19 +0100",
+      "summary": "19zł - Castorama • Wysokość: 45 cm • Wykonany z tkaniny • Stoi samodzielnie • Nie wymaga montażu",
+      "image_url": "https://static.pepper.pl/threads/raw/VVhVL/1413849_1/re/150x150/qt/55/1413849_1.jpg",
+      "price": "19zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Castorama",
+      "category": "Rodzina i dzieci",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Elf+dekoracyjny+materia%C5%82u+Jumi+45",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-12 04:55",
+          "price": "19zł",
+          "note": "Castorama"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/w-gory-101-miejsc-na-pograniczu-polski-czech-i-slowacji-tomasz-habdas-ebook-376-stron-1413848",
+      "title": "\"W góry! 101 miejsc na pograniczu Polski, Czech i Słowacji\" Tomasz Habdas. Ebook 376 stron { opis Górskie rozmowy e book}",
+      "link": "https://www.pepper.pl/promocje/w-gory-101-miejsc-na-pograniczu-polski-czech-i-slowacji-tomasz-habdas-ebook-376-stron-1413848?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=w-gory-101-miejsc-na-pograniczu-polski-czech-i-slowacji-tomasz-habdas-ebook-376-stron-1413848",
+      "published": "Sat, 12 Dec 2026 05:32:33 +0100",
+      "summary": "14,99zł - Woblink Najniższa cena w historii. \"W górach jest wszystko, co kocham\" czy \"Kiedy góral umiera\" - te teksty pamięta każdy, kto choć raz usłyszał je przy ognisku w górach, pod ciemnym niebem usianym gwiazdami. Ta książka to rozmow…",
+      "image_url": "https://static.pepper.pl/threads/raw/HxeK5/1413848_1/re/150x150/qt/55/1413848_1.jpg",
+      "price": "14,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Woblink",
+      "category": "Kultura i rozrywka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-g%C3%B3ry+101+miejsc+na+pograniczu",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-12 04:55",
+          "price": "14,99zł",
+          "note": "Woblink"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/odtworzyli-recepture-chleba-pogranicznik-z-1938-rdla-zolnierzy-korpusu-ochrony-pogranicza-bezplatna-degustacja-na-rynku-w-ryglicach-1413846",
+      "title": "Odtworzyli recepturę chleba \"Pogranicznik\" z 1938 r. dla żołnierzy Korpusu Ochrony Pogranicza > bezpłatna degustacja na rynku w Ryglicach",
+      "link": "https://www.pepper.pl/promocje/odtworzyli-recepture-chleba-pogranicznik-z-1938-rdla-zolnierzy-korpusu-ochrony-pogranicza-bezplatna-degustacja-na-rynku-w-ryglicach-1413846?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=odtworzyli-recepture-chleba-pogranicznik-z-1938-rdla-zolnierzy-korpusu-ochrony-pogranicza-bezplatna-degustacja-na-rynku-w-ryglicach-1413846",
+      "published": "Sat, 12 Dec 2026 04:55:24 +0100",
+      "summary": "• Ciemny chleb żytni • Składniki: mąka, woda i sól • Receptura odtworzona na podstawie chleba wypiekanego przed II wojną światową dla żołnierzy Korpusu Ochrony Pogranicza (y) Piekarze z Zalasowej w powiecie tarnowskim odtworzyli recepturę…",
+      "image_url": "https://static.pepper.pl/threads/raw/WnWsL/1413846_1/re/150x150/qt/55/1413846_1.jpg",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Odtworzyli+receptur%C4%99+chleba+Pogranicznik+1938",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
     },
     {
       "source": "Pepper.pl",
@@ -2793,126 +4102,6 @@
           "date": "2026-12-11 23:54",
           "price": "39,90zł",
           "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/victorinox-obieraczka-do-warzyw-i-owocow-609431-iota-dwukierunkowe-ostrze-ruchome-zabkowane-1413806",
-      "title": "Victorinox obieraczka do warzyw i owoców 6.0943.1 Iota, dwukierunkowe ostrze ruchome ząbkowane",
-      "link": "https://www.pepper.pl/promocje/victorinox-obieraczka-do-warzyw-i-owocow-609431-iota-dwukierunkowe-ostrze-ruchome-zabkowane-1413806?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=victorinox-obieraczka-do-warzyw-i-owocow-609431-iota-dwukierunkowe-ostrze-ruchome-zabkowane-1413806",
-      "published": "Fri, 11 Dec 2026 23:48:38 +0100",
-      "summary": "16,86zł - Amazon.pl Obieraczka Victorinox 6.0943.1 Obieraczka IOTA: Czasami gotowanie zaczyna się od dużej ilości obierania. Do idealnie obranych miękkich owoców i warzyw możesz polegać na naszej ząbkowanej obieraczce Iota. Wytrzymałość: w…",
-      "image_url": "https://static.pepper.pl/threads/raw/xILCJ/1413806_1/re/150x150/qt/55/1413806_1.jpg",
-      "price": "16,86zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Victorinox+obieraczka+do+warzyw+owoc%C3%B3w",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 22:55",
-          "price": "16,86zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/nike-court-vision-low-meskie-buty-sportowe-1413805",
-      "title": "NIKE Court Vision Low Męskie Buty Sportowe",
-      "link": "https://www.pepper.pl/promocje/nike-court-vision-low-meskie-buty-sportowe-1413805?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nike-court-vision-low-meskie-buty-sportowe-1413805",
-      "published": "Fri, 11 Dec 2026 23:39:17 +0100",
-      "summary": "159zł - Lounge by Zalando",
-      "image_url": "https://static.pepper.pl/threads/raw/PQLuj/1413805_1/re/150x150/qt/55/1413805_1.jpg",
-      "price": "159zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lounge by Zalando",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-NIKE+Court+Vision+Low+M%C4%99skie",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 22:55",
-          "price": "159zł",
-          "note": "Lounge by Zalando"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/kamera-sportowa-gopro-mission-1-8k-1413804",
-      "title": "Kamera sportowa GoPro Mission 1, 8K",
-      "link": "https://www.pepper.pl/promocje/kamera-sportowa-gopro-mission-1-8k-1413804?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kamera-sportowa-gopro-mission-1-8k-1413804",
-      "published": "Fri, 11 Dec 2026 23:32:15 +0100",
-      "summary": "1 499zł - x-kom Kamera sportowa GoPro Mission 1 została stworzona z myślą o osobach, które chcą nagrywać materiały w bardzo wysokiej jakości bez konieczności korzystania z rozbudowanego sprzętu filmowego. Model GoPro Mission 1 wykorzystuje…",
-      "image_url": "https://static.pepper.pl/threads/raw/GYCC8/1413804_1/re/150x150/qt/55/1413804_1.jpg",
-      "price": "1 499zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "x-kom",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kamera+sportowa+GoPro+Mission+8K",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 22:55",
-          "price": "1 499zł",
-          "note": "x-kom"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/wszystkie-maki-2-2-po-groszu-np-maka-tortowa-kuchnia-smaku-11-kg-za-93-grosze-przy-zakupie-4-1413803",
-      "title": "Wszystkie mąki 2 + 2 po groszu, np. mąka tortowa Kuchnia Smaku 1,1 kg za 93 grosze przy zakupie 4 | Cennik mąk w opisie @Dino",
-      "link": "https://www.pepper.pl/promocje/wszystkie-maki-2-2-po-groszu-np-maka-tortowa-kuchnia-smaku-11-kg-za-93-grosze-przy-zakupie-4-1413803?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=wszystkie-maki-2-2-po-groszu-np-maka-tortowa-kuchnia-smaku-11-kg-za-93-grosze-przy-zakupie-4-1413803",
-      "published": "Fri, 11 Dec 2026 23:30:53 +0100",
-      "summary": "0,93zł - Dino Oferta obowiązuje w dniach 12-13 grudnia Przykładowe produkty objęte promocją: Mąka tortowa Kuchnia Smaku 1,1 kg (cena z ostatnich 30 dni 1,85 zł) po 93 grosze przy zakupie 4 Mąka tortowa Hania 1,1 kg (cena z ostatnich 30 dni…",
-      "image_url": "https://static.pepper.pl/threads/raw/SehIt/1413803_1/re/150x150/qt/55/1413803_1.jpg",
-      "price": "0,93zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Dino",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-m%C4%85ki+po+groszu+np+m%C4%85ka",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-11 22:55",
-          "price": "0,93zł",
-          "note": "Dino"
         }
       ]
     },
@@ -5575,7 +6764,6 @@
     }
   ],
   "errors": [
-    "Lidl.pl (Promocje) (https://www.lidl.pl/c/promocje/s10076831): HTTP Error 502: Bad Gateway",
     "OBI.pl (Promocje) (https://www.obi.pl/technika/c/876): HTTP Error 404: Not Found",
     "Pepco.pl (https://pepco.pl/): HTTP Error 403: Forbidden"
   ],
