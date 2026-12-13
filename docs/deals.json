@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 03:13",
+  "updated_at": "2026-12-13 05:34",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -28,6 +28,36 @@
           "date": "2026-12-13 01:14",
           "price": "29,99 zł",
           "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/fotel-wiszacy-lazyhome-ogrodowy-bujany-kosz-hustawka-jajo-kokon-duze-poduszki-zestaw-model-dolcevita-darmowa-dostawa-1414328",
+      "title": "Fotel wiszący LAZYhome ogrodowy bujany kosz huśtawka jajo kokon duże poduszki zestaw, model DolceVita - Darmowa dostawa",
+      "link": "https://www.pepper.pl/promocje/fotel-wiszacy-lazyhome-ogrodowy-bujany-kosz-hustawka-jajo-kokon-duze-poduszki-zestaw-model-dolcevita-darmowa-dostawa-1414328?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=fotel-wiszacy-lazyhome-ogrodowy-bujany-kosz-hustawka-jajo-kokon-duze-poduszki-zestaw-model-dolcevita-darmowa-dostawa-1414328",
+      "published": "Sun, 13 Dec 2026 05:30:48 +0100",
+      "summary": "399zł - Castorama Zestaw zawiera: Kosz Stelaż (stabilna podstawa + pałąk) Elementy montażowe (śruby i akcesoria) SUPER DUŻE i WYGODNE PODUSZKI GRATIS! Kolor kosza: beżowy Kolor stelaża: czarny Konstrukcja: stal malowana proszkowo Oplot: te…",
+      "image_url": "https://static.pepper.pl/threads/raw/c6J9C/1414328_1/re/150x150/qt/55/1414328_1.jpg",
+      "price": "399zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Castorama",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 100,
+      "savings_pln": 0.0,
+      "deal_score": 200.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Fotel+wisz%C4%85cy+LAZYhome+ogrodowy+bujany",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-13 05:34",
+          "price": "399zł",
+          "note": "Castorama"
         }
       ]
     },
@@ -67,6 +97,41 @@
         {
           "date": "2026-12-10 03:13",
           "price": "22,50 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100411897",
+      "title": "LUPILU® Śpiworek niemowlęcy",
+      "link": "https://www.lidl.pl/p/lupilu-spiworek-niemowlecy/p100411897",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpf1ce9b39b71c4a889e78ce6ca105bdf9.png",
+      "price": "49,99 zł",
+      "old_price": "124,99 zł",
+      "lowest_30d": "124,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda dziecięca/Moda dla niemowląt chłopiec (0-2 lata)/Pajacyki do spania",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 60,
+      "savings_pln": 75.0,
+      "deal_score": 123.75,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+%C5%9Apiworek+niemowl%C4%99cy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "124,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-13 05:34",
+          "price": "49,99 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -177,46 +242,6 @@
         {
           "date": "2026-12-07 23:47",
           "price": "59,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100412672",
-      "title": "CRIVIT Koszulka funkcyjna damska",
-      "link": "https://www.lidl.pl/p/crivit-koszulka-funkcyjna-damska/p100412672",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpba93f34d383542ab946cc294eda81bfe.jpg",
-      "price": "24,99 zł",
-      "old_price": "49,99 zł",
-      "lowest_30d": "49,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda damska/Odzież sportowa damska/Topy i t-shirty sportowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 50,
-      "savings_pln": 25.0,
-      "deal_score": 101.25,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Koszulka+funkcyjna+damska",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "49,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "49,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-08 03:28",
-          "price": "24,99 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -603,6 +628,41 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412444",
+      "title": "PARKSIDE PERFORMANCE® Akumulatorowy klucz udarowy 20 V PASSP 20-Li D5 (bez akumulatora i bez ładowarki)",
+      "link": "https://www.lidl.pl/p/parkside-performance-akumulatorowy-klucz-udarowy-20-v-passp-20-li-d5-bez-akumulatora-i-bez-ladowarki/p100412444",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpbfe42a46b00f4f01a027c34b6c898917.png",
+      "price": "299 zł",
+      "old_price": "499 zł",
+      "lowest_30d": "499 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Warsztat/Warsztat/Narzędzia akumulatorowe & elektryczne/Akumulatorowy klucz udarowy",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 40,
+      "savings_pln": 200.0,
+      "deal_score": 90.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+PERFORMANCE+Akumulatorowy+klucz+udarowy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "499 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-13 05:34",
+          "price": "299 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100414401",
       "title": "GUESS T-shirt damski (Czarny, L)",
       "link": "https://www.lidl.pl/p/guess-t-shirt-damski/p100414401003",
@@ -704,6 +764,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "109,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "74,99 zł",
@@ -917,46 +982,6 @@
       ]
     },
     {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100409481",
-      "title": "ESMARA MEN Męska kamizelka pikowana",
-      "link": "https://www.lidl.pl/p/esmara-men-meska-kamizelka-pikowana/p100409481",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp686f5a3765c641868900453485cc59ce.jpg",
-      "price": "27,59 zł",
-      "old_price": "45,99 zł",
-      "lowest_30d": "45,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda męska/Kurtki & płaszcze/Kamizelki",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 40,
-      "savings_pln": 18.4,
-      "deal_score": 80.92,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+MEN+M%C4%99ska+kamizelka+pikowana",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "45,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "45,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-11 03:08",
-          "price": "27,59 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
       "source": "ŁowcyChin.pl",
       "deal_id": "https://www.lowcychin.pl/?p=218037",
       "title": "Bieżnia ROBORE X5FD Walking Pad z regulacją nachylenia 0-40% z Polski za $177.61 / ~749zł",
@@ -1147,6 +1172,41 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100409382",
+      "title": "PARKSIDE PERFORMANCE® Akumulatorowa szlifierka kątowa 20 V PPWSA 20-Li A1(bez akumulatora i ładowarki)",
+      "link": "https://www.lidl.pl/p/parkside-performance-akumulatorowa-szlifierka-katowa-20-v-ppwsa-20-li-a1-bez-akumulatora-i-ladowarki/p100409382",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp006badca47474387a90fee0930e50cd4.png",
+      "price": "149 zł",
+      "old_price": "229 zł",
+      "lowest_30d": "229 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Warsztat/Warsztat/Narzędzia akumulatorowe & elektryczne/Szlifierki kątowe & akcesoria",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 34,
+      "savings_pln": 80.0,
+      "deal_score": 72.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+PERFORMANCE+Akumulatorowa+szlifierka+k%C4%85towa",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "229 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-13 05:34",
+          "price": "149 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:328800",
       "title": "Giorgio Armani woda perfumowana dla kobiet, z możliwością ponownego uzupełnienia",
@@ -1183,6 +1243,46 @@
           "date": "2026-12-10 11:29",
           "price": "219,99 zł",
           "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100413399",
+      "title": "PARKSIDE PERFORMANCE® Akumulatorowe narzędzie wielofunkcyjne 20 V PAMFWP 20-Li C3 (bez akumulatora i ładowarki)",
+      "link": "https://www.lidl.pl/p/parkside-performance-akumulatorowe-narzedzie-wielofunkcyjne-20-v-pamfwp-20-li-c3-bez-akumulatora-i-ladowarki/p100413399",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp8460dd3928104e00a2e92b886ae119be.png",
+      "price": "199 zł",
+      "old_price": "299 zł",
+      "lowest_30d": "299 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Warsztat/Warsztat/Narzędzia akumulatorowe & elektryczne/Pozostałe narzędzia akumulatorowe & elektryczne",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 33,
+      "savings_pln": 100.0,
+      "deal_score": 71.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+PERFORMANCE+Akumulatorowe+narz%C4%99dzie+wielofunkcyjne",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "299 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "299 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-11 11:04",
+          "price": "199 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -1300,16 +1400,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-12 12:56",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 14:19",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-12 14:19",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
@@ -1396,6 +1486,16 @@
         },
         {
           "date": "2026-12-13 03:13",
+          "price": "174,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-13 03:13",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-13 05:34",
           "price": "174,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1455,16 +1555,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-12 12:56",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 14:19",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-12 14:19",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
@@ -1551,6 +1641,16 @@
         },
         {
           "date": "2026-12-13 03:13",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-13 03:13",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-13 05:34",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1580,16 +1680,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-12 14:19",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 14:19",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-12 15:32",
           "price": "174,99 zł",
           "note": "Rossmann.pl"
@@ -1676,6 +1766,16 @@
         },
         {
           "date": "2026-12-13 03:13",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-13 05:34",
+          "price": "174,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-13 05:34",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1705,16 +1805,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-12 14:19",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-12 14:19",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-12 15:32",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
@@ -1801,6 +1891,16 @@
         },
         {
           "date": "2026-12-13 03:13",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-13 05:34",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-13 05:34",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
         }
@@ -2025,6 +2125,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "349 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "349 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2140,6 +2245,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "49,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "49,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2247,6 +2357,41 @@
         {
           "date": "2026-12-11 03:08",
           "price": "299 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412921",
+      "title": "LUPILU® Płyty budowlane, zestaw 6 szt.",
+      "link": "https://www.lidl.pl/p/lupilu-plyty-budowlane-zestaw-6-szt/p100412921",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp0136389a3cad47feb97ac86f13702d28.jpg",
+      "price": "24,99 zł",
+      "old_price": "33,99 zł",
+      "lowest_30d": "33,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dziecko/Zabawki/Klocki",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 26,
+      "savings_pln": 9.0,
+      "deal_score": 52.45,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+P%C5%82yty+budowlane+zestaw+szt",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "33,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-13 05:34",
+          "price": "24,99 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -2395,6 +2540,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "39,90 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "39,90 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2403,6 +2553,41 @@
           "date": "2026-12-13 03:13",
           "price": "29,90 zł",
           "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412905",
+      "title": "T-shirt dziecięcy z bawełny, Minecraft",
+      "link": "https://www.lidl.pl/p/t-shirt-dzieciecy-z-bawelny-minecraft/p100412905",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpe1a51b8173f54db9b48e362ba9aaba9b.jpg",
+      "price": "14,99 zł",
+      "old_price": "19,99 zł",
+      "lowest_30d": "19,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda dziecięca/Moda chłopięca (7-12 lat)/Bluzki z długim rękawem",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 25,
+      "savings_pln": 5.0,
+      "deal_score": 50.25,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-T-shirt+dzieci%C4%99cy+bawe%C5%82ny+Minecraft",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "19,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-13 05:34",
+          "price": "14,99 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -2429,6 +2614,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "19,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "19,99 zł",
@@ -2468,86 +2658,6 @@
           "date": "2026-12-13 03:13",
           "price": "8,99 zł",
           "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100411509",
-      "title": "SILVERCREST® Wyciskarka do cytrusów Retro",
-      "link": "https://www.lidl.pl/p/silvercrest-wyciskarka-do-cytrusow-retro/p100411509",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp3abf642d94da457c9f1e71d889467e78.jpg",
-      "price": "71,18 zł",
-      "old_price": "94,90 zł",
-      "lowest_30d": "94,90 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Kuchnia/Akcesoria kuchenne/Wyciskarki",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 24,
-      "savings_pln": 23.72,
-      "deal_score": 49.19,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Wyciskarka+do+cytrus%C3%B3w+Retro",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "94,90 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "94,90 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-11 03:08",
-          "price": "71,18 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100414650",
-      "title": "LUPILU® Zabawkowa Kasa i Kawiarnia, z efektami świetlnymi i dźwiękowymi (Kasa fiskalna)",
-      "link": "https://www.lidl.pl/p/lupilu-zabawkowa-kasa-i-kawiarnia-z-efektami-swietlnymi-i-dzwiekowymi/p100414650001",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp4cf16e5bf95d4fedbe99182aabf50600.png",
-      "price": "49,99 zł",
-      "old_price": "65,90 zł",
-      "lowest_30d": "65,90 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dziecko/Zabawki/Kuchnie dziecięce i lady sklepowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 24,
-      "savings_pln": 15.91,
-      "deal_score": 48.8,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+Zabawkowa+Kasa+Kawiarnia+efektami",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "65,90 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "65,90 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-06 23:11",
-          "price": "49,99 zł",
-          "note": "Lidl.pl"
         }
       ]
     },
@@ -2615,17 +2725,12 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "129 zł",
-          "note": "przed promocją"
-        },
-        {
           "date": "30 dni przed obniżką",
           "price": "129 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-06 23:11",
+          "date": "2026-12-13 05:34",
           "price": "99 zł",
           "note": "Lidl.pl"
         }
@@ -2663,6 +2768,41 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100411996",
+      "title": "LUPILU® Kombinezon zimowy dla niemowląt i małych dzieci",
+      "link": "https://www.lidl.pl/p/lupilu-kombinezon-zimowy-dla-niemowlat-i-malych-dzieci/p100411996",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpb621c142808d4de49426bed510f8ae2e.jpg",
+      "price": "59,90 zł",
+      "old_price": "75,90 zł",
+      "lowest_30d": "75,90 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda dziecięca/Moda dziewczęca (2-6 lat)/Pajacyki",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 21,
+      "savings_pln": 16.0,
+      "deal_score": 42.8,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUPILU+Kombinezon+zimowy+dla+niemowl%C4%85t",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "75,90 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-13 05:34",
+          "price": "59,90 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100412434",
       "title": "LUPILU® Drewniane akcesoria do sklepu",
       "link": "https://www.lidl.pl/p/lupilu-drewniane-akcesoria-do-sklepu/p100412434",
@@ -2685,58 +2825,13 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "31,99 zł",
-          "note": "przed promocją"
-        },
-        {
           "date": "30 dni przed obniżką",
           "price": "31,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-06 23:11",
+          "date": "2026-12-13 05:34",
           "price": "24,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100406375",
-      "title": "NIKE Spodnie dresowe Park26 męskie (Czarny, L)",
-      "link": "https://www.lidl.pl/p/nike-spodnie-dresowe-park26-meskie/p100406375002",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpab053832a28f4b7ca01d7f05a4d24f88.jpg",
-      "price": "120,88 zł",
-      "old_price": "151,30 zł",
-      "lowest_30d": "151,30 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda męska/Dresy domowe/Spodnie dresowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 20,
-      "savings_pln": 30.42,
-      "deal_score": 41.52,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-NIKE+Spodnie+dresowe+Park26+m%C4%99skie",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "151,30 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "151,30 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-10 03:13",
-          "price": "120,88 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -2818,6 +2913,36 @@
           "date": "2026-12-12 04:55",
           "price": "39,99 zł",
           "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/izolat-bialka-serwatkowego-1000-g-rowniez-500g-vilgain-1414327",
+      "title": "Izolat białka serwatkowego, 1000 g (również 500g) (Vilgain)",
+      "link": "https://www.pepper.pl/promocje/izolat-bialka-serwatkowego-1000-g-rowniez-500g-vilgain-1414327?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=izolat-bialka-serwatkowego-1000-g-rowniez-500g-vilgain-1414327",
+      "published": "Sun, 13 Dec 2026 05:11:56 +0100",
+      "summary": "123,99zł - Hebe -20% na produkty z oznaczeniem SANTA przy zakupach za min. 99 zł",
+      "image_url": "https://static.pepper.pl/threads/raw/0gJ8L/1414327_1/re/150x150/qt/55/1414327_1.jpg",
+      "price": "123,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Hebe",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 20,
+      "savings_pln": 0.0,
+      "deal_score": 40.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Izolat+bia%C5%82ka+serwatkowego+1000",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-13 05:34",
+          "price": "123,99zł",
+          "note": "Hebe"
         }
       ]
     },
@@ -2932,36 +3057,6 @@
       ]
     },
     {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/15-na-dekoracje-do-domu-przy-zakupach-za-min-99-zl-oferta-dla-klubowiczow-ikea-family-lub-ikea-business-network-1414286",
-      "title": "-15% na dekoracje do domu przy zakupach za min. 99 zł, dla Klubowiczów IKEA Family lub IKEA Business Network | IKEA",
-      "link": "https://www.pepper.pl/kupony/15-na-dekoracje-do-domu-przy-zakupach-za-min-99-zl-oferta-dla-klubowiczow-ikea-family-lub-ikea-business-network-1414286?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=15-na-dekoracje-do-domu-przy-zakupach-za-min-99-zl-oferta-dla-klubowiczow-ikea-family-lub-ikea-business-network-1414286",
-      "published": "Sun, 13 Dec 2026 00:03:28 +0100",
-      "summary": "IKEA Rabat 15% na dekoracje do domu przy zakupach za min. 99 zł. Najważniejsze zasady: Czas trwania: Tylko 13.12.2026 r. (lub do wyczerpania zapasów produktów objętych akcją). Próg i rabat: Minimum 99 zł łącznej wartości promocyjnych dekor…",
-      "image_url": "https://static.pepper.pl/merchants/raw/avatar/39_3/re/352x352/qt/60/39_3.jpg",
-      "price": "99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "IKEA",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 15,
-      "savings_pln": 0.0,
-      "deal_score": 30.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj--15+na+dekoracje+do+domu",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-12 23:53",
-          "price": "99 zł",
-          "note": "IKEA"
-        }
-      ]
-    },
-    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/borowki-amerykanskie-82740002.html",
       "title": "Aldi: Borówki amerykańskie",
@@ -3030,17 +3125,7 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "9,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "9,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-06 23:11",
+          "date": "2026-12-13 05:34",
           "price": "8,49 zł",
           "note": "Aldi.pl"
         }
@@ -3110,98 +3195,13 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "44,99 zł",
-          "note": "przed promocją"
-        },
-        {
           "date": "30 dni przed obniżką",
           "price": "44,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-06 23:11",
+          "date": "2026-12-13 05:34",
           "price": "39,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100397477",
-      "title": "VILEDA Mop płaski H2PrO ONE",
-      "link": "https://www.lidl.pl/p/vileda-mop-plaski-h2pro-one/p100397477",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp6440e08dfb3948d9b5c1ccc144986675.jpg",
-      "price": "129,99 zł",
-      "old_price": "144,99 zł",
-      "lowest_30d": "144,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Kuchnia/Sprzątanie/Urządzenia czyszczące/Mopy podłogowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 10,
-      "savings_pln": 15.0,
-      "deal_score": 20.75,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-VILEDA+Mop+p%C5%82aski+H2PrO+ONE",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "144,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "144,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-07 15:37",
-          "price": "129,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100412953",
-      "title": "CIEN Waga diagnostyczna HG15016, z funkcją step-on",
-      "link": "https://www.lidl.pl/p/cien-waga-diagnostyczna-hg15016-z-funkcja-step-on/p100412953",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp27c4edbf9da344edae311099c444f50a.png",
-      "price": "34,99 zł",
-      "old_price": "38,99 zł",
-      "lowest_30d": "38,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Zdrowie & uroda/Zdrowie/Wagi łazienkowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 10,
-      "savings_pln": 4.0,
-      "deal_score": 20.2,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CIEN+Waga+diagnostyczna+HG15016+funkcj%C4%85",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "38,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "38,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-11 03:08",
-          "price": "34,99 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -3415,16 +3415,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-12 10:52",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-12 14:19",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-12 14:19",
           "price": "30 zł",
           "note": "Pepco.pl"
@@ -3511,6 +3501,16 @@
         },
         {
           "date": "2026-12-13 03:13",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-13 03:13",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-13 05:34",
           "price": "35 zł",
           "note": "Pepco.pl"
         }
@@ -3540,16 +3540,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-12 14:19",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-12 14:19",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-12 15:32",
           "price": "35 zł",
           "note": "Pepco.pl"
@@ -3636,6 +3626,16 @@
         },
         {
           "date": "2026-12-13 03:13",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-13 05:34",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-13 05:34",
           "price": "30 zł",
           "note": "Pepco.pl"
         }
@@ -3995,16 +3995,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-12 10:52",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-12 14:19",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-12 14:19",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -4091,6 +4081,16 @@
         },
         {
           "date": "2026-12-13 03:13",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-13 03:13",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-13 05:34",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -4120,16 +4120,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-12 14:19",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-12 14:19",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-12 15:32",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4216,6 +4206,16 @@
         },
         {
           "date": "2026-12-13 03:13",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-13 05:34",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-13 05:34",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4395,16 +4395,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-12 10:52",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-12 14:19",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-12 14:19",
           "price": "40 zł",
           "note": "Pepco.pl"
@@ -4491,6 +4481,16 @@
         },
         {
           "date": "2026-12-13 03:13",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-13 03:13",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-13 05:34",
           "price": "25 zł",
           "note": "Pepco.pl"
         }
@@ -4520,16 +4520,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-12 14:19",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-12 14:19",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-12 15:32",
           "price": "25 zł",
           "note": "Pepco.pl"
@@ -4616,6 +4606,16 @@
         },
         {
           "date": "2026-12-13 03:13",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-13 05:34",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-13 05:34",
           "price": "40 zł",
           "note": "Pepco.pl"
         }
@@ -4678,6 +4678,156 @@
           "date": "2026-12-08 21:43",
           "price": "35 zł",
           "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/adidas-buty-terrex-eastrail-3-1414330",
+      "title": "ADIDAS Buty Terrex Eastrail 3",
+      "link": "https://www.pepper.pl/promocje/adidas-buty-terrex-eastrail-3-1414330?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=adidas-buty-terrex-eastrail-3-1414330",
+      "published": "Sun, 13 Dec 2026 06:18:24 +0100",
+      "summary": "216zł - Decathlon Standardowe dopasowanie Cholewka: Materiał Tekstylny / Inne Materiały Podszewka: Materiał Tekstylny Podeszwa Zewnętrzna: Inne Materiały Gumowa podeszwa zewnętrzna Traxion Wielokierunkowy wzór wypustek Waga: 337,6 g Obniżo…",
+      "image_url": "https://static.pepper.pl/threads/raw/wgpMj/1414330_1/re/150x150/qt/55/1414330_1.jpg",
+      "price": "216zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Decathlon",
+      "category": "Moda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-ADIDAS+Buty+Terrex+Eastrail",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-13 05:34",
+          "price": "216zł",
+          "note": "Decathlon"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/koziol-roboczy-hardhead-skladany-590-kg-10982-cm-1414329",
+      "title": "Koziol roboczy HardHead skladany 590 kg 109/82 cm",
+      "link": "https://www.pepper.pl/promocje/koziol-roboczy-hardhead-skladany-590-kg-10982-cm-1414329?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=koziol-roboczy-hardhead-skladany-590-kg-10982-cm-1414329",
+      "published": "Sun, 13 Dec 2026 05:41:10 +0100",
+      "summary": "119zł - Jula • Składana konstrukcja • Uchwyt do przenoszenia • Regulacja wysokości na 8 poziomach • Boczne wycięcia do łączenia dwóch kozłów • Funkcja szybkiego otwierania • Stalowa konstrukcja • Antypoślizgowa powierzchnia robocza Mocny k…",
+      "image_url": "https://static.pepper.pl/threads/raw/s8Zri/1414329_1/re/150x150/qt/55/1414329_1.jpg",
+      "price": "119zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Jula",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Koziol+roboczy+HardHead+skladany+590",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-13 05:34",
+          "price": "119zł",
+          "note": "Jula"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/zestaw-narzedziwiertelbitow103-el-bosch-wiertla-do-metalubetonudrewna-klucze-1414326",
+      "title": "Zestaw narzedzi,wierteł,bitów 103 elementy BOSCH / wiertla do metalu,betonu,drewna / klucze",
+      "link": "https://www.pepper.pl/promocje/zestaw-narzedziwiertelbitow103-el-bosch-wiertla-do-metalubetonudrewna-klucze-1414326?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zestaw-narzedziwiertelbitow103-el-bosch-wiertla-do-metalubetonudrewna-klucze-1414326",
+      "published": "Sun, 13 Dec 2026 04:57:49 +0100",
+      "summary": "129zł - Jula • Wiertła i końcówki wkrętarskie • Klucze nasadowe i wiertła koronowe • Narzędzia ręczne • Odporna na uderzenia walizka Zestaw wierteł/końcówek dostarczany jest w odpornej na uderzenia walizce! X-Line Titan marki Bosch to duży…",
+      "image_url": "https://static.pepper.pl/threads/raw/joEtU/1414326_1/re/150x150/qt/55/1414326_1.jpg",
+      "price": "129zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Jula",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestaw+narzedzi+wierte%C5%82+bit%C3%B3w+103",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-13 05:34",
+          "price": "129zł",
+          "note": "Jula"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/zestaw-dwoch-pojemnikow-na-banany-wielokrotnego-uzytku-darmowa-dostawa-z-prime-1414324",
+      "title": "Zestaw dwóch pojemników na banany wielokrotnego użytku - darmowa dostawa z Prime",
+      "link": "https://www.pepper.pl/promocje/zestaw-dwoch-pojemnikow-na-banany-wielokrotnego-uzytku-darmowa-dostawa-z-prime-1414324?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zestaw-dwoch-pojemnikow-na-banany-wielokrotnego-uzytku-darmowa-dostawa-z-prime-1414324",
+      "published": "Sun, 13 Dec 2026 04:41:30 +0100",
+      "summary": "22,99zł - Amazon.pl Utrzymuje świeżość bananów, bezpieczne przechowywanie, nadaje się do mycia w zmywarce. Informacje o tym produkcie Zawartość opakowania: Ten produkt składa się z podwójnego pudełka na banany z praktycznym zapięciem do ła…",
+      "image_url": "https://static.pepper.pl/threads/raw/RFMJD/1414324_1/re/150x150/qt/55/1414324_1.jpg",
+      "price": "22,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestaw+dw%C3%B3ch+pojemnik%C3%B3w+na+banany",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-13 05:34",
+          "price": "22,99zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/termometr-douszny-dokladny-braun-thermoscan-7-connect-irt6575-bluetooth-1414323",
+      "title": "TERMOMETR DOUSZNY DOKŁADNY BRAUN THERMOSCAN 7+ CONNECT IRT6575 BLUETOOTH",
+      "link": "https://www.pepper.pl/promocje/termometr-douszny-dokladny-braun-thermoscan-7-connect-irt6575-bluetooth-1414323?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=termometr-douszny-dokladny-braun-thermoscan-7-connect-irt6575-bluetooth-1414323",
+      "published": "Sun, 13 Dec 2026 04:34:44 +0100",
+      "summary": "190,10zł - Allegro Szukałem dokładnego termometru dla mojego dziecka, który będzie pokazywał bardzo powtarzalne i miarodajne wyniki w porównaniu z 99% termometrow na podczerwień, w ktorych każdy mm w lewo lub prawo zaburza nam wynik natraf…",
+      "image_url": "https://static.pepper.pl/threads/raw/qAHZX/1414323_1/re/150x150/qt/55/1414323_1.jpg",
+      "price": "190,10zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-TERMOMETR+DOUSZNY+DOK%C5%81ADNY+BRAUN+THERMOSCAN",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-13 05:34",
+          "price": "190,10zł",
+          "note": "Allegro"
         }
       ]
     },
@@ -5337,186 +5487,6 @@
           "date": "2026-12-12 23:53",
           "price": "79,99zł",
           "note": "RTV Euro AGD"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/alpejskie-mleczko-cena-przy-zakupie-2-at-lidl-1414292",
-      "title": "Milka Alpejskie mleczko waniliowe w mlecznej czekoladzie 330 g cena przy zakupie 2 @Lidl",
-      "link": "https://www.pepper.pl/promocje/alpejskie-mleczko-cena-przy-zakupie-2-at-lidl-1414292?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=alpejskie-mleczko-cena-przy-zakupie-2-at-lidl-1414292",
-      "published": "Sun, 13 Dec 2026 00:06:39 +0100",
-      "summary": "8,99zł - Lidl Oferta dostępna od 14.12 do 16.12.2026 r.",
-      "image_url": "https://static.pepper.pl/threads/raw/aaYuM/1414292_1/re/150x150/qt/55/1414292_1.jpg",
-      "price": "8,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Milka+Alpejskie+mleczko+waniliowe+mlecznej",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-12 23:53",
-          "price": "8,99zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/akumulator-dewalt-xr-flexvolt-18v54v-90ah-30ah-dcb547-empik-sprzedaje-rosashop24-1414291",
-      "title": "Akumulator DeWalt XR FlexVolt 18V/54V 9.0Ah / 3.0Ah (DCB547) – Empik (sprzedaje RosaShop24)",
-      "link": "https://www.pepper.pl/promocje/akumulator-dewalt-xr-flexvolt-18v54v-90ah-30ah-dcb547-empik-sprzedaje-rosashop24-1414291?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=akumulator-dewalt-xr-flexvolt-18v54v-90ah-30ah-dcb547-empik-sprzedaje-rosashop24-1414291",
-      "published": "Sun, 13 Dec 2026 00:04:56 +0100",
-      "summary": "449,99zł - Empik Dobra cena na duży akumulator DeWalt XR FlexVolt DCB547 na platformie Empik (sprzedaje firma RosaShop24). Najważniejsze parametry: Napięcie i pojemność: 18V (9,0 Ah) lub 54V (3,0 Ah) – akumulator automatycznie dopasowuje n…",
-      "image_url": "https://static.pepper.pl/threads/raw/1sdQX/1414291_1/re/150x150/qt/55/1414291_1.jpg",
-      "price": "449,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Empik",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Akumulator+DeWalt+XR+FlexVolt+18V",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-12 23:53",
-          "price": "449,99zł",
-          "note": "Empik"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-spawarka-inwerterowa-pisg-120-d5-1414290",
-      "title": "PARKSIDE Spawarka inwerterowa PISG 120 D5",
-      "link": "https://www.pepper.pl/promocje/parkside-spawarka-inwerterowa-pisg-120-d5-1414290?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parkside-spawarka-inwerterowa-pisg-120-d5-1414290",
-      "published": "Sun, 13 Dec 2026 00:04:51 +0100",
-      "summary": "189zł - Lidl PARKSIDE® Spawarka inwerterowa PISG 120 D5",
-      "image_url": "https://static.pepper.pl/threads/raw/Ebbqt/1414290_1/re/150x150/qt/55/1414290_1.jpg",
-      "price": "189zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Spawarka+inwerterowa+PISG+120",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-12 23:53",
-          "price": "189zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/majonez-cena-przy-zakupie-2-at-lidl-1414289",
-      "title": "Kania Majonez klasyczny z żółtkami jaj od kur z wolnego wybiegu 400 ml zakupie 2 @Lidl",
-      "link": "https://www.pepper.pl/promocje/majonez-cena-przy-zakupie-2-at-lidl-1414289?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=majonez-cena-przy-zakupie-2-at-lidl-1414289",
-      "published": "Sun, 13 Dec 2026 00:04:42 +0100",
-      "summary": "2,49zł - Lidl Oferta dostępna od 14.12 do 16.12.2026 r. Wymagana aplikacja. Limit: 4 produkty",
-      "image_url": "https://static.pepper.pl/threads/raw/9jMRZ/1414289_1/re/150x150/qt/55/1414289_1.jpg",
-      "price": "2,49zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kania+Majonez+klasyczny+%C5%BC%C3%B3%C5%82tkami+jaj",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-12 23:53",
-          "price": "2,49zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-mlot-wyburzeniowy-pah-1300-c3-1414288",
-      "title": "PARKSIDE Młot wyburzeniowy PAH 1300 C3",
-      "link": "https://www.pepper.pl/promocje/parkside-mlot-wyburzeniowy-pah-1300-c3-1414288?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parkside-mlot-wyburzeniowy-pah-1300-c3-1414288",
-      "published": "Sun, 13 Dec 2026 00:03:53 +0100",
-      "summary": "249zł - Lidl PARKSIDE® Młot wyburzeniowy PAH 1300 C3",
-      "image_url": "https://static.pepper.pl/threads/raw/XF9dq/1414288_1/re/150x150/qt/55/1414288_1.jpg",
-      "price": "249zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+M%C5%82ot+wyburzeniowy+PAH+1300",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-12 23:53",
-          "price": "249zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/filmy-blu-ray-zjawa-angielski-niemiecki-polski-lektor-pulp-fiction-angielskiniemiecki-szakal-angielskiniemiecki-1414287",
-      "title": "Film \"Zjawa\" BD (polski lektor) // \"Pulp Fiction\" za 37,45zł (angielski/niemiecki) // \"Szakal\" za 37,45zł (angielski/niemiecki) - @Amazon.de",
-      "link": "https://www.pepper.pl/promocje/filmy-blu-ray-zjawa-angielski-niemiecki-polski-lektor-pulp-fiction-angielskiniemiecki-szakal-angielskiniemiecki-1414287?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=filmy-blu-ray-zjawa-angielski-niemiecki-polski-lektor-pulp-fiction-angielskiniemiecki-szakal-angielskiniemiecki-1414287",
-      "published": "Sun, 13 Dec 2026 00:03:43 +0100",
-      "summary": "32,83zł - Amazon.de Trzy filmy w dobrej cenie na niemieckim Amazonie. Darmowa dostawa do punktów odbioru / paczkomatów. Zjawa (The Revenant) za 7,31€ / 32,83zł Pulp Fiction za €8.34 / 37,45zł Szakal (1997) za €8.34 / 37,45zł \"Zjawa\" z pols…",
-      "image_url": "https://static.pepper.pl/threads/raw/WCSJc/1414287_1/re/150x150/qt/55/1414287_1.jpg",
-      "price": "32,83zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.de",
-      "category": "Kultura i rozrywka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Film+Zjawa+BD+Pulp+Fiction",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-13 01:14",
-          "price": "32,83zł",
-          "note": "Amazon.de"
         }
       ]
     },
