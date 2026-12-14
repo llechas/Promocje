@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 23:49",
+  "updated_at": "2026-12-14 01:04",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -93,12 +93,52 @@
     },
     {
       "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/parowki-berlinki-21410000.html",
-      "title": "Aldi: Parówki Berlinki",
-      "link": "https://www.aldi.pl/produkt-szczegoly/parowki-berlinki-21410000.html",
+      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/mandarynki-62220000.html",
+      "title": "Aldi: Mandarynki",
+      "link": "https://www.aldi.pl/produkt-szczegoly/mandarynki-62220000.html",
       "published": "Aktualna oferta Aldi.pl",
-      "summary": "-57% CO DRUGA SZT. • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-69_chilled-processed-meat/05-69-06_frankfurter-sausages/pl/21410000/0/21410000-0-1-BERLINKI_PAR%C3%93WKI_270G.jpg?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+      "summary": "55% TANIEJ • Promocja bezpośrednio ze sklepu Aldi.pl.",
+      "image_url": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-06_citrus/pl/62220000/0/62220000-0-1-MANDARYNKI_KG.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
+      "price": "2,99 zł",
+      "old_price": "6,99 zł",
+      "lowest_30d": "6,99 zł",
+      "merchant": "Aldi.pl",
+      "category": "Spożywcze",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 57,
+      "savings_pln": 4.0,
+      "deal_score": 114.2,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Mandarynki",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "6,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-13 14:57",
+          "price": "18,99 zł",
+          "note": "Aldi.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
+          "price": "2,99 zł",
+          "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Aldi.pl (Oferty)",
+      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/banany-61510000.html",
+      "title": "Aldi: Banany",
+      "link": "https://www.aldi.pl/produkt-szczegoly/banany-61510000.html",
+      "published": "Aktualna oferta Aldi.pl",
+      "summary": "57% TANIEJ • Promocja bezpośrednio ze sklepu Aldi.pl.",
+      "image_url": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-08_bananas/pl/61510000/0/56240001-0-3-BIO_BANANY_KG.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
       "price": "2,99 zł",
       "old_price": "",
       "lowest_30d": "",
@@ -109,13 +149,13 @@
       "savings_pln": 0.0,
       "deal_score": 114.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Par%C3%B3wki+Berlinki",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Banany",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-13 23:49",
+          "date": "2026-12-14 01:04",
           "price": "2,99 zł",
           "note": "Aldi.pl"
         }
@@ -144,6 +184,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "2499 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "2499 zł",
@@ -180,6 +225,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "92,90 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "92,90 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -194,11 +244,11 @@
     {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100412142",
-      "title": "CRIVIT Kask narciarski i snowboardowy (Czarny, L/XL)",
-      "link": "https://www.lidl.pl/p/crivit-kask-narciarski-i-snowboardowy/p100412142003",
+      "title": "CRIVIT Kask narciarski i snowboardowy",
+      "link": "https://www.lidl.pl/p/crivit-kask-narciarski-i-snowboardowy/p100412142",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpeba25f854a2c450d954d618a7b4f6e9c.png",
+      "image_url": "https://www.lidl.pl/assets/gcp452a1a8fc8d04a268f7e16785feb4c95.png",
       "price": "109,50 zł",
       "old_price": "219 zł",
       "lowest_30d": "219 zł",
@@ -215,12 +265,17 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "219 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "219 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-13 23:49",
+          "date": "2026-12-09 03:50",
           "price": "109,50 zł",
           "note": "Lidl.pl"
         }
@@ -440,22 +495,12 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "349,99 zł",
-          "note": "przed promocją"
-        },
-        {
           "date": "30 dni przed obniżką",
-          "price": "349,99 zł",
+          "price": "249,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-07 17:54",
-          "price": "249,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 19:57",
+          "date": "2026-12-14 01:04",
           "price": "199,99 zł",
           "note": "Rossmann.pl"
         }
@@ -468,7 +513,7 @@
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Giorgio-Armani-My-Way-woda-perfumowana-dla-kobiet-z-mozliwoscia-ponownego-uzupelnienia-50-ml,2131692,13266",
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 289,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2131692_360_350_1782530865.webp",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2131692_360_350_1797174263.webp",
       "price": "249,99 zł",
       "old_price": "429,99 zł",
       "lowest_30d": "289,99 zł",
@@ -484,16 +529,6 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
-        {
-          "date": "2026-12-13 12:28",
-          "price": "219,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-13 13:56",
-          "price": "249,99 zł",
-          "note": "Rossmann.pl"
-        },
         {
           "date": "2026-12-13 13:56",
           "price": "219,99 zł",
@@ -583,6 +618,16 @@
           "date": "2026-12-13 23:49",
           "price": "249,99 zł",
           "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-13 23:49",
+          "price": "219,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
+          "price": "249,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -623,7 +668,7 @@
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Lancome-La-Vie-est-Belle-woda-perfumowana-dla-kobiet-z-mozliwoscia-ponownego-uzupelnienia-30-ml,256018,13266",
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 179,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/256018_360_350_1784009964.webp",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/256018_360_350_1797166642.webp",
       "price": "154,99 zł",
       "old_price": "269,99 zł",
       "lowest_30d": "179,99 zł",
@@ -708,7 +753,7 @@
       "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Guess-Seductive-Red-woda-toaletowa-dla-kobiet-50-ml,403357,13267",
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 73,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/403357_360_350_1782499396.webp",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/403357_360_350_1797186411.webp",
       "price": "72,99 zł",
       "old_price": "129,99 zł",
       "lowest_30d": "73,99 zł",
@@ -748,7 +793,7 @@
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Lattafa-Yara-Tous-woda-perfumowana-dla-kobiet-100-ml,2076966,13266",
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 109,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2076966_360_350_1782526717.webp",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2076966_360_350_1797189777.webp",
       "price": "62,99 zł",
       "old_price": "109,99 zł",
       "lowest_30d": "109,99 zł",
@@ -1058,7 +1103,7 @@
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/La-Rive-Her-Choice-woda-perfumowana-dla-kobiet-100-ml,418459,13266",
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 18,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/418459_360_350_1782443053.webp",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/418459_360_350_1797175801.webp",
       "price": "16,99 zł",
       "old_price": "27,99 zł",
       "lowest_30d": "18,99 zł",
@@ -1155,6 +1200,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "199 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "199 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -1190,16 +1240,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-13 13:56",
-          "price": "249,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-13 13:56",
-          "price": "219,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-13 14:57",
           "price": "249,99 zł",
           "note": "Rossmann.pl"
@@ -1286,6 +1326,16 @@
         },
         {
           "date": "2026-12-13 23:49",
+          "price": "219,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
+          "price": "249,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
           "price": "219,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1338,7 +1388,7 @@
       "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Rabanne-1-Million-woda-toaletowa-dla-mezczyzn-50-ml,109950,13260",
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 299,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/109950_360_350_1782293878.webp",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/109950_360_350_1797195155.webp",
       "price": "199,99 zł",
       "old_price": "299,99 zł",
       "lowest_30d": "299,99 zł",
@@ -1378,7 +1428,7 @@
       "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Dolce-Gabbana-Light-Blue-woda-toaletowa-dla-kobiet-50-ml,397267,13267",
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 184,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/397267_360_350_1782522757.webp",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/397267_360_350_1797184116.webp",
       "price": "174,99 zł",
       "old_price": "259,99 zł",
       "lowest_30d": "184,99 zł",
@@ -1394,16 +1444,6 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
-        {
-          "date": "2026-12-13 12:28",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-13 13:56",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
         {
           "date": "2026-12-13 13:56",
           "price": "134,99 zł",
@@ -1491,6 +1531,16 @@
         },
         {
           "date": "2026-12-13 23:49",
+          "price": "174,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-13 23:49",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
           "price": "174,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1533,7 +1583,7 @@
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Calvin-Klein-Euphoria-woda-perfumowana-dla-kobiet-50-ml,117836,13266",
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 199,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/117836_360_350_1792486564.webp",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/117836_360_350_1797159610.webp",
       "price": "134,99 zł",
       "old_price": "199,99 zł",
       "lowest_30d": "199,99 zł",
@@ -1549,16 +1599,6 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
-        {
-          "date": "2026-12-13 07:40",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-13 09:33",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
         {
           "date": "2026-12-13 13:56",
           "price": "99,99 zł",
@@ -1646,6 +1686,16 @@
         },
         {
           "date": "2026-12-13 23:49",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-13 23:49",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1675,16 +1725,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-13 13:56",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-13 13:56",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-13 14:57",
           "price": "174,99 zł",
           "note": "Rossmann.pl"
@@ -1771,6 +1811,16 @@
         },
         {
           "date": "2026-12-13 23:49",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
+          "price": "174,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1800,6 +1850,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "179 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "179 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -1818,7 +1873,7 @@
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Calvin-Klein-Beauty-woda-perfumowana-dla-kobiet-100-ml,210344,13266",
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 149,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/210344_360_350_1782515119.webp",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/210344_360_350_1797158415.webp",
       "price": "99,99 zł",
       "old_price": "149,99 zł",
       "lowest_30d": "149,99 zł",
@@ -1835,16 +1890,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-13 09:33",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-13 13:56",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-13 14:57",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
@@ -1931,6 +1976,16 @@
         },
         {
           "date": "2026-12-13 23:49",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
         }
@@ -2168,7 +2223,7 @@
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Prada-Paradoxe-woda-perfumowana-dla-kobiet-30-ml,2106010,13266",
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 359,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2106010_360_350_1782451778.webp",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2106010_360_350_1797196366.webp",
       "price": "259,99 zł",
       "old_price": "359,99 zł",
       "lowest_30d": "359,99 zł",
@@ -2265,6 +2320,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "27,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "27,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2283,7 +2343,7 @@
       "link": "https://www.rossmann.pl/Produkt/Zabawki-erotyczne/Satisfyer-Penguin-wibrator-w-ksztalcie-pingwinka-bezdotykowy-1-szt,2071655,19103",
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 159,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_8_medium/2071655_360_350_1782459985.webp",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2071655_360_350_1797184747.webp",
       "price": "114,99 zł",
       "old_price": "159,99 zł",
       "lowest_30d": "159,99 zł",
@@ -2450,6 +2510,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "279 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "279 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2525,6 +2590,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "39,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "39,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2533,41 +2603,6 @@
           "date": "2026-12-13 23:49",
           "price": "29,99 zł",
           "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Aldi.pl (Oferty)",
-      "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/szynka-swojska-z-tluszczykiem-24550005.html",
-      "title": "Aldi: Szynka swojska z tłuszczykiem",
-      "link": "https://www.aldi.pl/produkt-szczegoly/szynka-swojska-z-tluszczykiem-24550005.html",
-      "published": "Aktualna oferta Aldi.pl",
-      "summary": "25% TANIEJ • Promocja bezpośrednio ze sklepu Aldi.pl.",
-      "image_url": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-69_chilled-processed-meat/05-69-07_ham-cooked-cured/pl/24550005/0/24550005-0-1-SZYNKA_SWOJSKA_Z_T%C5%81USZCZYKIEM_KG.png?quality=95&format=webply&width=1440&height=1440&fit=bounds&canvas=1440%2C1440",
-      "price": "29,90 zł",
-      "old_price": "39,90 zł",
-      "lowest_30d": "39,90 zł",
-      "merchant": "Aldi.pl",
-      "category": "Spożywcze",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 25,
-      "savings_pln": 10.0,
-      "deal_score": 50.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Aldi+Szynka+swojska+t%C5%82uszczykiem",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "30 dni przed obniżką",
-          "price": "39,90 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-13 23:49",
-          "price": "29,90 zł",
-          "note": "Aldi.pl"
         }
       ]
     },
@@ -2595,6 +2630,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "31,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "31,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2609,11 +2649,11 @@
     {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100411552",
-      "title": "SILVERCREST® Elektryczny młynek do soli lub pieprzu (biała)",
-      "link": "https://www.lidl.pl/p/silvercrest-elektryczny-mlynek-do-soli-lub-pieprzu/p100411552002",
+      "title": "SILVERCREST® Elektryczny młynek do soli lub pieprzu",
+      "link": "https://www.lidl.pl/p/silvercrest-elektryczny-mlynek-do-soli-lub-pieprzu/p100411552",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp528ef0b4ab2d49fda5282805f8984b98.png",
+      "image_url": "https://www.lidl.pl/assets/gcp49d99e26627748df9704265e310e37c6.png",
       "price": "17,24 zł",
       "old_price": "22,99 zł",
       "lowest_30d": "22,99 zł",
@@ -2750,17 +2790,12 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "75,90 zł",
-          "note": "przed promocją"
-        },
-        {
           "date": "30 dni przed obniżką",
           "price": "75,90 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-07 17:54",
+          "date": "2026-12-14 01:04",
           "price": "56,93 zł",
           "note": "Lidl.pl"
         }
@@ -2820,6 +2855,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "99,90 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "99,90 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2854,6 +2894,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "49,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "49,99 zł",
@@ -2890,6 +2935,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "39,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "39,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -2924,6 +2974,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "38,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "38,99 zł",
@@ -3030,6 +3085,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "1,95 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "1,95 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -3088,7 +3148,7 @@
       "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Miya-Cosmetics-YYOU-zestaw-prezentowy-2x-kosmetyk-mis-brelok-rozne-rodzaje-1-szt,2144666,20441",
       "published": "Aktualna promocja Rossmann.pl",
       "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 59,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2144666_360_350_1787733850.webp",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2144666_360_350_1797189548.webp",
       "price": "49,99 zł",
       "old_price": "59,99 zł",
       "lowest_30d": "59,99 zł",
@@ -3145,6 +3205,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "4,79 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "4,79 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -3153,36 +3218,6 @@
           "date": "2026-12-13 23:49",
           "price": "3,99 zł",
           "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/15-na-garnki-rondle-i-patelnie-przy-zakupach-za-min-99-zl-1414799",
-      "title": "-15% na garnki, rondle i patelnie przy zakupach za min. 99 zł",
-      "link": "https://www.pepper.pl/kupony/15-na-garnki-rondle-i-patelnie-przy-zakupach-za-min-99-zl-1414799?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=15-na-garnki-rondle-i-patelnie-przy-zakupach-za-min-99-zl-1414799",
-      "published": "Mon, 14 Dec 2026 00:01:39 +0100",
-      "summary": "IKEA Czas trwania promocji: 14.12.2026 lub do wyczerpania zapasów towarów objętych promocją. Miejsce przeprowadzenia promocji – Sklepy stacjonarne IKEA na terenie Rzeczpospolitej Polskiej („Sklep IKEA”), sklep internetowy www.IKEA.pl / apl…",
-      "image_url": "https://static.pepper.pl/merchants/raw/avatar/39_3/re/352x352/qt/60/39_3.jpg",
-      "price": "99 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "IKEA",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 15,
-      "savings_pln": 0.0,
-      "deal_score": 30.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj--15+na+garnki+rondle+patelnie",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-13 23:49",
-          "price": "99 zł",
-          "note": "IKEA"
         }
       ]
     },
@@ -3250,6 +3285,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "70,90 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "70,90 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -3284,6 +3324,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "144,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "144,99 zł",
@@ -3569,16 +3614,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-13 12:28",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-13 13:56",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-13 13:56",
           "price": "30 zł",
           "note": "Pepco.pl"
@@ -3665,6 +3700,16 @@
         },
         {
           "date": "2026-12-13 23:49",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-13 23:49",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
           "price": "35 zł",
           "note": "Pepco.pl"
         }
@@ -3694,16 +3739,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-13 13:56",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-13 13:56",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-13 14:57",
           "price": "35 zł",
           "note": "Pepco.pl"
@@ -3790,6 +3825,16 @@
         },
         {
           "date": "2026-12-13 23:49",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
           "price": "30 zł",
           "note": "Pepco.pl"
         }
@@ -4149,16 +4194,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-13 12:28",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-13 13:56",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-13 13:56",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -4245,6 +4280,16 @@
         },
         {
           "date": "2026-12-13 23:49",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-13 23:49",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -4274,16 +4319,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-13 13:56",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-13 13:56",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-13 14:57",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4370,6 +4405,16 @@
         },
         {
           "date": "2026-12-13 23:49",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4549,16 +4594,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-13 12:28",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-13 13:56",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-13 13:56",
           "price": "40 zł",
           "note": "Pepco.pl"
@@ -4645,6 +4680,16 @@
         },
         {
           "date": "2026-12-13 23:49",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-13 23:49",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
           "price": "25 zł",
           "note": "Pepco.pl"
         }
@@ -4674,16 +4719,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-13 13:56",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-13 13:56",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-13 14:57",
           "price": "25 zł",
           "note": "Pepco.pl"
@@ -4770,6 +4805,16 @@
         },
         {
           "date": "2026-12-13 23:49",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-14 01:04",
           "price": "40 zł",
           "note": "Pepco.pl"
         }
@@ -4832,6 +4877,396 @@
           "date": "2026-12-08 21:43",
           "price": "35 zł",
           "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/woda-toaletowa-montblanc-legend-spirit-100ml-darmowa-dostawa-w-aplickaji-1414833",
+      "title": "woda toaletowa Montblanc Legend Spirit 100ml (darmowa dostawa w aplickaji",
+      "link": "https://www.pepper.pl/promocje/woda-toaletowa-montblanc-legend-spirit-100ml-darmowa-dostawa-w-aplickaji-1414833?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=woda-toaletowa-montblanc-legend-spirit-100ml-darmowa-dostawa-w-aplickaji-1414833",
+      "published": "Mon, 14 Dec 2026 01:56:38 +0100",
+      "summary": "122,32zł - Notino https://perfumehub.pl/montblanc-legend-spirit-woda-toaletowa-dla-mezczyzn-100-ml https://www.fragrantica.pl/perfumy/Montblanc/Legend-Spirit-33443.html",
+      "image_url": "https://static.pepper.pl/threads/raw/7t1bL/1414833_1/re/150x150/qt/55/1414833_1.jpg",
+      "price": "122,32zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Notino",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-woda+toaletowa+Montblanc+Legend+Spirit",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-14 01:04",
+          "price": "122,32zł",
+          "note": "Notino"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/mysz-glorious-d2-pro-4k8k-hz-26000-dpi-bezprzewodowa-1414832",
+      "title": "Mysz GLORIOUS D2 Pro 4K/8K Hz 26000 DPI bezprzewodowa",
+      "link": "https://www.pepper.pl/promocje/mysz-glorious-d2-pro-4k8k-hz-26000-dpi-bezprzewodowa-1414832?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mysz-glorious-d2-pro-4k8k-hz-26000-dpi-bezprzewodowa-1414832",
+      "published": "Mon, 14 Dec 2026 01:55:48 +0100",
+      "summary": "129zł - Amazon.pl Niedawno była chwilowo po 49 zł, 99 zł, ale 129 zł to nadal bardzo opłacalna cena jak na lekką mysz z sensorem 26K, optycznymi przełącznikami i odbiornikiem 4K w zestawie. Dostępna za 129 zł tutaj: Amazon.pl Allegro OleOl…",
+      "image_url": "https://static.pepper.pl/threads/raw/2SUnj/1414832_1/re/150x150/qt/55/1414832_1.jpg",
+      "price": "129zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Mysz+GLORIOUS+D2+Pro+4K",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-14 01:04",
+          "price": "129zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/mugler-angel-nova-50ml-edp-1414831",
+      "title": "Mugler Angel Nova 50ml EDP",
+      "link": "https://www.pepper.pl/promocje/mugler-angel-nova-50ml-edp-1414831?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mugler-angel-nova-50ml-edp-1414831",
+      "published": "Mon, 14 Dec 2026 01:41:44 +0100",
+      "summary": "219,73zł - Notino Coś dla Pań, świetne owocowo kwiatowe perfumy z fajną projekcjią i trwałością. Przyzwoita cena i można jak ktoś lubi dużo z tym samym kodem zgarnąć flakon 100ml za 381,50 lub jak ktoś już ma butelkę to refill też 100ml za…",
+      "image_url": "https://static.pepper.pl/threads/raw/XJkxO/1414831_1/re/150x150/qt/55/1414831_1.jpg",
+      "price": "219,73zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Notino",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Mugler+Angel+Nova+50ml+EDP",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-14 01:04",
+          "price": "219,73zł",
+          "note": "Notino"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/assassins-creed-mirage-pl-ps5-plyta-blu-ray-1414830",
+      "title": "ASSASSIN'S CREED MIRAGE - PL - PS5 - Płyta Blu-ray",
+      "link": "https://www.pepper.pl/promocje/assassins-creed-mirage-pl-ps5-plyta-blu-ray-1414830?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=assassins-creed-mirage-pl-ps5-plyta-blu-ray-1414830",
+      "published": "Mon, 14 Dec 2026 01:39:57 +0100",
+      "summary": "53,97zł - Allegro Język gry: polski ( napisy ) Wersja: pudełkowa - na płycie Okładka w języku francuskim Stan: nowa",
+      "image_url": "https://static.pepper.pl/threads/raw/mcwP9/1414830_1/re/150x150/qt/55/1414830_1.jpg",
+      "price": "53,97zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-ASSASSIN+CREED+MIRAGE+PL+P%C5%82yta",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-14 01:04",
+          "price": "53,97zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/gra-ghost-of-yotei-ps5-wersja-polska-1414829",
+      "title": "Gra Ghost of Yotei PS5 wersja polska",
+      "link": "https://www.pepper.pl/promocje/gra-ghost-of-yotei-ps5-wersja-polska-1414829?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gra-ghost-of-yotei-ps5-wersja-polska-1414829",
+      "published": "Mon, 14 Dec 2026 01:36:15 +0100",
+      "summary": "151,09zł - InPost",
+      "image_url": "https://static.pepper.pl/threads/raw/UvV7a/1414829_1/re/150x150/qt/55/1414829_1.jpg",
+      "price": "151,09zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "InPost",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+Ghost+of+Yotei+wersja",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-14 01:04",
+          "price": "151,09zł",
+          "note": "InPost"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/salvatore-ferragamo-acqua-essenziale-blu-woda-toaletowa-100-ml-1414828",
+      "title": "Salvatore Ferragamo Acqua Essenziale Blu Woda Toaletowa 100 ml (+suchy szampon 250ml w apce)",
+      "link": "https://www.pepper.pl/promocje/salvatore-ferragamo-acqua-essenziale-blu-woda-toaletowa-100-ml-1414828?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=salvatore-ferragamo-acqua-essenziale-blu-woda-toaletowa-100-ml-1414828",
+      "published": "Mon, 14 Dec 2026 01:35:28 +0100",
+      "summary": "104,40zł - Notino Dodatkowo z kuponem notinogift suchy szampon 250ml(okienko w kalendarzu adwentowym,w aplikacji Notino) • Woda toaletowa dla mężczyzn • Zapach orientalno-fougere • Nuty głowy: cytryna, bergamotka i kardamon • Nuta serca: c…",
+      "image_url": "https://static.pepper.pl/threads/raw/KC241/1414828_1/re/150x150/qt/55/1414828_1.jpg",
+      "price": "104,40zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Notino",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Salvatore+Ferragamo+Acqua+Essenziale+Blu",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-14 01:04",
+          "price": "104,40zł",
+          "note": "Notino"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/akumulatory-aa-amazon-basics-240aahcb-2400-mah-12-v-amazonde-1151eur-1414827",
+      "title": "Akumulatory AA Amazon Basics 240AAHCB 2400 mAh 1,2 V (Amazon.de) – 11,51€",
+      "link": "https://www.pepper.pl/promocje/akumulatory-aa-amazon-basics-240aahcb-2400-mah-12-v-amazonde-1151eur-1414827?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=akumulatory-aa-amazon-basics-240aahcb-2400-mah-12-v-amazonde-1151eur-1414827",
+      "published": "Mon, 14 Dec 2026 01:32:12 +0100",
+      "summary": "51,42zł - Amazon.de Darmowa wysyłka do Paczkomatu InPost / Punktu DHL. https://www.pepper.pl/dyskusji/darmowe-dostawy-z-amazonde-do-polskich-paczkomatow-i-punktow-odbioru-paczek-dhl-1228924 Zestaw Amazon Basics zawiera 12 akumulatorów AA N…",
+      "image_url": "https://static.pepper.pl/threads/raw/Ii83E/1414827_1/re/150x150/qt/55/1414827_1.jpg",
+      "price": "51,42zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.de",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Akumulatory+AA+Basics+240AAHCB+2400",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-14 01:04",
+          "price": "51,42zł",
+          "note": "Amazon.de"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/salvatore-ferragamo-uomo-signature-100mlwoda-perfumowana-1414826",
+      "title": "Salvatore Ferragamo Uomo Signature 100ml,woda perfumowana",
+      "link": "https://www.pepper.pl/promocje/salvatore-ferragamo-uomo-signature-100mlwoda-perfumowana-1414826?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=salvatore-ferragamo-uomo-signature-100mlwoda-perfumowana-1414826",
+      "published": "Mon, 14 Dec 2026 01:26:51 +0100",
+      "summary": "118,80zł - Notino Uomo Salvatore Ferragamo Signature marki Salvatore Ferragamo to skórzane perfumy dla mężczyzn. Uomo Salvatore Ferragamo Signature został wydany w 2018 roku. Twórcą kompozycji zapachowej jest Alberto Morillas. Nutami głowy…",
+      "image_url": "https://static.pepper.pl/threads/raw/wNSmn/1414826_1/re/150x150/qt/55/1414826_1.jpg",
+      "price": "118,80zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Notino",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Salvatore+Ferragamo+Uomo+Signature+100ml",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-14 01:04",
+          "price": "118,80zł",
+          "note": "Notino"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/remington-straight-brush-cb7400-szczotka-prostujaca-z-jonizacja-ceramiczne-wlosie-z-powloka-antystatyczna-1414825",
+      "title": "Remington Straight Brush CB7400 szczotka prostująca z jonizacją, ceramiczne włosie z powłoką antystatyczną",
+      "link": "https://www.pepper.pl/promocje/remington-straight-brush-cb7400-szczotka-prostujaca-z-jonizacja-ceramiczne-wlosie-z-powloka-antystatyczna-1414825?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=remington-straight-brush-cb7400-szczotka-prostujaca-z-jonizacja-ceramiczne-wlosie-z-powloka-antystatyczna-1414825",
+      "published": "Mon, 14 Dec 2026 01:19:55 +0100",
+      "summary": "71,40zł - Amazon.de Szczotka prostująca z jonizacją Remington Straight Brush CB7400 za 71,40zł (15,99 EUR), rabat nalicza się po przejściu do kasy, darmowa dostawa do paczkomatu z amazon.de. W innych sklepach od 129zł. Innowacyjna szczotka…",
+      "image_url": "https://static.pepper.pl/threads/raw/XTXmq/1414825_1/re/150x150/qt/55/1414825_1.jpg",
+      "price": "71,40zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.de",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Remington+Straight+Brush+CB7400+szczotka",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-14 01:04",
+          "price": "71,40zł",
+          "note": "Amazon.de"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/bathbody-works-nocna-promocja-23-za-1-zl-na-wszystko-1414824",
+      "title": "Bath&Body Works nocna promocja 2+3 za 1 zł NA WSZYSTKO",
+      "link": "https://www.pepper.pl/promocje/bathbody-works-nocna-promocja-23-za-1-zl-na-wszystko-1414824?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bathbody-works-nocna-promocja-23-za-1-zl-na-wszystko-1414824",
+      "published": "Mon, 14 Dec 2026 01:15:44 +0100",
+      "summary": "Bath & Body Works Tylko 12 godzin! Od 21:00 do 9:00 NOCNY FLASH SALE! 2+3 totalnie wszystko",
+      "image_url": "https://static.pepper.pl/threads/raw/4lR0Q/1414824_1/re/150x150/qt/55/1414824_1.jpg",
+      "price": "1 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Bath &amp; Body Works",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Bath+Body+Works+nocna+2%2B",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-14 01:04",
+          "price": "1 zł",
+          "note": "Bath &amp; Body Works"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/zestaw-akumulatorowa-zaglebiarka-z-akumulatorem-smart-1414823",
+      "title": "Parkside Performance Zestaw akumulatorowa zagłębiarka z akumulatorem smart",
+      "link": "https://www.pepper.pl/promocje/zestaw-akumulatorowa-zaglebiarka-z-akumulatorem-smart-1414823?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zestaw-akumulatorowa-zaglebiarka-z-akumulatorem-smart-1414823",
+      "published": "Mon, 14 Dec 2026 01:14:36 +0100",
+      "summary": "499zł Zestaw akumulatorowa zagłębiarka z akumulatorem smart 4ah",
+      "image_url": "https://static.pepper.pl/threads/raw/XhagY/1414823_1/re/150x150/qt/55/1414823_1.jpg",
+      "price": "499zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Parkside+Performance+Zestaw+akumulatorowa+zag%C5%82%C4%99biarka",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-14 01:04",
+          "price": "499zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/perfumy-azzaro-the-most-wanted-edp-100ml-viktor-rolf-spicebomb-extreme-edp-90ml-21455zl-darmowa-dostawa-w-aplikacji-1414822",
+      "title": "Perfumy Azzaro The Most Wanted EDP 100ml / Viktor & Rolf Spicebomb Extreme EDP 90ml (214,55zł) Darmowa dostawa w aplikacji",
+      "link": "https://www.pepper.pl/promocje/perfumy-azzaro-the-most-wanted-edp-100ml-viktor-rolf-spicebomb-extreme-edp-90ml-21455zl-darmowa-dostawa-w-aplikacji-1414822?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=perfumy-azzaro-the-most-wanted-edp-100ml-viktor-rolf-spicebomb-extreme-edp-90ml-21455zl-darmowa-dostawa-w-aplikacji-1414822",
+      "published": "Mon, 14 Dec 2026 01:12:12 +0100",
+      "summary": "176,75zł - Notino Raczej najniższa jak do tej pory cena za Most Wanted Azzaro The Most Wanted Fragrantica Fragrank Viktor & Rolf Spicebomb Extreme kolejna najniższa 262,14zł Fragrantica Fragrank",
+      "image_url": "https://static.pepper.pl/threads/raw/QDFE1/1414822_1/re/150x150/qt/55/1414822_1.jpg",
+      "price": "176,75zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Notino",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Perfumy+Azzaro+The+Most+Wanted",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-14 01:04",
+          "price": "176,75zł",
+          "note": "Notino"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/rama-felt-breed-advanced-carbon-duzo-rozmiarow-1414821",
+      "title": "Rama Rowerowa Felt Breed Advanced Carbon - dużo rozmiarów",
+      "link": "https://www.pepper.pl/promocje/rama-felt-breed-advanced-carbon-duzo-rozmiarow-1414821?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=rama-felt-breed-advanced-carbon-duzo-rozmiarow-1414821",
+      "published": "Mon, 14 Dec 2026 01:03:30 +0100",
+      "summary": "3 189zł Okazja dla majsterkowiczów. W cenie dobrej jak wszystkie Frajhetowe okazje. Idealny deal, jak ktoś ma garaż i lubi pogrzebać przez zimę, aby na wiosnę mieć satysfakcję, że złożył swoją ulubioną szosę. Dostępne uniwersalne rozmiary:…",
+      "image_url": "https://static.pepper.pl/threads/raw/aFgbC/1414821_1/re/150x150/qt/55/1414821_1.jpg",
+      "price": "3 189zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Sport i turystyka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Rama+Rowerowa+Felt+Breed+Advanced",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-14 01:04",
+          "price": "3 189zł",
+          "note": "Pepper.pl"
         }
       ]
     },
@@ -5317,366 +5752,6 @@
           "date": "2026-12-13 23:49",
           "price": "629zł",
           "note": "Black Red White"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/karmnik-dla-ptakow-metalowy-1414802",
-      "title": "Karmnik dla ptaków metalowy",
-      "link": "https://www.pepper.pl/promocje/karmnik-dla-ptakow-metalowy-1414802?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=karmnik-dla-ptakow-metalowy-1414802",
-      "published": "Mon, 14 Dec 2026 00:06:49 +0100",
-      "summary": "14,99zł - Jula Karmnik dla najmniejszych ptaków. Czerwony karmnik dla ptaków marki Hard Head został zaprojektowany jak dom i jest odpowiedni dla najmniejszych ptaków. Do wypełnienia nasionami dla ptaków Karmnik dla ptaków przeznaczony na n…",
-      "image_url": "https://static.pepper.pl/threads/raw/KwHNz/1414802_1/re/150x150/qt/55/1414802_1.jpg",
-      "price": "14,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Jula",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Karmnik+dla+ptak%C3%B3w+metalowy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-13 23:49",
-          "price": "14,99zł",
-          "note": "Jula"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/sluchawki-douszne-anker-sport-x20-odnowione-wysuwane-zaczepy-na-uszy-1414801",
-      "title": "Słuchawki douszne Anker Sport X20 (odnowione, wysuwane zaczepy na uszy)",
-      "link": "https://www.pepper.pl/promocje/sluchawki-douszne-anker-sport-x20-odnowione-wysuwane-zaczepy-na-uszy-1414801?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sluchawki-douszne-anker-sport-x20-odnowione-wysuwane-zaczepy-na-uszy-1414801",
-      "published": "Mon, 14 Dec 2026 00:06:43 +0100",
-      "summary": "149zł - Amazon.pl Odnowione Soundcore Sport X20 za 149 zł Nowe od 247 zł Darmowa dostawa :) Elastyczne dopasowanie: Słuchawki douszne Sport X20 są wyposażone w regulowane zaczepy na ucho, które można przedłużać i obracać w celu wygodnego i…",
-      "image_url": "https://static.pepper.pl/threads/raw/VRS7z/1414801_1/re/150x150/qt/55/1414801_1.jpg",
-      "price": "149zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-S%C5%82uchawki+douszne+Anker+Sport+X20",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-13 23:49",
-          "price": "149zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/bezprzewodowy-kontroler-do-serwisu-luna-1414800",
-      "title": "Bezprzewodowy kontroler do serwisu Luna",
-      "link": "https://www.pepper.pl/promocje/bezprzewodowy-kontroler-do-serwisu-luna-1414800?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bezprzewodowy-kontroler-do-serwisu-luna-1414800",
-      "published": "Mon, 14 Dec 2026 00:04:41 +0100",
-      "summary": "189,99zł - Amazon.pl Darmowa dostawa z Amazon prime. • PRZEZNACZONY DO AMAZON LUNA — zapewnia idealne wrażenia z grania w gamingowej usłudze chmurowej Amazon Luna. • DZIAŁA Z RÓŻNYMI URZĄDZENIAMI — kompatybilnymi komputerami z Windows i Ma…",
-      "image_url": "https://static.pepper.pl/threads/raw/8U9x0/1414800_1/re/150x150/qt/55/1414800_1.jpg",
-      "price": "189,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Bezprzewodowy+kontroler+do+serwisu+Luna",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-13 23:49",
-          "price": "189,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/ps5-ns2-ea-sports-madden-nfl-26-at-allegro-1413471",
-      "title": "[ PS5 / NS2 ] EA Sports MADDEN NFL 26 @ Allegro",
-      "link": "https://www.pepper.pl/promocje/ps5-ns2-ea-sports-madden-nfl-26-at-allegro-1413471?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ps5-ns2-ea-sports-madden-nfl-26-at-allegro-1413471",
-      "published": "Mon, 14 Dec 2026 00:02:05 +0100",
-      "summary": "69zł - Allegro EA Sports MADDEN NFL 26 na dwie konsole za 69 zł od Oficjalnego sklepu Allegro PS5 - https://allegro.pl/oferta/ea-sports-madden-nfl-26-playstation-5-ps5-pudelkowa-18558061879 Nintendo Switch 2 - https://allegro.pl/oferta/ea-…",
-      "image_url": "https://static.pepper.pl/threads/raw/gQ6YO/1413471_1/re/150x150/qt/55/1413471_1.jpg",
-      "price": "69zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-EA+Sports+MADDEN+NFL+26",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-13 23:49",
-          "price": "69zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/wiertarko-wkretarka-bosch-easydrill-18v-38-akumulator-25ah-ladowarka-walizka-at-allegro-1413460",
-      "title": "Wiertarko-wkrętarka Bosch EasyDrill 18V-38 + akumulator 2,5Ah, ładowarka, walizka @ Allegro",
-      "link": "https://www.pepper.pl/promocje/wiertarko-wkretarka-bosch-easydrill-18v-38-akumulator-25ah-ladowarka-walizka-at-allegro-1413460?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=wiertarko-wkretarka-bosch-easydrill-18v-38-akumulator-25ah-ladowarka-walizka-at-allegro-1413460",
-      "published": "Mon, 14 Dec 2026 00:02:05 +0100",
-      "summary": "259zł - Allegro Wiertarko-wkrętarka Bosch EasyDrill 18V-38 z akumulatorem 2,5Ah, ładowarką i walizką w zestawie za 259 zł od Oficjalnego sklepu Allegro Darmowa dostawa Smart Inni sprzedawcy Allegro od 297 zł Ceneo od 307 zł - https://www.c…",
-      "image_url": "https://static.pepper.pl/threads/raw/boRvC/1413460_1/re/150x150/qt/55/1413460_1.jpg",
-      "price": "259zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wiertarko-wkr%C4%99tarka+Bosch+EasyDrill+18V-38+akumulator",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-13 23:49",
-          "price": "259zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/ps5-xbox-series-x-runescape-dragonwilds-at-allegro-1412751",
-      "title": "[ PS5 ] RuneScape: Dragonwilds @ Allegro",
-      "link": "https://www.pepper.pl/promocje/ps5-xbox-series-x-runescape-dragonwilds-at-allegro-1412751?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ps5-xbox-series-x-runescape-dragonwilds-at-allegro-1412751",
-      "published": "Mon, 14 Dec 2026 00:02:03 +0100",
-      "summary": "79zł - Allegro RuneScape: Dragonwilds za 79 zł na Allegro! Darmowa dostawa Smart PS5 ceneo - https://www.ceneo.pl/198944546 Zabierz fragment świata Ashenfall do swojego domu dzięki fizycznej edycji deluxe gry RuneScape: Dragonwilds! Ten ko…",
-      "image_url": "https://static.pepper.pl/threads/raw/6Ynwi/1412751_1/re/150x150/qt/55/1412751_1.jpg",
-      "price": "79zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-RuneScape+Dragonwilds+Allegro",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-13 23:49",
-          "price": "79zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/ps5-halo-campaign-evolved-at-allegro-1412740",
-      "title": "[ PS5 ] Halo: Campaign Evolved @ Allegro",
-      "link": "https://www.pepper.pl/promocje/ps5-halo-campaign-evolved-at-allegro-1412740?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ps5-halo-campaign-evolved-at-allegro-1412740",
-      "published": "Mon, 14 Dec 2026 00:02:03 +0100",
-      "summary": "159zł - Allegro Halo: Campaign Evolved na PlayStation 5 za 159 zł od Oficjalnego sklepu Allegro Darmowa dostawa Smart Gra posiada polskie napisy Inni sprzedawcy Allegro od 177 zł - https://allegro.pl/oferta/halo-campaign-evolved-gra-ps5-18…",
-      "image_url": "https://static.pepper.pl/threads/raw/ung94/1412740_1/re/150x150/qt/55/1412740_1.jpg",
-      "price": "159zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Halo+Campaign+Evolved+Allegro",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-13 23:49",
-          "price": "159zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/nintendo-switch-2-stellar-blade-complete-edition-at-allegro-1412732",
-      "title": "[ Nintendo Switch 2 ] Stellar Blade Complete Edition @ Allegro",
-      "link": "https://www.pepper.pl/promocje/nintendo-switch-2-stellar-blade-complete-edition-at-allegro-1412732?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nintendo-switch-2-stellar-blade-complete-edition-at-allegro-1412732",
-      "published": "Mon, 14 Dec 2026 00:02:02 +0100",
-      "summary": "189zł - Allegro Stellar Blade Complete Edition za 189 zł od Oficjalnego sklepu Allegro Darmowa dostawa Gra posiada polskie napisy! Amazon 199,89 zł - https://www.amazon.pl/dp/B0HJ94XLWN Ceneo - https://www.ceneo.pl/200866265 ZAWARTOŚĆ EDYC…",
-      "image_url": "https://static.pepper.pl/threads/raw/lZNtN/1412732_1/re/150x150/qt/55/1412732_1.jpg",
-      "price": "189zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Stellar+Blade+Complete+Edition+Allegro",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-13 23:49",
-          "price": "189zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/nintendo-switch-final-fantasy-resonance-at-allegro-1412726",
-      "title": "[ Nintendo Switch ] Final Fantasy Resonance @ Allegro",
-      "link": "https://www.pepper.pl/promocje/nintendo-switch-final-fantasy-resonance-at-allegro-1412726?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nintendo-switch-final-fantasy-resonance-at-allegro-1412726",
-      "published": "Mon, 14 Dec 2026 00:02:01 +0100",
-      "summary": "169zł - Allegro Final Fantasy Resonance na konsolę Nintendo Switch za 169 zł od Oficjalnego sklepu Allegro Darmowa dostawa Smart Ceneo - https://www.ceneo.pl/197455253 FINAL FANTASY RESONANCE to zupełnie nowa odsłona legendarnej serii RPG,…",
-      "image_url": "https://static.pepper.pl/threads/raw/jyN6p/1412726_1/re/150x150/qt/55/1412726_1.jpg",
-      "price": "169zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Final+Fantasy+Resonance+Allegro",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-13 23:49",
-          "price": "169zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/ps5-final-fantasy-resonance-at-allegro-1412721",
-      "title": "[ PS5 ] Final Fantasy Resonance @ Allegro",
-      "link": "https://www.pepper.pl/promocje/ps5-final-fantasy-resonance-at-allegro-1412721?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ps5-final-fantasy-resonance-at-allegro-1412721",
-      "published": "Mon, 14 Dec 2026 00:02:01 +0100",
-      "summary": "175zł - Allegro Final Fantasy Resonance na konsolę PlayStation 5 za 175 zł od Oficjalnego sklepu Allegro Darmowa dostawa Smart Inni sprzedawcy Allegro od 192 https://allegro.pl/oferta/final-fantasy-resonance-nowa-ang-ps5-18720940115 Ceneo…",
-      "image_url": "https://static.pepper.pl/threads/raw/TpAO8/1412721_1/re/150x150/qt/55/1412721_1.jpg",
-      "price": "175zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Final+Fantasy+Resonance+Allegro",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-13 23:49",
-          "price": "175zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/ps5-metal-gear-solid-master-collection-volume-2-at-allegro-1412709",
-      "title": "[ PS5 ] Metal Gear Solid Master Collection Volume 2 @ Allegro",
-      "link": "https://www.pepper.pl/promocje/ps5-metal-gear-solid-master-collection-volume-2-at-allegro-1412709?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ps5-metal-gear-solid-master-collection-volume-2-at-allegro-1412709",
-      "published": "Mon, 14 Dec 2026 00:02:01 +0100",
-      "summary": "139zł - Allegro Metal Gear Solid Master Collection Volume 2 za 139 zł od Oficjalnego sklepu Allegro Darmowa dostawa Smart Ceneo 152 zł - https://www.ceneo.pl/193497916 Edycja Zawiera: Metal Gear Solid 4: Guns of the Patriots Metal Gear Sol…",
-      "image_url": "https://static.pepper.pl/threads/raw/74DFf/1412709_1/re/150x150/qt/55/1412709_1.jpg",
-      "price": "139zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Metal+Gear+Solid+Master+Collection",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-13 23:49",
-          "price": "139zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/ps5-onimusha-way-of-the-sword-at-allegro-1412576",
-      "title": "[ PS5 ] Onimusha: Way of the Sword @ Allegro",
-      "link": "https://www.pepper.pl/promocje/ps5-onimusha-way-of-the-sword-at-allegro-1412576?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ps5-onimusha-way-of-the-sword-at-allegro-1412576",
-      "published": "Mon, 14 Dec 2026 00:02:01 +0100",
-      "summary": "199zł - Allegro Onimusha: Way of the Sword za 199 zł od Oficjalnego sklepu Allegro Darmowa dostawa Smart Inni sprzedawcy Allegro aktualnie od 255 zł Ultima 239 zł - https://www.ultima.pl/ct/playstation-5/gry/akcja/onimusha-way-of-the-sword…",
-      "image_url": "https://static.pepper.pl/threads/raw/L9L52/1412576_1/re/150x150/qt/55/1412576_1.jpg",
-      "price": "199zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Onimusha+Way+of+the+Sword",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-13 23:49",
-          "price": "199zł",
-          "note": "Allegro"
         }
       ]
     },
