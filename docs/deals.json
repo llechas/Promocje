@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 00:37",
+  "updated_at": "2026-12-15 02:29",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -170,60 +170,6 @@
       "price_history": []
     },
     {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/amazon-luna-007-first-light-1415513",
-      "title": "007 First Light za darmo na Amazon Luna (Prime Gaming)",
-      "link": "https://www.pepper.pl/promocje/amazon-luna-007-first-light-1415513?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazon-luna-007-first-light-1415513",
-      "published": "Tue, 15 Dec 2026 00:18:13 +0100",
-      "summary": "Amazon Luna Zanim został legendarnym agentem 007, James Bond był młodym rekrutem, który dopiero musiał udowodnić swoją wartość. Teraz 007 First Light trafia na Amazon Luna, oferując użytkownikom Prime zupełnie nową, oryginalną historię prz…",
-      "image_url": "https://static.pepper.pl/threads/raw/2Nlbb/1415513_1/re/150x150/qt/55/1415513_1.jpg",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon Luna",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 100,
-      "savings_pln": 0.0,
-      "deal_score": 200.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-007+First+Light+darmo+na",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/kominkominiarka-rockbros-1415512",
-      "title": "Komin/Kominiarka zimowa ROCKBROS",
-      "link": "https://www.pepper.pl/promocje/kominkominiarka-rockbros-1415512?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kominkominiarka-rockbros-1415512",
-      "published": "Tue, 15 Dec 2026 00:17:03 +0100",
-      "summary": "25,50zł - Allegro Biorąc 2szt. Przesyłka Smart za darmo. Warto wziąć. Jedna kręci się w pralce a drugą możecie używać Zimny wiatr, niska temperatura i nieprzyjemny chłód podczas jazdy? ROCKBROS LF7345BK to ocieplana kominiarka sportowa, kt…",
-      "image_url": "https://static.pepper.pl/threads/raw/5GJL8/1415512_1/re/150x150/qt/55/1415512_1.jpg",
-      "price": "25,50zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 100,
-      "savings_pln": 0.0,
-      "deal_score": 200.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Komin+Kominiarka+zimowa+ROCKBROS",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-15 00:37",
-          "price": "25,50zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/awokado-62790000.html",
       "title": "Aldi: Awokado",
@@ -299,6 +245,41 @@
         {
           "date": "2026-12-13 23:49",
           "price": "43,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412142",
+      "title": "CRIVIT Kask narciarski i snowboardowy (Ciemnoszary, L/XL)",
+      "link": "https://www.lidl.pl/p/crivit-kask-narciarski-i-snowboardowy/p100412142005",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpa51ecf925da242c590e32e71bfba876c.png",
+      "price": "109,50 zł",
+      "old_price": "219 zł",
+      "lowest_30d": "219 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Sport i wypoczynek/Dyscypliny sportowe/Sporty zimowe/Kaski narciarskie & snowboardowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 50,
+      "savings_pln": 109.5,
+      "deal_score": 105.47,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Kask+narciarski+snowboardowy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "219 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-15 02:29",
+          "price": "109,50 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -557,16 +538,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-14 07:27",
-          "price": "219,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-14 09:56",
-          "price": "249,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-14 09:56",
           "price": "219,99 zł",
           "note": "Rossmann.pl"
@@ -653,6 +624,16 @@
         },
         {
           "date": "2026-12-15 00:37",
+          "price": "249,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-15 00:37",
+          "price": "219,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
           "price": "249,99 zł",
           "note": "Rossmann.pl"
         }
@@ -699,56 +680,6 @@
       ]
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2070681",
-      "title": "Carolina Herrera woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Carolina-Herrera-Good-Girl-woda-perfumowana-dla-kobiet-30-ml,2070681,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 199,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2070681_360_350_1797182518.webp",
-      "price": "169,99 zł",
-      "old_price": "299,99 zł",
-      "lowest_30d": "199,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 43,
-      "savings_pln": 130.0,
-      "deal_score": 92.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Carolina+Herrera+woda+perfumowana+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "429,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "259,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-13 09:33",
-          "price": "258,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-13 09:33",
-          "price": "289,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-15 00:37",
-          "price": "169,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
       "source": "Dino (Promocje)",
       "deal_id": "dino:ziemniaki jadalne 4kg",
       "title": "Dino: Ziemniaki jadalne 4kg",
@@ -775,6 +706,46 @@
           "date": "2026-12-08 22:46",
           "price": "3,99 zł",
           "note": "Dino"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2132778",
+      "title": "Eveline Cosmetics podkład do twarzy, długotrwały, nr 01 Light Ivory",
+      "link": "https://www.rossmann.pl/Produkt/Podklady-do-twarzy/Eveline-Cosmetics-Better-Than-Perfect-podklad-do-twarzy-dlugotrwaly-nr-01-Light-Ivory-30-ml,2132778,12004",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 43,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2132778_360_350_1778493260.webp",
+      "price": "23,99 zł",
+      "old_price": "43,99 zł",
+      "lowest_30d": "43,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Makijaż i paznokcie-Twarz-Podkłady do twarzy",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 45,
+      "savings_pln": 20.0,
+      "deal_score": 91.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Eveline+Cosmetics+podk%C5%82ad+do+twarzy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "43,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "43,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-08 18:46",
+          "price": "23,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -820,106 +791,6 @@
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:2143751",
-      "title": "Yves Saint Laurent woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Yves-Saint-Laurent-Libre-woda-perfumowana-dla-kobiet-30-ml,2143751,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 219,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2143751_360_350_1797174066.webp",
-      "price": "189,99 zł",
-      "old_price": "329,99 zł",
-      "lowest_30d": "219,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 42,
-      "savings_pln": 140.0,
-      "deal_score": 91.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Yves+Saint+Laurent+woda+perfumowana",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "399,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "199,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-10 03:13",
-          "price": "169,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 03:13",
-          "price": "269,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 03:13",
-          "price": "429,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 05:13",
-          "price": "169,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 05:13",
-          "price": "269,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 05:13",
-          "price": "429,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 07:11",
-          "price": "269,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 07:11",
-          "price": "429,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 09:35",
-          "price": "269,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 09:35",
-          "price": "429,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 11:29",
-          "price": "269,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-10 11:29",
-          "price": "429,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-15 00:37",
-          "price": "189,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
       "deal_id": "rossmann:2076966",
       "title": "Lattafa woda perfumowana dla kobiet",
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Lattafa-Yara-Tous-woda-perfumowana-dla-kobiet-100-ml,2076966,13266",
@@ -959,51 +830,6 @@
       ]
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2140451",
-      "title": "Tom Tailor woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Tom-Tailor-Perfectly-Me-woda-perfumowana-dla-kobiet-50-ml,2140451,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 64,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2140451_360_350_1797166718.webp",
-      "price": "53,99 zł",
-      "old_price": "94,99 zł",
-      "lowest_30d": "64,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 43,
-      "savings_pln": 41.0,
-      "deal_score": 88.05,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Tom+Tailor+woda+perfumowana+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "67,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "39,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-09 22:57",
-          "price": "38,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-14 11:45",
-          "price": "53,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/kawa-mielona-classic-intense-80066540000.html",
       "title": "Aldi: Kawa mielona Classic Intense",
@@ -1030,6 +856,46 @@
           "date": "2026-12-13 23:49",
           "price": "25,99 zł",
           "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:138571",
+      "title": "Jaguar woda toaletowa dla mężczyzn",
+      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Jaguar-Classic-Black-woda-toaletowa-dla-mezczyzn-100-ml,138571,13274",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 64,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/138571_360_350_1797206588.webp",
+      "price": "51,99 zł",
+      "old_price": "89,99 zł",
+      "lowest_30d": "64,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy męskie-Wody toaletowe",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 42,
+      "savings_pln": 38.0,
+      "deal_score": 85.9,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Jaguar+woda+toaletowa+dla+m%C4%99%C5%BCczyzn",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "89,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "64,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 05:16",
+          "price": "51,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -1069,6 +935,46 @@
         {
           "date": "2026-12-13 13:56",
           "price": "53,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2107840",
+      "title": "Biodance maska w płachcie, hydrożelowa, kolagenowa, ujędrniająca",
+      "link": "https://www.rossmann.pl/Produkt/Maseczki/Biodance-Bio-Collagen-Real-Deep-maska-w-plachcie-hydrozelowa-kolagenowa-ujedrniajaca-1-szt,2107840,13053",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 19,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2107840_360_350_1796149142.webp",
+      "price": "11,99 zł",
+      "old_price": "19,99 zł",
+      "lowest_30d": "19,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Pielęgnacja i higiena-Twarz-Pielęgnacja twarzy-Maseczki",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 40,
+      "savings_pln": 8.0,
+      "deal_score": 80.4,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Biodance+maska+p%C5%82achcie+hydro%C5%BCelowa+kolagenowa",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "19,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "19,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 07:27",
+          "price": "11,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -1417,16 +1323,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-14 09:56",
-          "price": "249,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-14 09:56",
-          "price": "219,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-14 11:45",
           "price": "249,99 zł",
           "note": "Rossmann.pl"
@@ -1513,6 +1409,16 @@
         },
         {
           "date": "2026-12-15 00:37",
+          "price": "219,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
+          "price": "249,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
           "price": "219,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1622,16 +1528,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-14 07:27",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-14 09:56",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-14 09:56",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
@@ -1718,6 +1614,16 @@
         },
         {
           "date": "2026-12-15 00:37",
+          "price": "174,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-15 00:37",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
           "price": "174,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1777,16 +1683,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-14 07:27",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-14 09:56",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-14 09:56",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
@@ -1873,6 +1769,16 @@
         },
         {
           "date": "2026-12-15 00:37",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-15 00:37",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1902,16 +1808,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-14 09:56",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-14 09:56",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-14 11:45",
           "price": "174,99 zł",
           "note": "Rossmann.pl"
@@ -1998,6 +1894,16 @@
         },
         {
           "date": "2026-12-15 00:37",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
+          "price": "174,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
         }
@@ -2067,16 +1973,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-14 09:56",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-14 09:56",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-14 11:45",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
@@ -2163,6 +2059,16 @@
         },
         {
           "date": "2026-12-15 00:37",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
         }
@@ -2360,46 +2266,6 @@
           "date": "2026-12-13 20:14",
           "price": "3,99 zł",
           "note": "Dino"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100413826",
-      "title": "CIEN Wielofunkcyjne urządzenie do stylizacji włosów, 1500 W (niebieski/miedziany)",
-      "link": "https://www.lidl.pl/p/cien-wielofunkcyjne-urzadzenie-do-stylizacji-wlosow-1500-w/p100413826003",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp14421a6282dc4ca78ce265094e616db4.png",
-      "price": "249 zł",
-      "old_price": "349 zł",
-      "lowest_30d": "349 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Zdrowie & uroda/Uroda/Pielęgnacja włosów/Lokówki do włosów",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 28,
-      "savings_pln": 100.0,
-      "deal_score": 61.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CIEN+Wielofunkcyjne+urz%C4%85dzenie+do+stylizacji",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "349 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "349 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-13 03:13",
-          "price": "249 zł",
-          "note": "Lidl.pl"
         }
       ]
     },
@@ -3035,6 +2901,46 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100396056",
+      "title": "CRIVIT Damska kurtka freeride",
+      "link": "https://www.lidl.pl/p/crivit-damska-kurtka-freeride/p100396056",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp759d21ba11d04479a1496a3a8fa99cc9.jpg",
+      "price": "159,20 zł",
+      "old_price": "199 zł",
+      "lowest_30d": "199 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Odzież sportowa damska/Kurtki i bluzy narciarskie i snowbordowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 20,
+      "savings_pln": 39.8,
+      "deal_score": 41.99,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Damska+kurtka+freeride",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "199 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "199 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 11:45",
+          "price": "159,20 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100387698",
       "title": "SEVERIN Kompaktowa krajalnica elektryczna DC AS 3912",
       "link": "https://www.lidl.pl/p/severin-kompaktowa-krajalnica-elektryczna-dc-as-3912/p100387698",
@@ -3194,46 +3100,6 @@
       ]
     },
     {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100396591",
-      "title": "ESMARA MEN Męski świąteczny sweter premium z efektem LED i muzyką / Świąteczny sweter premium z efektem LED.",
-      "link": "https://www.lidl.pl/p/esmara-men-meski-swiateczny-sweter-premium-z-efektem-led-i-muzyka-swiateczny-sweter-premium-z-efektem-led/p100396591",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp705d36baf9ef4471aba43ae28fc7f37c.jpg",
-      "price": "31,19 zł",
-      "old_price": "38,99 zł",
-      "lowest_30d": "38,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda męska/Swetry & bluzy/Swetry",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 20,
-      "savings_pln": 7.8,
-      "deal_score": 40.39,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+MEN+M%C4%99ski+%C5%9Bwi%C4%85teczny+sweter",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "38,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "38,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-13 23:49",
-          "price": "31,19 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:2143790",
       "title": "Isana zestaw kosmetyków dla kobiet, żel do kąpieli Czekoladowy 120ml + sól do kąpieli Karmelowa 80 g + kula do kąpieli Waniliowa 50g",
@@ -3272,30 +3138,6 @@
           "note": "Rossmann.pl"
         }
       ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/decathlon-20-na-wybrane-produkty-marki-adidas-582-produkty-1415516",
-      "title": "Decathlon: -20% na wybrane produkty marki Adidas, 582 produkty (także przecenione)",
-      "link": "https://www.pepper.pl/promocje/decathlon-20-na-wybrane-produkty-marki-adidas-582-produkty-1415516?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=decathlon-20-na-wybrane-produkty-marki-adidas-582-produkty-1415516",
-      "published": "Tue, 15 Dec 2026 00:25:47 +0100",
-      "summary": "Decathlon W sklepie: 1. Wybierz produkty marki adidas, które są przecenione (-20%) na opisie elektronicznym 2. Przed płatnością zeskanuj aplikację Decathlon, by kupić produkty ze zniżką Na stronie decathlon.pl lub w aplikacji Decathlon: 1.…",
-      "image_url": "https://static.pepper.pl/threads/raw/ybtjt/1415516_1/re/150x150/qt/55/1415516_1.jpg",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Decathlon",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 20,
-      "savings_pln": 0.0,
-      "deal_score": 40.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Decathlon+-20+na+wybrane+produkty",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
     },
     {
       "source": "Aldi.pl (Oferty)",
@@ -3408,42 +3250,42 @@
       ]
     },
     {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100414081",
-      "title": "NIKE Koszulka męska Park",
-      "link": "https://www.lidl.pl/p/nike-koszulka-meska-park/p100414081",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpbd286f75313242408858346e85d6eeb1.png",
-      "price": "57,77 zł",
-      "old_price": "69,99 zł",
-      "lowest_30d": "69,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda męska/Odzież sportowa/Sportowe T-Shirty & topy",
-      "store_group": "Spożywcze i markety",
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2144666",
+      "title": "Miya Cosmetics zestaw prezentowy, 2x kosmetyk, miś-brelok, różne rodzaje",
+      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Miya-Cosmetics-YYOU-zestaw-prezentowy-2x-kosmetyk-mis-brelok-rozne-rodzaje-1-szt,2144666,20441",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 59,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2144666_360_350_1797189548.webp",
+      "price": "49,99 zł",
+      "old_price": "59,99 zł",
+      "lowest_30d": "59,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Pielęgnacja i higiena-Twarz-Zestawy kosmetyków",
+      "store_group": "Odzież i uroda",
       "discount_pct": 17,
-      "savings_pln": 12.22,
-      "deal_score": 34.61,
+      "savings_pln": 10.0,
+      "deal_score": 34.5,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-NIKE+Koszulka+m%C4%99ska+Park",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Miya+Cosmetics+zestaw+prezentowy+2x",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
           "date": "przed promocją",
-          "price": "69,99 zł",
+          "price": "59,99 zł",
           "note": "przed promocją"
         },
         {
           "date": "30 dni przed obniżką",
-          "price": "69,99 zł",
+          "price": "59,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-08 23:48",
-          "price": "57,77 zł",
-          "note": "Lidl.pl"
+          "date": "2026-12-08 19:56",
+          "price": "49,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -3488,36 +3330,6 @@
       ]
     },
     {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/15-na-zabawki-i-maskotki-przy-zakupach-za-min-49zl-1415502",
-      "title": "-15% na zabawki i maskotki przy zakupach za min. 49zł",
-      "link": "https://www.pepper.pl/kupony/15-na-zabawki-i-maskotki-przy-zakupach-za-min-49zl-1415502?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=15-na-zabawki-i-maskotki-przy-zakupach-za-min-49zl-1415502",
-      "published": "Tue, 15 Dec 2026 00:02:18 +0100",
-      "summary": "IKEA Czas trwania promocji: 15.12.2026 lub do wyczerpania zapasów towarów objętych promocją. Miejsce przeprowadzenia promocji – Sklepy stacjonarne IKEA na terenie Rzeczpospolitej Polskiej („Sklep IKEA”), sklep internetowy www.IKEA.pl / apl…",
-      "image_url": "https://static.pepper.pl/merchants/raw/avatar/39_3/re/352x352/qt/60/39_3.jpg",
-      "price": "49zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "IKEA",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 15,
-      "savings_pln": 0.0,
-      "deal_score": 30.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj--15+na+zabawki+maskotki+przy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-14 23:04",
-          "price": "49zł",
-          "note": "IKEA"
-        }
-      ]
-    },
-    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100400419",
       "title": "VILEDA Mop parowy Steam XXL",
@@ -3558,24 +3370,24 @@
       ]
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2143450",
-      "title": "AA zestaw kosmetyków do twarzy, krem na noc 15ml + serum 30ml + żel do mycia 30ml + esencja tonizująca 33ml + płyn micelarny 33ml",
-      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/AA-LAAB-Skin-Barrier-Protection-zestaw-kosmetykow-do-twarzy-krem-na-noc-15ml-serum-30ml-zel-do-,2143450,20441",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 79,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2143450_360_350_1797182111.webp",
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412035",
+      "title": "GATTA Piżama damska Dream",
+      "link": "https://www.lidl.pl/p/gatta-pizama-damska-dream/p100412035",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpdcc6bbbe80b24332963903afff7eb2f0.png",
       "price": "69,99 zł",
       "old_price": "79,99 zł",
       "lowest_30d": "79,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Pielęgnacja i higiena-Twarz-Zestawy kosmetyków",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 13,
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Bielizna nocna & szlafroki/Piżamy",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 12,
       "savings_pln": 10.0,
-      "deal_score": 26.5,
+      "deal_score": 24.5,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-AA+zestaw+kosmetyk%C3%B3w+do+twarzy",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-GATTA+Pi%C5%BCama+damska+Dream",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -3591,9 +3403,9 @@
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-14 20:06",
+          "date": "2026-12-14 18:51",
           "price": "69,99 zł",
-          "note": "Rossmann.pl"
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -3916,16 +3728,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-14 07:27",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-14 09:56",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-14 09:56",
           "price": "30 zł",
           "note": "Pepco.pl"
@@ -4012,6 +3814,16 @@
         },
         {
           "date": "2026-12-15 00:37",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-15 00:37",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
           "price": "35 zł",
           "note": "Pepco.pl"
         }
@@ -4041,16 +3853,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-14 09:56",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-14 09:56",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-14 11:45",
           "price": "35 zł",
           "note": "Pepco.pl"
@@ -4137,6 +3939,16 @@
         },
         {
           "date": "2026-12-15 00:37",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
           "price": "30 zł",
           "note": "Pepco.pl"
         }
@@ -4496,16 +4308,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-14 07:27",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-14 09:56",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-14 09:56",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -4592,6 +4394,16 @@
         },
         {
           "date": "2026-12-15 00:37",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-15 00:37",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -4621,16 +4433,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-14 09:56",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-14 09:56",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-14 11:45",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4717,6 +4519,16 @@
         },
         {
           "date": "2026-12-15 00:37",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4896,16 +4708,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-14 07:27",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-14 09:56",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-14 09:56",
           "price": "40 zł",
           "note": "Pepco.pl"
@@ -4992,6 +4794,16 @@
         },
         {
           "date": "2026-12-15 00:37",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-15 00:37",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
           "price": "25 zł",
           "note": "Pepco.pl"
         }
@@ -5021,16 +4833,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-14 09:56",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-14 09:56",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-14 11:45",
           "price": "25 zł",
           "note": "Pepco.pl"
@@ -5117,6 +4919,16 @@
         },
         {
           "date": "2026-12-15 00:37",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-15 02:29",
           "price": "40 zł",
           "note": "Pepco.pl"
         }
@@ -5179,6 +4991,426 @@
           "date": "2026-12-08 21:43",
           "price": "35 zł",
           "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/zegarek-meski-fossil-campbell-analogowy-kwarcowy-z-paskiem-ze-stali-nierdzewnej-model-fs6139-1415549",
+      "title": "Zegarek męski: Fossil Campbell, analogowy, kwarcowy z paskiem ze stali nierdzewnej Model: FS6139",
+      "link": "https://www.pepper.pl/promocje/zegarek-meski-fossil-campbell-analogowy-kwarcowy-z-paskiem-ze-stali-nierdzewnej-model-fs6139-1415549?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zegarek-meski-fossil-campbell-analogowy-kwarcowy-z-paskiem-ze-stali-nierdzewnej-model-fs6139-1415549",
+      "published": "Tue, 15 Dec 2026 02:51:05 +0100",
+      "summary": "312,59zł - Amazon.pl Zegarka Fossil FS6139 Campbell Amerykański charakter w codziennej odsłonie Fossil Campbell FS6139 to męski zegarek, który czerpie z retro-casualowego języka amerykańskiej marki i dobrze odnajduje się w codziennych styl…",
+      "image_url": "https://static.pepper.pl/threads/raw/7C3SB/1415549_1/re/150x150/qt/55/1415549_1.jpg",
+      "price": "312,59zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Moda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zegarek+m%C4%99ski+Fossil+Campbell+analogowy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-15 02:29",
+          "price": "312,59zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/kefir-drink-activia-280g-at-biedronka-1415548",
+      "title": "Kefir Drink Activia 280g @biedronka",
+      "link": "https://www.pepper.pl/promocje/kefir-drink-activia-280g-at-biedronka-1415548?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kefir-drink-activia-280g-at-biedronka-1415548",
+      "published": "Tue, 15 Dec 2026 02:36:28 +0100",
+      "summary": "0,99zł Warto sprawdzić w apce dostępność różnych smaków. EAN tego ze zdjęcia 5900643054031",
+      "image_url": "https://static.pepper.pl/threads/raw/6ZmBS/1415548_1/re/150x150/qt/55/1415548_1.jpg",
+      "price": "0,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kefir+Drink+Activia+280g",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-15 02:29",
+          "price": "0,99zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/kolejka-swiateczna-zakladana-na-choinke-z-muzyka-i-swiatlem-na-baterie-za5905-od-1-sprzedawcy-kilka-ofert-na-allegro-i-na-wlasnej-www-1415547",
+      "title": "Kolejka świąteczna zakładana na choinkę, z muzyką i światłem, na baterie, ZA5905 (od 1 sprzedawcy-kilka ofert na allegro i na własnej www)",
+      "link": "https://www.pepper.pl/promocje/kolejka-swiateczna-zakladana-na-choinke-z-muzyka-i-swiatlem-na-baterie-za5905-od-1-sprzedawcy-kilka-ofert-na-allegro-i-na-wlasnej-www-1415547?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kolejka-swiateczna-zakladana-na-choinke-z-muzyka-i-swiatlem-na-baterie-za5905-od-1-sprzedawcy-kilka-ofert-na-allegro-i-na-wlasnej-www-1415547",
+      "published": "Tue, 15 Dec 2026 02:29:28 +0100",
+      "summary": "66,96zł - Allegro Kolejka nadziewana na choinkę. Obniżona cena w trzech miejscach na allegro (jeden i ten sam przedsiębiorca - Artur Ziajko FIRMA HANDLOWA A.A.D.A.Z.Z. 32-020 Wieliczka Rożnowa 77 - link główny i 2 pozostałe: ten i ten , or…",
+      "image_url": "https://static.pepper.pl/threads/raw/qwXIW/1415547_1/re/150x150/qt/55/1415547_1.jpg",
+      "price": "66,96zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kolejka+%C5%9Bwi%C4%85teczna+zak%C5%82adana+na+choink%C4%99",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-15 02:29",
+          "price": "66,96zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/klasyczny-zegarek-casio-retro-vintage-czarnyniebieski-39-mm-model-f-105w-1awyef-link-allegro-w-opisie-1415546",
+      "title": "Klasyczny Zegarek: Casio Retro Vintage, Czarny/Niebieski, 39 mm Model: F-105W-1AWYEF (link allegro w opisie)",
+      "link": "https://www.pepper.pl/promocje/klasyczny-zegarek-casio-retro-vintage-czarnyniebieski-39-mm-model-f-105w-1awyef-link-allegro-w-opisie-1415546?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=klasyczny-zegarek-casio-retro-vintage-czarnyniebieski-39-mm-model-f-105w-1awyef-link-allegro-w-opisie-1415546",
+      "published": "Tue, 15 Dec 2026 02:29:07 +0100",
+      "summary": "74,93zł - Amazon.pl Wysyłka Amazon Zegarek CASIO VINTAGE F-105W-1AWYEF - Klasyk z iluminator w świetnej cenie. CASIO Vintage F-105W-1AWYEF to kultowy cyfrowy zegarek w stylu retro, który łączy klasyczny design lat 80 z nowoczesną funkcjona…",
+      "image_url": "https://static.pepper.pl/threads/raw/osLln/1415546_1/re/150x150/qt/55/1415546_1.jpg",
+      "price": "74,93zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Moda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Klasyczny+Zegarek+Casio+Retro+Vintage",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-15 02:29",
+          "price": "74,93zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/pomarancze-1kg-at-carrefour-1415545",
+      "title": "Pomarańcze 1kg (na wagę) @Carrefour",
+      "link": "https://www.pepper.pl/promocje/pomarancze-1kg-at-carrefour-1415545?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pomarancze-1kg-at-carrefour-1415545",
+      "published": "Tue, 15 Dec 2026 02:27:22 +0100",
+      "summary": "1,99zł - Carrefour Tylko w niedzielę handlową (20.12.) pomarańcze na wagę będą w Carrefourze po 1,99 zł za kilogram. Obowiązuje limit maksymalnie 4 kg na jednym paragonie. Wymagane zeskanowanie podczas zakupu Karty Payback, Karty Seniora l…",
+      "image_url": "https://static.pepper.pl/threads/raw/iQxD0/1415545_1/re/150x150/qt/55/1415545_1.jpg",
+      "price": "1,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Carrefour",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pomara%C5%84cze+1kg+Carrefour",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-15 02:29",
+          "price": "1,99zł",
+          "note": "Carrefour"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/gra-planszowa-the-floor-1415544",
+      "title": "Gra planszowa The Floor",
+      "link": "https://www.pepper.pl/promocje/gra-planszowa-the-floor-1415544?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gra-planszowa-the-floor-1415544",
+      "published": "Tue, 15 Dec 2026 02:25:30 +0100",
+      "summary": "59,99zł - InPost Gra planszowa dla calej rodziny w super cenie 76,99, możliwość zbicia ceny kodem PREZENT (-10zl) lub PLUXEE17 (-17). Marka: Epee Rodzaj: quizowa gra familijna Liczba graczy: 2–10 Wiek: od 10 lat Czas: około 60 minut Wersja…",
+      "image_url": "https://static.pepper.pl/threads/raw/hR9XA/1415544_1/re/150x150/qt/55/1415544_1.jpg",
+      "price": "59,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "InPost",
+      "category": "Rodzina i dzieci",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+planszowa+The+Floor",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-15 02:29",
+          "price": "59,99zł",
+          "note": "InPost"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/tom-ford-black-lacquer-50ml-woda-perfumowana-unisex-edp-1415543",
+      "title": "TOM FORD BLACK LACQUER 50ml woda perfumowana unisex EDP",
+      "link": "https://www.pepper.pl/promocje/tom-ford-black-lacquer-50ml-woda-perfumowana-unisex-edp-1415543?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tom-ford-black-lacquer-50ml-woda-perfumowana-unisex-edp-1415543",
+      "published": "Tue, 15 Dec 2026 02:16:52 +0100",
+      "summary": "599,99zł - Allegro TOM FORD BLACK LACQUER 50ml woda perfumowana unisex EDP za 599,99 zł w Oficjalnym Sklepie Allegro Najniższa cena na PerfumeHub , kolejne oferty zaczynają się od 745,30 zł w górę. Fragrantica Nuty Zapachowe: Głowy: Atrame…",
+      "image_url": "https://static.pepper.pl/threads/raw/9mBWC/1415543_1/re/150x150/qt/55/1415543_1.jpg",
+      "price": "599,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-TOM+FORD+BLACK+LACQUER+50ml",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-15 02:29",
+          "price": "599,99zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/konsola-przenosna-anbernic-rg35xx-h-z-ekranem-ips-35-cala-4370eur-1415542",
+      "title": "Konsola przenośna Anbernic RG35XX H z ekranem IPS 3,5 cala-43.70€",
+      "link": "https://www.pepper.pl/promocje/konsola-przenosna-anbernic-rg35xx-h-z-ekranem-ips-35-cala-4370eur-1415542?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=konsola-przenosna-anbernic-rg35xx-h-z-ekranem-ips-35-cala-4370eur-1415542",
+      "published": "Tue, 15 Dec 2026 02:14:32 +0100",
+      "summary": "195,50zł - AliExpress Anbernic RG35XX H to kompaktowa, przenośna konsola do emulacji gier retro (tzw. handheld) w poziomym układzie, wyposażona w 3,5-calowy ekran IPS, procesor Allwinner H700 oraz łączność Wi-Fi i Bluetooth. Działa w oparc…",
+      "image_url": "https://static.pepper.pl/threads/raw/qo2wd/1415542_1/re/150x150/qt/55/1415542_1.jpg",
+      "price": "195,50zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "AliExpress",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Konsola+przeno%C5%9Bna+Anbernic+RG35XX+ekranem",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-15 02:29",
+          "price": "195,50zł",
+          "note": "AliExpress"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/ladowarka-ikea-sjoss-2-porty-usb-c-45-w-szybkie-ladowanie-pd-30-qc4-biala-1415541",
+      "title": "Ładowarka: IKEA SJOSS 2 porty USB-C 45 W szybkie ładowanie PD 3.0 QC4+ biała",
+      "link": "https://www.pepper.pl/promocje/ladowarka-ikea-sjoss-2-porty-usb-c-45-w-szybkie-ladowanie-pd-30-qc4-biala-1415541?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ladowarka-ikea-sjoss-2-porty-usb-c-45-w-szybkie-ladowanie-pd-30-qc4-biala-1415541",
+      "published": "Tue, 15 Dec 2026 02:10:48 +0100",
+      "summary": "33zł - Allegro IKEA SJOSS Ładowarka 2 porty USB C 45 W szybkie ładowanie PD 3.0 QC4+ biała Wymiary produktu Szerokość: 5.5 cm Wysokość: 3.2 cm Długość: 9 cm Moc: 45 Wat Materiały Poliwęglan Konserwacja: Odłącz ładowarkę z zasilania przed r…",
+      "image_url": "https://static.pepper.pl/threads/raw/nrTIx/1415541_1/re/150x150/qt/55/1415541_1.jpg",
+      "price": "33zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-%C5%81adowarka+IKEA+SJOSS+porty+USB-C",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-15 02:29",
+          "price": "33zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/tysiac-mozgow-w-twojej-glowie-nowa-teoria-inteligencji-ebook-jedna-z-ulubionych-ksiazek-billa-gatesa-w-2021-1415540",
+      "title": "Tysiąc mózgów w twojej głowie - Nowa teoria inteligencji (ebook) - Jedna z ulubionych książek Billa Gatesa w 2021",
+      "link": "https://www.pepper.pl/promocje/tysiac-mozgow-w-twojej-glowie-nowa-teoria-inteligencji-ebook-jedna-z-ulubionych-ksiazek-billa-gatesa-w-2021-1415540?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tysiac-mozgow-w-twojej-glowie-nowa-teoria-inteligencji-ebook-jedna-z-ulubionych-ksiazek-billa-gatesa-w-2021-1415540",
+      "published": "Tue, 15 Dec 2026 02:06:04 +0100",
+      "summary": "15,05zł - Sensus Identyczna cena: https://sensus.pl/ksiazki/tysiac-mozgow-w-twojej-glowie-nowa-teoria-inteligencji-jeff-hawkins,e_4fad.htm Tysiąc mózgów w twojej głowie. Nowa teoria inteligencji - ebook Jeśli zdarza wam się zjeść ciasto, c…",
+      "image_url": "https://static.pepper.pl/threads/raw/cvLoM/1415540_1/re/150x150/qt/55/1415540_1.jpg",
+      "price": "15,05zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Sensus",
+      "category": "Kultura i rozrywka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Tysi%C4%85c+m%C3%B3zg%C3%B3w+twojej+g%C5%82owie+Nowa",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-15 02:29",
+          "price": "15,05zł",
+          "note": "Sensus"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/bog-techy-jak-wielkie-firmy-technologiczne-przejmuja-wladze-nad-polska-i-swiatem-ebook-1415539",
+      "title": "Bóg techy. Jak wielkie firmy technologiczne przejmują władzę nad Polską i światem (ebook)",
+      "link": "https://www.pepper.pl/promocje/bog-techy-jak-wielkie-firmy-technologiczne-przejmuja-wladze-nad-polska-i-swiatem-ebook-1415539?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bog-techy-jak-wielkie-firmy-technologiczne-przejmuja-wladze-nad-polska-i-swiatem-ebook-1415539",
+      "published": "Tue, 15 Dec 2026 01:59:48 +0100",
+      "summary": "9,90zł - Ebookpoint Identyczna cena: https://bezdroza.pl/ksiazki/bog-techy-jak-wielkie-firmy-technologiczne-przejmuja-wladze-nad-polska-i-swiatem-sylwia-czubkowska,e_4hsb.htm#format/e Opis: Bóg techy. Jak wielkie firmy technologiczne przej…",
+      "image_url": "https://static.pepper.pl/threads/raw/QkFki/1415539_1/re/150x150/qt/55/1415539_1.jpg",
+      "price": "9,90zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Ebookpoint",
+      "category": "Kultura i rozrywka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-B%C3%B3g+techy+Jak+wielkie+firmy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-15 02:29",
+          "price": "9,90zł",
+          "note": "Ebookpoint"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/cecotec-readywarm-2000-max-box-ceramic-08282-grzejnik-lazienkowy-ceramiczny-connected-2000w-wifi-1415538",
+      "title": "Cecotec ReadyWarm 2000 Max Box Ceramic (08282)- Grzejnik łazienkowy Ceramiczny Connected, 2000W, WiFi",
+      "link": "https://www.pepper.pl/promocje/cecotec-readywarm-2000-max-box-ceramic-08282-grzejnik-lazienkowy-ceramiczny-connected-2000w-wifi-1415538?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=cecotec-readywarm-2000-max-box-ceramic-08282-grzejnik-lazienkowy-ceramiczny-connected-2000w-wifi-1415538",
+      "published": "Tue, 15 Dec 2026 01:57:45 +0100",
+      "summary": "155,06zł - Amazon.pl Cecotec ReadyWarm 2000 Max Box Ceramic Connected to grzejnik ścienny przeznaczony do użytku wewnątrz pomieszczeń. Wyposażony jest w ceramiczny element grzejny i regulowany cyfrowy termostat. Moc grzewcza wynosi 2000 W…",
+      "image_url": "https://static.pepper.pl/threads/raw/PWS0C/1415538_1/re/150x150/qt/55/1415538_1.jpg",
+      "price": "155,06zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cecotec+ReadyWarm+2000+Max+Box",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-15 02:29",
+          "price": "155,06zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/spodnie-damskie-esmara-scuba-wide-leg-premium-kolory-bezowy-brazowy-czarny-xs-3234-s3638-m4042-l4446-1415537",
+      "title": "Spodnie damskie: ESMARA Scuba wide leg premium - Kolory: Beżowy, brązowy, czarny - XS (32/34) S(36/38) M(40/42) L(44/46)",
+      "link": "https://www.pepper.pl/promocje/spodnie-damskie-esmara-scuba-wide-leg-premium-kolory-bezowy-brazowy-czarny-xs-3234-s3638-m4042-l4446-1415537?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=spodnie-damskie-esmara-scuba-wide-leg-premium-kolory-bezowy-brazowy-czarny-xs-3234-s3638-m4042-l4446-1415537",
+      "published": "Tue, 15 Dec 2026 01:52:55 +0100",
+      "summary": "34,99zł - Lidl SPODNIE PREMIUM WIDE LEG marki ESMARA – elegancki styl i doskonały komfort noszenia Wyjątkowo miękkie i przyjemne w dotyku Szerokie nogawki i wysoki stan Z elastycznym pasem i wpuszczanymi kieszeniami Dostępne w kolorach: cz…",
+      "image_url": "https://static.pepper.pl/threads/raw/WsMMA/1415537_1/re/150x150/qt/55/1415537_1.jpg",
+      "price": "34,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Lidl",
+      "category": "Moda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Spodnie+damskie+ESMARA+Scuba+wide",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-15 02:29",
+          "price": "34,99zł",
+          "note": "Lidl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/materac-dmuchany-sea-to-summit-ultralight-xr-insulated-415g-r36-1415535",
+      "title": "Materac dmuchany Sea to Summit Ultralight XR Insulated (415g, R3.6)",
+      "link": "https://www.pepper.pl/promocje/materac-dmuchany-sea-to-summit-ultralight-xr-insulated-415g-r36-1415535?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=materac-dmuchany-sea-to-summit-ultralight-xr-insulated-415g-r36-1415535",
+      "published": "Tue, 15 Dec 2026 01:42:39 +0100",
+      "summary": "564,99zł - 8a Rozmiar regular we wstawce, z 8a. Rozmiar large (561.99zł): https://outdoorzy.pl/sea-to-summit-materac-ultralight-xr-insulated-mat-large-arrowwood Współczynnik izolacji: R3.6 Waga materaca: 415g (R), 530g (L) Waga łączna: 464…",
+      "image_url": "https://static.pepper.pl/threads/raw/3F6iT/1415535_1/re/150x150/qt/55/1415535_1.jpg",
+      "price": "564,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "8a",
+      "category": "Sport i turystyka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Materac+dmuchany+Sea+to+Summit",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-15 02:29",
+          "price": "564,99zł",
+          "note": "8a"
         }
       ]
     },
@@ -5548,300 +5780,6 @@
           "date": "2026-12-15 00:37",
           "price": "1 447,69zł",
           "note": "AliExpress"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/mysz-przewodowa-gamingowa-czarna-rgb-glorious-o3-54g-30000dpi-750ips-1000hz-1415515",
-      "title": "Mysz Przewodowa Gamingowa Czarna RGB Glorious O3, 54g, 30000dpi, 750IPS, 1000Hz",
-      "link": "https://www.pepper.pl/promocje/mysz-przewodowa-gamingowa-czarna-rgb-glorious-o3-54g-30000dpi-750ips-1000hz-1415515?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mysz-przewodowa-gamingowa-czarna-rgb-glorious-o3-54g-30000dpi-750ips-1000hz-1415515",
-      "published": "Tue, 15 Dec 2026 00:22:39 +0100",
-      "summary": "116,99zł - Allegro Taniej mysz, w innych sklepach od 169 zł. Średnia cena w granicach 200zł. Jest to druga, kolejna zniżka ceny w tym sklepie Glorious na allegro. Jedna z najlżejszych myszek z pełną obudową, zapewniająca niesamowitą zwinno…",
-      "image_url": "https://static.pepper.pl/threads/raw/Q06Kk/1415515_1/re/150x150/qt/55/1415515_1.jpg",
-      "price": "116,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Mysz+Przewodowa+Gamingowa+Czarna+RGB",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-15 00:37",
-          "price": "116,99zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/tp-link-deco-x50-outdoor-wi-fi-6-mesh-wlan-ax3000-router-dwupasmowy-1415511",
-      "title": "TP-Link Deco X50-Outdoor Wi-Fi 6 Mesh WLAN, AX3000 router dwupasmowy",
-      "link": "https://www.pepper.pl/promocje/tp-link-deco-x50-outdoor-wi-fi-6-mesh-wlan-ax3000-router-dwupasmowy-1415511?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tp-link-deco-x50-outdoor-wi-fi-6-mesh-wlan-ax3000-router-dwupasmowy-1415511",
-      "published": "Tue, 15 Dec 2026 00:08:21 +0100",
-      "summary": "408,45zł - Amazon.pl Znany i lubiany router X50 Deco od TP-Link w wersji outdoor w aktualnie najlepszej cenie na amazon.de z darmową dostawą do paczkomatu. Router TP-Link Deco X50-Outdoor to zaawansowane urządzenie sieciowe, które można na…",
-      "image_url": "https://static.pepper.pl/threads/raw/LgYaV/1415511_1/re/150x150/qt/55/1415511_1.jpg",
-      "price": "408,45zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-TP-Link+Deco+X50-Outdoor+Wi-Fi+Mesh",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-15 00:37",
-          "price": "408,45zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-zszywacz-elektryczny-pet-25-e5-1415510",
-      "title": "PARKSIDE Zszywacz elektryczny PET 25 E5",
-      "link": "https://www.pepper.pl/promocje/parkside-zszywacz-elektryczny-pet-25-e5-1415510?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parkside-zszywacz-elektryczny-pet-25-e5-1415510",
-      "published": "Tue, 15 Dec 2026 00:07:19 +0100",
-      "summary": "109zł - Lidl PARKSIDE® Zszywacz elektryczny PET 25 E5",
-      "image_url": "https://static.pepper.pl/threads/raw/xg2Av/1415510_1/re/150x150/qt/55/1415510_1.jpg",
-      "price": "109zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Zszywacz+elektryczny+PET+25",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-15 00:37",
-          "price": "109zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/panasonic-eneloop-pro-aa-4-sztuki-1415509",
-      "title": "Panasonic eneloop pro AAA 4 sztuki",
-      "link": "https://www.pepper.pl/promocje/panasonic-eneloop-pro-aa-4-sztuki-1415509?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=panasonic-eneloop-pro-aa-4-sztuki-1415509",
-      "published": "Tue, 15 Dec 2026 00:05:19 +0100",
-      "summary": "56,99zł - Amazon.pl Darmowa dostawa z Amazon Prime. • NOWOŚĆ: teraz dostępne w ekologicznym opakowaniu • Akumulatory eneloop pro są wstępnie naładowane energią słoneczną i gotowe do użycia od razu po zakupie. Są odpowiednie do urządzeń o ś…",
-      "image_url": "https://static.pepper.pl/threads/raw/MRkkh/1415509_1/re/150x150/qt/55/1415509_1.jpg",
-      "price": "56,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Panasonic+eneloop+pro+AAA+sztuki",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-15 00:37",
-          "price": "56,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/metallica-sm-winyl-3lp-amazon-oraz-swiat-ksiazki-1415508",
-      "title": "Metallica - S&M (winyl 3LP) Amazon oraz Świat Książki",
-      "link": "https://www.pepper.pl/promocje/metallica-sm-winyl-3lp-amazon-oraz-swiat-ksiazki-1415508?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=metallica-sm-winyl-3lp-amazon-oraz-swiat-ksiazki-1415508",
-      "published": "Tue, 15 Dec 2026 00:03:47 +0100",
-      "summary": "161,99zł - Amazon.pl W końcu mogę napisać we własnej okazji, gdzie i kiedy się skończyli... ... Albo lepiej nie. W końcu uważam, że połączenie gitar elektrycznych z orkiestrą symfoniczną to połączenie idealne, a ten koncert nagrano wiele l…",
-      "image_url": "https://static.pepper.pl/threads/raw/o1t75/1415508_1/re/150x150/qt/55/1415508_1.jpg",
-      "price": "161,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Kultura i rozrywka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Metallica+oraz+%C5%9Awiat+Ksi%C4%85%C5%BCki",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-15 00:37",
-          "price": "161,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/kod-na-sweet-tv-do-odebrania-w-kalendarzu-adwentowy-fonia-1415507",
-      "title": "Kod na Sweet tv do odebrania w kalendarzu adwentowy fonia",
-      "link": "https://www.pepper.pl/promocje/kod-na-sweet-tv-do-odebrania-w-kalendarzu-adwentowy-fonia-1415507?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kod-na-sweet-tv-do-odebrania-w-kalendarzu-adwentowy-fonia-1415507",
-      "published": "Tue, 15 Dec 2026 00:03:42 +0100",
-      "summary": "Kod do sweet.tv do odebrania w kalendarzu adwentowy fonia",
-      "image_url": "https://static.pepper.pl/threads/raw/VBxku/1415507_1/re/150x150/qt/55/1415507_1.jpg",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kod+na+Sweet+tv+do",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-zestaw-dlut-plaskich-6-elementow-1415506",
-      "title": "PARKSIDE Zestaw dłut płaskich, 6 elementów",
-      "link": "https://www.pepper.pl/promocje/parkside-zestaw-dlut-plaskich-6-elementow-1415506?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parkside-zestaw-dlut-plaskich-6-elementow-1415506",
-      "published": "Tue, 15 Dec 2026 00:03:34 +0100",
-      "summary": "43zł - Lidl • Zestaw dłut płaskich • 6 elementów PARKSIDE® Zestaw dłut płaskich, 6 elementów",
-      "image_url": "https://static.pepper.pl/threads/raw/MUf0M/1415506_1/re/150x150/qt/55/1415506_1.jpg",
-      "price": "43zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Zestaw+d%C5%82ut+p%C5%82askich+element%C3%B3w",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-15 00:37",
-          "price": "43zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/eneloop-pro-bk-3hcde4be-akumulatory-czarny-4-szt-1415505",
-      "title": "Eneloop Pro BK-3HCDE/4BE Akumulatory, AA Czarny, 4 Szt.",
-      "link": "https://www.pepper.pl/promocje/eneloop-pro-bk-3hcde4be-akumulatory-czarny-4-szt-1415505?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=eneloop-pro-bk-3hcde4be-akumulatory-czarny-4-szt-1415505",
-      "published": "Tue, 15 Dec 2026 00:03:33 +0100",
-      "summary": "56,99zł - Amazon.pl Darmowa dostawa z Amazon Prime. • W ekologicznym opakowaniu • Wyjątkowo niski stopień samorozładowania • Zabezpieczone przed wyciekaniem Eneloop Pro BK-3HCDE/4BE to akumulatory AA dostępne na Amazon za 56,99, które wyró…",
-      "image_url": "https://static.pepper.pl/threads/raw/xeanJ/1415505_1/re/150x150/qt/55/1415505_1.jpg",
-      "price": "56,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Eneloop+Pro+BK-3HCDE+4BE+Akumulatory",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-15 00:37",
-          "price": "56,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-mlot-udarowo-obrotowy-i-kujacy-pbh-1050-d4-1415504",
-      "title": "PARKSIDE Młot udarowo-obrotowy i kujący »PBH 1050 D4«",
-      "link": "https://www.pepper.pl/promocje/parkside-mlot-udarowo-obrotowy-i-kujacy-pbh-1050-d4-1415504?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parkside-mlot-udarowo-obrotowy-i-kujacy-pbh-1050-d4-1415504",
-      "published": "Tue, 15 Dec 2026 00:02:28 +0100",
-      "summary": "174zł - Lidl • Moc 1050 W • Energia udaru 3 J • Uchwyt SDS-Plus • Przedni uchwyt obracany w zakresie 360° • Walizka do przechowywania • Dołączone akcesoria",
-      "image_url": "https://static.pepper.pl/threads/raw/ic6yb/1415504_1/re/150x150/qt/55/1415504_1.jpg",
-      "price": "174zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+M%C5%82ot+udarowo-obrotowy+kuj%C4%85cy+PBH",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-15 00:37",
-          "price": "174zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/rower-szosowy-trek-domane-sl-6-gen-4-105-di2-kola-bontrager-aeolus-elite-35-carbon-wszystkie-rozmiary-1415501",
-      "title": "Rower Szosowy Trek Domane SL 6 Gen 4 (105 Di2 + Koła Bontrager Aeolus Elite 35 Carbon) - wszystkie rozmiary",
-      "link": "https://www.pepper.pl/promocje/rower-szosowy-trek-domane-sl-6-gen-4-105-di2-kola-bontrager-aeolus-elite-35-carbon-wszystkie-rozmiary-1415501?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=rower-szosowy-trek-domane-sl-6-gen-4-105-di2-kola-bontrager-aeolus-elite-35-carbon-wszystkie-rozmiary-1415501",
-      "published": "Mon, 14 Dec 2026 23:55:49 +0100",
-      "summary": "10 489zł - Mount7 Expert tym razem z szosą-legendą. Wygodny sprzęt niczym legendarne Citroeny na hydropneumatyce. Maszyna kompletna i prestiżowa niczym dwie dekady temu, wyciągniecie Motoroli E398 z kieszeni, wysiadając z Opla Calibry z lo…",
-      "image_url": "https://static.pepper.pl/threads/raw/EdDb9/1415501_1/re/150x150/qt/55/1415501_1.jpg",
-      "price": "10 489zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Mount7",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Rower+Szosowy+Trek+Domane+SL",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-14 23:04",
-          "price": "10 489zł",
-          "note": "Mount7"
         }
       ]
     },
@@ -7514,12 +7452,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000582414",
-      "title": "PRIME3",
-      "link": "https://home.biedronka.pl/prime3-robot-planetarny-prime3-ssm61-2000-w-5-l-3-koncowki-000000000000582414.html",
+      "deal_id": "biedronka-home:000000000000752277",
+      "title": "BLOW",
+      "link": "https://home.biedronka.pl/blow-myjka-parowa-blow-pure-steam-1050-w-32-bara-000000000000752277.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw10e1c058/images/hi-res/582414_8.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw89096fbe/images/hi-res/752277_94.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7530,7 +7468,31 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PRIME3",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-BLOW",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000676597",
+      "title": "HOFFEN EXPERT",
+      "link": "https://home.biedronka.pl/hoffen-expert-robot-planetarny-hoffen-expert-1500-w-2-misy-4-l-i-5-l-czarny-000000000000676597.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwad4e6773/images/hi-res/676597_8.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN+EXPERT",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7562,12 +7524,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000818130",
-      "title": "HUSLOG",
-      "link": "https://home.biedronka.pl/huslog-robot-planetarny-3-w-1-huslog-mixmaster-1300-w-5-l-z-blenderem-i-maszynka-do-miesa-czarny-000000000000818130.html",
+      "deal_id": "biedronka-home:000000000000582414",
+      "title": "PRIME3",
+      "link": "https://home.biedronka.pl/prime3-robot-planetarny-prime3-ssm61-2000-w-5-l-3-koncowki-000000000000582414.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw36a83724/images/hi-res/818130_7.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw10e1c058/images/hi-res/582414_8.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7578,7 +7540,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HUSLOG",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PRIME3",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7610,12 +7572,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000604210",
-      "title": "DJI",
-      "link": "https://home.biedronka.pl/dji-robot-sprzatajacy-dji-romo-p-z-funkcja-mopowania-i-samoczyszczenia-25-kpa-bialy-000000000000604210.html",
+      "deal_id": "biedronka-home:000000000000818130",
+      "title": "HUSLOG",
+      "link": "https://home.biedronka.pl/huslog-robot-planetarny-3-w-1-huslog-mixmaster-1300-w-5-l-z-blenderem-i-maszynka-do-miesa-czarny-000000000000818130.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw49f1608b/images/hi-res/604210_9.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw36a83724/images/hi-res/818130_7.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7626,7 +7588,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-DJI",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HUSLOG",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7658,12 +7620,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000676597",
-      "title": "HOFFEN EXPERT",
-      "link": "https://home.biedronka.pl/hoffen-expert-robot-planetarny-hoffen-expert-1500-w-2-misy-4-l-i-5-l-czarny-000000000000676597.html",
+      "deal_id": "biedronka-home:000000000000604210",
+      "title": "DJI",
+      "link": "https://home.biedronka.pl/dji-robot-sprzatajacy-dji-romo-p-z-funkcja-mopowania-i-samoczyszczenia-25-kpa-bialy-000000000000604210.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwad4e6773/images/hi-res/676597_8.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw49f1608b/images/hi-res/604210_9.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7674,7 +7636,31 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN+EXPERT",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DJI",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000672624",
+      "title": "DREAME",
+      "link": "https://home.biedronka.pl/dreame-robot-sprzatajacy-dreame-l10s-pro-ultra-pureheat-z-funkcja-mopowania-i-samoczyszczenia-bialy-000000000000672624.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwbb841feb/images/hi-res/672624_99995.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7730,12 +7716,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000672624",
-      "title": "DREAME",
-      "link": "https://home.biedronka.pl/dreame-robot-sprzatajacy-dreame-l10s-pro-ultra-pureheat-z-funkcja-mopowania-i-samoczyszczenia-bialy-000000000000672624.html",
+      "deal_id": "biedronka-home:000000000000671047",
+      "title": "HOFFEN EXPERT",
+      "link": "https://home.biedronka.pl/hoffen-expert-frytkownica-dwukomorowa-hoffen-expert-ho-00091-2800-w-11-l-czarna-000000000000671047.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwbb841feb/images/hi-res/672624_99995.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw9cfc5ebf/images/hi-res/671047_6MOOD2.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7746,7 +7732,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN+EXPERT",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7778,36 +7764,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000845151",
-      "title": "TEFAL",
-      "link": "https://home.biedronka.pl/tefal-parownica-do-ubran-tefal-steam-xpress-dt7511e0-1500-w-30-g%2fmin-niebieska-000000000000845151.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw4b362675/images/hi-res/845151_9.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-TEFAL",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000681706",
+      "deal_id": "biedronka-home:000000000000708623",
       "title": "DREAME",
-      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-mopujacy-dreame-h14-pro-18-kpa-000000000000681706.html",
+      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-dreame-z30-station-30-kpa-ze-stacja-i-funkcja-samooprozniania-szary-000000000000708623.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwb2be2630/images/hi-res/681706_9994.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwc803e992/images/hi-res/708623_99992.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7819,54 +7781,6 @@
       "deal_score": 0.0,
       "is_leaflet": false,
       "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000671047",
-      "title": "HOFFEN EXPERT",
-      "link": "https://home.biedronka.pl/hoffen-expert-frytkownica-dwukomorowa-hoffen-expert-ho-00091-2800-w-11-l-czarna-000000000000671047.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw9cfc5ebf/images/hi-res/671047_6MOOD2.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN+EXPERT",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000822418",
-      "title": "NAC",
-      "link": "https://home.biedronka.pl/nac-regal-warsztatowy-180-x-90-x-40-cm-nac-czarny-000000000000822418.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw872d413d/images/hi-res/822418_8.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-NAC",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7898,6 +7812,30 @@
     },
     {
       "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000822418",
+      "title": "NAC",
+      "link": "https://home.biedronka.pl/nac-regal-warsztatowy-180-x-90-x-40-cm-nac-czarny-000000000000822418.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw872d413d/images/hi-res/822418_8.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-NAC",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000412359",
       "title": "VILEDA",
       "link": "https://home.biedronka.pl/vileda-mop-parowy-vileda-steam-plus-1550-w-czarny-000000000000412359.html",
@@ -7919,6 +7857,36 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": []
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:235164",
+      "title": "Isana płatki kosmetyczne",
+      "link": "https://www.rossmann.pl/Produkt/Waciki/Isana-platki-kosmetyczne-140-szt,235164,13172",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/235164_360_350_1796159284.webp",
+      "price": "3,69 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Rossmann.pl",
+      "category": "Pielęgnacja i higiena-Artykuły higieniczne-Waciki",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Isana+p%C5%82atki+kosmetyczne",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-08 19:56",
+          "price": "3,69 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
     },
     {
       "source": "Rossmann.pl",
@@ -7976,36 +7944,6 @@
         {
           "date": "2026-12-08 19:56",
           "price": "24,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:136559",
-      "title": "Isana patyczki higieniczne, 100% bawełny, sezonowe",
-      "link": "https://www.rossmann.pl/Produkt/Patyczki-kosmetyczne/Isana-patyczki-higieniczne-100-bawelny-sezonowe-160-szt,136559,13173",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/136559_360_350_1796144228.webp",
-      "price": "3,29 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Rossmann.pl",
-      "category": "Pielęgnacja i higiena-Artykuły higieniczne-Patyczki kosmetyczne",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Isana+patyczki+higieniczne+100+bawe%C5%82ny",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-14 23:04",
-          "price": "3,29 zł",
           "note": "Rossmann.pl"
         }
       ]
