@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 23:24",
+  "updated_at": "2026-12-16 23:56",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -114,6 +114,36 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": []
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/prince-of-persia-the-lost-crown-complete-edition-xbox-1416901",
+      "title": "Prince of Persia: The Lost Crown - Complete Edition - xbox",
+      "link": "https://www.pepper.pl/promocje/prince-of-persia-the-lost-crown-complete-edition-xbox-1416901?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=prince-of-persia-the-lost-crown-complete-edition-xbox-1416901",
+      "published": "Thu, 17 Dec 2026 00:43:48 +0100",
+      "summary": "24,56zł - Xbox -80% - Najniższa cena w historii! (wg gg.deals) Ostatnio miałem kupować po 39, a tu taka niespodzianka - bez kombinowania z kluczami, z oficjalnego sklepu (Islandia). Wydana w 2024 roku platformowa gra akcji typu Metroidvani…",
+      "image_url": "https://static.pepper.pl/threads/raw/yw4GE/1416901_1/re/150x150/qt/55/1416901_1.jpg",
+      "price": "24,56zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Xbox",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 80,
+      "savings_pln": 0.0,
+      "deal_score": 160.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Prince+of+Persia+The+Lost",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 23:56",
+          "price": "24,56zł",
+          "note": "Xbox"
+        }
+      ]
     },
     {
       "source": "Aldi.pl (Oferty)",
@@ -497,6 +527,16 @@
           "date": "2026-12-16 23:24",
           "price": "248,99 zł",
           "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 23:24",
+          "price": "189,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
+          "price": "248,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -792,6 +832,16 @@
           "date": "2026-12-16 23:24",
           "price": "189,99 zł",
           "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
+          "price": "248,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
+          "price": "189,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -1046,6 +1096,46 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100408382",
+      "title": "ESMARA MEN Koszula sztruksowa męska (Czarny, XL (56/58))",
+      "link": "https://www.lidl.pl/p/esmara-men-koszula-sztruksowa-meska/p100408382004",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp7dd6af2d9851455e90eec0665cb973c6.jpg",
+      "price": "30,75 zł",
+      "old_price": "55,90 zł",
+      "lowest_30d": "55,90 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda męska/Koszule/Koszule na co dzień",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 44,
+      "savings_pln": 25.15,
+      "deal_score": 89.26,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+MEN+Koszula+sztruksowa+m%C4%99ska",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "55,90 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "55,90 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-16 05:07",
+          "price": "30,75 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:2076965",
       "title": "Lattafa woda perfumowana dla kobiet",
@@ -1149,16 +1239,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 16:03",
-          "price": "38,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 17:08",
-          "price": "53,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-16 17:08",
           "price": "38,99 zł",
           "note": "Rossmann.pl"
@@ -1245,6 +1325,16 @@
         },
         {
           "date": "2026-12-16 23:24",
+          "price": "53,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 23:24",
+          "price": "38,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
           "price": "53,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1297,6 +1387,51 @@
     },
     {
       "source": "Rossmann.pl",
+      "deal_id": "rossmann:418502",
+      "title": "Sabrina Carpenter woda perfumowana dla kobiet",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sabrina-Carpenter-Sweet-Tooth-woda-perfumowana-dla-kobiet-75-ml,418502,13266",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 119,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/418502_360_350_1785343665.webp",
+      "price": "104,99 zł",
+      "old_price": "179,99 zł",
+      "lowest_30d": "119,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 42,
+      "savings_pln": 75.0,
+      "deal_score": 87.75,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Sabrina+Carpenter+woda+perfumowana+dla",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "179,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "129,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-15 15:59",
+          "price": "119,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
+          "price": "104,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
       "deal_id": "rossmann:2140450",
       "title": "Tom Tailor woda perfumowana dla kobiet",
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Tom-Tailor-Perfectly-Me-woda-perfumowana-dla-kobiet-30-ml,2140450,13266",
@@ -1319,16 +1454,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 17:08",
-          "price": "53,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 17:08",
-          "price": "38,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-16 17:57",
           "price": "53,99 zł",
           "note": "Rossmann.pl"
@@ -1415,6 +1540,16 @@
         },
         {
           "date": "2026-12-16 23:24",
+          "price": "38,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
+          "price": "53,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
           "price": "38,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1447,41 +1582,6 @@
           "date": "2026-12-13 23:49",
           "price": "25,99 zł",
           "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100412420",
-      "title": "LIVARNO® Choinka LED, 210 cm",
-      "link": "https://www.lidl.pl/p/livarno-choinka-led-210-cm/p100412420",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp74d3aecc3fa044f48c1db20d4ce2f0cc.png",
-      "price": "99 zł",
-      "old_price": "169 zł",
-      "lowest_30d": "169 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Urządzanie/Dekoracje/Sztuczna choinka",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 41,
-      "savings_pln": 70.0,
-      "deal_score": 85.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LIVARNO+Choinka+LED+210+cm",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "30 dni przed obniżką",
-          "price": "169 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-16 23:24",
-          "price": "99 zł",
-          "note": "Lidl.pl"
         }
       ]
     },
@@ -2086,51 +2186,6 @@
       ]
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2143847",
-      "title": "Bielenda zestaw dla kobiet, serum do twarzy 30ml + pianka-mus do mycia twarzy 130g + kapcie",
-      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Bielenda-Cherry-Plump-zestaw-dla-kobiet-serum-do-twarzy-30ml-pianka-mus-do-mycia-twarzy-130g-ka,2143847,20441",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 49,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2143847_360_350_1797167709.webp",
-      "price": "39,99 zł",
-      "old_price": "59,99 zł",
-      "lowest_30d": "49,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Pielęgnacja i higiena-Twarz-Zestawy kosmetyków",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 33,
-      "savings_pln": 20.0,
-      "deal_score": 67.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Bielenda+zestaw+dla+kobiet+serum",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "59,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "59,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-12 22:52",
-          "price": "49,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 23:24",
-          "price": "39,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/chude-mieso-mielone-z-szynki-wieprzowej-77560001.html",
       "title": "Aldi: Chude mięso mielone z szynki wieprzowej",
@@ -2253,6 +2308,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "109 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "109 zł",
@@ -3443,16 +3503,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 16:03",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 17:08",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-16 17:08",
           "price": "30 zł",
           "note": "Pepco.pl"
@@ -3539,6 +3589,16 @@
         },
         {
           "date": "2026-12-16 23:24",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 23:24",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
           "price": "35 zł",
           "note": "Pepco.pl"
         }
@@ -3568,16 +3628,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 17:08",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 17:08",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-16 17:57",
           "price": "35 zł",
           "note": "Pepco.pl"
@@ -3664,6 +3714,16 @@
         },
         {
           "date": "2026-12-16 23:24",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
           "price": "30 zł",
           "note": "Pepco.pl"
         }
@@ -4023,16 +4083,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 16:03",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 17:08",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-16 17:08",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -4119,6 +4169,16 @@
         },
         {
           "date": "2026-12-16 23:24",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 23:24",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -4148,16 +4208,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 17:08",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 17:08",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-16 17:57",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4244,6 +4294,16 @@
         },
         {
           "date": "2026-12-16 23:24",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4423,16 +4483,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 16:03",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 17:08",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-16 17:08",
           "price": "40 zł",
           "note": "Pepco.pl"
@@ -4519,6 +4569,16 @@
         },
         {
           "date": "2026-12-16 23:24",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 23:24",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
           "price": "25 zł",
           "note": "Pepco.pl"
         }
@@ -4548,16 +4608,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 17:08",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 17:08",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-16 17:57",
           "price": "25 zł",
           "note": "Pepco.pl"
@@ -4644,6 +4694,16 @@
         },
         {
           "date": "2026-12-16 23:24",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
           "price": "40 zł",
           "note": "Pepco.pl"
         }
@@ -4706,6 +4766,180 @@
           "date": "2026-12-15 15:59",
           "price": "35 zł",
           "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/bueno-naroznik-z-regulowanymi-zaglowkami-szary-uniwersalny-agata-meble-1416900",
+      "title": "BUENO - Narożnik z regulowanymi zagłówkami szary, uniwersalny - AGATA MEBLE",
+      "link": "https://www.pepper.pl/promocje/bueno-naroznik-z-regulowanymi-zaglowkami-szary-uniwersalny-agata-meble-1416900?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bueno-naroznik-z-regulowanymi-zaglowkami-szary-uniwersalny-agata-meble-1416900",
+      "published": "Thu, 17 Dec 2026 00:41:47 +0100",
+      "summary": "1 999zł - Agata Meble Cena 1999 zł wynika z tego że obowiązuje obecnie promocja \"50 zł rabatu za każde wydane 500 zł\" Po dodaniu do koszyka na stronie agatameble.pl cena sama spada do 1999 zł. Dostępne dwie różne wersje kolorystyczne śliwk…",
+      "image_url": "https://static.pepper.pl/threads/raw/LVdFU/1416900_1/re/150x150/qt/55/1416900_1.jpg",
+      "price": "1 999zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Agata Meble",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 50.0,
+      "deal_score": 2.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-BUENO+Naro%C5%BCnik+regulowanymi+zag%C5%82%C3%B3wkami+szary",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 23:56",
+          "price": "1 999zł",
+          "note": "Agata Meble"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/dowolna-przesylka-z-allegro-one-box-do-allegro-one-box-dowolny-rozmiar-sm-lub-l-kazdy-za-1zl-dziala-bez-aktywnej-uslugi-smart-1416903",
+      "title": "Dowolna przesyłka z Allegro One Box do Allegro One Box - dowolny rozmiar ( S,M lub L) - każdy za 1zł / działa bez aktywnej usługi SMART!",
+      "link": "https://www.pepper.pl/promocje/dowolna-przesylka-z-allegro-one-box-do-allegro-one-box-dowolny-rozmiar-sm-lub-l-kazdy-za-1zl-dziala-bez-aktywnej-uslugi-smart-1416903?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=dowolna-przesylka-z-allegro-one-box-do-allegro-one-box-dowolny-rozmiar-sm-lub-l-kazdy-za-1zl-dziala-bez-aktywnej-uslugi-smart-1416903",
+      "published": "Thu, 17 Dec 2026 00:48:01 +0100",
+      "summary": "1zł - Allegro Nadawca musi posiadać konto na allegro z aktywną lub bez usługą SMART! a odbiorca tylko aktywny numer telefonu!. Kod nadania od zakupu jest ważny przez 14 dni -> promocja trwa od 17.12.2026 do ( na ten moment brak regulaminu,…",
+      "image_url": "https://static.pepper.pl/threads/raw/eMkfR/1416903_1/re/150x150/qt/55/1416903_1.jpg",
+      "price": "1zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Usługi i subskrypcje",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dowolna+przesy%C5%82ka+Allegro+One+Box",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 23:56",
+          "price": "1zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/murdoku-80-zabojczych-lamiglowek-ksiazka-gra-logiczna-1416899",
+      "title": "Murdoku. 80 zabójczych łamigłówek - książka, gra logiczna",
+      "link": "https://www.pepper.pl/promocje/murdoku-80-zabojczych-lamiglowek-ksiazka-gra-logiczna-1416899?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=murdoku-80-zabojczych-lamiglowek-ksiazka-gra-logiczna-1416899",
+      "published": "Thu, 17 Dec 2026 00:31:10 +0100",
+      "summary": "22,89zł - InPost „Murdoku. 80 zabójczych łamigłówek” to propozycja dla każdego, kto ceni intelektualne wyzwania i marzy o wcieleniu się w rolę detektywa. To unikalne połączenie prostoty zagadek typu sudoku z głębią klasycznych zadań logicz…",
+      "image_url": "https://static.pepper.pl/threads/raw/espxe/1416899_1/re/150x150/qt/55/1416899_1.jpg",
+      "price": "22,89zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "InPost",
+      "category": "Kultura i rozrywka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Murdoku+80+zab%C3%B3jczych+%C5%82amig%C5%82%C3%B3wek+ksi%C4%85%C5%BCka",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 23:56",
+          "price": "22,89zł",
+          "note": "InPost"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/tankuj-taniej-na-bp-rabat-35grl-na-pb95-i-on-1416898",
+      "title": "Tankuj taniej na BP! Rabat 35gr/l na PB95 i ON",
+      "link": "https://www.pepper.pl/promocje/tankuj-taniej-na-bp-rabat-35grl-na-pb95-i-on-1416898?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tankuj-taniej-na-bp-rabat-35grl-na-pb95-i-on-1416898",
+      "published": "Thu, 17 Dec 2026 00:30:38 +0100",
+      "summary": "BP Z aplikacją BPme tankuj taniej paliwa podstawowe aż o 35 groszy za litr benzynę bezołowiową 95 lub olej napędowy. promocja obejmuje 3 tankowania, każde do 50 litrów, jedno tankowanie w tygodniu aktywuj kupony w aplikacji BPme i korzysta…",
+      "image_url": "https://static.pepper.pl/threads/raw/HS5hJ/1416898_1/re/150x150/qt/55/1416898_1.jpg",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "BP",
+      "category": "Motoryzacja",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Tankuj+na+BP+35gr+na",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/sztuczna-choinka-210cm-1099-galazek-dostawa-na-jutro-1416895",
+      "title": "Sztuczna choinka 210cm, 1099 gałązek DOSTAWA NA JUTRO",
+      "link": "https://www.pepper.pl/promocje/sztuczna-choinka-210cm-1099-galazek-dostawa-na-jutro-1416895?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sztuczna-choinka-210cm-1099-galazek-dostawa-na-jutro-1416895",
+      "published": "Thu, 17 Dec 2026 00:25:13 +0100",
+      "summary": "132,99zł - Amazon.pl Fajna cena na ostatnią chwilę, dostawa na jutro. Na Amazonie za 132,99 zł można nabyć sztuczną choinkę o wysokości 210 cm, która wyróżnia się 1099 starannie wykonanymi gałęziami . Te gałęzie, wykonane z wysokiej jakośc…",
+      "image_url": "https://static.pepper.pl/threads/raw/oPBVD/1416895_1/re/150x150/qt/55/1416895_1.jpg",
+      "price": "132,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Sztuczna+choinka+210cm+1099+ga%C5%82%C4%85zek",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 23:56",
+          "price": "132,99zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/ladowarka-usb-c-130-w-3-porty-szybkiej-ladowarki-gan-1416893",
+      "title": "Ładowarka USB C 130 W, 3 porty szybkiej ładowarki GaN",
+      "link": "https://www.pepper.pl/promocje/ladowarka-usb-c-130-w-3-porty-szybkiej-ladowarki-gan-1416893?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ladowarka-usb-c-130-w-3-porty-szybkiej-ladowarki-gan-1416893",
+      "published": "Thu, 17 Dec 2026 00:23:46 +0100",
+      "summary": "97,03zł - Amazon.pl Ładowarka USB C 130 W, 3 porty szybkiej ładowarki GaN IV, kompaktowe wieloportowe gniazdo sieciowe USB C 130 W PD/PPS/QC. W ramach Prime wysyłka 0zł Szybkie ładowanie PD o maksymalnej mocy 130 W; Niezbędny podczas podró…",
+      "image_url": "https://static.pepper.pl/threads/raw/56RF1/1416893_1/re/150x150/qt/55/1416893_1.jpg",
+      "price": "97,03zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-%C5%81adowarka+USB+130+porty+szybkiej",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 23:56",
+          "price": "97,03zł",
+          "note": "Amazon.pl"
         }
       ]
     },
@@ -5299,216 +5533,6 @@
         {
           "date": "2026-12-16 22:56",
           "price": "8,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/ramka-na-zdjecia-cyfrowa-czarna-memo-101-cali-wifi-z-aplikacja-frameo-32-gb-1416869",
-      "title": "Ramka na zdjęcia cyfrowa czarna Memo 10,1 cali WiFi z aplikacją Frameo 32 GB",
-      "link": "https://www.pepper.pl/promocje/ramka-na-zdjecia-cyfrowa-czarna-memo-101-cali-wifi-z-aplikacja-frameo-32-gb-1416869?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ramka-na-zdjecia-cyfrowa-czarna-memo-101-cali-wifi-z-aplikacja-frameo-32-gb-1416869",
-      "published": "Wed, 16 Dec 2026 23:13:56 +0100",
-      "summary": "215,99zł Ramka cyfrowa 10,1\" z aplikacją Frameo 32 GB z ekranem IPS wyświetla zdjęcia w naturalnych kolorach i szerokimi kątami widzenia. Pamięć 32 GB, Wi-Fi i aplikacja Frameo umożliwiają łatwe przesyłanie fotografii z telefonu bez kabli.…",
-      "image_url": "https://static.pepper.pl/threads/raw/KlPVE/1416869_1/re/150x150/qt/55/1416869_1.jpg",
-      "price": "215,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ramka+na+zdj%C4%99cia+cyfrowa+czarna",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 22:56",
-          "price": "215,99zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/zestaw-z-multikompresorem-akumulatorowym-18-v-20-ah-1416868",
-      "title": "Zestaw z multikompresorem akumulatorowym 18 V 2,0 Ah",
-      "link": "https://www.pepper.pl/promocje/zestaw-z-multikompresorem-akumulatorowym-18-v-20-ah-1416868?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zestaw-z-multikompresorem-akumulatorowym-18-v-20-ah-1416868",
-      "published": "Wed, 16 Dec 2026 23:12:38 +0100",
-      "summary": "199zł - Jula • Multikompresor CP-18V HOME 330 • Służy do nadmuchiwania przedmiotów i spuszczania z nich powietrza • Łatwy w transporcie • W zestawie akumulator, ładowarka i akcesoria",
-      "image_url": "https://static.pepper.pl/threads/raw/mHZMW/1416868_1/re/150x150/qt/55/1416868_1.jpg",
-      "price": "199zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Jula",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestaw+multikompresorem+akumulatorowym+18+Ah",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 22:56",
-          "price": "199zł",
-          "note": "Jula"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/smieszny-gadzet-krzyczacy-kurczak-dlugopis-piszczacy-na-prezent-1416867",
-      "title": "Śmieszny gadżet krzyczący kurczak długopis piszczący na prezent",
-      "link": "https://www.pepper.pl/promocje/smieszny-gadzet-krzyczacy-kurczak-dlugopis-piszczacy-na-prezent-1416867?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=smieszny-gadzet-krzyczacy-kurczak-dlugopis-piszczacy-na-prezent-1416867",
-      "published": "Wed, 16 Dec 2026 23:11:35 +0100",
-      "summary": "9,72zł - Allegro Kojarzycie te śmieszne filmiki z psem gryzącym piszczącego kurczaka albo granie melodii za pomocą wielu takich kurczaków? Teraz możesz mieć jednego wyłącznie dla siebie! ;) To nie jest zwykły długopis, lecz prawdziwa biuro…",
-      "image_url": "https://static.pepper.pl/threads/raw/tdfwy/1416867_1/re/150x150/qt/55/1416867_1.jpg",
-      "price": "9,72zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-%C5%9Amieszny+gad%C5%BCet+krzycz%C4%85cy+kurczak+d%C5%82ugopis",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 22:56",
-          "price": "9,72zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/rainbow-high-hair-studio-refresh-amaya-lalka-modowa-1416866",
-      "title": "Rainbow High, Hair Studio Refresh, Amaya, lalka modowa",
-      "link": "https://www.pepper.pl/promocje/rainbow-high-hair-studio-refresh-amaya-lalka-modowa-1416866?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=rainbow-high-hair-studio-refresh-amaya-lalka-modowa-1416866",
-      "published": "Wed, 16 Dec 2026 23:10:46 +0100",
-      "summary": "149,99zł - Smyk Rainbow High Hair Studio Refresh to wyjątkowy zestaw, który pozwala odkrywać świat kreatywnej stylizacji włosów zarówno lalek, jak i dzieci. Dzięki połączeniu kolorów, modnych dodatków i akcesoriów do stylizacji można tworz…",
-      "image_url": "https://static.pepper.pl/threads/raw/0CxCB/1416866_1/re/150x150/qt/55/1416866_1.jpg",
-      "price": "149,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Smyk",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Rainbow+High+Hair+Studio+Refresh",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 22:56",
-          "price": "149,99zł",
-          "note": "Smyk"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/zbiorcza-na-oliwy-z-oliwek-np-oliwa-z-oliwek-extra-virgin-grecka-5l-swieza-naturalna-nagradzana-physis-34-zl1-litr-1416865",
-      "title": "Zbiorcza na oliwy z oliwek np. Oliwa z oliwek extra virgin grecka 5l świeża naturalna nagradzana Physis 34 zł/1 litr",
-      "link": "https://www.pepper.pl/promocje/zbiorcza-na-oliwy-z-oliwek-np-oliwa-z-oliwek-extra-virgin-grecka-5l-swieza-naturalna-nagradzana-physis-34-zl1-litr-1416865?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zbiorcza-na-oliwy-z-oliwek-np-oliwa-z-oliwek-extra-virgin-grecka-5l-swieza-naturalna-nagradzana-physis-34-zl1-litr-1416865",
-      "published": "Wed, 16 Dec 2026 23:09:12 +0100",
-      "summary": "169,99zł - Allegro https://allegro.pl/oferta/monini-oliwa-z-oliwek-extra-vergine-classico-1l-18763669389 https://allegro.pl/oferta/oliwa-z-oliwek-extra-virgin-costa-d-oro-l-extra-3l-wloska-tloczona-na-zimno-19093504625 https://allegro.pl/o…",
-      "image_url": "https://static.pepper.pl/threads/raw/HX4yA/1416865_1/re/150x150/qt/55/1416865_1.jpg",
-      "price": "169,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zbiorcza+na+oliwy+oliwek+np",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 22:56",
-          "price": "169,99zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/dickie-toys-203747015-city-autobus-przegubowy-zabawkowy-volvo-7900e-dl40-cm-dostawa-0zl-z-prime-1416864",
-      "title": "Dickie Toys 203747015 CITY autobus przegubowy zabawkowy Volvo 7900E, dł.40 cm, dostawa 0zł z Prime",
-      "link": "https://www.pepper.pl/promocje/dickie-toys-203747015-city-autobus-przegubowy-zabawkowy-volvo-7900e-dl40-cm-dostawa-0zl-z-prime-1416864?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=dickie-toys-203747015-city-autobus-przegubowy-zabawkowy-volvo-7900e-dl40-cm-dostawa-0zl-z-prime-1416864",
-      "published": "Wed, 16 Dec 2026 23:07:42 +0100",
-      "summary": "40,99zł - Amazon.pl Autobus miejski (czerwony) z przegubem zginanym, wolnym biegiem i otwieranymi drzwiami, sterowany. Sterowanie kierownicą: ten sterowany autobus z pokrętłem na dachu sprawia, że mali kierowcy autobusu stają się prawdziwy…",
-      "image_url": "https://static.pepper.pl/threads/raw/XmAO5/1416864_1/re/150x150/qt/55/1416864_1.jpg",
-      "price": "40,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dickie+Toys+203747015+CITY+autobus",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 22:56",
-          "price": "40,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/worx-wg385e-nitro-akumulatorowa-pilarka-lancuchowa-40v-2-x-20v-1416863",
-      "title": "WORX WG385E Nitro Akumulatorowa Pilarka Łańcuchowa 40V (2 x 20V)",
-      "link": "https://www.pepper.pl/promocje/worx-wg385e-nitro-akumulatorowa-pilarka-lancuchowa-40v-2-x-20v-1416863?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=worx-wg385e-nitro-akumulatorowa-pilarka-lancuchowa-40v-2-x-20v-1416863",
-      "published": "Wed, 16 Dec 2026 23:07:01 +0100",
-      "summary": "748zł - Amazon.pl Wysyła i sprzedaje Amazon. WYSOKOEFEKTYWNY SILNIK BEZSZCZOTKOWY: Bezszczotkowa technologia silnika zapewnia 50% dłuższy czas pracy, 25% większą moc i 10-krotnie dłuższą żywotność, dzięki czemu piła łańcuchowa oferuje dosk…",
-      "image_url": "https://static.pepper.pl/threads/raw/HO8nV/1416863_1/re/150x150/qt/55/1416863_1.jpg",
-      "price": "748zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-WORX+WG385E+Nitro+Akumulatorowa+Pilarka",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 22:56",
-          "price": "748zł",
           "note": "Amazon.pl"
         }
       ]
