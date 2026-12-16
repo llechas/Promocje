@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 00:10",
+  "updated_at": "2026-12-16 01:38",
   "deals": [
     {
       "source": "Pepper.pl",
@@ -92,6 +92,46 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/barbie-wymarzony-kamper--lalka-barbie-fashionistas-gratis-zestaw-promocyjny-i8467440",
+      "title": "Barbie, Wymarzony Kamper + lalka Barbie Fashionistas GRATIS, zestaw promocyjny",
+      "link": "https://www.smyk.com/pl/pl/p/barbie-wymarzony-kamper--lalka-barbie-fashionistas-gratis-zestaw-promocyjny-i8467440",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 449 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/barbie-wymarzony-kamper--lalka-barbie-fashionistas-gratis-zestaw-promocyjny-8467440.jpg",
+      "price": "319 zł",
+      "old_price": "449 zł",
+      "lowest_30d": "449 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 100,
+      "savings_pln": 130.0,
+      "deal_score": 206.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Barbie+Wymarzony+Kamper+lalka+Barbie",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "449 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "449 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "319 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "Pepper.pl",
       "deal_id": "https://www.pepper.pl/promocje/ddaktyle-medjoul-opakowanie-180g-deluxe-1-1-gratis-z-kuponem-w-at-lid-1416217",
       "title": "Daktyle Medjoul, opakowanie 180g Deluxe, 1 + 1 gratis z kuponem w @lidl",
@@ -122,28 +162,44 @@
       ]
     },
     {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/courier-of-the-dead-za-darmo-na-pc-wersja-cyfrowa-epic-games-1416205",
-      "title": "Courier of the Dead za darmo na PC (Wersja cyfrowa - Epic Games)",
-      "link": "https://www.pepper.pl/promocje/courier-of-the-dead-za-darmo-na-pc-wersja-cyfrowa-epic-games-1416205?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=courier-of-the-dead-za-darmo-na-pc-wersja-cyfrowa-epic-games-1416205",
-      "published": "Wed, 16 Dec 2026 00:00:03 +0100",
-      "summary": "Epic Games Courier of the Dead jest za darmo w Epic Games Store przez ograniczony czas — do poniedziałek, 4 stycznia 2027 00:00 (UTC+1). Dodaj grę do biblioteki przed końcem promocji, a zostanie na koncie na zawsze. Link: https://store.epi…",
-      "image_url": "https://static.pepper.pl/threads/raw/THPpm/1416205_1/re/150x150/qt/55/1416205_1.jpg",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Epic Games",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 100,
-      "savings_pln": 0.0,
-      "deal_score": 200.0,
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/mega-bloks-jezdzacy-dinozaur-do-zbudowania-klocki-25-elementow-i8420802",
+      "title": "Mega Bloks, Jeżdżący dinozaur do zbudowania, klocki, 25 elementów",
+      "link": "https://www.smyk.com/pl/pl/p/mega-bloks-jezdzacy-dinozaur-do-zbudowania-klocki-25-elementow-i8420802",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 159,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/mega-bloks-jezdzacy-dinozaur-do-zbudowania-klocki-25-elementow-8420802.jpg",
+      "price": "69,99 zł",
+      "old_price": "159,99 zł",
+      "lowest_30d": "159,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 56,
+      "savings_pln": 90.0,
+      "deal_score": 116.5,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Courier+of+the+Dead+darmo",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Mega+Bloks+Je%C5%BCd%C5%BC%C4%85cy+dinozaur+do",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
-      "price_history": []
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "159,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "159,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-09 17:03",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
     },
     {
       "source": "Aldi.pl (Oferty)",
@@ -206,13 +262,93 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/fisher-price-little-people-wielka-gorska-przygoda-tor-zjezdzalnia-zestaw-do-zabawy-i8502962",
+      "title": "Fisher-Price, Little People, Wielka górska przygoda, tor zjeżdżalnia, zestaw do zabawy",
+      "link": "https://www.smyk.com/pl/pl/p/fisher-price-little-people-wielka-gorska-przygoda-tor-zjezdzalnia-zestaw-do-zabawy-i8502962",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 299 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/fisher-price-little-people-wielka-gorska-przygoda-tor-zjezdzalnia-zestaw-do-zabawy-8502962.jpg",
+      "price": "149,99 zł",
+      "old_price": "299 zł",
+      "lowest_30d": "299 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 50,
+      "savings_pln": 149.01,
+      "deal_score": 107.45,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Fisher-Price+Little+People+Wielka+g%C3%B3rska",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "299 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "299 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-10 11:29",
+          "price": "149,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-pajac-dziewczecy-welurowy-ecru-iCCCG3303113/i8339443",
+      "title": "Cool Club, Pajac dziewczęcy, welurowy, ecru",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-pajac-dziewczecy-welurowy-ecru-iCCCG3303113/i8339443",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 59,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-pajac-dziewczecy-welurowy-ecru-8339443.jpg",
+      "price": "29 zł",
+      "old_price": "59,99 zł",
+      "lowest_30d": "59,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 52,
+      "savings_pln": 30.99,
+      "deal_score": 105.55,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Pajac+dziewcz%C4%99cy+welurowy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "59,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "59,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100412142",
-      "title": "CRIVIT Kask narciarski i snowboardowy",
-      "link": "https://www.lidl.pl/p/crivit-kask-narciarski-i-snowboardowy/p100412142",
+      "title": "CRIVIT Kask narciarski i snowboardowy (Czarny, L/XL)",
+      "link": "https://www.lidl.pl/p/crivit-kask-narciarski-i-snowboardowy/p100412142003",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp452a1a8fc8d04a268f7e16785feb4c95.png",
+      "image_url": "https://www.lidl.pl/assets/gcpeba25f854a2c450d954d618a7b4f6e9c.png",
       "price": "109,50 zł",
       "old_price": "219 zł",
       "lowest_30d": "219 zł",
@@ -229,14 +365,99 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "219 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "219 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-16 00:10",
+          "date": "2026-12-13 23:49",
           "price": "109,50 zł",
           "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-bluza-dziewczeca-oversize-czerwona-grinch-iCLCG3313705/i8339647",
+      "title": "Cool Club, Bluza dziewczęca, oversize, czerwona, Grinch",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-bluza-dziewczeca-oversize-czerwona-grinch-iCLCG3313705/i8339647",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 79,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-bluza-dziewczeca-oversize-czerwona-grinch-8339647.jpg",
+      "price": "39 zł",
+      "old_price": "79,99 zł",
+      "lowest_30d": "79,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 51,
+      "savings_pln": 40.99,
+      "deal_score": 104.05,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Bluza+dziewcz%C4%99ca+oversize",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "79,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "79,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "39 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-bluza-dziewczeca-zielona-grinch-iCLCG3323685/i8339653",
+      "title": "Cool Club, Bluza dziewczęca, zielona, Grinch",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-bluza-dziewczeca-zielona-grinch-iCLCG3323685/i8339653",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 79,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-bluza-dziewczeca-zielona-grinch-8339653.jpg",
+      "price": "39 zł",
+      "old_price": "79,99 zł",
+      "lowest_30d": "79,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 51,
+      "savings_pln": 40.99,
+      "deal_score": 104.05,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Bluza+dziewcz%C4%99ca+zielona",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "79,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "79,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "39 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -351,6 +572,86 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-t-shirt-chlopiecy-bezowy-iCCCB3312968/i8341215",
+      "title": "Cool Club, T-shirt chłopięcy, beżowy",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-t-shirt-chlopiecy-bezowy-iCCCB3312968/i8341215",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 29,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-t-shirt-chlopiecy-bezowy-8341215.jpg",
+      "price": "15 zł",
+      "old_price": "29,99 zł",
+      "lowest_30d": "29,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 50,
+      "savings_pln": 14.99,
+      "deal_score": 100.75,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+T-shirt+ch%C5%82opi%C4%99cy+be%C5%BCowy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "29,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "29,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "15 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/fisher-price-muzyczny-pingwinek-kiwaczek-zabawka-niemowleca-i7553084",
+      "title": "Fisher-Price, Muzyczny Pingwinek Kiwaczek, zabawka niemowlęca",
+      "link": "https://www.smyk.com/pl/pl/p/fisher-price-muzyczny-pingwinek-kiwaczek-zabawka-niemowleca-i7553084",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 173,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/fisher-price-muzyczny-pingwinek-kiwaczek-zabawka-niemowleca-7553084.jpg",
+      "price": "89,99 zł",
+      "old_price": "173,99 zł",
+      "lowest_30d": "173,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 48,
+      "savings_pln": 84.0,
+      "deal_score": 100.2,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Fisher-Price+Muzyczny+Pingwinek+Kiwaczek+zabawka",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "173,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "173,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-09 17:03",
+          "price": "89,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/jaja-z-wolnego-wybiegu-l-30590003.html",
       "title": "Aldi: Jaja z wolnego wybiegu L",
@@ -421,6 +722,46 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/smart-sketcher-ai-projektor-do-szkicowania-z-aplikacja-ai-i8442746",
+      "title": "Smart Sketcher AI, projektor do szkicowania z aplikacją AI",
+      "link": "https://www.smyk.com/pl/pl/p/smart-sketcher-ai-projektor-do-szkicowania-z-aplikacja-ai-i8442746",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 499 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/smart-sketcher-ai-projektor-do-szkicowania-z-aplikacja-ai-8442746.png",
+      "price": "279 zł",
+      "old_price": "499 zł",
+      "lowest_30d": "499 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 44,
+      "savings_pln": 220.0,
+      "deal_score": 99.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Smart+Sketcher+AI+projektor+do",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "499 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "499 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-15 08:31",
+          "price": "279 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100412718",
       "title": "CRIVIT Komin wielofunkcyjny",
@@ -457,6 +798,46 @@
           "date": "2026-12-12 04:55",
           "price": "11,50 zł",
           "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-luzna-bluza-chlopieca-ocieplana-bezowa-iCCCB3313066/i8342567",
+      "title": "Cool Club, Luźna bluza chłopięca, ocieplana, beżowa",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-luzna-bluza-chlopieca-ocieplana-bezowa-iCCCB3313066/i8342567",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 49,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-luzna-bluza-chlopieca-ocieplana-bezowa-8342567.jpg",
+      "price": "26 zł",
+      "old_price": "49,99 zł",
+      "lowest_30d": "49,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 48,
+      "savings_pln": 23.99,
+      "deal_score": 97.2,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Lu%C5%BAna+bluza+ch%C5%82opi%C4%99ca",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "49,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "49,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "26 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -536,46 +917,6 @@
         {
           "date": "2026-12-13 22:36",
           "price": "13,49 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2132781",
-      "title": "Eveline Cosmetics podkład do twarzy, długotrwały, nr 04 Golden Vanilla",
-      "link": "https://www.rossmann.pl/Produkt/Podklady-do-twarzy/Eveline-Cosmetics-Better-Than-Perfect-podklad-do-twarzy-dlugotrwaly-nr-04-Golden-Vanilla-30-ml,2132781,12004",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 43,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2132781_360_350_1796146677.webp",
-      "price": "23,99 zł",
-      "old_price": "43,99 zł",
-      "lowest_30d": "43,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Makijaż i paznokcie-Twarz-Podkłady do twarzy",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 45,
-      "savings_pln": 20.0,
-      "deal_score": 91.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Eveline+Cosmetics+podk%C5%82ad+do+twarzy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "43,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "43,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-15 10:31",
-          "price": "23,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -742,6 +1083,81 @@
           "date": "2026-12-13 23:49",
           "price": "25,99 zł",
           "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2141429",
+      "title": "Avon woda perfumowana dla kobiet",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Avon-Attraction-woda-perfumowana-dla-kobiet-50-ml,2141429,13266",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 64,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2141429_360_350_1797232840.webp",
+      "price": "51,99 zł",
+      "old_price": "89,99 zł",
+      "lowest_30d": "64,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 42,
+      "savings_pln": 38.0,
+      "deal_score": 85.9,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Avon+woda+perfumowana+dla+kobiet",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "64,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "51,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/baby-born-emma-w-stroju-zimowym-lalka-bobas-z-akcesoriami-43-cm-i8195202",
+      "title": "Baby Born, Emma w stroju zimowym, lalka bobas z akcesoriami, 43 cm",
+      "link": "https://www.smyk.com/pl/pl/p/baby-born-emma-w-stroju-zimowym-lalka-bobas-z-akcesoriami-43-cm-i8195202",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 263 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/baby-born-emma-w-stroju-zimowym-lalka-bobas-z-akcesoriami-43-cm-8195202.jpg",
+      "price": "159,99 zł",
+      "old_price": "263 zł",
+      "lowest_30d": "263 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 39,
+      "savings_pln": 103.01,
+      "deal_score": 83.15,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Baby+Born+Emma+stroju+zimowym",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "263 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "263 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "159,99 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -1321,6 +1737,46 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-komplet-niemowlecy-body-z-dlugim-rekawem-spiochy-welurowe-mix-iCCCB3303120-00/i8339660",
+      "title": "Cool Club, Komplet niemowlęcy, Body z długim rękawem, Śpiochy, welurowe, mix",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-komplet-niemowlecy-body-z-dlugim-rekawem-spiochy-welurowe-mix-iCCCB3303120-00/i8339660",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 59,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-komplet-niemowlecy-body-z-dlugim-rekawem-spiochy-welurowe-mix-8339660.jpg",
+      "price": "39 zł",
+      "old_price": "59,99 zł",
+      "lowest_30d": "59,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 35,
+      "savings_pln": 20.99,
+      "deal_score": 71.05,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Komplet+niemowl%C4%99cy+Body",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "59,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "59,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "39 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:109950",
       "title": "Rabanne woda toaletowa dla mężczyzn",
@@ -1361,6 +1817,46 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/fisher-price-poziomy-nauki-muzyczny-stolik-dj-a-zabawka-edukacyjna-i7553080",
+      "title": "Fisher-Price, Poziomy Nauki, Muzyczny Stolik DJ-a, zabawka edukacyjna",
+      "link": "https://www.smyk.com/pl/pl/p/fisher-price-poziomy-nauki-muzyczny-stolik-dj-a-zabawka-edukacyjna-i7553080",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 299 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/fisher-price-poziomy-nauki-muzyczny-stolik-dj-a-zabawka-edukacyjna-7553080.jpg",
+      "price": "199,99 zł",
+      "old_price": "299 zł",
+      "lowest_30d": "299 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 33,
+      "savings_pln": 99.01,
+      "deal_score": 70.95,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Fisher-Price+Poziomy+Nauki+Muzyczny+Stolik",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "299 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "299 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-09 17:03",
+          "price": "199,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:397267",
       "title": "Dolce & Gabbana woda toaletowa dla kobiet",
@@ -1383,16 +1879,6 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
-        {
-          "date": "2026-12-15 08:31",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-15 10:31",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
         {
           "date": "2026-12-15 10:31",
           "price": "134,99 zł",
@@ -1480,6 +1966,16 @@
         },
         {
           "date": "2026-12-16 00:10",
+          "price": "174,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 00:10",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
           "price": "174,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1539,11 +2035,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "149,99 zł",
-          "note": "przed promocją"
-        },
-        {
           "date": "30 dni przed obniżką",
           "price": "199,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -1632,6 +2123,16 @@
           "date": "2026-12-16 00:10",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 00:10",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -1659,16 +2160,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-15 10:31",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-15 10:31",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-15 12:16",
           "price": "174,99 zł",
           "note": "Rossmann.pl"
@@ -1755,6 +2246,16 @@
         },
         {
           "date": "2026-12-16 00:10",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "174,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1824,16 +2325,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "149,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "199,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
           "date": "2026-12-15 12:16",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
@@ -1920,6 +2411,16 @@
         },
         {
           "date": "2026-12-16 00:10",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1952,6 +2453,46 @@
           "date": "2026-12-13 23:49",
           "price": "7,99 zł",
           "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/bitzee-magicals-interaktywne-cyfrowe-zwierzatko-niebieskie-i7826986",
+      "title": "Bitzee, Magicals, interaktywne cyfrowe zwierzątko, niebieskie",
+      "link": "https://www.smyk.com/pl/pl/p/bitzee-magicals-interaktywne-cyfrowe-zwierzatko-niebieskie-i7826986",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 159,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/bitzee-magicals-interaktywne-cyfrowe-zwierzatko-niebieskie-7826986.png",
+      "price": "109,99 zł",
+      "old_price": "159,99 zł",
+      "lowest_30d": "159,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 31,
+      "savings_pln": 50.0,
+      "deal_score": 64.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Bitzee+Magicals+interaktywne+cyfrowe+zwierz%C4%85tko",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "159,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "159,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-10 11:29",
+          "price": "109,99 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -2061,6 +2602,116 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-sukienka-dziewczeca-z-krotkim-rekawem-welurowa-czerwona-iCCCG3313367/i8343457",
+      "title": "Cool Club, Sukienka dziewczęca z krótkim rękawem, welurowa, czerwona",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-sukienka-dziewczeca-z-krotkim-rekawem-welurowa-czerwona-iCCCG3313367/i8343457",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 99,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-sukienka-dziewczeca-z-krotkim-rekawem-welurowa-czerwona-8343457.jpg",
+      "price": "69 zł",
+      "old_price": "99,99 zł",
+      "lowest_30d": "99,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 31,
+      "savings_pln": 30.99,
+      "deal_score": 63.55,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Sukienka+dziewcz%C4%99ca+kr%C3%B3tkim",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "99,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "99,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 23:04",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 23:04",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 04:05",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 04:05",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 06:09",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 06:09",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 08:31",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 08:31",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 10:31",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 10:31",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 17:18",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 17:18",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "Dino (Promocje)",
       "deal_id": "dino:mandarynka kg",
       "title": "Dino: Mandarynka kg",
@@ -2127,6 +2778,241 @@
           "date": "2026-12-15 21:38",
           "price": "399,99 zł",
           "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-pizama-chlopieca-czerwona-iCCUB3312171-00/i8363905",
+      "title": "Cool Club, Piżama chłopięca, czerwona",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-pizama-chlopieca-czerwona-iCCUB3312171-00/i8363905",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 69,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-pizama-chlopieca-czerwona-8363905.jpg",
+      "price": "49 zł",
+      "old_price": "69,99 zł",
+      "lowest_30d": "69,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 30,
+      "savings_pln": 20.99,
+      "deal_score": 61.05,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Pi%C5%BCama+ch%C5%82opi%C4%99ca+czerwona",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "79,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "69,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 23:04",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 23:04",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 04:05",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 04:05",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 06:09",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 06:09",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 08:31",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 08:31",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 10:31",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 10:31",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 17:18",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 17:18",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-sukienka-dziewczeca-z-dlugim-rekawem-czarno-bezowa-iCCCG3313678/i8340571",
+      "title": "Cool Club, Sukienka dziewczęca z długim rękawem, czarno-beżowa",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-sukienka-dziewczeca-z-dlugim-rekawem-czarno-bezowa-iCCCG3313678/i8340571",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 69,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-sukienka-dziewczeca-z-dlugim-rekawem-czarno-bezowa-8340571.jpg",
+      "price": "49 zł",
+      "old_price": "69,99 zł",
+      "lowest_30d": "69,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 30,
+      "savings_pln": 20.99,
+      "deal_score": 61.05,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Sukienka+dziewcz%C4%99ca+d%C5%82ugim",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "39,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "39,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 03:07",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-dres-chlopiecy-ocieplany-bezowy-iCCCB3303053-00/i8335425",
+      "title": "Cool Club, Dres chłopięcy, ocieplany, beżowy",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-dres-chlopiecy-ocieplany-bezowy-iCCCB3303053-00/i8335425",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 69,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-dres-chlopiecy-ocieplany-bezowy-8335425.jpg",
+      "price": "49 zł",
+      "old_price": "69,99 zł",
+      "lowest_30d": "69,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 30,
+      "savings_pln": 20.99,
+      "deal_score": 61.05,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Dres+ch%C5%82opi%C4%99cy+ocieplany",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "69,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "69,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100413826",
+      "title": "CIEN CIEN Wielofunkcyjne urządzenie do stylizacji włosów, 1500 W (Różowy)",
+      "link": "https://www.lidl.pl/p/cien-cien-wielofunkcyjne-urzadzenie-do-stylizacji-wlosow-1500-w/p100413826002",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp8c464048597b4ed89a638b101d38d2f3.png",
+      "price": "249 zł",
+      "old_price": "349 zł",
+      "lowest_30d": "349 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Zdrowie & uroda/Uroda/Pielęgnacja włosów/Lokówki do włosów",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 28,
+      "savings_pln": 100.0,
+      "deal_score": 61.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CIEN+CIEN+Wielofunkcyjne+urz%C4%85dzenie+do",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "349 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "349 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-15 10:31",
+          "price": "249 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -2291,6 +3177,241 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-bluza-chlopieca-z-dlugim-rekawem-granatowa-iCCCB3313478/i8344210",
+      "title": "Cool Club, Bluza chłopięca z długim rękawem, granatowa",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-bluza-chlopieca-z-dlugim-rekawem-granatowa-iCCCB3313478/i8344210",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 29,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-bluza-chlopieca-z-dlugim-rekawem-granatowa-8344210.jpg",
+      "price": "21 zł",
+      "old_price": "29,99 zł",
+      "lowest_30d": "29,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 30,
+      "savings_pln": 8.99,
+      "deal_score": 60.45,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Bluza+ch%C5%82opi%C4%99ca+d%C5%82ugim",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "29,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "29,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "21 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-sweter-chlopiecy-czerwony-iCCCB3322383/i8341236",
+      "title": "Cool Club, Sweter chłopięcy, czerwony",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-sweter-chlopiecy-czerwony-iCCCB3322383/i8341236",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 89,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-sweter-chlopiecy-czerwony-8341236.jpg",
+      "price": "64 zł",
+      "old_price": "89,99 zł",
+      "lowest_30d": "89,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 29,
+      "savings_pln": 25.99,
+      "deal_score": 59.3,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Sweter+ch%C5%82opi%C4%99cy+czerwony",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "89,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "89,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "64 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-sweter-dziewczecy-rozowo-czerwony-iCCCG3313291/i8358451",
+      "title": "Cool Club, Sweter dziewczęcy, różowo-czerwony",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-sweter-dziewczecy-rozowo-czerwony-iCCCG3313291/i8358451",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 79,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-sweter-dziewczecy-rozowo-czerwony-8358451.jpg",
+      "price": "57 zł",
+      "old_price": "79,99 zł",
+      "lowest_30d": "79,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 29,
+      "savings_pln": 22.99,
+      "deal_score": 59.15,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Sweter+dziewcz%C4%99cy+r%C3%B3%C5%BCowo-czerwony",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "79,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "79,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-pizama-chlopieca-czerwona-iCCUB3322213-00/i8363978",
+      "title": "Cool Club, Piżama chłopięca, czerwona",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-pizama-chlopieca-czerwona-iCCUB3322213-00/i8363978",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 79,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-pizama-chlopieca-czerwona-8363978.jpg",
+      "price": "57 zł",
+      "old_price": "79,99 zł",
+      "lowest_30d": "79,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 29,
+      "savings_pln": 22.99,
+      "deal_score": 59.15,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Pi%C5%BCama+ch%C5%82opi%C4%99ca+czerwona",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "79,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "69,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 23:04",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 23:04",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 04:05",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 04:05",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 06:09",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 06:09",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 08:31",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 08:31",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 10:31",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 10:31",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 17:18",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 17:18",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:2071655",
       "title": "Satisfyer wibrator w kształcie pingwinka, bezdotykowy",
@@ -2367,6 +3488,46 @@
           "date": "2026-12-13 23:49",
           "price": "4,99 zł",
           "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/hot-wheels-city-petla-t-rexa-zestaw-do-zabawy-i7416598",
+      "title": "Hot Wheels City, Pętla T-rexa, zestaw do zabawy",
+      "link": "https://www.smyk.com/pl/pl/p/hot-wheels-city-petla-t-rexa-zestaw-do-zabawy-i7416598",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 149,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/hot-wheels-city-petla-t-rexa-zestaw-do-zabawy-7416598.jpg",
+      "price": "109,99 zł",
+      "old_price": "149,99 zł",
+      "lowest_30d": "149,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 27,
+      "savings_pln": 40.0,
+      "deal_score": 56.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Hot+Wheels+City+P%C4%99tla+T-rexa",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "149,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "149,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "109,99 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -2451,42 +3612,187 @@
       ]
     },
     {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100405360",
-      "title": "SILVERCREST® Frytkownica beztłuszczowa Airfryer, 6,7 l, 2150 W, KAT SHFD 2150 B2",
-      "link": "https://www.lidl.pl/p/silvercrest-frytkownica-beztluszczowa-airfryer-6-7-l-2150-w-kat-shfd-2150-b2/p100405360",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp0968cac736d747439fde494cdc883a86.jpg",
-      "price": "209,25 zł",
-      "old_price": "279 zł",
-      "lowest_30d": "279 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Frytkownice",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 25,
-      "savings_pln": 69.75,
-      "deal_score": 53.49,
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-bluzka-dziewczeca-z-dlugim-rekawem-biala-iCCCG3313217/i8344148",
+      "title": "Cool Club, Bluzka dziewczęca z długim rękawem, biała",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-bluzka-dziewczeca-z-dlugim-rekawem-biala-iCCCG3313217/i8344148",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 39,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-bluzka-dziewczeca-z-dlugim-rekawem-biala-8344148.jpg",
+      "price": "29 zł",
+      "old_price": "39,99 zł",
+      "lowest_30d": "39,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 27,
+      "savings_pln": 10.99,
+      "deal_score": 54.55,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Frytkownica+bezt%C5%82uszczowa+Airfryer+2150",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Bluzka+dziewcz%C4%99ca+d%C5%82ugim",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
           "date": "przed promocją",
-          "price": "279 zł",
+          "price": "29,99 zł",
           "note": "przed promocją"
         },
         {
           "date": "30 dni przed obniżką",
-          "price": "279 zł",
+          "price": "39,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-13 23:49",
-          "price": "209,25 zł",
-          "note": "Lidl.pl"
+          "date": "2026-12-14 18:51",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 23:04",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 23:04",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 04:05",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 04:05",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 06:09",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 06:09",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 08:31",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 08:31",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 10:31",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 10:31",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 17:18",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 17:18",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-luzny-t-shirt-chlopiecy-czerwony-iCCCB3322979/i8345382",
+      "title": "Cool Club, Luźny t-shirt chłopięcy, czerwony",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-luzny-t-shirt-chlopiecy-czerwony-iCCCB3322979/i8345382",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 39,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-luzny-t-shirt-chlopiecy-czerwony-8345382.jpg",
+      "price": "29 zł",
+      "old_price": "39,99 zł",
+      "lowest_30d": "39,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 27,
+      "savings_pln": 10.99,
+      "deal_score": 54.55,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Lu%C5%BAny+t-shirt+ch%C5%82opi%C4%99cy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "39,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "39,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-luzna-bluzka-chlopieca-z-dlugim-rekawem-czerwona-iCCCB3322993/i8346051",
+      "title": "Cool Club, Luźna bluzka chłopięca z długim rękawem, czerwona",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-luzna-bluzka-chlopieca-z-dlugim-rekawem-czerwona-iCCCB3322993/i8346051",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 39,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-luzna-bluzka-chlopieca-z-dlugim-rekawem-czerwona-8346051.jpg",
+      "price": "29 zł",
+      "old_price": "39,99 zł",
+      "lowest_30d": "39,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 27,
+      "savings_pln": 10.99,
+      "deal_score": 54.55,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Lu%C5%BAna+bluzka+ch%C5%82opi%C4%99ca",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "39,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "29 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -3041,6 +4347,121 @@
       ]
     },
     {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-bluzka-dziewczeca-z-dlugim-rekawem-biala-iCCCG3313332/i8344229",
+      "title": "Cool Club, Bluzka dziewczęca z długim rękawem, biała",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-bluzka-dziewczeca-z-dlugim-rekawem-biala-iCCCG3313332/i8344229",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 29,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-bluzka-dziewczeca-z-dlugim-rekawem-biala-8344229.jpg",
+      "price": "24 zł",
+      "old_price": "29,99 zł",
+      "lowest_30d": "29,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 20,
+      "savings_pln": 5.99,
+      "deal_score": 40.3,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Bluzka+dziewcz%C4%99ca+d%C5%82ugim",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "29,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "39,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 23:04",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 23:04",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 04:05",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 04:05",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 06:09",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 06:09",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 08:31",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 08:31",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 10:31",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 10:31",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 17:18",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 17:18",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/bulka-serowo-cebulowa-16120000.html",
       "title": "Aldi: Bułka serowo-cebulowa",
@@ -3231,30 +4652,6 @@
       ]
     },
     {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/15-na-akcesoria-do-gotowania-i-pieczenia-przy-zakupie-min-3-szt-1416208",
-      "title": "-15% na akcesoria do gotowania i pieczenia przy zakupie min. 3 szt.",
-      "link": "https://www.pepper.pl/kupony/15-na-akcesoria-do-gotowania-i-pieczenia-przy-zakupie-min-3-szt-1416208?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=15-na-akcesoria-do-gotowania-i-pieczenia-przy-zakupie-min-3-szt-1416208",
-      "published": "Wed, 16 Dec 2026 00:01:02 +0100",
-      "summary": "IKEA -15% na akcesoria do gotowania i pieczenia przy zakupie min. 3 szt. Czas trwania promocji: 16.12.2026 lub do wyczerpania zapasów towarów objętych promocją. Miejsce przeprowadzenia promocji – Sklepy stacjonarne IKEA na terenie Rzeczpos…",
-      "image_url": "https://static.pepper.pl/merchants/raw/avatar/39_3/re/352x352/qt/60/39_3.jpg",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "IKEA",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 15,
-      "savings_pln": 0.0,
-      "deal_score": 30.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj--15+na+akcesoria+do+gotowania",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:2143450",
       "title": "AA zestaw kosmetyków do twarzy, krem na noc 15ml + serum 30ml + żel do mycia 30ml + esencja tonizująca 33ml + płyn micelarny 33ml",
@@ -3331,6 +4728,101 @@
           "date": "2026-12-15 12:16",
           "price": "40 zł",
           "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/pucio-urzadza-wigilie-czyli-swiateczne-slowa-i-zadania-dla-przedszkolakow-i8150096",
+      "title": "Pucio urządza wigilię, czyli świąteczne słowa i zadania dla przedszkolaków",
+      "link": "https://www.smyk.com/pl/pl/p/pucio-urzadza-wigilie-czyli-swiateczne-slowa-i-zadania-dla-przedszkolakow-i8150096",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 44,99 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/pucio-urzadza-wigilie-czyli-swiateczne-slowa-i-zadania-dla-przedszkolakow-8150096.jpg",
+      "price": "39,99 zł",
+      "old_price": "44,99 zł",
+      "lowest_30d": "44,99 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 11,
+      "savings_pln": 5.0,
+      "deal_score": 22.25,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pucio+urz%C4%85dza+wigili%C4%99+czyli+%C5%9Bwi%C4%85teczne",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "49,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "49,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-10 11:29",
+          "price": "44,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 10:31",
+          "price": "39,99 zł",
+          "note": "Smyk.com"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/czytaj-z-albikiem-pakiet-mowiace-pioro-albik--elementarz-przedszkolaka-3-i8034189",
+      "title": "Czytaj z Albikiem. Pakiet: Mówiące pióro Albik + Elementarz przedszkolaka 3+",
+      "link": "https://www.smyk.com/pl/pl/p/czytaj-z-albikiem-pakiet-mowiace-pioro-albik--elementarz-przedszkolaka-3-i8034189",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com • Najniższa z 30 dni: 289 zł.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/czytaj-z-albikiem-pakiet-mowiace-pioro-albik--elementarz-przedszkolaka-3-8034189.png",
+      "price": "259 zł",
+      "old_price": "289 zł",
+      "lowest_30d": "289 zł",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 10,
+      "savings_pln": 30.0,
+      "deal_score": 21.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Czytaj+Albikiem+Pakiet+M%C3%B3wi%C4%85ce+pi%C3%B3ro",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "289 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "289 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-10 11:29",
+          "price": "259 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 20:06",
+          "price": "227,92zł",
+          "note": "Smyk"
+        },
+        {
+          "date": "2026-12-14 23:04",
+          "price": "259 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -3583,16 +5075,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-15 08:31",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-15 10:31",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-15 10:31",
           "price": "30 zł",
           "note": "Pepco.pl"
@@ -3679,6 +5161,16 @@
         },
         {
           "date": "2026-12-16 00:10",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 00:10",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
           "price": "35 zł",
           "note": "Pepco.pl"
         }
@@ -3708,16 +5200,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-15 10:31",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-15 10:31",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-15 12:16",
           "price": "35 zł",
           "note": "Pepco.pl"
@@ -3804,6 +5286,16 @@
         },
         {
           "date": "2026-12-16 00:10",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
           "price": "30 zł",
           "note": "Pepco.pl"
         }
@@ -4246,6 +5738,16 @@
           "date": "2026-12-16 00:10",
           "price": "120 zł",
           "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 00:10",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "120 zł",
+          "note": "Pepco.pl"
         }
       ]
     },
@@ -4359,6 +5861,16 @@
         },
         {
           "date": "2026-12-16 00:10",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4601,6 +6113,16 @@
           "date": "2026-12-16 00:10",
           "price": "25 zł",
           "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 00:10",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "25 zł",
+          "note": "Pepco.pl"
         }
       ]
     },
@@ -4696,6 +6218,16 @@
           "date": "2026-12-16 00:10",
           "price": "40 zł",
           "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "40 zł",
+          "note": "Pepco.pl"
         }
       ]
     },
@@ -4761,11 +6293,316 @@
     },
     {
       "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/kokardy-do-pakowania-prezentow-50szt-1416244",
+      "title": "kokardy do pakowania prezentów – 50szt",
+      "link": "https://www.pepper.pl/promocje/kokardy-do-pakowania-prezentow-50szt-1416244?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kokardy-do-pakowania-prezentow-50szt-1416244",
+      "published": "Wed, 16 Dec 2026 02:17:19 +0100",
+      "summary": "11,10zł - Amazon.pl 50 szt kokard do pakowania prezentów . Różne kolory Na Amazonie za 11.10 można znaleźć zestaw 50 kokard do pakowania prezentów , które z pewnością dodadzą uroku każdemu upominkowi. Te wielokolorowe kokardy, wyprodukowan…",
+      "image_url": "https://static.pepper.pl/threads/raw/3MlrU/1416244_1/re/150x150/qt/55/1416244_1.jpg",
+      "price": "11,10zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-kokardy+do+pakowania+prezent%C3%B3w+50szt",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 01:38",
+          "price": "11,10zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/termos-emsa-samba-1l-czarny-1416243",
+      "title": "Termos Emsa Samba 1l czarny",
+      "link": "https://www.pepper.pl/promocje/termos-emsa-samba-1l-czarny-1416243?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=termos-emsa-samba-1l-czarny-1416243",
+      "published": "Wed, 16 Dec 2026 01:49:37 +0100",
+      "summary": "40,61zł - Amazon.pl Dobra cena na termos Emsa Samba 1l w kolorze czarnym na Amazon. Normalnie te termosy kosztują ok. 50 zł (a w innych kolorach jeszcze więcej). Na Allegro można znaleźć dużo taniej ale po zwrotach albo uszkodzone. Dodatko…",
+      "image_url": "https://static.pepper.pl/threads/raw/GUM9h/1416243_1/re/150x150/qt/55/1416243_1.jpg",
+      "price": "40,61zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Termos+Emsa+Samba+1l+czarny",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 01:38",
+          "price": "40,61zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/cyberpunk-2077-ultimate-edition-ps5-polska-okladka-1416242",
+      "title": "Cyberpunk 2077 Ultimate Edition PS5 Polska Okładka",
+      "link": "https://www.pepper.pl/promocje/cyberpunk-2077-ultimate-edition-ps5-polska-okladka-1416242?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=cyberpunk-2077-ultimate-edition-ps5-polska-okladka-1416242",
+      "published": "Wed, 16 Dec 2026 01:46:32 +0100",
+      "summary": "117,99zł Cyberpunk 2077 Ultimate Edition na PS5 z polskiej dystrybucji dostępna w aplikacji InPost z zastosowaniem kodu + darmowa wysyłka - najlepsza dostępna obecnie cena",
+      "image_url": "https://static.pepper.pl/threads/raw/G1lto/1416242_1/re/150x150/qt/55/1416242_1.jpg",
+      "price": "117,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cyberpunk+2077+Ultimate+Edition+Polska",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 01:38",
+          "price": "117,99zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/canal-seriale-i-filmy-z-events-oferta-streamingowa-dla-subskrybentow-39zlmies-za-pierwsze-2-miesiace-potem-39-zlmies-1416241",
+      "title": "CANAL+ SERIALE I FILMY Z EVENTS oferta streamingowa dla subskrybentów, 39zł za pierwsze 2 miesiące, potem 39 zł/mies.",
+      "link": "https://www.pepper.pl/promocje/canal-seriale-i-filmy-z-events-oferta-streamingowa-dla-subskrybentow-39zlmies-za-pierwsze-2-miesiace-potem-39-zlmies-1416241?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=canal-seriale-i-filmy-z-events-oferta-streamingowa-dla-subskrybentow-39zlmies-za-pierwsze-2-miesiace-potem-39-zlmies-1416241",
+      "published": "Wed, 16 Dec 2026 01:37:20 +0100",
+      "summary": "39zł - Canal Plus SERIALE I FILMY Z EVENTS W OFERCIE CANAL+ W pakiecie seriale, filmy, dokumenty, anime i bajki dla dzieci. Opcja EVENTS zapewnia dostęp do XTB KSW, gal MMA, koncertów, powtórek oraz powiązanych materiałów dodatkowych. 19 g…",
+      "image_url": "https://static.pepper.pl/threads/raw/cVPFD/1416241_1/re/150x150/qt/55/1416241_1.jpg",
+      "price": "39zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Canal Plus",
+      "category": "Usługi i subskrypcje",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CANAL%2B+SERIALE+FILMY+EVENTS+oferta",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 01:38",
+          "price": "39zł",
+          "note": "Canal Plus"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/mlynek-do-kawy-yoer-mulino-bcg01g-elektryczny-150-w-zarna-stalowe-stozkowe-1416240",
+      "title": "Młynek do kawy Yoer Mulino BCG01G | Elektryczny 150 W | Żarna stalowe stożkowe",
+      "link": "https://www.pepper.pl/promocje/mlynek-do-kawy-yoer-mulino-bcg01g-elektryczny-150-w-zarna-stalowe-stozkowe-1416240?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mlynek-do-kawy-yoer-mulino-bcg01g-elektryczny-150-w-zarna-stalowe-stozkowe-1416240",
+      "published": "Wed, 16 Dec 2026 01:33:58 +0100",
+      "summary": "289zł Bardzo przyzwoity młynek za te pieniądze. Cena długo się utrzymywała na poziomie 330-380 zł teraz wrócił do ceny za jaką go kupiłem w 2020 r., więc wrzucam. Nie jest to młynek dla wyznawców kawowego voodoo, tylko dla tych co po prost…",
+      "image_url": "https://static.pepper.pl/threads/raw/Aqxiq/1416240_1/re/150x150/qt/55/1416240_1.jpg",
+      "price": "289zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-M%C5%82ynek+do+kawy+Yoer+Mulino",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 01:38",
+          "price": "289zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/kipsta-spodenki-pilkarskie-kipsta-viralto-club-1416239",
+      "title": "KIPSTA Spodenki piłkarskie Kipsta Viralto Club",
+      "link": "https://www.pepper.pl/promocje/kipsta-spodenki-pilkarskie-kipsta-viralto-club-1416239?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kipsta-spodenki-pilkarskie-kipsta-viralto-club-1416239",
+      "published": "Wed, 16 Dec 2026 01:33:34 +0100",
+      "summary": "14,99zł - Decathlon KIPSTA Spodenki piłkarskie Kipsta Viralto Club Te spodenki piłkarskie dla dorosłych sprawdzą się podczas treningów i meczów do trzech razy w tygodniu. Lekki materiał ułatwia bieganie i wykonywanie zagrań technicznych, z…",
+      "image_url": "https://static.pepper.pl/threads/raw/aSgn3/1416239_1/re/150x150/qt/55/1416239_1.jpg",
+      "price": "14,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Decathlon",
+      "category": "Sport i turystyka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-KIPSTA+Spodenki+pi%C5%82karskie+Kipsta+Viralto",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 01:38",
+          "price": "14,99zł",
+          "note": "Decathlon"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/kawa-ziarnista-lavazza-qualita-oro-100-arabica-1kg-sprzedaje-allegro-opis-inne-kawy-ziarniste-mielone-do-1-kg-allegro-sklep-1416238",
+      "title": "Kawa ziarnista Lavazza Qualita Oro 100% Arabica 1kg [Sprzedaje: ALLEGRO] | OPIS - Inne kawy ziarniste, mielone do 1 kg [ALLEGRO SKLEP]",
+      "link": "https://www.pepper.pl/promocje/kawa-ziarnista-lavazza-qualita-oro-100-arabica-1kg-sprzedaje-allegro-opis-inne-kawy-ziarniste-mielone-do-1-kg-allegro-sklep-1416238?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kawa-ziarnista-lavazza-qualita-oro-100-arabica-1kg-sprzedaje-allegro-opis-inne-kawy-ziarniste-mielone-do-1-kg-allegro-sklep-1416238",
+      "published": "Wed, 16 Dec 2026 01:33:01 +0100",
+      "summary": "74,99zł - Allegro Kawa ziarnista Lavazza Qualita Oro 100% Arabica 1kg [Sprzedaje: ALLEGRO] | OPIS - Inne kawy ziarniste, mielone do 1 kg [ALLEGRO SKLEP]. Sprzedaje: Oficjalny Sklep ALLEGRO. Inne kawy które sprzedaje też ALLEGRO: Kawa ziarn…",
+      "image_url": "https://static.pepper.pl/threads/raw/hoZjz/1416238_1/re/150x150/qt/55/1416238_1.jpg",
+      "price": "74,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kawa+ziarnista+Lavazza+Qualita+Oro",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-13 17:56",
+          "price": "72,98zł",
+          "note": "InPost"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "74,99zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/al-haramain-natural-iris-edp-100-ml-woda-perfumowana-unisex-1416237",
+      "title": "Al Haramain Natural Iris EDP 100 ml woda perfumowana unisex",
+      "link": "https://www.pepper.pl/promocje/al-haramain-natural-iris-edp-100-ml-woda-perfumowana-unisex-1416237?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=al-haramain-natural-iris-edp-100-ml-woda-perfumowana-unisex-1416237",
+      "published": "Wed, 16 Dec 2026 01:31:09 +0100",
+      "summary": "85,37zł - Erli Al Haramain Natural Iris 100 ml – świeży, cytrusowo-irysowy killer na wiosnę i lato️ Nowość z 2025 roku od marki Al Haramain, która zbiera już bardzo dobre oceny – średnia 4,41/5 na Fragrantice.⭐ https://www.fragrantica.pl/p…",
+      "image_url": "https://static.pepper.pl/threads/raw/fK9BP/1416237_1/re/150x150/qt/55/1416237_1.jpg",
+      "price": "85,37zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Erli",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Al+Haramain+Natural+Iris+EDP",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 01:38",
+          "price": "85,37zł",
+          "note": "Erli"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/profex-zapiecie-rowerowe-lancuch-80-cm35-mm-profex-na-klucz-zielone-1416235",
+      "title": "PROFEX Zapięcie rowerowe łańcuch 80 cm/3,5 mm Profex na klucz zielone",
+      "link": "https://www.pepper.pl/promocje/profex-zapiecie-rowerowe-lancuch-80-cm35-mm-profex-na-klucz-zielone-1416235?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=profex-zapiecie-rowerowe-lancuch-80-cm35-mm-profex-na-klucz-zielone-1416235",
+      "published": "Wed, 16 Dec 2026 01:24:15 +0100",
+      "summary": "14,99zł - Decathlon • Zapięcie rowerowe łańcuchowe • Długość: 80 cm • Grubość: 3,5 mm • Zamykanie na klucz • Kolor: zielony",
+      "image_url": "https://static.pepper.pl/threads/raw/4Buwz/1416235_1/re/150x150/qt/55/1416235_1.jpg",
+      "price": "14,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Decathlon",
+      "category": "Sport i turystyka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PROFEX+Zapi%C4%99cie+rowerowe+%C5%82a%C5%84cuch+80",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 01:38",
+          "price": "14,99zł",
+          "note": "Decathlon"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/zel-pod-prysznic-nivea-men-sensitive-500-ml-1416234",
+      "title": "Żel pod prysznic Nivea Men Sensitive 500 ml",
+      "link": "https://www.pepper.pl/promocje/zel-pod-prysznic-nivea-men-sensitive-500-ml-1416234?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zel-pod-prysznic-nivea-men-sensitive-500-ml-1416234",
+      "published": "Wed, 16 Dec 2026 01:20:29 +0100",
+      "summary": "7,87zł - Amazon.pl Nivea Men Sensitive,żel pod prysznic dla mężczyzn.",
+      "image_url": "https://static.pepper.pl/threads/raw/C27uV/1416234_1/re/150x150/qt/55/1416234_1.jpg",
+      "price": "7,87zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-%C5%BBel+pod+prysznic+Nivea+Men",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 01:38",
+          "price": "7,87zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
       "deal_id": "https://www.pepper.pl/promocje/perfumy-damskie-xzone-krucze-wlosy-havrani-vlasy-zapach-inspirowany-czarodziejka-yennefer-1416233",
       "title": "Perfumy damskie Xzone Krucze Włosy (Havrani Vlasy) - zapach inspirowany czarodziejką Yennefer (?!)",
       "link": "https://www.pepper.pl/promocje/perfumy-damskie-xzone-krucze-wlosy-havrani-vlasy-zapach-inspirowany-czarodziejka-yennefer-1416233?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=perfumy-damskie-xzone-krucze-wlosy-havrani-vlasy-zapach-inspirowany-czarodziejka-yennefer-1416233",
       "published": "Wed, 16 Dec 2026 01:08:24 +0100",
-      "summary": "69zł Takie cudo dziś w kalendarzu adwentowym sklepu xzone. Znawcom zostawię pytanie, czy warte przeceny :) Zapach, który zwabi każdego na grzbiet jednorożca. Dopełni Twoje piękno niczym tajemnicze zaklęcie. A może, jeśli los będzie sprzyja…",
+      "summary": "69zł Takie cudo dziś w kalendarzu adwentowym sklepu xzone. Znawcom zostawię pytanie, czy warte przeceny :) Zapach, który zwabi każdą kobietę na grzbiet jednorożca. Dopełni Twoje piękno niczym tajemnicze zaklęcie. A może, jeśli los będzie s…",
       "image_url": "https://static.pepper.pl/threads/raw/U32nA/1416233_1/re/150x150/qt/55/1416233_1.jpg",
       "price": "69zł",
       "old_price": "",
@@ -5248,246 +7085,6 @@
           "date": "2026-12-16 00:10",
           "price": "279zł",
           "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/cukier-cena-przy-zakupie-10-at-lidl-1416211",
-      "title": "Polski biały cukier 1 kg / opak. cena przy zakupie 10 @Lidl",
-      "link": "https://www.pepper.pl/promocje/cukier-cena-przy-zakupie-10-at-lidl-1416211?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=cukier-cena-przy-zakupie-10-at-lidl-1416211",
-      "published": "Wed, 16 Dec 2026 00:02:49 +0100",
-      "summary": "0,99zł - Lidl Oferta dostępna od 17.12 do 20.12.2026 r. Wymagana aplikacja. Limit: 10 produktów",
-      "image_url": "https://static.pepper.pl/threads/raw/pAfRf/1416211_1/re/150x150/qt/55/1416211_1.jpg",
-      "price": "0,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Polski+bia%C5%82y+cukier+kg+opak",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 00:10",
-          "price": "0,99zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-akumulatorowy-obcinak-do-rur-12-v-pars-12-li-a1-z-akumulatorem-i-ladowarka-1416210",
-      "title": "PARKSIDE Akumulatorowy obcinak do rur 12 V PARS 12-Li A1 (z akumulatorem i ładowarką)",
-      "link": "https://www.pepper.pl/promocje/parkside-akumulatorowy-obcinak-do-rur-12-v-pars-12-li-a1-z-akumulatorem-i-ladowarka-1416210?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parkside-akumulatorowy-obcinak-do-rur-12-v-pars-12-li-a1-z-akumulatorem-i-ladowarka-1416210",
-      "published": "Wed, 16 Dec 2026 00:02:42 +0100",
-      "summary": "229zł - Lidl • Obcinak do rur akumulatorowy • Napięcie: 12 V • W zestawie akumulator i ładowarka PARKSIDE® Akumulatorowy obcinak do rur 12 V PARS 12-Li A1 (z akumulatorem i ładowarką)",
-      "image_url": "https://static.pepper.pl/threads/raw/jsPQB/1416210_1/re/150x150/qt/55/1416210_1.jpg",
-      "price": "229zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Akumulatorowy+obcinak+do+rur",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 00:10",
-          "price": "229zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/banany-kg-at-lidl-1416209",
-      "title": "Banany kg @Lidl",
-      "link": "https://www.pepper.pl/promocje/banany-kg-at-lidl-1416209?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=banany-kg-at-lidl-1416209",
-      "published": "Wed, 16 Dec 2026 00:01:40 +0100",
-      "summary": "2,99zł - Lidl Oferta dostępna tylko 18.12.2026 r. Wymagana aplikacja. Limit: 2 kg",
-      "image_url": "https://static.pepper.pl/threads/raw/oSQtD/1416209_1/re/150x150/qt/55/1416209_1.jpg",
-      "price": "2,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Banany+kg",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 00:10",
-          "price": "2,99zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/filet-z-kurczaka-kg-at-lidl-1416207",
-      "title": "Filet z piersi kurczaka kg @Lidl",
-      "link": "https://www.pepper.pl/promocje/filet-z-kurczaka-kg-at-lidl-1416207?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=filet-z-kurczaka-kg-at-lidl-1416207",
-      "published": "Wed, 16 Dec 2026 00:01:00 +0100",
-      "summary": "12,99zł - Lidl Oferta dostępna od 18.12 do 20.12.2026 r. Wymagana aplikacja. Limit: 5 kg",
-      "image_url": "https://static.pepper.pl/threads/raw/KOoje/1416207_1/re/150x150/qt/55/1416207_1.jpg",
-      "price": "12,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Filet+piersi+kurczaka+kg",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 00:10",
-          "price": "12,99zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/maslo-cena-przy-zakupie-3-at-lidl-1416206",
-      "title": "Masło Pilos 200 g cena przy zakupie 3 @Lidl",
-      "link": "https://www.pepper.pl/promocje/maslo-cena-przy-zakupie-3-at-lidl-1416206?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=maslo-cena-przy-zakupie-3-at-lidl-1416206",
-      "published": "Wed, 16 Dec 2026 00:00:28 +0100",
-      "summary": "1,99zł - Lidl Oferta dostępna od 18.12 do 20.12.2026 r. Wymagana aplikacja. Limit: 3 produkty",
-      "image_url": "https://static.pepper.pl/threads/raw/ctWML/1416206_1/re/150x150/qt/55/1416206_1.jpg",
-      "price": "1,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Mas%C5%82o+Pilos+200+przy+zakupie",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 00:10",
-          "price": "1,99zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/namiot-do-uprawy-2x4-48x24x72-cala-2000d-mylar-z-taca-okienna-dla-roslin-1416202",
-      "title": "Namiot do uprawy 2x4, 48x24x72 cala, 2000D Mylar, z tacą okienną dla roślin",
-      "link": "https://www.pepper.pl/promocje/namiot-do-uprawy-2x4-48x24x72-cala-2000d-mylar-z-taca-okienna-dla-roslin-1416202?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=namiot-do-uprawy-2x4-48x24x72-cala-2000d-mylar-z-taca-okienna-dla-roslin-1416202",
-      "published": "Tue, 15 Dec 2026 23:52:43 +0100",
-      "summary": "369,99zł - Allegro Wysoce odblaskowy namiot do uprawy hydroponicznej Mylar 2000D z okienkiem, torbą na narzędzia i tacką do uprawy roślin w pomieszczeniach. Spraw, abyś stał się ekspertem od sadzenia Czy jesteś w poszukiwaniu wysoce światł…",
-      "image_url": "https://static.pepper.pl/threads/raw/wbxdF/1416202_1/re/150x150/qt/55/1416202_1.jpg",
-      "price": "369,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Namiot+do+uprawy+2x4+48x24x72",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-15 22:59",
-          "price": "369,99zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/artykul-techniczy-lidlowski-skrzat-za-1-gr-w-at-lidl-1416201",
-      "title": "Artykuł techniczy (lidlowski skrzat) za 1 gr w @lidl",
-      "link": "https://www.pepper.pl/promocje/artykul-techniczy-lidlowski-skrzat-za-1-gr-w-at-lidl-1416201?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=artykul-techniczy-lidlowski-skrzat-za-1-gr-w-at-lidl-1416201",
-      "published": "Tue, 15 Dec 2026 23:52:22 +0100",
-      "summary": "0,01zł Dla osób, ktore nie chcą rozstawać sie z Lidlem (y) Artykuł techniczy (lidlowski skrzat) za 1 gr w @lidl (y) Sprawdźcie w swoich Lidlach jak sprawa wygląda ale pewnie wszędzie go zastaniecie",
-      "image_url": "https://static.pepper.pl/threads/raw/IPl53/1416201_1/re/150x150/qt/55/1416201_1.jpg",
-      "price": "0,01zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Artyku%C5%82+techniczy+gr",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-15 22:59",
-          "price": "0,01zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/anker-eufy-zestaw-2-kamer-eufycam-3kamer-home-base-3-1416200",
-      "title": "Anker Eufy Zestaw 2 kamer Eufycam 3 + home base 3",
-      "link": "https://www.pepper.pl/promocje/anker-eufy-zestaw-2-kamer-eufycam-3kamer-home-base-3-1416200?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=anker-eufy-zestaw-2-kamer-eufycam-3kamer-home-base-3-1416200",
-      "published": "Tue, 15 Dec 2026 23:47:33 +0100",
-      "summary": "819zł - Allegro Miałem w obserwowanych bo chce przejść z home base 2 na 3 i taki zestaw miałem w obserwowanych i widzę że wpadła fajna promka. Moze byc jako zestaw startowy albo do rozbudowy. Zostało 7 sztuk :)",
-      "image_url": "https://static.pepper.pl/threads/raw/pnJUT/1416200_1/re/150x150/qt/55/1416200_1.jpg",
-      "price": "819zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Anker+Eufy+Zestaw+kamer+Eufycam",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-15 22:59",
-          "price": "819zł",
-          "note": "Allegro"
         }
       ]
     },
@@ -7759,6 +9356,121 @@
           "date": "2026-12-14 23:04",
           "price": "3,29 zł",
           "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Smyk.com",
+      "deal_id": "smyk:/pl/pl/p/cool-club-sukienka-dziewczeca-z-krotkim-rekawem-welurowa-bordowa-iCCCG3312455/i8293247",
+      "title": "Cool Club, Sukienka dziewczęca z krótkim rękawem, welurowa, bordowa",
+      "link": "https://www.smyk.com/pl/pl/p/cool-club-sukienka-dziewczeca-z-krotkim-rekawem-welurowa-bordowa-iCCCG3312455/i8293247",
+      "published": "Aktualna oferta Smyk.com",
+      "summary": "Promocja ze sklepu Smyk.com.",
+      "image_url": "https://img.smyk.com/pl/pl/390x/https://bin.smyk.com/pl/pl/media/product/1600/1/cool-club-sukienka-dziewczeca-z-krotkim-rekawem-welurowa-bordowa-8293247.webp",
+      "price": "69,99 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Smyk.com",
+      "category": "Dzieci i zabawki",
+      "store_group": "Dzieci i zabawki",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cool+Club+Sukienka+dziewcz%C4%99ca+kr%C3%B3tkim",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "99,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "99,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 18:51",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 23:04",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-14 23:04",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 04:05",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 04:05",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 06:09",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 06:09",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 08:31",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 08:31",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 10:31",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 10:31",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 17:18",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-15 17:18",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
         }
       ]
     },
