@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 01:38",
+  "updated_at": "2026-12-16 02:33",
   "deals": [
     {
       "source": "Pepper.pl",
@@ -498,36 +498,6 @@
           "date": "2026-12-14 11:45",
           "price": "59,99 zł",
           "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/nike-v2k-run-1416212",
-      "title": "NIKE V2K RUN",
-      "link": "https://www.pepper.pl/promocje/nike-v2k-run-1416212?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nike-v2k-run-1416212",
-      "published": "Wed, 16 Dec 2026 00:03:08 +0100",
-      "summary": "269,99zł - Sizeer Damskie sneakresy, model NIKE V2K RUN -51% ceny. Taniej nie znalazłam. Dostępne online w rozmiarach od 36 do 40.",
-      "image_url": "https://static.pepper.pl/threads/raw/C1anx/1416212_1/re/150x150/qt/55/1416212_1.jpg",
-      "price": "269,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Sizeer",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 51,
-      "savings_pln": 0.0,
-      "deal_score": 102.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-NIKE+V2K+RUN",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 00:10",
-          "price": "269,99zł",
-          "note": "Sizeer"
         }
       ]
     },
@@ -1109,6 +1079,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "89,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "64,99 zł",
@@ -1880,16 +1855,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-15 10:31",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-15 12:16",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-15 12:16",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
@@ -1976,6 +1941,16 @@
         },
         {
           "date": "2026-12-16 01:38",
+          "price": "174,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 02:33",
           "price": "174,99 zł",
           "note": "Rossmann.pl"
         }
@@ -2035,16 +2010,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "30 dni przed obniżką",
-          "price": "199,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-15 12:16",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-15 12:16",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
@@ -2131,6 +2096,16 @@
         },
         {
           "date": "2026-12-16 01:38",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 02:33",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
         }
@@ -2160,16 +2135,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-15 12:16",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-15 12:16",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-15 14:14",
           "price": "174,99 zł",
           "note": "Rossmann.pl"
@@ -2256,6 +2221,16 @@
         },
         {
           "date": "2026-12-16 01:38",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 02:33",
+          "price": "174,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 02:33",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
         }
@@ -2325,16 +2300,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-15 12:16",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-15 12:16",
-          "price": "99,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-15 14:14",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
@@ -2421,6 +2386,16 @@
         },
         {
           "date": "2026-12-16 01:38",
+          "price": "99,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 02:33",
+          "price": "134,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 02:33",
           "price": "99,99 zł",
           "note": "Rossmann.pl"
         }
@@ -2708,6 +2683,16 @@
           "date": "2026-12-16 01:38",
           "price": "69 zł",
           "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 02:33",
+          "price": "69 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -2888,6 +2873,16 @@
           "date": "2026-12-16 01:38",
           "price": "49 zł",
           "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "57 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 02:33",
+          "price": "49 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -2979,11 +2974,11 @@
     {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100413826",
-      "title": "CIEN CIEN Wielofunkcyjne urządzenie do stylizacji włosów, 1500 W (Różowy)",
-      "link": "https://www.lidl.pl/p/cien-cien-wielofunkcyjne-urzadzenie-do-stylizacji-wlosow-1500-w/p100413826002",
+      "title": "CIEN CIEN Wielofunkcyjne urządzenie do stylizacji włosów, 1500 W",
+      "link": "https://www.lidl.pl/p/cien-cien-wielofunkcyjne-urzadzenie-do-stylizacji-wlosow-1500-w/p100413826",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp8c464048597b4ed89a638b101d38d2f3.png",
+      "image_url": "https://www.lidl.pl/assets/gcpf9d6037bbed64027a40eac934a14954e.png",
       "price": "249 zł",
       "old_price": "349 zł",
       "lowest_30d": "349 zł",
@@ -3408,6 +3403,16 @@
           "date": "2026-12-16 01:38",
           "price": "57 zł",
           "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 02:33",
+          "price": "49 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 02:33",
+          "price": "57 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -3718,6 +3723,16 @@
           "date": "2026-12-16 01:38",
           "price": "29 zł",
           "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "24 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 02:33",
+          "price": "29 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -3784,6 +3799,11 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "39,99 zł",
+          "note": "przed promocją"
+        },
         {
           "date": "30 dni przed obniżką",
           "price": "39,99 zł",
@@ -4458,6 +4478,16 @@
           "date": "2026-12-16 01:38",
           "price": "24 zł",
           "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 02:33",
+          "price": "29 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 02:33",
+          "price": "24 zł",
+          "note": "Smyk.com"
         }
       ]
     },
@@ -5075,16 +5105,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-15 10:31",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-15 12:16",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-15 12:16",
           "price": "30 zł",
           "note": "Pepco.pl"
@@ -5171,6 +5191,16 @@
         },
         {
           "date": "2026-12-16 01:38",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 02:33",
           "price": "35 zł",
           "note": "Pepco.pl"
         }
@@ -5200,16 +5230,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-15 12:16",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-15 12:16",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-15 14:14",
           "price": "35 zł",
           "note": "Pepco.pl"
@@ -5296,6 +5316,16 @@
         },
         {
           "date": "2026-12-16 01:38",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 02:33",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 02:33",
           "price": "30 zł",
           "note": "Pepco.pl"
         }
@@ -5656,11 +5686,6 @@
       "price_history": [
         {
           "date": "2026-12-15 12:16",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-15 12:16",
           "price": "150 zł",
           "note": "Pepco.pl"
         },
@@ -5746,6 +5771,16 @@
         },
         {
           "date": "2026-12-16 01:38",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 02:33",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -5775,16 +5810,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-15 12:16",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-15 12:16",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-15 14:14",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -5871,6 +5896,16 @@
         },
         {
           "date": "2026-12-16 01:38",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 02:33",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 02:33",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -6123,6 +6158,16 @@
           "date": "2026-12-16 01:38",
           "price": "25 zł",
           "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 01:38",
+          "price": "40 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 02:33",
+          "price": "25 zł",
+          "note": "Pepco.pl"
         }
       ]
     },
@@ -6228,6 +6273,16 @@
           "date": "2026-12-16 01:38",
           "price": "40 zł",
           "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 02:33",
+          "price": "25 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-16 02:33",
+          "price": "40 zł",
+          "note": "Pepco.pl"
         }
       ]
     },
@@ -6288,6 +6343,36 @@
           "date": "2026-12-15 15:59",
           "price": "35 zł",
           "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/lego-editions-43022-kask-lewis-hamilton-scuderia-ferrari-hp-1416245",
+      "title": "LEGO Editions 43022 Kask Lewis Hamilton Scuderia Ferrari HP",
+      "link": "https://www.pepper.pl/promocje/lego-editions-43022-kask-lewis-hamilton-scuderia-ferrari-hp-1416245?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lego-editions-43022-kask-lewis-hamilton-scuderia-ferrari-hp-1416245",
+      "published": "Wed, 16 Dec 2026 03:01:03 +0100",
+      "summary": "235zł - Allegro Zestaw składa się z 884 elementów. Porównanie ceneo .",
+      "image_url": "https://static.pepper.pl/threads/raw/5I3pG/1416245_1/re/150x150/qt/55/1416245_1.jpg",
+      "price": "235zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Rodzina i dzieci",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LEGO+Editions+43022+Kask+Lewis",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 02:33",
+          "price": "235zł",
+          "note": "Allegro"
         }
       ]
     },
@@ -8694,6 +8779,375 @@
       "price_history": []
     },
     {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:7084445",
+      "title": "Lux-Tools Narzędzie wielofunkcyjne 20V",
+      "link": "https://www.obi.pl/p/7084445/lux-tools-narzedzie-wielofunkcyjne-20v",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 129 zł.",
+      "image_url": "https://bilder.obi.pl/1e3241ab-7569-4a30-afde-bee5c6cde6d9/pr07F/image.jpeg",
+      "price": "",
+      "old_price": "129 zł",
+      "lowest_30d": "129 zł",
+      "merchant": "OBI.pl",
+      "category": "Urządzenia wielofunkcyjne",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lux-Tools+Narz%C4%99dzie+wielofunkcyjne+20V",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "129 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "129 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        }
+      ]
+    },
+    {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:7341613",
+      "title": "LUX-Tools Zestaw narzędzi akumulatorowych 3w1 20V 2,0 Ah",
+      "link": "https://www.obi.pl/p/7341613/lux-tools-zestaw-narzedzi-akumulatorowych-3w1-20v-2-0-ah",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 369 zł.",
+      "image_url": "https://bilder.obi.pl/bb657dcd-4614-4ac9-be9c-faaebbaaecbe/pr07F/image.jpeg",
+      "price": "",
+      "old_price": "369 zł",
+      "lowest_30d": "369 zł",
+      "merchant": "OBI.pl",
+      "category": "Wkrętarki",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUX-Tools+Zestaw+narz%C4%99dzi+akumulatorowych+3w1",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "369 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "369 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        }
+      ]
+    },
+    {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:7316128",
+      "title": "OBI Basic Box Wkrętak akumulatorowy 3,6 V + 56 bitów",
+      "link": "https://www.obi.pl/p/7316128/obi-basic-box-wkretak-akumulatorowy-3-6-v-56-bitow",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 59 zł.",
+      "image_url": "https://bilder.obi.pl/22e8850e-8fe3-47f2-b531-f7cd5f5738e6/pr07F/image.jpeg",
+      "price": "",
+      "old_price": "59 zł",
+      "lowest_30d": "59 zł",
+      "merchant": "OBI.pl",
+      "category": "Wkrętarki",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-OBI+Basic+Box+Wkr%C4%99tak+akumulatorowy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "59 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "59 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        }
+      ]
+    },
+    {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:7084437",
+      "title": "LUX-Tools Klucz udarowy A-SSR-20 20V",
+      "link": "https://www.obi.pl/p/7084437/lux-tools-klucz-udarowy-a-ssr-20-20v",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 205 zł.",
+      "image_url": "https://bilder.obi.pl/97e36d5c-1e8f-4d87-aa4a-0ae17790c9f5/pr07F/image.jpeg",
+      "price": "",
+      "old_price": "205 zł",
+      "lowest_30d": "205 zł",
+      "merchant": "OBI.pl",
+      "category": "Klucz udarowy",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUX-Tools+Klucz+udarowy+A-SSR-20+20V",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "205 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "205 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        }
+      ]
+    },
+    {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:6590319",
+      "title": "LUX-TOOLS Pilarka tarczowa A-KS-20/150 20V 150 mm",
+      "link": "https://www.obi.pl/p/6590319/lux-tools-pilarka-tarczowa-a-ks-20-150-20v-150-mm",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 175,99 zł.",
+      "image_url": "https://bilder.obi.pl/f5c119b9-1cf8-4925-88d1-88b83ab55f29/pr07F/image.jpeg",
+      "price": "",
+      "old_price": "175,99 zł",
+      "lowest_30d": "175,99 zł",
+      "merchant": "OBI.pl",
+      "category": "Pilarki tarczowe ręczne",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUX-TOOLS+Pilarka+tarczowa+A-KS-20+150",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "175,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "175,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        }
+      ]
+    },
+    {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:7212525",
+      "title": "Makita Szlifierka kątowa DGA511Z 18V 125 mm",
+      "link": "https://www.obi.pl/p/7212525/makita-szlifierka-katowa-dga511z-18v-125-mm",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 689 zł.",
+      "image_url": "https://bilder.obi.pl/2e0de4c5-d1e9-46aa-80ee-a14e17b31d13/pr07F/image.jpeg",
+      "price": "",
+      "old_price": "689 zł",
+      "lowest_30d": "689 zł",
+      "merchant": "OBI.pl",
+      "category": "Szlifierki",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Makita+Szlifierka+k%C4%85towa+DGA511Z+18V",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "689 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "689 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        }
+      ]
+    },
+    {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:6415111",
+      "title": "LUX-TOOLS Zestaw startowy - akumulator 20V 2Ah + ładowarka",
+      "link": "https://www.obi.pl/p/6415111/lux-tools-zestaw-startowy-akumulator-20v-2ah-ladowarka",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 99,99 zł.",
+      "image_url": "https://bilder.obi.pl/3fb433de-d840-4ab4-a9e1-84ee1e62a240/pr07F/image.jpeg",
+      "price": "",
+      "old_price": "99,99 zł",
+      "lowest_30d": "99,99 zł",
+      "merchant": "OBI.pl",
+      "category": "Akumulatory do elektronarzędzi",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUX-TOOLS+Zestaw+startowy+akumulator+20V",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "99,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "99,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        }
+      ]
+    },
+    {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:7084452",
+      "title": "Lux-Tools Lampa przenośna 20V",
+      "link": "https://www.obi.pl/p/7084452/lux-tools-lampa-przenosna-20v",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 113,99 zł.",
+      "image_url": "https://bilder.obi.pl/33adb956-dac1-46c2-bacd-1214afcede43/pr07F/image.jpeg",
+      "price": "",
+      "old_price": "113,99 zł",
+      "lowest_30d": "113,99 zł",
+      "merchant": "OBI.pl",
+      "category": "Latarki",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lux-Tools+Lampa+przeno%C5%9Bna+20V",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "113,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "113,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        }
+      ]
+    },
+    {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:6422018",
+      "title": "LUX-TOOLS Wyrzynarka A-ST-20 akumulatorowa 20 V - bez akumulatora",
+      "link": "https://www.obi.pl/p/6422018/lux-tools-wyrzynarka-a-st-20-akumulatorowa-20-v-bez-akumulatora",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 144,99 zł.",
+      "image_url": "https://bilder.obi.pl/5c6aa2ba-9307-4975-852d-904c71e98cc3/pr07F/image.jpeg",
+      "price": "",
+      "old_price": "144,99 zł",
+      "lowest_30d": "144,99 zł",
+      "merchant": "OBI.pl",
+      "category": "Wyrzynarki i piły szablaste",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-LUX-TOOLS+Wyrzynarka+A-ST-20+akumulatorowa+20",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "144,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        }
+      ]
+    },
+    {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:7192131",
+      "title": "WORX Wiertarko-wkrętarka akumulatorowa WX100 20V 2,0 Ah",
+      "link": "https://www.obi.pl/p/7192131/worx-wiertarko-wkretarka-akumulatorowa-wx100-20v-2-0-ah",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl • Najniższa z 30 dni: 249 zł.",
+      "image_url": "https://bilder.obi.pl/924fb037-33c4-4437-b6d9-c888d6114413/pr07F/image.jpeg",
+      "price": "",
+      "old_price": "249 zł",
+      "lowest_30d": "249 zł",
+      "merchant": "OBI.pl",
+      "category": "Wkrętarki",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-WORX+Wiertarko-wkr%C4%99tarka+akumulatorowa+WX100+20V",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "249 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "249 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        }
+      ]
+    },
+    {
+      "source": "OBI.pl (Promocje)",
+      "deal_id": "obi:4427035",
+      "title": "Ellix Zszywacz ręczny 6 mm - 14 mm",
+      "link": "https://www.obi.pl/p/4427035/ellix-zszywacz-reczny-6-mm-14-mm",
+      "published": "Aktualna promocja OBI.pl",
+      "summary": "Promocja w markecie OBI.pl.",
+      "image_url": "https://bilder.obi.pl/8b3438e0-9bfd-430c-b9f8-af9ee493ba26/pr07F/image.jpeg",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "OBI.pl",
+      "category": "Zszywacze",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ellix+Zszywacz+r%C4%99czny+mm+14",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
       "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000822437",
       "title": "DREAME",
@@ -8839,30 +9293,6 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000501392",
-      "title": "MG HOME",
-      "link": "https://home.biedronka.pl/mg-home-zestaw-garnkow-mg-home-black-9-elementow-z-wkladem-do-gotowania-na-parze-000000000000501392.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw2450b192/images/hi-res/501392_5MOOD.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000676597",
       "title": "HOFFEN EXPERT",
       "link": "https://home.biedronka.pl/hoffen-expert-robot-planetarny-hoffen-expert-1500-w-2-misy-4-l-i-5-l-czarny-000000000000676597.html",
@@ -8880,6 +9310,30 @@
       "deal_score": 0.0,
       "is_leaflet": false,
       "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN+EXPERT",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000501392",
+      "title": "MG HOME",
+      "link": "https://home.biedronka.pl/mg-home-zestaw-garnkow-mg-home-black-9-elementow-z-wkladem-do-gotowania-na-parze-000000000000501392.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw2450b192/images/hi-res/501392_5MOOD.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -8959,30 +9413,6 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000818130",
-      "title": "HUSLOG",
-      "link": "https://home.biedronka.pl/huslog-robot-planetarny-3-w-1-huslog-mixmaster-1300-w-5-l-z-blenderem-i-maszynka-do-miesa-czarny-000000000000818130.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw36a83724/images/hi-res/818130_7.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HUSLOG",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000748419",
       "title": "HOFFEN",
       "link": "https://home.biedronka.pl/hoffen-blender-reczny-3-w-1-hoffen-expert-z-wyswietlaczem-1000-w-czarny-000000000000748419.html",
@@ -9007,12 +9437,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000604210",
-      "title": "DJI",
-      "link": "https://home.biedronka.pl/dji-robot-sprzatajacy-dji-romo-p-z-funkcja-mopowania-i-samoczyszczenia-25-kpa-bialy-000000000000604210.html",
+      "deal_id": "biedronka-home:000000000000818130",
+      "title": "HUSLOG",
+      "link": "https://home.biedronka.pl/huslog-robot-planetarny-3-w-1-huslog-mixmaster-1300-w-5-l-z-blenderem-i-maszynka-do-miesa-czarny-000000000000818130.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw49f1608b/images/hi-res/604210_9.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw36a83724/images/hi-res/818130_7.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -9023,7 +9453,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-DJI",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HUSLOG",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -9055,12 +9485,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000760814",
-      "title": "MG HOME",
-      "link": "https://home.biedronka.pl/mg-home-zestaw-obiadowy-z-kamionki-na-4-osoby-mg-home-artena-12-elementow-bialy-000000000000760814.html",
+      "deal_id": "biedronka-home:000000000000708623",
+      "title": "DREAME",
+      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-dreame-z30-station-30-kpa-ze-stacja-i-funkcja-samooprozniania-szary-000000000000708623.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw62f0ec4f/images/hi-res/760814_5MOOD.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwc803e992/images/hi-res/708623_99992.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -9071,7 +9501,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -9127,6 +9557,54 @@
     },
     {
       "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000604210",
+      "title": "DJI",
+      "link": "https://home.biedronka.pl/dji-robot-sprzatajacy-dji-romo-p-z-funkcja-mopowania-i-samoczyszczenia-25-kpa-bialy-000000000000604210.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw49f1608b/images/hi-res/604210_9.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DJI",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000760814",
+      "title": "MG HOME",
+      "link": "https://home.biedronka.pl/mg-home-zestaw-obiadowy-z-kamionki-na-4-osoby-mg-home-artena-12-elementow-bialy-000000000000760814.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw62f0ec4f/images/hi-res/760814_5MOOD.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000672297",
       "title": "HOFFEN",
       "link": "https://home.biedronka.pl/hoffen-opiekacz-do-kanapek-hoffen-1400-w-na-4-kanapki-czarny-000000000000672297.html",
@@ -9151,12 +9629,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000708623",
+      "deal_id": "biedronka-home:000000000000681706",
       "title": "DREAME",
-      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-dreame-z30-station-30-kpa-ze-stacja-i-funkcja-samooprozniania-szary-000000000000708623.html",
+      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-mopujacy-dreame-h14-pro-18-kpa-000000000000681706.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwc803e992/images/hi-res/708623_99992.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwb2be2630/images/hi-res/681706_9994.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -9223,12 +9701,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000412359",
-      "title": "VILEDA",
-      "link": "https://home.biedronka.pl/vileda-mop-parowy-vileda-steam-plus-1550-w-czarny-000000000000412359.html",
+      "deal_id": "biedronka-home:000000000000822638",
+      "title": "EPEE",
+      "link": "https://home.biedronka.pl/epee-inteligentny-robot-do-gry-w-pilke-nozna-epee-soccer-bot-2.0-000000000000822638.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw3b820099/images/hi-res/412359_92.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw7b89ed95/images/hi-res/822638_8.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -9239,31 +9717,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-VILEDA",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000681706",
-      "title": "DREAME",
-      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-mopujacy-dreame-h14-pro-18-kpa-000000000000681706.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwb2be2630/images/hi-res/681706_9994.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-EPEE",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -9469,6 +9923,16 @@
         },
         {
           "date": "2026-12-16 01:38",
+          "price": "69,99 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 02:33",
+          "price": "69 zł",
+          "note": "Smyk.com"
+        },
+        {
+          "date": "2026-12-16 02:33",
           "price": "69,99 zł",
           "note": "Smyk.com"
         }
@@ -9787,7 +10251,5 @@
       "price_history": []
     }
   ],
-  "errors": [
-    "OBI.pl (Promocje) (https://www.obi.pl/technika/c/876): HTTP Error 404: Not Found"
-  ]
+  "errors": []
 }
