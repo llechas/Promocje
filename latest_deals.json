@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 02:34",
+  "updated_at": "2026-12-17 03:29",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -58,36 +58,6 @@
           "date": "2026-12-13 23:49",
           "price": "17,49 zł",
           "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/subskrypcja-tidal-individual-60-dni-za-4-zl-dla-nowych-kont-1416884",
-      "title": "Subskrypcja TIDAL Individual – 60 dni za 4 zł (dla nowych kont)",
-      "link": "https://www.pepper.pl/promocje/subskrypcja-tidal-individual-60-dni-za-4-zl-dla-nowych-kont-1416884?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=subskrypcja-tidal-individual-60-dni-za-4-zl-dla-nowych-kont-1416884",
-      "published": "Wed, 16 Dec 2026 23:58:17 +0100",
-      "summary": "4zł Promocja TIDAL znów działa: nowe konta mogą wydłużyć okres próbny planu Individual do 60 dni za 4 zł . Standardowo TIDAL daje 30 dni za darmo, a każdy kolejny miesiąc kosztuje 26,99 zł. Przy zakładaniu konta, na ekranie planu Individua…",
-      "image_url": "https://static.pepper.pl/threads/raw/OYPRb/1416884_1/re/150x150/qt/55/1416884_1.jpg",
-      "price": "4zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Usługi i subskrypcje",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 100,
-      "savings_pln": 0.0,
-      "deal_score": 200.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Subskrypcja+TIDAL+Individual+60+dni",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 23:24",
-          "price": "4zł",
-          "note": "Pepper.pl"
         }
       ]
     },
@@ -475,16 +445,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 16:03",
-          "price": "219,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 19:59",
-          "price": "249,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-16 19:59",
           "price": "219,99 zł",
           "note": "Rossmann.pl"
@@ -571,6 +531,16 @@
         },
         {
           "date": "2026-12-17 02:34",
+          "price": "248,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 02:34",
+          "price": "189,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 03:29",
           "price": "248,99 zł",
           "note": "Rossmann.pl"
         }
@@ -693,6 +663,131 @@
     },
     {
       "source": "Rossmann.pl",
+      "deal_id": "rossmann:2133894",
+      "title": "Giorgio Armani woda perfumowana dla kobiet",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Giorgio-Armani-Emporio-Armani-Power-Of-You-woda-perfumowana-dla-kobiet-50-ml,2133894,13266",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 219,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2133894_360_350_1797200391.webp",
+      "price": "218,99 zł",
+      "old_price": "379,99 zł",
+      "lowest_30d": "219,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 42,
+      "savings_pln": 161.0,
+      "deal_score": 92.05,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Giorgio+Armani+woda+perfumowana+dla",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-16 20:34",
+          "price": "249,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 20:34",
+          "price": "219,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 21:28",
+          "price": "249,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 21:28",
+          "price": "219,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 22:08",
+          "price": "249,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 22:08",
+          "price": "219,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 22:56",
+          "price": "249,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 22:56",
+          "price": "219,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 23:24",
+          "price": "248,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 23:24",
+          "price": "189,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
+          "price": "248,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
+          "price": "189,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 00:36",
+          "price": "248,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 00:36",
+          "price": "189,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "248,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "189,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 02:34",
+          "price": "248,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 02:34",
+          "price": "189,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 03:29",
+          "price": "248,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 03:29",
+          "price": "218,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
       "deal_id": "rossmann:256018",
       "title": "Lancôme woda perfumowana dla kobiet, z możliwością ponownego uzupełnienia",
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Lancome-La-Vie-est-Belle-woda-perfumowana-dla-kobiet-z-mozliwoscia-ponownego-uzupelnienia-30-ml,256018,13266",
@@ -795,21 +890,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 19:59",
-          "price": "249,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 19:59",
-          "price": "219,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 20:34",
-          "price": "249,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-16 20:34",
           "price": "219,99 zł",
           "note": "Rossmann.pl"
@@ -891,6 +971,21 @@
         },
         {
           "date": "2026-12-17 02:34",
+          "price": "189,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 03:29",
+          "price": "248,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 03:29",
+          "price": "218,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 03:29",
           "price": "189,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1063,131 +1158,6 @@
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:417606",
-      "title": "Dolce & Gabbana woda toaletowa dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Dolce-Gabbana-Light-Blue-woda-toaletowa-dla-kobiet-25-ml,417606,13267",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 134,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/417606_360_350_1797213426.webp",
-      "price": "114,99 zł",
-      "old_price": "199,99 zł",
-      "lowest_30d": "134,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody toaletowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 43,
-      "savings_pln": 85.0,
-      "deal_score": 90.25,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dolce+Gabbana+woda+toaletowa+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 04:14",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 05:07",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 05:07",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 06:03",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 06:03",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 08:25",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 08:25",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 09:21",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 09:21",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 11:14",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 11:14",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 12:08",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 12:08",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 14:19",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 14:19",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 16:03",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 16:03",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 23:24",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-17 00:36",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-17 01:43",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
       "deal_id": "rossmann:2076965",
       "title": "Lattafa woda perfumowana dla kobiet",
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Lattafa-Yara-Moi-woda-perfumowana-dla-kobiet-100-ml,2076965,13266",
@@ -1290,16 +1260,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 19:28",
-          "price": "38,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 19:59",
-          "price": "53,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-16 19:59",
           "price": "38,99 zł",
           "note": "Rossmann.pl"
@@ -1386,6 +1346,16 @@
         },
         {
           "date": "2026-12-17 02:34",
+          "price": "53,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 02:34",
+          "price": "38,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 03:29",
           "price": "53,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1460,16 +1430,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 19:59",
-          "price": "53,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 19:59",
-          "price": "38,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-16 20:34",
           "price": "53,99 zł",
           "note": "Rossmann.pl"
@@ -1556,6 +1516,16 @@
         },
         {
           "date": "2026-12-17 02:34",
+          "price": "38,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 03:29",
+          "price": "53,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 03:29",
           "price": "38,99 zł",
           "note": "Rossmann.pl"
         }
@@ -4169,16 +4139,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 19:28",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:59",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-16 19:59",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -4265,6 +4225,16 @@
         },
         {
           "date": "2026-12-17 02:34",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 02:34",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 03:29",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -4294,16 +4264,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 19:59",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:59",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-16 20:34",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4390,6 +4350,16 @@
         },
         {
           "date": "2026-12-17 02:34",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 03:29",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 03:29",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4520,6 +4490,16 @@
         },
         {
           "date": "2026-12-17 02:34",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 02:34",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 03:29",
           "price": "35 zł",
           "note": "Pepco.pl"
         }
@@ -4687,6 +4667,16 @@
           "date": "2026-12-17 02:34",
           "price": "30 zł",
           "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 03:29",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 03:29",
+          "price": "30 zł",
+          "note": "Pepco.pl"
         }
       ]
     },
@@ -4717,6 +4707,156 @@
           "date": "2026-12-16 23:56",
           "price": "1 999zł",
           "note": "Agata Meble"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/zestaw-2x-szczoteczka-oral-b-io-5-4-koncowki-etui-ladowarka-uchwyt-pokrowiec-1416924",
+      "title": "Zestaw 2x szczoteczka Oral-B iO 5, 4 końcówki, etui, ładowarka, uchwyt, pokrowiec + 25 zł na kolejne zakupy",
+      "link": "https://www.pepper.pl/promocje/zestaw-2x-szczoteczka-oral-b-io-5-4-koncowki-etui-ladowarka-uchwyt-pokrowiec-1416924?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zestaw-2x-szczoteczka-oral-b-io-5-4-koncowki-etui-ladowarka-uchwyt-pokrowiec-1416924",
+      "published": "Thu, 17 Dec 2026 04:14:37 +0100",
+      "summary": "573,84zł - Amazon.pl Informacje o tym produkcie Najlepsze jak dotąd czyszczenie od Oral-B z rewolucyjną technologią iO – zapewnia profesjonalne uczucie czystości i delikatność szczotkowania Oral-B szczoteczka elektryczna iO została zaproje…",
+      "image_url": "https://static.pepper.pl/threads/raw/rhiIv/1416924_1/re/150x150/qt/55/1416924_1.jpg",
+      "price": "573,84zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestaw+2x+szczoteczka+Oral-B+iO",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 03:29",
+          "price": "573,84zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/apps2car-magnetyczny-uchwyt-na-telefon-komorkowy-z-regulacja-360-kompatybilny-ze-smartfonami-47-65-1416922",
+      "title": "APPS2Car Magnetyczny uchwyt na telefon komórkowy z regulacją 360°, kompatybilny ze smartfonami 4,7–6,5\"",
+      "link": "https://www.pepper.pl/promocje/apps2car-magnetyczny-uchwyt-na-telefon-komorkowy-z-regulacja-360-kompatybilny-ze-smartfonami-47-65-1416922?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=apps2car-magnetyczny-uchwyt-na-telefon-komorkowy-z-regulacja-360-kompatybilny-ze-smartfonami-47-65-1416922",
+      "published": "Thu, 17 Dec 2026 04:03:41 +0100",
+      "summary": "28,87zł - Amazon.pl Produkt jest prosty, powściągliwy, a mimo to elegancki, łatwy w obsłudze i łatwy do przenoszenia. Można go mocno przymocować do każdej powierzchni z żelaza All Metal Base i Ball Jiont * 6 x silne magnesy N52 *Obrót o 36…",
+      "image_url": "https://static.pepper.pl/threads/raw/e821Y/1416922_1/re/150x150/qt/55/1416922_1.jpg",
+      "price": "28,87zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-APPS2Car+Magnetyczny+uchwyt+na+telefon",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 03:29",
+          "price": "28,87zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/2-x-gtv-zawias-meblowy-inhc-z-amortyzowanym-zamknieciem-calkowita-regulacja-sormontu-regulacja-3d-montaz-clip-on-srednica-35-mm-1416921",
+      "title": "2 x GTV Zawias meblowy INHC z amortyzowanym zamknięciem, całkowita regulacja sormontu, regulacja 3D, montaż Clip-On, średnica 35 mm,",
+      "link": "https://www.pepper.pl/promocje/2-x-gtv-zawias-meblowy-inhc-z-amortyzowanym-zamknieciem-calkowita-regulacja-sormontu-regulacja-3d-montaz-clip-on-srednica-35-mm-1416921?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=2-x-gtv-zawias-meblowy-inhc-z-amortyzowanym-zamknieciem-calkowita-regulacja-sormontu-regulacja-3d-montaz-clip-on-srednica-35-mm-1416921",
+      "published": "Thu, 17 Dec 2026 03:53:09 +0100",
+      "summary": "2,57zł - Amazon.pl MIĘKKIE ZAMKNIĘCIE: Wbudowany mechanizm hydrauliczny zapewnia delikatne i kontrolowane zamykanie skrzydła drzwi, eliminując hałas i uderzenia. Idealny do zachowania spokoju ducha w kuchni lub sypialni i wydłużenia żywotn…",
+      "image_url": "https://static.pepper.pl/threads/raw/59Cye/1416921_1/re/150x150/qt/55/1416921_1.jpg",
+      "price": "2,57zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-GTV+Zawias+meblowy+INHC+amortyzowanym",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 03:29",
+          "price": "2,57zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/gofrownica-dezal-30141-n-czerwona-1300w-polska-marka-1416920",
+      "title": "Gofrownica Dezal 301.4.1 N czerwona 1300W Polska marka",
+      "link": "https://www.pepper.pl/promocje/gofrownica-dezal-30141-n-czerwona-1300w-polska-marka-1416920?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=gofrownica-dezal-30141-n-czerwona-1300w-polska-marka-1416920",
+      "published": "Thu, 17 Dec 2026 03:40:28 +0100",
+      "summary": "409,74zł - Allegro Świetnej jakości Polskiego producenta gofrownica która znalazła duże grono zadowolonych użytkowników",
+      "image_url": "https://static.pepper.pl/threads/raw/DHsDm/1416920_1/re/150x150/qt/55/1416920_1.jpg",
+      "price": "409,74zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gofrownica+Dezal+301+czerwona+1300W",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 03:29",
+          "price": "409,74zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/pendrive-intenso-ultra-line-2-x-64-gb-128-gb-usb-32-gen-1-srebrny-rozne-pojemnosci-1416919",
+      "title": "Pendrive Intenso Ultra Line 2 x 64 GB (128 GB), USB 3.2 Gen 1, srebrny – różne pojemności",
+      "link": "https://www.pepper.pl/promocje/pendrive-intenso-ultra-line-2-x-64-gb-128-gb-usb-32-gen-1-srebrny-rozne-pojemnosci-1416919?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pendrive-intenso-ultra-line-2-x-64-gb-128-gb-usb-32-gen-1-srebrny-rozne-pojemnosci-1416919",
+      "published": "Thu, 17 Dec 2026 03:38:49 +0100",
+      "summary": "46,23zł - Amazon.pl Intenso Ultra Line – zestaw 2 x 64 GB (128 GB łącznie), USB 3.2 Gen 1, srebrny Marka: Intenso Seria: Ultra Line Pojemność: 2 x 64 GB, łącznie 128 GB Interfejs: USB 3.2 Gen 1 (USB-A), zgodny z USB 2.0 Kolor: srebrny W ze…",
+      "image_url": "https://static.pepper.pl/threads/raw/8opXL/1416919_1/re/150x150/qt/55/1416919_1.jpg",
+      "price": "46,23zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pendrive+Intenso+Ultra+Line+64",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 03:29",
+          "price": "46,23zł",
+          "note": "Amazon.pl"
         }
       ]
     },
@@ -5364,126 +5504,6 @@
           "date": "2026-12-16 23:24",
           "price": "119zł",
           "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/szafa-trzydrzwiowa-ruso-178-cm-z-szufladam-dab-aprilczarny-mat-inne-okazje-dnia-brw-1416887",
-      "title": "Szafa trzydrzwiowa Ruso 178 cm z szufladam dąb april/czarny mat + INNE OKAZJE DNIA BRW",
-      "link": "https://www.pepper.pl/promocje/szafa-trzydrzwiowa-ruso-178-cm-z-szufladam-dab-aprilczarny-mat-inne-okazje-dnia-brw-1416887?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=szafa-trzydrzwiowa-ruso-178-cm-z-szufladam-dab-aprilczarny-mat-inne-okazje-dnia-brw-1416887",
-      "published": "Thu, 17 Dec 2026 00:05:52 +0100",
-      "summary": "1 099zł - Black Red White Szafa trzydrzwiowa Ruso 178 cm z szufladam dąb april/czarny mat Cena 1099 z kodem OKL1 https://www.brw.pl/szafa-trzydrzwiowa-ruso-178-cm-z-szufladam-dab-april-czarny-mat,73726 Komoda Gap 90 cm z 2 drzwiami i szufl…",
-      "image_url": "https://static.pepper.pl/threads/raw/VFCHU/1416887_1/re/150x150/qt/55/1416887_1.jpg",
-      "price": "1 099zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Black Red White",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Szafa+trzydrzwiowa+Ruso+178+cm",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 23:24",
-          "price": "1 099zł",
-          "note": "Black Red White"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-20-v-akku-kompressor-pakt-20-li-a1-bez-akumulatora-i-ladowarki-1416886",
-      "title": "PARKSIDE 20 V Akku-Kompressor »PAKT 20-Li A1«, bez akumulatora i ładowarki",
-      "link": "https://www.pepper.pl/promocje/parkside-20-v-akku-kompressor-pakt-20-li-a1-bez-akumulatora-i-ladowarki-1416886?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parkside-20-v-akku-kompressor-pakt-20-li-a1-bez-akumulatora-i-ladowarki-1416886",
-      "published": "Thu, 17 Dec 2026 00:05:01 +0100",
-      "summary": "89zł - Lidl • Kompresor akumulatorowy 20 V • Do pompowania opon, materaców i artykułów sportowych • Maksymalne ciśnienie: 11,1 bara • Wyświetlacz LC z ustawieniem ciśnienia i automatycznym wyłączaniem • Zintegrowana lampka robocza LED • Ak…",
-      "image_url": "https://static.pepper.pl/threads/raw/Z5FNA/1416886_1/re/150x150/qt/55/1416886_1.jpg",
-      "price": "89zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Ogród i majsterkowanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+20+Akku-Kompressor+PAKT+20-Li",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 23:24",
-          "price": "89zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/parkside-akumulatorowa-lampa-robocza-led-z-zaciskiem-plkla-20-li-a1-20v-bez-akumulatora-i-ladowarki-1416885",
-      "title": "PARKSIDE Akumulatorowa lampa robocza LED z zaciskiem PLKLA 20-Li A1, 20V (bez akumulatora i ładowarki",
-      "link": "https://www.pepper.pl/promocje/parkside-akumulatorowa-lampa-robocza-led-z-zaciskiem-plkla-20-li-a1-20v-bez-akumulatora-i-ladowarki-1416885?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parkside-akumulatorowa-lampa-robocza-led-z-zaciskiem-plkla-20-li-a1-20v-bez-akumulatora-i-ladowarki-1416885",
-      "published": "Thu, 17 Dec 2026 00:04:05 +0100",
-      "summary": "69zł - Lidl PARKSIDE® Akumulatorowa lampa robocza LED z zaciskiem PLKLA 20-Li A1, 20V (bez akumulatora i ładowarki serii PARKSIDE PERFORMANCE Maks. moc LED : 20 W (2 x 10 W) Barwa światła : zimna biel PARKSIDE PERFORMANCE® Akumulatorowa la…",
-      "image_url": "https://static.pepper.pl/threads/raw/zCehb/1416885_1/re/150x150/qt/55/1416885_1.jpg",
-      "price": "69zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Akumulatorowa+lampa+robocza+LED",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 23:24",
-          "price": "69zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/apple-macbook-pro-16-m5-max-1832-36gb2tb-srebrny-lantre-allegropl-raty-30x0-1416883",
-      "title": "Apple MacBook Pro 16 M5 Max (18+32) 36GB/2TB Srebrny | Lantre - Allegro.pl (Raty 30x0%)",
-      "link": "https://www.pepper.pl/promocje/apple-macbook-pro-16-m5-max-1832-36gb2tb-srebrny-lantre-allegropl-raty-30x0-1416883?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=apple-macbook-pro-16-m5-max-1832-36gb2tb-srebrny-lantre-allegropl-raty-30x0-1416883",
-      "published": "Wed, 16 Dec 2026 23:56:09 +0100",
-      "summary": "17 559,65zł - Allegro W niezłej cenie na allegro z polskiej dystrybucji od Lantre MacBook Pro 16\" M5 Max. Dodatkowo możliwe raty 0% (585,32 zł x 30) Apple MacBook Pro 16\" M5 Max 18-core CPU + 32-core GPU / 36GB / 2TB SSD / Srebrny (Silver)…",
-      "image_url": "https://static.pepper.pl/threads/raw/r33jP/1416883_1/re/150x150/qt/55/1416883_1.jpg",
-      "price": "17 559,65zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Apple+MacBook+Pro+16+M5",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 22:56",
-          "price": "17 559,65zł",
-          "note": "Allegro"
         }
       ]
     },
