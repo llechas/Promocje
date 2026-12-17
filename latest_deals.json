@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 00:36",
+  "updated_at": "2026-12-17 01:43",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -202,6 +202,46 @@
           "date": "2026-12-16 00:10",
           "price": "7,99 zł",
           "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412142",
+      "title": "CRIVIT Kask narciarski i snowboardowy (Biały/ czarny, M/L)",
+      "link": "https://www.lidl.pl/p/crivit-kask-narciarski-i-snowboardowy/p100412142002",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpbe15ad1e1286458a89ca944fd14ce257.png",
+      "price": "109,50 zł",
+      "old_price": "219 zł",
+      "lowest_30d": "219 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Sport i wypoczynek/Dyscypliny sportowe/Sporty zimowe/Kaski narciarskie & snowboardowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 50,
+      "savings_pln": 109.5,
+      "deal_score": 105.47,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Kask+narciarski+snowboardowy",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "219 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "219 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-16 17:57",
+          "price": "109,50 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -547,6 +587,16 @@
           "date": "2026-12-17 00:36",
           "price": "248,99 zł",
           "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 00:36",
+          "price": "189,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "248,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -769,11 +819,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "329,99 zł",
-          "note": "przed promocją"
-        },
-        {
           "date": "30 dni przed obniżką",
           "price": "229,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -861,6 +906,51 @@
         {
           "date": "2026-12-17 00:36",
           "price": "189,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "248,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "189,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:368506",
+      "title": "Esotiq woda perfumowana unisex",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Esotiq-Joanna-Krupa-Yourself-woda-perfumowana-unisex-50-ml,368506,13279",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 62,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/368506_360_350_1797192791.webp",
+      "price": "61,99 zł",
+      "old_price": "109,99 zł",
+      "lowest_30d": "62,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy unisex-Wody perfumowane",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 44,
+      "savings_pln": 48.0,
+      "deal_score": 90.4,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Esotiq+woda+perfumowana+unisex",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "62,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "61,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -1014,136 +1104,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 03:29",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 04:14",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 04:14",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 05:07",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 05:07",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 06:03",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 06:03",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 08:25",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 08:25",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 09:21",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 09:21",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 11:14",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 11:14",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 12:08",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 12:08",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 14:19",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 14:19",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 16:03",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 16:03",
-          "price": "134,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 23:24",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:397267",
-      "title": "Dolce & Gabbana woda toaletowa dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Dolce-Gabbana-Light-Blue-woda-toaletowa-dla-kobiet-50-ml,397267,13267",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 174,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/397267_360_350_1797184116.webp",
-      "price": "149,99 zł",
-      "old_price": "259,99 zł",
-      "lowest_30d": "174,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody toaletowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 42,
-      "savings_pln": 110.0,
-      "deal_score": 89.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dolce+Gabbana+woda+toaletowa+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 04:14",
-          "price": "174,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-16 04:14",
           "price": "134,99 zł",
           "note": "Rossmann.pl"
@@ -1237,46 +1197,11 @@
           "date": "2026-12-17 00:36",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100408382",
-      "title": "ESMARA MEN Koszula sztruksowa męska (Czarny, XL (56/58))",
-      "link": "https://www.lidl.pl/p/esmara-men-koszula-sztruksowa-meska/p100408382004",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp7dd6af2d9851455e90eec0665cb973c6.jpg",
-      "price": "30,75 zł",
-      "old_price": "55,90 zł",
-      "lowest_30d": "55,90 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda męska/Koszule/Koszule na co dzień",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 44,
-      "savings_pln": 25.15,
-      "deal_score": 89.26,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+MEN+Koszula+sztruksowa+m%C4%99ska",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "55,90 zł",
-          "note": "przed promocją"
         },
         {
-          "date": "30 dni przed obniżką",
-          "price": "55,90 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-16 05:07",
-          "price": "30,75 zł",
-          "note": "Lidl.pl"
+          "date": "2026-12-17 01:43",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -1384,16 +1309,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 17:57",
-          "price": "38,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 18:30",
-          "price": "53,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-16 18:30",
           "price": "38,99 zł",
           "note": "Rossmann.pl"
@@ -1482,28 +1397,38 @@
           "date": "2026-12-17 00:36",
           "price": "53,99 zł",
           "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 00:36",
+          "price": "38,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "53,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:418502",
-      "title": "Sabrina Carpenter woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sabrina-Carpenter-Sweet-Tooth-woda-perfumowana-dla-kobiet-75-ml,418502,13266",
+      "deal_id": "rossmann:2121603",
+      "title": "French Avenue woda perfumowana unisex",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/French-Avenue-Vulcan-Feu-woda-perfumowana-unisex-100-ml,2121603,13279",
       "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 119,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/418502_360_350_1785343665.webp",
-      "price": "104,99 zł",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 104,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2121603_360_350_1797193359.webp",
+      "price": "103,99 zł",
       "old_price": "179,99 zł",
-      "lowest_30d": "119,99 zł",
+      "lowest_30d": "104,99 zł",
       "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
+      "category": "Perfumy-Perfumy unisex-Wody perfumowane",
       "store_group": "Odzież i uroda",
       "discount_pct": 42,
-      "savings_pln": 75.0,
-      "deal_score": 87.75,
+      "savings_pln": 76.0,
+      "deal_score": 87.8,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Sabrina+Carpenter+woda+perfumowana+dla",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-French+Avenue+woda+perfumowana+unisex",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -1515,17 +1440,17 @@
         },
         {
           "date": "30 dni przed obniżką",
-          "price": "129,99 zł",
+          "price": "119,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-15 15:59",
-          "price": "119,99 zł",
+          "date": "2026-12-16 07:30",
+          "price": "104,99 zł",
           "note": "Rossmann.pl"
         },
         {
-          "date": "2026-12-16 23:56",
-          "price": "104,99 zł",
+          "date": "2026-12-16 23:24",
+          "price": "103,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -1554,16 +1479,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 18:30",
-          "price": "53,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 18:30",
-          "price": "38,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-16 19:28",
           "price": "53,99 zł",
           "note": "Rossmann.pl"
@@ -1650,6 +1565,16 @@
         },
         {
           "date": "2026-12-17 00:36",
+          "price": "38,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "53,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 01:43",
           "price": "38,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1997,6 +1922,46 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100413212",
+      "title": "SILVERCREST® Zestaw sztućców ze stali szlachetnej, 60-częściowy",
+      "link": "https://www.lidl.pl/p/silvercrest-zestaw-sztuccow-ze-stali-szlachetnej-60-czesciowy/p100413212",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpc4119e7d1dd24521bd0c557216fe2bb3.png",
+      "price": "161,85 zł",
+      "old_price": "249 zł",
+      "lowest_30d": "249 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Kuchnia/Naczynia i Sztućce/Sztućce",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 35,
+      "savings_pln": 87.15,
+      "deal_score": 74.36,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Zestaw+sztu%C4%87c%C3%B3w+ze+stali",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "249 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "249 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-16 08:25",
+          "price": "161,85 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100395096",
       "title": "SILVERCREST® Opiekacz do kanapek typu panini »SPM 2000 E2«",
       "link": "https://www.lidl.pl/p/silvercrest-opiekacz-do-kanapek-typu-panini-spm-2000-e2/p100395096",
@@ -2246,6 +2211,136 @@
       ]
     },
     {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2110405",
+      "title": "Stars spray do włosów, termoochronny",
+      "link": "https://www.rossmann.pl/Produkt/Produkty-termoochronne/Stars-Hot-Damn-spray-do-wlosow-termoochronny-200-ml,2110405,19361",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 23,49 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2110405_360_350_1785443784.webp",
+      "price": "15,49 zł",
+      "old_price": "23,49 zł",
+      "lowest_30d": "23,49 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Włosy-Stylizacja włosów-Produkty termoochronne",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 34,
+      "savings_pln": 8.0,
+      "deal_score": 68.4,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Stars+spray+do+w%C5%82os%C3%B3w+termoochronny",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "23,49 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "15,49 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2143848",
+      "title": "Cloud111 zestaw dla kobiet, żel do mycia twarzy 150ml + krem-pianka 40ml + nauszniki,",
+      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Cloud111-zestaw-dla-kobiet-zel-do-mycia-twarzy-150ml-krem-pianka-40ml-nauszniki-1-szt,2143848,20441",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 49,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2143848_360_350_1797188069.webp",
+      "price": "39,99 zł",
+      "old_price": "59,99 zł",
+      "lowest_30d": "49,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Pielęgnacja i higiena-Twarz-Zestawy kosmetyków",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 33,
+      "savings_pln": 20.0,
+      "deal_score": 67.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Cloud111+zestaw+dla+kobiet+%C5%BCel",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "59,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "59,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-16 17:08",
+          "price": "49,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "39,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2092144",
+      "title": "Prada woda perfumowana dla kobiet",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Prada-Paradoxe-woda-perfumowana-dla-kobiet-50-ml,2092144,13266",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 429,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2092144_360_350_1785433997.webp",
+      "price": "299,99 zł",
+      "old_price": "429,99 zł",
+      "lowest_30d": "429,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 30,
+      "savings_pln": 130.0,
+      "deal_score": 66.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Prada+woda+perfumowana+dla+kobiet",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "359,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "359,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-15 10:31",
+          "price": "259,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 23:24",
+          "price": "359,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "299,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/chude-mieso-mielone-z-szynki-wieprzowej-77560001.html",
       "title": "Aldi: Chude mięso mielone z szynki wieprzowej",
@@ -2272,6 +2367,61 @@
           "date": "2026-12-13 23:49",
           "price": "7,99 zł",
           "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2097218",
+      "title": "Carolina Herrera woda perfumowana dla kobiet",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Carolina-Herrera-Good-Girl-Blush-Elixir-woda-perfumowana-dla-kobiet-30-ml,2097218,13266",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 399,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2097218_360_350_1797171594.webp",
+      "price": "279,99 zł",
+      "old_price": "399,99 zł",
+      "lowest_30d": "399,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 30,
+      "savings_pln": 120.0,
+      "deal_score": 66.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Carolina+Herrera+woda+perfumowana+dla",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "429,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "259,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-13 09:33",
+          "price": "258,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-13 09:33",
+          "price": "289,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-15 00:37",
+          "price": "169,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "279,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -2706,6 +2856,41 @@
       ]
     },
     {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2128110",
+      "title": "pheym. mgiełka do ciała dla kobiet,",
+      "link": "https://www.rossmann.pl/Produkt/Mgielki-zapachowe/pheym-Aura-mgielka-do-ciala-dla-kobiet-128-ml,2128110,13268",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 32,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2128110_360_350_1797166976.webp",
+      "price": "23,99 zł",
+      "old_price": "32,99 zł",
+      "lowest_30d": "32,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy damskie-Mgiełki zapachowe",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 27,
+      "savings_pln": 9.0,
+      "deal_score": 54.45,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-pheym+mgie%C5%82ka+do+cia%C5%82a+dla",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "32,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "23,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
       "source": "Morele.net (Alarm)",
       "deal_id": "morele:https://www.morele.net/zasilacz-preyon-eagle-power-bronze-650w-pepb650w-15248640/?sprzedawca=m",
       "title": "Zasilacz PREYON Eagle Power Bronze 650W",
@@ -3062,46 +3247,6 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100409085",
-      "title": "CRIVIT Kurtka softshell z kapturem męska",
-      "link": "https://www.lidl.pl/p/crivit-kurtka-softshell-z-kapturem-meska/p100409085",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp6c574d57954145638bd9a58aea31d457.jpg",
-      "price": "47,92 zł",
-      "old_price": "59,90 zł",
-      "lowest_30d": "59,90 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda męska/Kurtki & płaszcze/Kurtki przejściowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 20,
-      "savings_pln": 11.98,
-      "deal_score": 40.6,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Kurtka+softshell+kapturem+m%C4%99ska",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "59,90 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "59,90 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-15 12:16",
-          "price": "47,92 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100412269",
       "title": "CRIVIT Rękawiczki zimowe",
       "link": "https://www.lidl.pl/p/crivit-rekawiczki-zimowe/p100412269",
@@ -3212,41 +3357,6 @@
           "date": "2026-12-13 23:49",
           "price": "1,59 zł",
           "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2144822",
-      "title": "swederm pianka do twarzy, oczyszczająca",
-      "link": "https://www.rossmann.pl/Produkt/Zele-i-pianki-do-mycia-twarzy/swederm-pianka-do-twarzy-oczyszczajaca-150-ml,2144822,13060",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 47,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2144822_360_350_1797167724.webp",
-      "price": "38,99 zł",
-      "old_price": "47,99 zł",
-      "lowest_30d": "47,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Pielęgnacja i higiena-Twarz-Oczyszczanie i demakijaż twarzy-Żele i pianki do mycia twarzy",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 19,
-      "savings_pln": 9.0,
-      "deal_score": 38.45,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-swederm+pianka+do+twarzy+oczyszczaj%C4%85ca",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "30 dni przed obniżką",
-          "price": "47,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-17 00:36",
-          "price": "38,99 zł",
-          "note": "Rossmann.pl"
         }
       ]
     },
@@ -3394,6 +3504,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "194,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "194,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -3471,13 +3586,13 @@
     },
     {
       "source": "Pepco.pl",
-      "deal_id": "pepco:/products/pizama-damska-ze-spodniami-w-kratke-100-bawelna-642080",
-      "title": "Pepco: Piżama damska ze spodniami w kratkę 100% bawełna",
-      "link": "https://pepco.pl/products/pizama-damska-ze-spodniami-w-kratke-100-bawelna-642080",
+      "deal_id": "pepco:/products/pluszak-harry-potter-639873",
+      "title": "Pepco: Pluszak Harry Potter",
+      "link": "https://pepco.pl/products/pluszak-harry-potter-639873",
       "published": "Oferta Pepco.pl",
       "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "",
-      "price": "45 zł",
+      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/harryPotter_licenseBadge.png?v=1769109410",
+      "price": "65 zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Pepco.pl",
@@ -3487,301 +3602,26 @@
       "savings_pln": 0.0,
       "deal_score": 5.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Pi%C5%BCama+damska+ze+spodniami",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Pluszak+Harry+Potter",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 13:28",
-          "price": "45 zł",
+          "date": "2026-12-17 01:43",
+          "price": "65 zł",
           "note": "Pepco.pl"
         }
       ]
     },
     {
       "source": "Pepco.pl",
-      "deal_id": "pepco:/products/zestaw-kubkow-piernikowy-ludzik-2-pack-640085",
-      "title": "Pepco: Zestaw kubków piernikowy ludzik 2-pack",
-      "link": "https://pepco.pl/products/zestaw-kubkow-piernikowy-ludzik-2-pack-640085",
+      "deal_id": "pepco:/products/puzzle-drewniane-3d-harry-potter-639876",
+      "title": "Pepco: Puzzle drewniane 3D Harry Potter",
+      "link": "https://pepco.pl/products/puzzle-drewniane-3d-harry-potter-639876",
       "published": "Oferta Pepco.pl",
       "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "",
-      "price": "45 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Pepco.pl",
-      "category": "Odzież i dom",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 5.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Zestaw+kubk%C3%B3w+piernikowy+ludzik",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 13:28",
-          "price": "45 zł",
-          "note": "Pepco.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepco.pl",
-      "deal_id": "pepco:/products/pizama-chlopieca-z-dlugimi-spodniami-w-krate-100-bawelna-638986",
-      "title": "Pepco: Piżama chłopięca z długimi spodniami w kratę 100% bawełna",
-      "link": "https://pepco.pl/products/pizama-chlopieca-z-dlugimi-spodniami-w-krate-100-bawelna-638986",
-      "published": "Oferta Pepco.pl",
-      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "",
-      "price": "35 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Pepco.pl",
-      "category": "Odzież i dom",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 5.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Pi%C5%BCama+ch%C5%82opi%C4%99ca+d%C5%82ugimi+spodniami",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 13:28",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepco.pl",
-      "deal_id": "pepco:/products/pizama-meska-ze-spodniami-w-kratke-100-bawelna-642079",
-      "title": "Pepco: Piżama męska ze spodniami w kratkę 100% bawełna",
-      "link": "https://pepco.pl/products/pizama-meska-ze-spodniami-w-kratke-100-bawelna-642079",
-      "published": "Oferta Pepco.pl",
-      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "",
-      "price": "25 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Pepco.pl",
-      "category": "Odzież i dom",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 5.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Pi%C5%BCama+m%C4%99ska+ze+spodniami",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 13:28",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepco.pl",
-      "deal_id": "pepco:/products/zestaw-kubkow-swiatecznych-2-pack-640083",
-      "title": "Pepco: Zestaw kubków świątecznych 2-pack",
-      "link": "https://pepco.pl/products/zestaw-kubkow-swiatecznych-2-pack-640083",
-      "published": "Oferta Pepco.pl",
-      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "",
-      "price": "50 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Pepco.pl",
-      "category": "Odzież i dom",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 5.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Zestaw+kubk%C3%B3w+%C5%9Bwi%C4%85tecznych+2-pack",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 13:28",
-          "price": "50 zł",
-          "note": "Pepco.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepco.pl",
-      "deal_id": "pepco:/products/pizama-chlopieca-z-dlugim-rekawem-i-dlugimi-spodniami-w-kratke-100-bawelna-638994",
-      "title": "Pepco: Piżama chłopięca z długim rękawem i długimi spodniami w kratkę 100% bawełna",
-      "link": "https://pepco.pl/products/pizama-chlopieca-z-dlugim-rekawem-i-dlugimi-spodniami-w-kratke-100-bawelna-638994",
-      "published": "Oferta Pepco.pl",
-      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "",
-      "price": "20 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Pepco.pl",
-      "category": "Odzież i dom",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 5.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Pi%C5%BCama+ch%C5%82opi%C4%99ca+d%C5%82ugim+r%C4%99kawem",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 13:28",
-          "price": "20 zł",
-          "note": "Pepco.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepco.pl",
-      "deal_id": "pepco:/products/pizama-dziewczeca-ze-spodniami-w-kratke-100-bawelna-641891",
-      "title": "Pepco: Piżama dziewczęca ze spodniami w kratkę 100% bawełna",
-      "link": "https://pepco.pl/products/pizama-dziewczeca-ze-spodniami-w-kratke-100-bawelna-641891",
-      "published": "Oferta Pepco.pl",
-      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "",
-      "price": "35 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Pepco.pl",
-      "category": "Odzież i dom",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 5.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Pi%C5%BCama+dziewcz%C4%99ca+ze+spodniami",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 17:57",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 18:30",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 18:30",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:28",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:28",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:59",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:59",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 20:34",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 20:34",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 21:28",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 21:28",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:08",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:08",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:56",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:56",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:24",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:24",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:56",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:56",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 00:36",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepco.pl",
-      "deal_id": "pepco:/products/pizama-dziewczeca-ze-spodniami-w-kratke-100-bawelna-641892",
-      "title": "Pepco: Piżama dziewczęca ze spodniami w kratkę 100% bawełna",
-      "link": "https://pepco.pl/products/pizama-dziewczeca-ze-spodniami-w-kratke-100-bawelna-641892",
-      "published": "Oferta Pepco.pl",
-      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "",
+      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/harryPotter_licenseBadge.png?v=1769109410",
       "price": "30 zł",
       "old_price": "",
       "lowest_30d": "",
@@ -3792,108 +3632,13 @@
       "savings_pln": 0.0,
       "deal_score": 5.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Pi%C5%BCama+dziewcz%C4%99ca+ze+spodniami",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Puzzle+drewniane+3D+Harry",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 18:30",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 18:30",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:28",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:28",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:59",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:59",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 20:34",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 20:34",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 21:28",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 21:28",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:08",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:08",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:56",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:56",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:24",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:24",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:56",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:56",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 00:36",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 00:36",
+          "date": "2026-12-17 01:43",
           "price": "30 zł",
           "note": "Pepco.pl"
         }
@@ -3901,13 +3646,13 @@
     },
     {
       "source": "Pepco.pl",
-      "deal_id": "pepco:/products/zestaw-klockow-lego-creator-magiczny-jednorozec-31140-646201",
-      "title": "Pepco: Zestaw klocków LEGO Creator Magiczny jednorożec 31140",
-      "link": "https://pepco.pl/products/zestaw-klockow-lego-creator-magiczny-jednorozec-31140-646201",
+      "deal_id": "pepco:/products/zestaw-pismienniczy-harry-potter-z-dlugopisem-uv-640739",
+      "title": "Pepco: Zestaw piśmienniczy Harry Potter z długopisem UV",
+      "link": "https://pepco.pl/products/zestaw-pismienniczy-harry-potter-z-dlugopisem-uv-640739",
       "published": "Oferta Pepco.pl",
       "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/lego_licenseBadge.png?v=1769109412",
-      "price": "40 zł",
+      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/harryPotter_licenseBadge.png?v=1769109410",
+      "price": "80 zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Pepco.pl",
@@ -3917,27 +3662,27 @@
       "savings_pln": 0.0,
       "deal_score": 5.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Zestaw+klock%C3%B3w+LEGO+Creator",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Zestaw+pi%C5%9Bmienniczy+Harry+Potter",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-15 06:09",
-          "price": "40 zł",
+          "date": "2026-12-17 01:43",
+          "price": "80 zł",
           "note": "Pepco.pl"
         }
       ]
     },
     {
       "source": "Pepco.pl",
-      "deal_id": "pepco:/products/zestaw-klockow-lego-creator-flakon-perfum-z-kwiatowa-ozdoba-31183-646202",
-      "title": "Pepco: Zestaw klocków LEGO Creator Flakon perfum z kwiatową ozdobą 31183",
-      "link": "https://pepco.pl/products/zestaw-klockow-lego-creator-flakon-perfum-z-kwiatowa-ozdoba-31183-646202",
+      "deal_id": "pepco:/products/zestaw-kosmetyczek-podroznych-harry-potter-639345",
+      "title": "Pepco: Zestaw kosmetyczek podróżnych Harry Potter",
+      "link": "https://pepco.pl/products/zestaw-kosmetyczek-podroznych-harry-potter-639345",
       "published": "Oferta Pepco.pl",
       "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/lego_licenseBadge.png?v=1769109412",
-      "price": "40 zł",
+      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/harryPotter_licenseBadge.png?v=1769109410",
+      "price": "20 zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Pepco.pl",
@@ -3947,27 +3692,27 @@
       "savings_pln": 0.0,
       "deal_score": 5.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Zestaw+klock%C3%B3w+LEGO+Creator",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Zestaw+kosmetyczek+podr%C3%B3%C5%BCnych+Harry",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-15 06:09",
-          "price": "40 zł",
+          "date": "2026-12-17 01:43",
+          "price": "20 zł",
           "note": "Pepco.pl"
         }
       ]
     },
     {
       "source": "Pepco.pl",
-      "deal_id": "pepco:/products/zestaw-klockow-lego-city-hot-rod-60485-646205",
-      "title": "Pepco: Zestaw klocków LEGO City Hot Rod 60485",
-      "link": "https://pepco.pl/products/zestaw-klockow-lego-city-hot-rod-60485-646205",
+      "deal_id": "pepco:/products/kubek-termiczny-podrozny-harry-potter-639531",
+      "title": "Pepco: Kubek termiczny podróżny Harry Potter",
+      "link": "https://pepco.pl/products/kubek-termiczny-podrozny-harry-potter-639531",
       "published": "Oferta Pepco.pl",
       "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/lego_licenseBadge.png?v=1769109412",
-      "price": "110 zł",
+      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/harryPotter_licenseBadge.png?v=1769109410",
+      "price": "35 zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Pepco.pl",
@@ -3977,27 +3722,27 @@
       "savings_pln": 0.0,
       "deal_score": 5.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Zestaw+klock%C3%B3w+LEGO+City",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Kubek+termiczny+podr%C3%B3%C5%BCny+Harry",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-15 06:09",
-          "price": "110 zł",
+          "date": "2026-12-17 01:43",
+          "price": "35 zł",
           "note": "Pepco.pl"
         }
       ]
     },
     {
       "source": "Pepco.pl",
-      "deal_id": "pepco:/products/zestaw-klockow-lego-city-elektryczny-supersamochod-60486-646207",
-      "title": "Pepco: Zestaw klocków LEGO City Elektryczny supersamochód 60486",
-      "link": "https://pepco.pl/products/zestaw-klockow-lego-city-elektryczny-supersamochod-60486-646207",
+      "deal_id": "pepco:/products/kubek-ceramiczny-harry-potter-hogwart-642261",
+      "title": "Pepco: Kubek ceramiczny Harry Potter Hogwart",
+      "link": "https://pepco.pl/products/kubek-ceramiczny-harry-potter-hogwart-642261",
       "published": "Oferta Pepco.pl",
       "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/lego_licenseBadge.png?v=1769109412",
-      "price": "40 zł",
+      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/harryPotter_licenseBadge.png?v=1769109410",
+      "price": "35 zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Pepco.pl",
@@ -4007,27 +3752,27 @@
       "savings_pln": 0.0,
       "deal_score": 5.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Zestaw+klock%C3%B3w+LEGO+City",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Kubek+ceramiczny+Harry+Potter",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-15 08:31",
-          "price": "40 zł",
+          "date": "2026-12-17 01:43",
+          "price": "35 zł",
           "note": "Pepco.pl"
         }
       ]
     },
     {
       "source": "Pepco.pl",
-      "deal_id": "pepco:/products/zestaw-klockow-lego-city-traktor-rolniczy-60498-646209",
-      "title": "Pepco: Zestaw klocków LEGO City Traktor rolniczy 60498",
-      "link": "https://pepco.pl/products/zestaw-klockow-lego-city-traktor-rolniczy-60498-646209",
+      "deal_id": "pepco:/products/mini-notes-pluszowy-harry-potter-640734",
+      "title": "Pepco: Mini notes pluszowy Harry Potter",
+      "link": "https://pepco.pl/products/mini-notes-pluszowy-harry-potter-640734",
       "published": "Oferta Pepco.pl",
       "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/lego_licenseBadge.png?v=1769109412",
-      "price": "40 zł",
+      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/harryPotter_licenseBadge.png?v=1769109410",
+      "price": "15 zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Pepco.pl",
@@ -4037,27 +3782,27 @@
       "savings_pln": 0.0,
       "deal_score": 5.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Zestaw+klock%C3%B3w+LEGO+City",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Mini+notes+pluszowy+Harry",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-15 08:31",
-          "price": "40 zł",
+          "date": "2026-12-17 01:43",
+          "price": "15 zł",
           "note": "Pepco.pl"
         }
       ]
     },
     {
       "source": "Pepco.pl",
-      "deal_id": "pepco:/products/zestaw-klockow-lego-ozdoby-z-balwankami-40812-646238",
-      "title": "Pepco: Zestaw klocków LEGO Ozdoby z bałwankami 40812",
-      "link": "https://pepco.pl/products/zestaw-klockow-lego-ozdoby-z-balwankami-40812-646238",
+      "deal_id": "pepco:/products/dlugopis-harry-potter-z-kula-sniezna-640732",
+      "title": "Pepco: Długopis Harry Potter z kulą śnieżną",
+      "link": "https://pepco.pl/products/dlugopis-harry-potter-z-kula-sniezna-640732",
       "published": "Oferta Pepco.pl",
       "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/lego_licenseBadge.png?v=1769109412",
-      "price": "75 zł",
+      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/harryPotter_licenseBadge.png?v=1769109410",
+      "price": "10 zł",
       "old_price": "",
       "lowest_30d": "",
       "merchant": "Pepco.pl",
@@ -4067,14 +3812,194 @@
       "savings_pln": 0.0,
       "deal_score": 5.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Zestaw+klock%C3%B3w+LEGO+Ozdoby",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+D%C5%82ugopis+Harry+Potter+kul%C4%85",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-15 08:31",
-          "price": "75 zł",
+          "date": "2026-12-17 01:43",
+          "price": "10 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepco.pl",
+      "deal_id": "pepco:/products/zestaw-bombek-harry-potter-640959",
+      "title": "Pepco: Zestaw bombek Harry Potter",
+      "link": "https://pepco.pl/products/zestaw-bombek-harry-potter-640959",
+      "published": "Oferta Pepco.pl",
+      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
+      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/harryPotter_licenseBadge.png?v=1769109410",
+      "price": "7 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Pepco.pl",
+      "category": "Odzież i dom",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 5.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Zestaw+bombek+Harry+Potter",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 01:43",
+          "price": "7 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepco.pl",
+      "deal_id": "pepco:/products/skarpeta-swiateczna-pluszowa-harry-potter-640966",
+      "title": "Pepco: Skarpeta świąteczna pluszowa Harry Potter",
+      "link": "https://pepco.pl/products/skarpeta-swiateczna-pluszowa-harry-potter-640966",
+      "published": "Oferta Pepco.pl",
+      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
+      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/harryPotter_licenseBadge.png?v=1769109410",
+      "price": "15 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Pepco.pl",
+      "category": "Odzież i dom",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 5.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Skarpeta+%C5%9Bwi%C4%85teczna+pluszowa+Harry",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 01:43",
+          "price": "15 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepco.pl",
+      "deal_id": "pepco:/products/poduszka-dekoracyjna-hedwiga-harry-potter-641192",
+      "title": "Pepco: Poduszka dekoracyjna Hedwiga Harry Potter",
+      "link": "https://pepco.pl/products/poduszka-dekoracyjna-hedwiga-harry-potter-641192",
+      "published": "Oferta Pepco.pl",
+      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
+      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/harryPotter_licenseBadge.png?v=1769109410",
+      "price": "15 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Pepco.pl",
+      "category": "Odzież i dom",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 5.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Poduszka+dekoracyjna+Hedwiga+Harry",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 01:43",
+          "price": "15 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepco.pl",
+      "deal_id": "pepco:/products/sluchawki-nauszne-bezprzewodowe-harry-potter-640510",
+      "title": "Pepco: Słuchawki nauszne bezprzewodowe Harry Potter",
+      "link": "https://pepco.pl/products/sluchawki-nauszne-bezprzewodowe-harry-potter-640510",
+      "published": "Oferta Pepco.pl",
+      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
+      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/harryPotter_licenseBadge.png?v=1769109410",
+      "price": "45 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Pepco.pl",
+      "category": "Odzież i dom",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 5.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+S%C5%82uchawki+nauszne+bezprzewodowe+Harry",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 01:43",
+          "price": "45 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepco.pl",
+      "deal_id": "pepco:/products/koszulka-dziewczeca-rozowa-harry-potter-100-bawelna-641199",
+      "title": "Pepco: Słuchawki nauszne bezprzewodowe Harry Potter",
+      "link": "https://pepco.pl/products/koszulka-dziewczeca-rozowa-harry-potter-100-bawelna-641199",
+      "published": "Oferta Pepco.pl",
+      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
+      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/harryPotter_licenseBadge.png?v=1769109410",
+      "price": "45 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Pepco.pl",
+      "category": "Odzież i dom",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 5.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+S%C5%82uchawki+nauszne+bezprzewodowe+Harry",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 01:43",
+          "price": "45 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepco.pl",
+      "deal_id": "pepco:/products/komplet-dziewczecy-z-szerokimi-nogawkami-harry-potter-2-czesciowy-641207",
+      "title": "Pepco: Komplet dziewczęcy z szerokimi nogawkami Harry Potter 2-częściowy",
+      "link": "https://pepco.pl/products/komplet-dziewczecy-z-szerokimi-nogawkami-harry-potter-2-czesciowy-641207",
+      "published": "Oferta Pepco.pl",
+      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
+      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/harryPotter_licenseBadge.png?v=1769109410",
+      "price": "15 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Pepco.pl",
+      "category": "Odzież i dom",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 5.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Komplet+dziewcz%C4%99cy+szerokimi+nogawkami",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 01:43",
+          "price": "15 zł",
           "note": "Pepco.pl"
         }
       ]
@@ -4253,16 +4178,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 17:57",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 18:30",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-16 18:30",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -4349,6 +4264,16 @@
         },
         {
           "date": "2026-12-17 00:36",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 00:36",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 01:43",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -4378,16 +4303,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-16 18:30",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 18:30",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-16 19:28",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4474,6 +4389,16 @@
         },
         {
           "date": "2026-12-17 00:36",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 01:43",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4571,316 +4496,6 @@
     },
     {
       "source": "Pepco.pl",
-      "deal_id": "pepco:/products/pizama-chlopieca-welurowa-swiateczna-stitch-641264",
-      "title": "Pepco: Piżama chłopięca welurowa świąteczna Stitch",
-      "link": "https://pepco.pl/products/pizama-chlopieca-welurowa-swiateczna-stitch-641264",
-      "published": "Oferta Pepco.pl",
-      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/stitch_licenseBadge.png?v=1769109418",
-      "price": "30 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Pepco.pl",
-      "category": "Odzież i dom",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 5.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Pi%C5%BCama+ch%C5%82opi%C4%99ca+welurowa+%C5%9Bwi%C4%85teczna",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 17:08",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepco.pl",
-      "deal_id": "pepco:/products/bluza-chlopieca-swiateczna-stitch-640775",
-      "title": "Pepco: Bluza chłopięca świąteczna Stitch",
-      "link": "https://pepco.pl/products/bluza-chlopieca-swiateczna-stitch-640775",
-      "published": "Oferta Pepco.pl",
-      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/stitch_licenseBadge.png?v=1769109418",
-      "price": "30 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Pepco.pl",
-      "category": "Odzież i dom",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 5.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Bluza+ch%C5%82opi%C4%99ca+%C5%9Bwi%C4%85teczna+Stitch",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-15 15:59",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepco.pl",
-      "deal_id": "pepco:/products/bluza-dziewczeca-niebieska-stitch-640867",
-      "title": "Pepco: Bluza dziewczęca niebieska Stitch",
-      "link": "https://pepco.pl/products/bluza-dziewczeca-niebieska-stitch-640867",
-      "published": "Oferta Pepco.pl",
-      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/stitch_licenseBadge.png?v=1769109418",
-      "price": "25 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Pepco.pl",
-      "category": "Odzież i dom",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 5.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Bluza+dziewcz%C4%99ca+niebieska+Stitch",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 17:57",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 18:30",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 18:30",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:28",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:28",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:59",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:59",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 20:34",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 20:34",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 21:28",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 21:28",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:08",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:08",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:56",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:56",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:24",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:24",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:56",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:56",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 00:36",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepco.pl",
-      "deal_id": "pepco:/products/pizama-damska-niebieska-swiateczna-stitch-100-bawelna-640741",
-      "title": "Pepco: Bluza dziewczęca niebieska Stitch",
-      "link": "https://pepco.pl/products/pizama-damska-niebieska-swiateczna-stitch-100-bawelna-640741",
-      "published": "Oferta Pepco.pl",
-      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
-      "image_url": "https://cdn.shopify.com/s/files/1/0951/3592/4548/files/stitch_licenseBadge.png?v=1769109418",
-      "price": "40 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Pepco.pl",
-      "category": "Odzież i dom",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 5.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Bluza+dziewcz%C4%99ca+niebieska+Stitch",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 18:30",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 18:30",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:28",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:28",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:59",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 19:59",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 20:34",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 20:34",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 21:28",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 21:28",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:08",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:08",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:56",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 22:56",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:24",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:24",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:56",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-16 23:56",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 00:36",
-          "price": "25 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 00:36",
-          "price": "40 zł",
-          "note": "Pepco.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepco.pl",
       "deal_id": "pepco:/products/zestaw-pedzli-do-makijazu-z-brokatowymi-uchwytami-639599",
       "title": "Pepco: Zestaw pędzli do makijażu z brokatowymi uchwytami",
       "link": "https://pepco.pl/products/zestaw-pedzli-do-makijazu-z-brokatowymi-uchwytami-639599",
@@ -4940,9 +4555,134 @@
       ]
     },
     {
+      "source": "Pepco.pl",
+      "deal_id": "pepco:/products/zestaw-do-robienia-lokow-w-etui-639597",
+      "title": "Pepco: Zestaw do robienia loków w etui",
+      "link": "https://pepco.pl/products/zestaw-do-robienia-lokow-w-etui-639597",
+      "published": "Oferta Pepco.pl",
+      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
+      "image_url": "",
+      "price": "15 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Pepco.pl",
+      "category": "Odzież i dom",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 5.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Zestaw+do+robienia+lok%C3%B3w",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 01:43",
+          "price": "15 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepco.pl",
+      "deal_id": "pepco:/products/zestaw-opaska-i-turban-do-wlosow-639593",
+      "title": "Pepco: Zestaw opaska i turban do włosów",
+      "link": "https://pepco.pl/products/zestaw-opaska-i-turban-do-wlosow-639593",
+      "published": "Oferta Pepco.pl",
+      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
+      "image_url": "",
+      "price": "20 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Pepco.pl",
+      "category": "Odzież i dom",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 5.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Zestaw+opaska+turban+do",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 01:43",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepco.pl",
+      "deal_id": "pepco:/products/zestaw-opaska-i-recznik-kosmetyczny-639592",
+      "title": "Pepco: Zestaw opaska i ręcznik kosmetyczny",
+      "link": "https://pepco.pl/products/zestaw-opaska-i-recznik-kosmetyczny-639592",
+      "published": "Oferta Pepco.pl",
+      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
+      "image_url": "",
+      "price": "20 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Pepco.pl",
+      "category": "Odzież i dom",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 5.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Zestaw+opaska+r%C4%99cznik+kosmetyczny",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 01:43",
+          "price": "20 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepco.pl",
+      "deal_id": "pepco:/products/zestaw-pedzli-do-makijazu-z-kosmetyczka-639589",
+      "title": "Pepco: Zestaw pędzli do makijażu z kosmetyczką",
+      "link": "https://pepco.pl/products/zestaw-pedzli-do-makijazu-z-kosmetyczka-639589",
+      "published": "Oferta Pepco.pl",
+      "summary": "Produkt ze sklepu Pepco.pl (odzież, dom, zabawki).",
+      "image_url": "",
+      "price": "30 zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Pepco.pl",
+      "category": "Odzież i dom",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 5.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pepco+Zestaw+p%C4%99dzli+do+makija%C5%BCu",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-15 15:59",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
       "source": "Pepper.pl",
       "deal_id": "https://www.pepper.pl/promocje/bueno-naroznik-z-regulowanymi-zaglowkami-szary-uniwersalny-agata-meble-1416900",
-      "title": "BUENO - Narożnik z regulowanymi zagłówkami szary, uniwersalny - AGATA MEBLE",
+      "title": "BUENO - Narożnik z regulowanymi zagłówkami szary/śliwkowy uniwersalny - AGATA MEBLE",
       "link": "https://www.pepper.pl/promocje/bueno-naroznik-z-regulowanymi-zaglowkami-szary-uniwersalny-agata-meble-1416900?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=bueno-naroznik-z-regulowanymi-zaglowkami-szary-uniwersalny-agata-meble-1416900",
       "published": "Thu, 17 Dec 2026 00:41:47 +0100",
       "summary": "1 999zł - Agata Meble Cena 1999 zł wynika z tego że obowiązuje obecnie promocja \"50 zł rabatu za każde wydane 500 zł\" Po dodaniu do koszyka na stronie agatameble.pl cena sama spada do 1999 zł. Dostępne dwie różne wersje kolorystyczne śliwk…",
@@ -4966,6 +4706,191 @@
           "date": "2026-12-16 23:56",
           "price": "1 999zł",
           "note": "Agata Meble"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/frytkownica-beztluszczowa-zelmer-zaf6000-6-l-w-auchan-1416915",
+      "title": "Frytkownica beztłuszczowa Zelmer ZAF6000 6 l w Auchan",
+      "link": "https://www.pepper.pl/promocje/frytkownica-beztluszczowa-zelmer-zaf6000-6-l-w-auchan-1416915?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=frytkownica-beztluszczowa-zelmer-zaf6000-6-l-w-auchan-1416915",
+      "published": "Thu, 17 Dec 2026 02:11:01 +0100",
+      "summary": "189,99zł W hipermarketach Auchan od 17 do 23 grudnia frytkownica Zelmer ZAF6000 za 189,99 zł. • Pojemność 6 l • 6 automatycznych programów • Regulacja temperatury od 80 do 200°C • Timer do 60 minut Najniższa cena z 30 dni przed obniżką wed…",
+      "image_url": "https://static.pepper.pl/threads/raw/n6NGP/1416915_1/re/150x150/qt/55/1416915_1.jpg",
+      "price": "189,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Frytkownica+bezt%C5%82uszczowa+Zelmer+ZAF6000+Auchan",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 01:43",
+          "price": "189,99zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/sok-100-hortex-pomarancza-brazylijska-1-l-za-595-zl-przy-zakupie-2-szt-w-auchan-1416914",
+      "title": "Sok 100% Hortex Pomarańcza Brazylijska 1 l za 5,95 zł przy zakupie 2 szt. w Auchan",
+      "link": "https://www.pepper.pl/promocje/sok-100-hortex-pomarancza-brazylijska-1-l-za-595-zl-przy-zakupie-2-szt-w-auchan-1416914?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sok-100-hortex-pomarancza-brazylijska-1-l-za-595-zl-przy-zakupie-2-szt-w-auchan-1416914",
+      "published": "Thu, 17 Dec 2026 02:10:58 +0100",
+      "summary": "5,95zł W hipermarketach Auchan od 17 do 23 grudnia dwa litrowe kartony soku Hortex 100% Pomarańcza Brazylijska kosztują łącznie 11,90 zł. Wychodzi 5,95 zł za litr. Cena jednej sztuki poza promocją i najniższa cena z 30 dni przed obniżką to…",
+      "image_url": "https://static.pepper.pl/threads/raw/fhpRr/1416914_1/re/150x150/qt/55/1416914_1.jpg",
+      "price": "5,95zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Sok+100+Hortex+Pomara%C5%84cza+Brazylijska",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 01:43",
+          "price": "5,95zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/swiezy-karp-plat-ze-skora-1790-zlkg-z-aplikacja-w-lidlu-i-biedronce-1416913",
+      "title": "Świeży karp, płat ze skórą 17,90 zł/kg z aplikacją w Lidlu i Biedronce",
+      "link": "https://www.pepper.pl/promocje/swiezy-karp-plat-ze-skora-1790-zlkg-z-aplikacja-w-lidlu-i-biedronce-1416913?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=swiezy-karp-plat-ze-skora-1790-zlkg-z-aplikacja-w-lidlu-i-biedronce-1416913",
+      "published": "Thu, 17 Dec 2026 02:10:55 +0100",
+      "summary": "17,90zł W obu sklepach 1,79 zł za 100 g, czyli 17,90 zł za kilogram. Lidl, 17–20.12 Polski świeży karp. Aktywuj kupon w Lidl Plus i zeskanuj aplikację. Limit 3 kg na kupon. Powyżej limitu 24,90 zł/kg. Biedronka, 16–19.12 Świeży karp Marine…",
+      "image_url": "https://static.pepper.pl/threads/raw/iZrhc/1416913_1/re/150x150/qt/55/1416913_1.jpg",
+      "price": "17,90zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-%C5%9Awie%C5%BCy+karp+p%C5%82at+ze+sk%C3%B3r%C4%85",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 01:43",
+          "price": "17,90zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/sasiedzi-z-piekla-rodem-sezon-1-android-googleplay-1416912",
+      "title": "Sąsiedzi z piekła rodem: Sezon 1 Android GooglePlay",
+      "link": "https://www.pepper.pl/promocje/sasiedzi-z-piekla-rodem-sezon-1-android-googleplay-1416912?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sasiedzi-z-piekla-rodem-sezon-1-android-googleplay-1416912",
+      "published": "Thu, 17 Dec 2026 02:09:48 +0100",
+      "summary": "0,40zł - Google Play Sąsiedzi z piekła rodem: Sezon 1 (Neighbours from Hell: Season 1) w wersji mobilnej na Androida! Wcielasz się w Woody'ego i robisz swojemu uciążliwemu sąsiadowi złośliwe kawały na oczach kamer reality show – tak, żeby…",
+      "image_url": "https://static.pepper.pl/threads/raw/349Kn/1416912_1/re/150x150/qt/55/1416912_1.jpg",
+      "price": "0,40zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Google Play",
+      "category": "Kultura i rozrywka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-S%C4%85siedzi+piek%C5%82a+rodem+Sezon+Android",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 01:43",
+          "price": "0,40zł",
+          "note": "Google Play"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/a-co-ciebie-obchodzi-co-mysla-inni-dalsze-przypadki-ciekawego-czlowieka-richard-p-feynman-audiobook-1416911",
+      "title": "A co ciebie obchodzi, co myślą inni? Dalsze przypadki ciekawego człowieka Richard P. Feynman. AUDIOBOOK",
+      "link": "https://www.pepper.pl/promocje/a-co-ciebie-obchodzi-co-mysla-inni-dalsze-przypadki-ciekawego-czlowieka-richard-p-feynman-audiobook-1416911?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=a-co-ciebie-obchodzi-co-mysla-inni-dalsze-przypadki-ciekawego-czlowieka-richard-p-feynman-audiobook-1416911",
+      "published": "Thu, 17 Dec 2026 01:52:46 +0100",
+      "summary": "11,50zł - Woblink Richard P. Feynman – laureat Nagrody Nobla, genialny fizyk i idol dla młodych naukowców na całym świecie opowiada o swoim niezwykłym życiu. Zebrane w książce historie zaskoczą was, rozbawią i na nowo zainspirują do odkryw…",
+      "image_url": "https://static.pepper.pl/threads/raw/X2UQz/1416911_1/re/150x150/qt/55/1416911_1.jpg",
+      "price": "11,50zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Woblink",
+      "category": "Kultura i rozrywka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-co+ciebie+obchodzi+co+my%C5%9Bl%C4%85",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 01:43",
+          "price": "11,50zł",
+          "note": "Woblink"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/kontroler-bezprzewodowy-sony-playstation-5-dualsense-bialy-opis-microsoft-xbox-velocity-green-black-usb-c-carbon-black-1416910",
+      "title": "Kontroler bezprzewodowy Sony PlayStation 5 DualSense Biały | OPIS - Microsoft Xbox Velocity Green, Black USB-C, Carbon Black",
+      "link": "https://www.pepper.pl/promocje/kontroler-bezprzewodowy-sony-playstation-5-dualsense-bialy-opis-microsoft-xbox-velocity-green-black-usb-c-carbon-black-1416910?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kontroler-bezprzewodowy-sony-playstation-5-dualsense-bialy-opis-microsoft-xbox-velocity-green-black-usb-c-carbon-black-1416910",
+      "published": "Thu, 17 Dec 2026 01:37:44 +0100",
+      "summary": "221,99zł - InPost Kontroler bezprzewodowy Sony PlayStation 5 DualSense Biały | OPIS - Microsoft Xbox Velocity Green, Black USB-C, Carbon Black. Zobacz Kontroler SONY PS5 DualSense w aplikacji InPost: inpost.pl/mobile/nimbus?offer_id=ae86ac…",
+      "image_url": "https://static.pepper.pl/threads/raw/CtgcG/1416910_1/re/150x150/qt/55/1416910_1.jpg",
+      "price": "221,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "InPost",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kontroler+bezprzewodowy+Sony+PlayStation+DualSense",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-13 03:13",
+          "price": "229zł",
+          "note": "Ceneo"
+        },
+        {
+          "date": "2026-12-17 01:43",
+          "price": "221,99zł",
+          "note": "InPost"
         }
       ]
     },
@@ -5056,10 +4981,10 @@
     {
       "source": "Pepper.pl",
       "deal_id": "https://www.pepper.pl/promocje/dowolna-przesylka-z-allegro-one-box-do-allegro-one-box-dowolny-rozmiar-sm-lub-l-kazdy-za-1zl-dziala-bez-aktywnej-uslugi-smart-1416903",
-      "title": "Dowolna przesyłka z Allegro One Box do Allegro One Box - dowolny rozmiar ( S,M lub L) - każdy za 1zł / działa bez aktywnej usługi SMART!",
+      "title": "Dowolna przesyłka z Allegro One Box do Allegro One Box - dowolny rozmiar ( S,M lub L) - każdy za 1zł",
       "link": "https://www.pepper.pl/promocje/dowolna-przesylka-z-allegro-one-box-do-allegro-one-box-dowolny-rozmiar-sm-lub-l-kazdy-za-1zl-dziala-bez-aktywnej-uslugi-smart-1416903?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=dowolna-przesylka-z-allegro-one-box-do-allegro-one-box-dowolny-rozmiar-sm-lub-l-kazdy-za-1zl-dziala-bez-aktywnej-uslugi-smart-1416903",
       "published": "Thu, 17 Dec 2026 00:48:01 +0100",
-      "summary": "1zł - Allegro Nadawca musi posiadać konto na allegro (usługa SMART! nie jest wymagana) a odbiorca tylko aktywny numer telefonu!. Kod nadania od zakupu jest ważny przez 14 dni -> promocja trwa od 17.12.2026 do ( na ten moment brak regulamin…",
+      "summary": "1zł - Allegro Nadawca musi posiadać konto na allegro (usługa SMART! nie jest wymagana) a odbiorca tylko aktywny numer telefonu! Każdy kod nadania od zakupu jest ważny przez 14 dni! -> promocja trwa od 17.12.2026 do ( na ten moment brak reg…",
       "image_url": "https://static.pepper.pl/threads/raw/eMkfR/1416903_1/re/150x150/qt/55/1416903_1.jpg",
       "price": "1zł",
       "old_price": "",
@@ -5518,186 +5443,6 @@
           "date": "2026-12-16 22:56",
           "price": "119zł",
           "note": "RTV Euro AGD"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/zakreslacze-office-products-6-sztuk-1416879",
-      "title": "Zakreślacze Office Products 6 sztuk",
-      "link": "https://www.pepper.pl/promocje/zakreslacze-office-products-6-sztuk-1416879?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zakreslacze-office-products-6-sztuk-1416879",
-      "published": "Wed, 16 Dec 2026 23:45:07 +0100",
-      "summary": "5,44zł - Amazon.pl Zakreślacze 6 szt. marki Office Products. Jeśli kupujecie więcej rzeczy kwalifikujących się do promocji „ Zaoszczędź 20zł przy zakupie wybranych produktów za min 100zł „ to można jeszcze obniżyć cenę. Zakreślacze marki O…",
-      "image_url": "https://static.pepper.pl/threads/raw/HpucR/1416879_1/re/150x150/qt/55/1416879_1.jpg",
-      "price": "5,44zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zakre%C5%9Blacze+Office+Products+sztuk",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 22:56",
-          "price": "5,44zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/sluchawki-bezprzewodowe-tws-xiaomi-redmi-buds-8-bialy-1416870",
-      "title": "Słuchawki bezprzewodowe (TWS) XIAOMI Redmi Buds 8 Biały",
-      "link": "https://www.pepper.pl/promocje/sluchawki-bezprzewodowe-tws-xiaomi-redmi-buds-8-bialy-1416870?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sluchawki-bezprzewodowe-tws-xiaomi-redmi-buds-8-bialy-1416870",
-      "published": "Wed, 16 Dec 2026 23:43:23 +0100",
-      "summary": "99,99zł - MediaMarkt Szukając jakichś opłacalnych TWS-ów, wpadłem na promkę na białe Redmi Buds 8. Bez promocji pewnie bardziej opłaca się już dopłacić do 8 Pro, ale w okolicach stówki zwykłe ósemki wyglądają moim zdaniem najciekawiej (jes…",
-      "image_url": "https://static.pepper.pl/threads/raw/fhCk7/1416870_1/re/150x150/qt/55/1416870_1.jpg",
-      "price": "99,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "MediaMarkt",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-S%C5%82uchawki+bezprzewodowe+XIAOMI+Redmi+Buds",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 22:56",
-          "price": "99,99zł",
-          "note": "MediaMarkt"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/msi-pro-h810m-b-intel-h810-lga-1851-ddr5-matx-1416877",
-      "title": "MSI PRO H810M-B | Intel H810 | LGA 1851 | DDR5 | mATX",
-      "link": "https://www.pepper.pl/promocje/msi-pro-h810m-b-intel-h810-lga-1851-ddr5-matx-1416877?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=msi-pro-h810m-b-intel-h810-lga-1851-ddr5-matx-1416877",
-      "published": "Wed, 16 Dec 2026 23:40:22 +0100",
-      "summary": "329zł - MSI Spoko matx, cena lepsza niż w popularnych sklepach Chipset Intel H810 • Obsługa procesorów Intel Core Ultra serii 2 • Gniazdo procesora LGA 1851 • 2 gniazda DDR5 UDIMM, maksymalnie 128 GB • Szybkość pamięci: 4800–7200 MT/s, zal…",
-      "image_url": "https://static.pepper.pl/threads/raw/quLqS/1416877_1/re/150x150/qt/55/1416877_1.jpg",
-      "price": "329zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "MSI",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-MSI+PRO+H810M-B+Intel+H810",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 22:56",
-          "price": "329zł",
-          "note": "MSI"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/kalendarz-adwentowy-nadziewany-1416875",
-      "title": "Kalendarz adwentowy nadziewany Magnetic | cena przy zakupie 4 szt. @Biedronka",
-      "link": "https://www.pepper.pl/promocje/kalendarz-adwentowy-nadziewany-1416875?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kalendarz-adwentowy-nadziewany-1416875",
-      "published": "Wed, 16 Dec 2026 23:35:03 +0100",
-      "summary": "0,50zł - Biedronka Normalna cena to 1zl , kupując 4 sztuki cena spada do 0,5zl za sztukę w promocji 2+2",
-      "image_url": "https://static.pepper.pl/threads/raw/wyZpS/1416875_1/re/150x150/qt/55/1416875_1.jpg",
-      "price": "0,50zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kalendarz+adwentowy+nadziewany+Magnetic+przy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 22:56",
-          "price": "0,50zł",
-          "note": "Biedronka"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/winmau-blade-6-2-zestawy-koto-lotki-steel-90-sztuk-1416874",
-      "title": "Winmau Blade 6 + 2 zestawy KOTO Lotki Steel + 90 sztuk",
-      "link": "https://www.pepper.pl/promocje/winmau-blade-6-2-zestawy-koto-lotki-steel-90-sztuk-1416874?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=winmau-blade-6-2-zestawy-koto-lotki-steel-90-sztuk-1416874",
-      "published": "Wed, 16 Dec 2026 23:31:55 +0100",
-      "summary": "280,50zł - DARTSHOPPER Mistrzostwa Świata 2026 właśnie trwają, więc pora zacząć trenować z myślą o PDC 2027 i milionie funtów za zwycięstwo :) Ocena na stronie: 4.7/5.0 na 1632 recenzje \" Dzięki temu zestawowi możesz od razu zacząć grać w…",
-      "image_url": "https://static.pepper.pl/threads/raw/LRSVl/1416874_1/re/150x150/qt/55/1416874_1.jpg",
-      "price": "280,50zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "DARTSHOPPER",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Winmau+Blade+zestawy+KOTO+Lotki",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 22:56",
-          "price": "280,50zł",
-          "note": "DARTSHOPPER"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/comandante-c60-baracuda-stone-washed-mlynek-reczny-do-kawy-1416876",
-      "title": "Comandante C60 Baracuda Stone Washed młynek ręczny do kawy",
-      "link": "https://www.pepper.pl/promocje/comandante-c60-baracuda-stone-washed-mlynek-reczny-do-kawy-1416876?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=comandante-c60-baracuda-stone-washed-mlynek-reczny-do-kawy-1416876",
-      "published": "Wed, 16 Dec 2026 23:26:17 +0100",
-      "summary": "2 199,98zł Kosmiczna technologia do ultra precyzyjnego mielenia kawy specjality z najwyższej półki Comandante C60 Baracuda to ręczny żarnowy młynek z super-precyzyjnie wykonanymi żarnami ze stali nierdzewnej wzmocnionej azotem. Najnowsze o…",
-      "image_url": "https://static.pepper.pl/threads/raw/fxYJ4/1416876_1/re/150x150/qt/55/1416876_1.jpg",
-      "price": "2 199,98zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Comandante+C60+Baracuda+Stone+Washed",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-16 22:56",
-          "price": "2 199,98zł",
-          "note": "Pepper.pl"
         }
       ]
     },
@@ -7505,12 +7250,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000582414",
-      "title": "PRIME3",
-      "link": "https://home.biedronka.pl/prime3-robot-planetarny-prime3-ssm61-2000-w-5-l-3-koncowki-000000000000582414.html",
+      "deal_id": "biedronka-home:000000000000708623",
+      "title": "DREAME",
+      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-dreame-z30-station-30-kpa-ze-stacja-i-funkcja-samooprozniania-szary-000000000000708623.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw10e1c058/images/hi-res/582414_8.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwc803e992/images/hi-res/708623_99992.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7521,79 +7266,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PRIME3",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000600595",
-      "title": "HOFFEN X AGNIESZKA NIEDZIAŁEK",
-      "link": "https://home.biedronka.pl/hoffen-expert-suszarka-do-wlosow-z-jonizacja-hoffen-expert-1600-w-fioletowa-000000000000600595.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwc1bfae93/images/hi-res/600595_92.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN+AGNIESZKA+NIEDZIA%C5%81EK",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000748419",
-      "title": "HOFFEN",
-      "link": "https://home.biedronka.pl/hoffen-blender-reczny-3-w-1-hoffen-expert-z-wyswietlaczem-1000-w-czarny-000000000000748419.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwb2dcba7a/images/hi-res/748419_6MOOD2.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000818130",
-      "title": "HUSLOG",
-      "link": "https://home.biedronka.pl/huslog-robot-planetarny-3-w-1-huslog-mixmaster-1300-w-5-l-z-blenderem-i-maszynka-do-miesa-czarny-000000000000818130.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw36a83724/images/hi-res/818130_7.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HUSLOG",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7625,12 +7298,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000708623",
-      "title": "DREAME",
-      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-dreame-z30-station-30-kpa-ze-stacja-i-funkcja-samooprozniania-szary-000000000000708623.html",
+      "deal_id": "biedronka-home:000000000000582414",
+      "title": "PRIME3",
+      "link": "https://home.biedronka.pl/prime3-robot-planetarny-prime3-ssm61-2000-w-5-l-3-koncowki-000000000000582414.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwc803e992/images/hi-res/708623_99992.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw10e1c058/images/hi-res/582414_8.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7641,7 +7314,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PRIME3",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7649,12 +7322,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000829096",
-      "title": "MG HOME",
-      "link": "https://home.biedronka.pl/mg-home-zestaw-obiadowy-na-4-osoby-mg-home-oro-bianco-12-elementow-bialy-000000000000829096.html",
+      "deal_id": "biedronka-home:000000000000818130",
+      "title": "HUSLOG",
+      "link": "https://home.biedronka.pl/huslog-robot-planetarny-3-w-1-huslog-mixmaster-1300-w-5-l-z-blenderem-i-maszynka-do-miesa-czarny-000000000000818130.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw6a220f8d/images/hi-res/829096_992.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw36a83724/images/hi-res/818130_7.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7665,7 +7338,31 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HUSLOG",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000748419",
+      "title": "HOFFEN",
+      "link": "https://home.biedronka.pl/hoffen-blender-reczny-3-w-1-hoffen-expert-z-wyswietlaczem-1000-w-czarny-000000000000748419.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwb2dcba7a/images/hi-res/748419_6MOOD2.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7697,12 +7394,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000604210",
-      "title": "DJI",
-      "link": "https://home.biedronka.pl/dji-robot-sprzatajacy-dji-romo-p-z-funkcja-mopowania-i-samoczyszczenia-25-kpa-bialy-000000000000604210.html",
+      "deal_id": "biedronka-home:000000000000600595",
+      "title": "HOFFEN X AGNIESZKA NIEDZIAŁEK",
+      "link": "https://home.biedronka.pl/hoffen-expert-suszarka-do-wlosow-z-jonizacja-hoffen-expert-1600-w-fioletowa-000000000000600595.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw49f1608b/images/hi-res/604210_9.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwc1bfae93/images/hi-res/600595_92.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7713,103 +7410,7 @@
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-DJI",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000760814",
-      "title": "MG HOME",
-      "link": "https://home.biedronka.pl/mg-home-zestaw-obiadowy-z-kamionki-na-4-osoby-mg-home-artena-12-elementow-bialy-000000000000760814.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw62f0ec4f/images/hi-res/760814_5MOOD.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000672297",
-      "title": "HOFFEN",
-      "link": "https://home.biedronka.pl/hoffen-opiekacz-do-kanapek-hoffen-1400-w-na-4-kanapki-czarny-000000000000672297.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw7cb185b7/images/hi-res/672297_9.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000681706",
-      "title": "DREAME",
-      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-mopujacy-dreame-h14-pro-18-kpa-000000000000681706.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwb2be2630/images/hi-res/681706_9994.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000989504",
-      "title": "ZELMER",
-      "link": "https://home.biedronka.pl/zelmer-odkurzacz-workowy-zelmer-zvc152-800-w-15-l-niebieski-000000000000989504.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwabad2494/images/hi-res/989504_7.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-ZELMER",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN+AGNIESZKA+NIEDZIA%C5%81EK",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
@@ -7841,36 +7442,12 @@
     },
     {
       "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000600597",
-      "title": "HOFFEN X AGNIESZKA NIEDZIAŁEK",
-      "link": "https://home.biedronka.pl/hoffen-expert-szczotka-do-wlosow-hoffen-expert-jonizujaca-z-mikropradami-ems-i-masazem-fioletowa-000000000000600597.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw1e4bcbce/images/hi-res/600597_8.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN+AGNIESZKA+NIEDZIA%C5%81EK",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000493234",
+      "deal_id": "biedronka-home:000000000000829096",
       "title": "MG HOME",
-      "link": "https://home.biedronka.pl/mg-home-zestaw-garnkow-mg-home-rose-gold-6-elementow-aluminium-000000000000493234.html",
+      "link": "https://home.biedronka.pl/mg-home-zestaw-obiadowy-na-4-osoby-mg-home-oro-bianco-12-elementow-bialy-000000000000829096.html",
       "published": "Biedronka Home",
       "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw85d56703/images/hi-res/493234_6MOOD2.jpg?sw=270&sh=270&sm=fit",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw6a220f8d/images/hi-res/829096_992.jpg?sw=270&sh=270&sm=fit",
       "price": "",
       "old_price": "",
       "lowest_30d": "",
@@ -7888,139 +7465,172 @@
       "price_history": []
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2127648",
-      "title": "OnlyBio mgiełka do włosów i ciała, perfumowana",
-      "link": "https://www.rossmann.pl/Produkt/Mgielki-zapachowe/OnlyBio-Warm-milk-bath-39C-mgielka-do-wlosow-i-ciala-perfumowana-100-ml,2127648,13268",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2127648_360_350_1796144330.webp",
-      "price": "34,99 zł",
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000760814",
+      "title": "MG HOME",
+      "link": "https://home.biedronka.pl/mg-home-zestaw-obiadowy-z-kamionki-na-4-osoby-mg-home-artena-12-elementow-bialy-000000000000760814.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw62f0ec4f/images/hi-res/760814_5MOOD.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Mgiełki zapachowe",
-      "store_group": "Odzież i uroda",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-OnlyBio+mgie%C5%82ka+do+w%C5%82os%C3%B3w+cia%C5%82a",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-MG+HOME",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-15 20:08",
-          "price": "34,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
+      "price_history": []
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2106010",
-      "title": "Prada woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Prada-Paradoxe-woda-perfumowana-dla-kobiet-30-ml,2106010,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2106010_360_350_1797196366.webp",
-      "price": "359,99 zł",
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000681706",
+      "title": "DREAME",
+      "link": "https://home.biedronka.pl/dreame-odkurzacz-pionowy-mopujacy-dreame-h14-pro-18-kpa-000000000000681706.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwb2be2630/images/hi-res/681706_9994.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Prada+woda+perfumowana+dla+kobiet",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "359,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "359,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-15 10:31",
-          "price": "259,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 23:24",
-          "price": "359,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
+      "price_history": []
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2125235",
-      "title": "OnlyBio Hair In Balance krem do włosów, ekstremalnie wygładzający, lustrzany efekt tafli",
-      "link": "https://www.rossmann.pl/Produkt/Odzywki-do-wlosow/OnlyBio-Hair-In-Balance-Gloss-krem-do-wlosow-ekstremalnie-wygladzajacy-lustrzany-efekt-tafli-150-,2125235,13183",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2125235_360_350_1782363780.webp",
-      "price": "24,99 zł",
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000672297",
+      "title": "HOFFEN",
+      "link": "https://home.biedronka.pl/hoffen-opiekacz-do-kanapek-hoffen-1400-w-na-4-kanapki-czarny-000000000000672297.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw7cb185b7/images/hi-res/672297_9.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "Rossmann.pl",
-      "category": "Włosy-Pielęgnacja włosów-Odżywki i maski do włosów-Odżywki do włosów",
-      "store_group": "Odzież i uroda",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-OnlyBio+Hair+In+Balance+krem",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-15 14:14",
-          "price": "24,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
+      "price_history": []
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2125236",
-      "title": "OnlyBio Hair In Balance odżywka do włosów, wygładzająca",
-      "link": "https://www.rossmann.pl/Produkt/Odzywki-do-wlosow/OnlyBio-Hair-In-Balance-Gloss-odzywka-do-wlosow-wygladzajaca-200-ml,2125236,13183",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2125236_360_350_1782363621.webp",
-      "price": "24,99 zł",
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000652702",
+      "title": "WINGS",
+      "link": "https://home.biedronka.pl/wings-zestaw-walizek-wings-egret-3-szt.-czarne-000000000000652702.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw209e1fee/images/hi-res/652702_5MOOD.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "Rossmann.pl",
-      "category": "Włosy-Pielęgnacja włosów-Odżywki i maski do włosów-Odżywki do włosów",
-      "store_group": "Odzież i uroda",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-OnlyBio+Hair+In+Balance+od%C5%BCywka",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-WINGS",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 00:36",
-          "price": "24,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000672632",
+      "title": "DREAME",
+      "link": "https://home.biedronka.pl/dreame-robot-sprzatajacy-dreame-l40-ultra-z-funkcja-mopowania-11-kpa-bialy-000000000000672632.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw51289820/images/hi-res/672632_99996.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000604210",
+      "title": "DJI",
+      "link": "https://home.biedronka.pl/dji-robot-sprzatajacy-dji-romo-p-z-funkcja-mopowania-i-samoczyszczenia-25-kpa-bialy-000000000000604210.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw49f1608b/images/hi-res/604210_9.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DJI",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000676586",
+      "title": "HUSLOG",
+      "link": "https://home.biedronka.pl/huslog-maszynka-do-mielenia-miesa-huslog-1200-w-000000000000676586.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw8ef248d8/images/hi-res/676586_5MOOD.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-HUSLOG",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
     },
     {
       "source": "Biedronka.pl (Gazetki)",
