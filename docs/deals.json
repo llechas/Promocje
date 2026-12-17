@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 22:58",
+  "updated_at": "2026-12-17 23:26",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -410,16 +410,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 14:18",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-17 15:09",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-17 16:01",
           "price": "84,99 zł",
           "note": "Rossmann.pl"
@@ -506,6 +496,16 @@
         },
         {
           "date": "2026-12-17 22:58",
+          "price": "83,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 22:58",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 23:26",
           "price": "83,99 zł",
           "note": "Rossmann.pl"
         }
@@ -780,16 +780,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 15:09",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-17 16:01",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-17 17:07",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
@@ -876,6 +866,16 @@
         },
         {
           "date": "2026-12-17 22:58",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 23:26",
+          "price": "83,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 23:26",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
         }
@@ -905,16 +905,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 00:36",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-17 01:43",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-17 12:01",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
@@ -1001,6 +991,16 @@
         },
         {
           "date": "2026-12-17 22:58",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 22:58",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 23:26",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1030,16 +1030,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 01:43",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-17 12:01",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-17 13:28",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
@@ -1126,6 +1116,16 @@
         },
         {
           "date": "2026-12-17 22:58",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 23:26",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 23:26",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1493,46 +1493,6 @@
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:2142036",
-      "title": "Everybody London zestaw kosmetyków dla kobiet,  Soft Espresso, tint do ust 10ml + konturówka do ust 1g",
-      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Everybody-London-zestaw-kosmetykow-dla-kobiet-Soft-Espresso-tint-do-ust-10ml-konturowka-do-ust-,2142036,20440",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 43,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2142036_360_350_1797199825.webp",
-      "price": "32,99 zł",
-      "old_price": "54,99 zł",
-      "lowest_30d": "43,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Makijaż i paznokcie-Zestawy kosmetyków",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 40,
-      "savings_pln": 22.0,
-      "deal_score": 81.1,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Everybody+London+zestaw+kosmetyk%C3%B3w+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "54,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "43,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-14 15:43",
-          "price": "32,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
       "deal_id": "rossmann:2127515",
       "title": "Minecraft woda toaletowa dla dzieci, 3+",
       "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Minecraft-woda-toaletowa-dla-dzieci-3-30-ml,2127515,13267",
@@ -1566,6 +1526,46 @@
         },
         {
           "date": "2026-12-17 08:39",
+          "price": "17,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2113344",
+      "title": "L'Adore woda perfumowana dla kobiet",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/LAdore-High-Heels-woda-perfumowana-dla-kobiet-90-ml,2113344,13266",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 29,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2113344_360_350_1797224977.webp",
+      "price": "17,99 zł",
+      "old_price": "29,99 zł",
+      "lowest_30d": "29,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 40,
+      "savings_pln": 12.0,
+      "deal_score": 80.6,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Adore+woda+perfumowana+dla+kobiet",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "29,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "29,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-16 14:19",
           "price": "17,99 zł",
           "note": "Rossmann.pl"
         }
@@ -3292,6 +3292,36 @@
       ]
     },
     {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/decathlon-20-na-polary-i-swetry-w-kalendarzu-adwentowym-1417544",
+      "title": "Decathlon: -20% na polary i swetry w kalendarzu adwentowym | np. polar męski Quechua MH100 za 31,98 zł",
+      "link": "https://www.pepper.pl/promocje/decathlon-20-na-polary-i-swetry-w-kalendarzu-adwentowym-1417544?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=decathlon-20-na-polary-i-swetry-w-kalendarzu-adwentowym-1417544",
+      "published": "Fri, 18 Dec 2026 00:03:04 +0100",
+      "summary": "31,98zł - Decathlon Decathlon: -20% na polary i swetry w kalendarzu adwentowym Np. polar męski Quechua MH100 za 31,98 zł Link do wszystkich produktów Darmowa dostawa w aplikacji",
+      "image_url": "https://static.pepper.pl/threads/raw/t1GtJ/1417544_1/re/150x150/qt/55/1417544_1.jpg",
+      "price": "31,98zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Decathlon",
+      "category": "Moda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 20,
+      "savings_pln": 0.0,
+      "deal_score": 40.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Decathlon+-20+na+polary+swetry",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 23:26",
+          "price": "31,98zł",
+          "note": "Decathlon"
+        }
+      ]
+    },
+    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/bulka-serowo-cebulowa-16120000.html",
       "title": "Aldi: Bułka serowo-cebulowa",
@@ -4160,16 +4190,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 15:09",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 16:01",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-17 16:01",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -4256,6 +4276,16 @@
         },
         {
           "date": "2026-12-17 22:58",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 22:58",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 23:26",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -4285,16 +4315,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 16:01",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 16:01",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-17 17:07",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4381,6 +4401,16 @@
         },
         {
           "date": "2026-12-17 22:58",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 23:26",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 23:26",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4500,16 +4530,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 15:09",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 16:01",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-17 16:01",
           "price": "30 zł",
           "note": "Pepco.pl"
@@ -4596,6 +4616,16 @@
         },
         {
           "date": "2026-12-17 22:58",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 22:58",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 23:26",
           "price": "35 zł",
           "note": "Pepco.pl"
         }
@@ -4745,16 +4775,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 16:01",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 16:01",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-17 17:07",
           "price": "35 zł",
           "note": "Pepco.pl"
@@ -4843,6 +4863,274 @@
           "date": "2026-12-17 22:58",
           "price": "30 zł",
           "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 23:26",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-17 23:26",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/pikowana-kurtka-z-kapturem-columbia-powder-lite-ii-m-xxl-ibood-1417553",
+      "title": "Pikowana kurtka z kapturem Columbia Powder Lite II (M-XXL) | ibood",
+      "link": "https://www.pepper.pl/promocje/pikowana-kurtka-z-kapturem-columbia-powder-lite-ii-m-xxl-ibood-1417553?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pikowana-kurtka-z-kapturem-columbia-powder-lite-ii-m-xxl-ibood-1417553",
+      "published": "Fri, 18 Dec 2026 00:12:56 +0100",
+      "summary": "223,15zł - iBOOD Wersja z technologią odbijającą ciepło Omni-Heat™. Informacje o produkcie i design * Model i marka: Lekka, pikowana kurtka ocieplana z kapturem marki Columbia, model Powder Lite II, w energetycznej, czerwono-pomarańczowej…",
+      "image_url": "https://static.pepper.pl/threads/raw/wf9yA/1417553_1/re/150x150/qt/55/1417553_1.jpg",
+      "price": "223,15zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "iBOOD",
+      "category": "Sport i turystyka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pikowana+kurtka+kapturem+Columbia+Powder",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 23:26",
+          "price": "223,15zł",
+          "note": "iBOOD"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/ser-mozzarella-125-g-cena-przy-zakupie-2-at-lidl-1417552",
+      "title": "Ser mozzarella 125 g w @Lidl",
+      "link": "https://www.pepper.pl/promocje/ser-mozzarella-125-g-cena-przy-zakupie-2-at-lidl-1417552?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ser-mozzarella-125-g-cena-przy-zakupie-2-at-lidl-1417552",
+      "published": "Fri, 18 Dec 2026 00:11:52 +0100",
+      "summary": "1,49zł Ser mozzarella 125 g cena w @Lidl, max 4 sztuki na kupon (y)",
+      "image_url": "https://static.pepper.pl/threads/raw/aCB8o/1417552_1/re/150x150/qt/55/1417552_1.jpg",
+      "price": "1,49zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ser+mozzarella+125",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 23:26",
+          "price": "1,49zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/frytkownica-beztluszczowa-alpina-double-stack-2-55-l-2800w-ibood-1417551",
+      "title": "Frytkownica beztłuszczowa Alpina Double Stack 2 × 5,5 L 2800W | ibood",
+      "link": "https://www.pepper.pl/promocje/frytkownica-beztluszczowa-alpina-double-stack-2-55-l-2800w-ibood-1417551?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=frytkownica-beztluszczowa-alpina-double-stack-2-55-l-2800w-ibood-1417551",
+      "published": "Fri, 18 Dec 2026 00:09:14 +0100",
+      "summary": "266,77zł - iBOOD Specyfikacje Marka: Alpina Typ: frytkownica beztłuszczowa Double Stack | ZHAF-960AP Synchronizacja zakończenia pieczenia Kopiowanie ustawień między koszami Odchylany panel dotykowy Charakterystyka Dwa kosze ustawione jeden…",
+      "image_url": "https://static.pepper.pl/threads/raw/xMyNt/1417551_1/re/150x150/qt/55/1417551_1.jpg",
+      "price": "266,77zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "iBOOD",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Frytkownica+bezt%C5%82uszczowa+Alpina+Double+Stack",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 23:26",
+          "price": "266,77zł",
+          "note": "iBOOD"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/lozko-kontynentalne-lion-160x200-szary-szenil-inne-okazje-w-brw-1417549",
+      "title": "Łóżko kontynentalne Lion 160x200 szary szenil + INNE OKAZJE W BRW",
+      "link": "https://www.pepper.pl/promocje/lozko-kontynentalne-lion-160x200-szary-szenil-inne-okazje-w-brw-1417549?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lozko-kontynentalne-lion-160x200-szary-szenil-inne-okazje-w-brw-1417549",
+      "published": "Fri, 18 Dec 2026 00:06:51 +0100",
+      "summary": "2 999zł - Black Red White Łóżko kontynentalne Lion 160x200 szary szenil Cena 2999 z kodem KRA3 https://www.brw.pl/lozko-kontynentalne-lion-160x200-szary-szenil,771688 Szafa narożna Nepo Plus 80x80 cm dąb noble Cena 289 z kodem KRA1 https:/…",
+      "image_url": "https://static.pepper.pl/threads/raw/lXnn2/1417549_1/re/150x150/qt/55/1417549_1.jpg",
+      "price": "2 999zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Black Red White",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-%C5%81%C3%B3%C5%BCko+kontynentalne+Lion+160x200+szary",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 23:26",
+          "price": "2 999zł",
+          "note": "Black Red White"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/parkside-akumulatorowa-pilarka-tarczowa-20-v-phksa-20-li-c4-bez-akumulatora-i-ladowarki-1417548",
+      "title": "PARKSIDE Akumulatorowa pilarka tarczowa, 20 V, PHKSA 20-Li C4 (bez akumulatora i ładowarki)",
+      "link": "https://www.pepper.pl/promocje/parkside-akumulatorowa-pilarka-tarczowa-20-v-phksa-20-li-c4-bez-akumulatora-i-ladowarki-1417548?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parkside-akumulatorowa-pilarka-tarczowa-20-v-phksa-20-li-c4-bez-akumulatora-i-ladowarki-1417548",
+      "published": "Fri, 18 Dec 2026 00:06:47 +0100",
+      "summary": "139zł - Lidl Z serii PARKSIDE X 20 V Team Prędkość biegu jałowego : 3800 min-1 Tarcza piły-Ø : ok. Ø 16 cm x 1,6 cm PARKSIDE® Akumulatorowa pilarka tarczowa, 20 V, PHKSA 20-Li C4 (bez akumulatora i ładowarki) Opis produktu do precyzyjnych…",
+      "image_url": "https://static.pepper.pl/threads/raw/kHQDZ/1417548_1/re/150x150/qt/55/1417548_1.jpg",
+      "price": "139zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Lidl",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Akumulatorowa+pilarka+tarczowa+20",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 23:26",
+          "price": "139zł",
+          "note": "Lidl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/oprocentowanie-6-na-koncie-oszczednosciowym-do-200-lub-400-tys-zl-dla-nowych-i-obecnych-klientow-banku-pekao-1417547",
+      "title": "Oprocentowanie 6% na koncie oszczędnościowym do 200 lub 400 tys. zł dla nowych i obecnych klientów Banku Pekao",
+      "link": "https://www.pepper.pl/promocje/oprocentowanie-6-na-koncie-oszczednosciowym-do-200-lub-400-tys-zl-dla-nowych-i-obecnych-klientow-banku-pekao-1417547?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=oprocentowanie-6-na-koncie-oszczednosciowym-do-200-lub-400-tys-zl-dla-nowych-i-obecnych-klientow-banku-pekao-1417547",
+      "published": "Fri, 18 Dec 2026 00:06:23 +0100",
+      "summary": "Bank Pekao W Banku Pekao ruszyła kolejna edycja promocji podwyższonego oprocentowania na koncie oszczędnościowym w wysokości 6% do 200 tys. zł lub 400 tys. zł (w zależności od tego czy otworzymy/posiadamy normalne konto oszczędnościowe czy…",
+      "image_url": "https://static.pepper.pl/threads/raw/A9YKF/1417547_1/re/150x150/qt/55/1417547_1.jpg",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Bank Pekao",
+      "category": "Finanse i ubezpieczenia",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Oprocentowanie+na+koncie+oszcz%C4%99dno%C5%9Bciowym+do",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/nielimitowany-internet-na-30-dni-dla-uzytkownikow-t-mobile-na-karteheyah-na-karte-mix-1417546",
+      "title": "Nielimitowany internet na 30 dni dla użytkowników T-Mobile na Kartę / Heyah na kartę / Mix",
+      "link": "https://www.pepper.pl/promocje/nielimitowany-internet-na-30-dni-dla-uzytkownikow-t-mobile-na-karteheyah-na-karte-mix-1417546?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nielimitowany-internet-na-30-dni-dla-uzytkownikow-t-mobile-na-karteheyah-na-karte-mix-1417546",
+      "published": "Fri, 18 Dec 2026 00:04:19 +0100",
+      "summary": "T-Mobile Ofertę włączamy w aplikacji T-Mobile -> zarządzanie numerem -> usługi -> pakiety internetu. Ważność oferty do 26.12.2026r. Ofertę można aktywować pod warunkiem posiadania możliwości wykonywania połączeń wychodzących i posiadania d…",
+      "image_url": "https://static.pepper.pl/threads/raw/8hTN0/1417546_1/re/150x150/qt/55/1417546_1.jpg",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "T-Mobile",
+      "category": "Internet i usługi telekomunikacyjne",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Nielimitowany+internet+na+30+dni",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/parkside-kompresor-pionowy-pvko-50-d4-1417545",
+      "title": "PARKSIDE Kompresor pionowy PVKO 50 D4 możliwe dodatkowe 50 zl rabatu",
+      "link": "https://www.pepper.pl/promocje/parkside-kompresor-pionowy-pvko-50-d4-1417545?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parkside-kompresor-pionowy-pvko-50-d4-1417545",
+      "published": "Fri, 18 Dec 2026 00:03:23 +0100",
+      "summary": "499zł - Lidl PARKSIDE® Kompresor pionowy PVKO 50 D4 Przy dobraniu czegoś za 1 zł wchodzi kod PARKSIDE50 który obizna 50 za za min 500 zł",
+      "image_url": "https://static.pepper.pl/threads/raw/N8D7R/1417545_1/re/150x150/qt/55/1417545_1.jpg",
+      "price": "499zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Lidl",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Kompresor+pionowy+PVKO+50",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 23:26",
+          "price": "499zł",
+          "note": "Lidl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/parkside-akumulatorowa-lampa-reczna-lub-warsztatowa-20-v-1417543",
+      "title": "PARKSIDE Akumulatorowa lampa ręczna (lub warsztatowa) 20 V",
+      "link": "https://www.pepper.pl/promocje/parkside-akumulatorowa-lampa-reczna-lub-warsztatowa-20-v-1417543?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=parkside-akumulatorowa-lampa-reczna-lub-warsztatowa-20-v-1417543",
+      "published": "Fri, 18 Dec 2026 00:02:22 +0100",
+      "summary": "29,99zł - Lidl PARKSIDE® Akumulatorowa lampa ręczna (lub warsztatowa) 20 V",
+      "image_url": "https://static.pepper.pl/threads/raw/Opm1K/1417543_1/re/150x150/qt/55/1417543_1.jpg",
+      "price": "29,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Lidl",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-PARKSIDE+Akumulatorowa+lampa+r%C4%99czna+20",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-17 23:26",
+          "price": "29,99zł",
+          "note": "Lidl"
         }
       ]
     },
@@ -5437,305 +5725,6 @@
           "date": "2026-12-17 22:28",
           "price": "219,99zł",
           "note": "InPost"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/homo-deus-krotka-historia-jutra-e-book-1417518",
-      "title": "Homo deus. Krótka historia jutra e book",
-      "link": "https://www.pepper.pl/promocje/homo-deus-krotka-historia-jutra-e-book-1417518?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=homo-deus-krotka-historia-jutra-e-book-1417518",
-      "published": "Thu, 17 Dec 2026 22:42:08 +0100",
-      "summary": "25,76zł - Woblink Czy jesteśmy gotowi na świat, w którym najbogatsi będą mogli przedłużać swoje życie w nieskończoność? Jak zmienią się społeczeństwa i religie, gdy człowiek stanie się nieśmiertelny? A może szczęście będzie można po prostu…",
-      "image_url": "https://static.pepper.pl/threads/raw/vlFWE/1417518_1/re/150x150/qt/55/1417518_1.jpg",
-      "price": "25,76zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Woblink",
-      "category": "Kultura i rozrywka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Homo+deus+Kr%C3%B3tka+historia+jutra",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 21:58",
-          "price": "25,76zł",
-          "note": "Woblink"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/splitsecond-za-559-zl-z-wegierskiego-xbox-store-at-xbox-one-xbox-series-xs-1417517",
-      "title": "Split/Second za 5,59 zł z Węgierskiego Xbox Store @ Xbox One / Xbox Series X|S",
-      "link": "https://www.pepper.pl/promocje/splitsecond-za-559-zl-z-wegierskiego-xbox-store-at-xbox-one-xbox-series-xs-1417517?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=splitsecond-za-559-zl-z-wegierskiego-xbox-store-at-xbox-one-xbox-series-xs-1417517",
-      "published": "Thu, 17 Dec 2026 22:36:33 +0100",
-      "summary": "5,59zł - Xbox Gra za 460 HUF+ / Można płacić PL kartą. Split/Second to gra wyścigowa stworzona przez Black Rock Studio – twórców Pure. Wcielamy się w niej w kierowcę biorącego udział w wielkim telewizyjnym show. Do dyspozycji dostajemy wac…",
-      "image_url": "https://static.pepper.pl/threads/raw/sF63V/1417517_1/re/150x150/qt/55/1417517_1.jpg",
-      "price": "5,59zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Xbox",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Split+Second+W%C4%99gierskiego+Store+One",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 21:58",
-          "price": "5,59zł",
-          "note": "Xbox"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/shift-5x-zlote-klucze-do-borderlands-1-2-3-4-pre-sequel-kody-kolekcjonerskie-darmowe-pc-xbox-playstation-epic-steam-1417516",
-      "title": "[SHiFT] 5x Złote Klucze do Borderlands, 1, 2, 3, 4. Pre-Sequel (Kody kolekcjonerskie) | Darmowe | PC, Xbox, PlayStation, Epic, Steam",
-      "link": "https://www.pepper.pl/promocje/shift-5x-zlote-klucze-do-borderlands-1-2-3-4-pre-sequel-kody-kolekcjonerskie-darmowe-pc-xbox-playstation-epic-steam-1417516?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=shift-5x-zlote-klucze-do-borderlands-1-2-3-4-pre-sequel-kody-kolekcjonerskie-darmowe-pc-xbox-playstation-epic-steam-1417516",
-      "published": "Thu, 17 Dec 2026 22:35:26 +0100",
-      "summary": "SHiFT Data ważności 22.12.26: ZX6BJ-FKSHT-BB3J3-TBB3T-5KJFR Informacje o kodzie: Możesz otrzymać następującą wiadomość: Nie musisz na to zwracać uwagi, to fałszywe wiadomości! Kod działa: Co to Shift Codes? Kody zmian w przypadku gier Bord…",
-      "image_url": "https://static.pepper.pl/threads/raw/z6BVp/1417516_1/re/150x150/qt/55/1417516_1.jpg",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "SHiFT",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-5x+Z%C5%82ote+Klucze+do+Borderlands",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/2-dni-w-disneylandzie-i-hotel-za-darmo-1417514",
-      "title": "2 dni w Disneylandzie i hotel | 868,40€",
-      "link": "https://www.pepper.pl/promocje/2-dni-w-disneylandzie-i-hotel-za-darmo-1417514?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=2-dni-w-disneylandzie-i-hotel-za-darmo-1417514",
-      "published": "Thu, 17 Dec 2026 22:35:25 +0100",
-      "summary": "3 879,83zł Dwa dni w Disneyland Paris (12–13.07.2027) i nocleg w hotelu na terenie resortu za mniej niż cena samych biletów wstępu! Są takie terminy, kiedy bardziej opłaca się kupić na oficjalnej stronie DLP pakiet hotel + bilety, niż kupi…",
-      "image_url": "https://static.pepper.pl/threads/raw/fxVE4/1417514_1/re/150x150/qt/55/1417514_1.jpg",
-      "price": "3 879,83zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Podróże",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-dni+Disneylandzie+hotel",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 21:58",
-          "price": "3 879,83zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/salomon-crosstrak-wp-buty-zimowe-za-43519-zl-martes-sport-1417515",
-      "title": "Salomon Crosstrak WP – buty zimowe za 435,19 zł – Martes Sport",
-      "link": "https://www.pepper.pl/promocje/salomon-crosstrak-wp-buty-zimowe-za-43519-zl-martes-sport-1417515?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=salomon-crosstrak-wp-buty-zimowe-za-43519-zl-martes-sport-1417515",
-      "published": "Thu, 17 Dec 2026 22:28:04 +0100",
-      "summary": "435,19zł - Martes Sport Salomon Crosstrak WP za 435,19 zł W aplikacji Martes Sport łączą się dwa kody rabatowe, dzięki czemu cena spada do 435,19 zł. Dostępne rozmiary: 41, 42, 42⅔. Ocieplane, wodoodporne buty na zimowe wędrówki po górach…",
-      "image_url": "https://static.pepper.pl/threads/raw/wvF4D/1417515_1/re/150x150/qt/55/1417515_1.jpg",
-      "price": "435,19zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Martes Sport",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Salomon+Crosstrak+WP+buty+zimowe",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 21:58",
-          "price": "435,19zł",
-          "note": "Martes Sport"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/assassins-creed-ii-za-611-zl-z-norweskiego-xbox-store-at-xbox-one-xbox-series-xs-1417513",
-      "title": "Assassin's Creed II za 6,11 zł z Norweskiego Xbox Store @ Xbox One / XBOX Series X|S",
-      "link": "https://www.pepper.pl/promocje/assassins-creed-ii-za-611-zl-z-norweskiego-xbox-store-at-xbox-one-xbox-series-xs-1417513?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=assassins-creed-ii-za-611-zl-z-norweskiego-xbox-store-at-xbox-one-xbox-series-xs-1417513",
-      "published": "Thu, 17 Dec 2026 22:24:33 +0100",
-      "summary": "6,11zł - Xbox Gra za kr 14,75+ / Można płacić PL kartą. Pewien młody człowiek, zdradzony przez możne rody władające Italią, wyrusza ku epickiej przygodzie, wiedziony żądzą zemsty.Aby wyplenić zło i przywrócić honor swemu rodowi, studiuje t…",
-      "image_url": "https://static.pepper.pl/threads/raw/J6fBF/1417513_1/re/150x150/qt/55/1417513_1.jpg",
-      "price": "6,11zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Xbox",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Assassin+Creed+II+Norweskiego+Store",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 21:58",
-          "price": "6,11zł",
-          "note": "Xbox"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/powerbank-20000mah-1417512",
-      "title": "PowerBank 20000mAH",
-      "link": "https://www.pepper.pl/promocje/powerbank-20000mah-1417512?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=powerbank-20000mah-1417512",
-      "published": "Thu, 17 Dec 2026 22:14:36 +0100",
-      "summary": "59,90zł - Allegro Witam bardzo dobra okazja 4.85 ocen produktu . Bardzo dobra cena jak za taki powerbank . Polecam!",
-      "image_url": "https://static.pepper.pl/threads/raw/ti8YR/1417512_1/re/150x150/qt/55/1417512_1.jpg",
-      "price": "59,90zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PowerBank+20000mAH",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 21:58",
-          "price": "59,90zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/zestaw-9-figurek-5-10-cm-anime-skibidi-toilet-1417511",
-      "title": "Zestaw 9 Figurek 5-10 cm /Anime skibidi toilet",
-      "link": "https://www.pepper.pl/promocje/zestaw-9-figurek-5-10-cm-anime-skibidi-toilet-1417511?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zestaw-9-figurek-5-10-cm-anime-skibidi-toilet-1417511",
-      "published": "Thu, 17 Dec 2026 22:09:44 +0100",
-      "summary": "25,82zł - Amazon.pl zestaw zabawek anime jest inspirowany telewizyjnym mężczyzną, fotografem tytanowym, mówcą, tytanowym telewizorem z popularnej gry \"Skibidi Toilet\". Ta zabawka toaletowa firmy Skibidi to nie tylko kolej zabawka, ale ofer…",
-      "image_url": "https://static.pepper.pl/threads/raw/0qepv/1417511_1/re/150x150/qt/55/1417511_1.jpg",
-      "price": "25,82zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Rodzina i dzieci",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestaw+Figurek+5-10+cm+Anime",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 21:58",
-          "price": "25,82zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/herbata-czarna-dilmah-premium-100-tb-cena-przy-zakupie-2-opak-at-biedronka-1417510",
-      "title": "Herbata czarna Dilmah Premium 100 tb (cena przy zakupie 2 z kartą MB) @Biedronka",
-      "link": "https://www.pepper.pl/promocje/herbata-czarna-dilmah-premium-100-tb-cena-przy-zakupie-2-opak-at-biedronka-1417510?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=herbata-czarna-dilmah-premium-100-tb-cena-przy-zakupie-2-opak-at-biedronka-1417510",
-      "published": "Thu, 17 Dec 2026 22:08:11 +0100",
-      "summary": "10,49zł - Biedronka Bardzo dobra herbata teraz w jeszcze lepszej cenie, a to za sprawą promocji wszystkie herbaty Dilmah druga 50%. Wymagana karta MB lub aplikacja. Limit dzienny 2 szt. na kartę. EAN: 9312631122510",
-      "image_url": "https://static.pepper.pl/threads/raw/kJrxa/1417510_1/re/150x150/qt/55/1417510_1.jpg",
-      "price": "10,49zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Herbata+czarna+Dilmah+Premium+100",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 22:28",
-          "price": "10,49zł",
-          "note": "Biedronka"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/biedronka-home-air-fryer-hoffen-za-1-zl-zamiast-129-zl-przy-koszyku-min-300-zl-np-robot-planetarny-prime3-odplamiacz-vanish-1417509",
-      "title": "[Biedronka Home] Air Fryer Hoffen za 1 zł (zamiast 129 zł) przy koszyku min. 300 zł (np. + robot planetarny Prime3 + odplamiacz Vanish)",
-      "link": "https://www.pepper.pl/promocje/biedronka-home-air-fryer-hoffen-za-1-zl-zamiast-129-zl-przy-koszyku-min-300-zl-np-robot-planetarny-prime3-odplamiacz-vanish-1417509?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=biedronka-home-air-fryer-hoffen-za-1-zl-zamiast-129-zl-przy-koszyku-min-300-zl-np-robot-planetarny-prime3-odplamiacz-vanish-1417509",
-      "published": "Thu, 17 Dec 2026 22:07:31 +0100",
-      "summary": "301,99zł - Biedronka Home Jak uzyskać cenę? Dodaj do koszyka produkty na kwotę minimum 300 zł, aby Air Fryer (frytkownica beztłuszczowa Hoffen) wskoczył w cenie 1,00 zł (przekreślone 129,00 zł). Przykładowy koszyk ze zrzutu ekranu (wartość…",
-      "image_url": "https://static.pepper.pl/threads/raw/ceN5A/1417509_1/re/150x150/qt/55/1417509_1.jpg",
-      "price": "301,99zł",
-      "old_price": "129 zł",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Air+Fryer+Hoffen+przy+koszyku",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "129 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "2026-12-17 21:58",
-          "price": "301,99zł",
-          "note": "Biedronka Home"
         }
       ]
     },
