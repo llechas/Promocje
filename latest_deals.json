@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 00:30",
+  "updated_at": "2026-12-18 01:33",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -434,16 +434,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 17:58",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-17 18:31",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-17 18:31",
           "price": "84,99 zł",
           "note": "Rossmann.pl"
@@ -530,6 +520,16 @@
         },
         {
           "date": "2026-12-18 00:30",
+          "price": "83,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 00:30",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 01:33",
           "price": "83,99 zł",
           "note": "Rossmann.pl"
         }
@@ -804,16 +804,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 18:31",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-17 18:31",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-17 19:32",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
@@ -900,6 +890,16 @@
         },
         {
           "date": "2026-12-18 00:30",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 01:33",
+          "price": "83,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 01:33",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
         }
@@ -929,16 +929,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 17:58",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-17 18:31",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-17 18:31",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
@@ -1025,6 +1015,16 @@
         },
         {
           "date": "2026-12-18 00:30",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 00:30",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 01:33",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1054,16 +1054,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 18:31",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-17 18:31",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-17 19:32",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
@@ -1150,6 +1140,16 @@
         },
         {
           "date": "2026-12-18 00:30",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 01:33",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 01:33",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1231,6 +1231,41 @@
         {
           "date": "2026-12-15 12:16",
           "price": "62,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2142015",
+      "title": "FC Barcelona woda toaletowa dla mężczyzn",
+      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/FC-Barcelona-woda-toaletowa-dla-mezczyzn-100-ml,2142015,13274",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 71,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2142015_360_350_1797199820.webp",
+      "price": "56,99 zł",
+      "old_price": "99,99 zł",
+      "lowest_30d": "71,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy męskie-Wody toaletowe",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 43,
+      "savings_pln": 43.0,
+      "deal_score": 88.15,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-FC+Barcelona+woda+toaletowa+dla",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "71,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-18 01:33",
+          "price": "56,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -1361,51 +1396,6 @@
       ]
     },
     {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:418502",
-      "title": "Sabrina Carpenter woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sabrina-Carpenter-Sweet-Tooth-woda-perfumowana-dla-kobiet-75-ml,418502,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 119,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/418502_360_350_1785343665.webp",
-      "price": "104,99 zł",
-      "old_price": "179,99 zł",
-      "lowest_30d": "119,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 42,
-      "savings_pln": 75.0,
-      "deal_score": 87.75,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Sabrina+Carpenter+woda+perfumowana+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "179,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "129,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-15 15:59",
-          "price": "119,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-16 23:56",
-          "price": "104,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/kawa-mielona-classic-intense-80066540000.html",
       "title": "Aldi: Kawa mielona Classic Intense",
@@ -1432,46 +1422,6 @@
           "date": "2026-12-13 23:49",
           "price": "25,99 zł",
           "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2141429",
-      "title": "Avon woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Avon-Attraction-woda-perfumowana-dla-kobiet-50-ml,2141429,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 64,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2141429_360_350_1797232840.webp",
-      "price": "51,99 zł",
-      "old_price": "89,99 zł",
-      "lowest_30d": "64,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 42,
-      "savings_pln": 38.0,
-      "deal_score": 85.9,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Avon+woda+perfumowana+dla+kobiet",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "89,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "64,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-16 01:38",
-          "price": "51,99 zł",
-          "note": "Rossmann.pl"
         }
       ]
     },
@@ -1557,6 +1507,46 @@
     },
     {
       "source": "Rossmann.pl",
+      "deal_id": "rossmann:2142036",
+      "title": "Everybody London zestaw kosmetyków dla kobiet,  Soft Espresso, tint do ust 10ml + konturówka do ust 1g",
+      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Everybody-London-zestaw-kosmetykow-dla-kobiet-Soft-Espresso-tint-do-ust-10ml-konturowka-do-ust-,2142036,20440",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 43,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2142036_360_350_1797199825.webp",
+      "price": "32,99 zł",
+      "old_price": "54,99 zł",
+      "lowest_30d": "43,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Makijaż i paznokcie-Zestawy kosmetyków",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 40,
+      "savings_pln": 22.0,
+      "deal_score": 81.1,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Everybody+London+zestaw+kosmetyk%C3%B3w+dla",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "54,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "43,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 15:43",
+          "price": "32,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
       "deal_id": "rossmann:2127515",
       "title": "Minecraft woda toaletowa dla dzieci, 3+",
       "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Minecraft-woda-toaletowa-dla-dzieci-3-30-ml,2127515,13267",
@@ -1590,46 +1580,6 @@
         },
         {
           "date": "2026-12-17 08:39",
-          "price": "17,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2113344",
-      "title": "L'Adore woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/LAdore-High-Heels-woda-perfumowana-dla-kobiet-90-ml,2113344,13266",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 29,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2113344_360_350_1797224977.webp",
-      "price": "17,99 zł",
-      "old_price": "29,99 zł",
-      "lowest_30d": "29,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 40,
-      "savings_pln": 12.0,
-      "deal_score": 80.6,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Adore+woda+perfumowana+dla+kobiet",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "29,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "29,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-16 14:19",
           "price": "17,99 zł",
           "note": "Rossmann.pl"
         }
@@ -2151,6 +2101,51 @@
         {
           "date": "2026-12-17 01:43",
           "price": "15,49 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2144666",
+      "title": "Miya Cosmetics zestaw prezentowy, 2x kosmetyk, miś-brelok, różne rodzaje",
+      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Miya-Cosmetics-YYOU-zestaw-prezentowy-2x-kosmetyk-mis-brelok-rozne-rodzaje-1-szt,2144666,20441",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 49,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2144666_360_350_1797189548.webp",
+      "price": "39,99 zł",
+      "old_price": "59,99 zł",
+      "lowest_30d": "49,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Pielęgnacja i higiena-Twarz-Zestawy kosmetyków",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 33,
+      "savings_pln": 20.0,
+      "deal_score": 67.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Miya+Cosmetics+zestaw+prezentowy+2x",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "59,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "59,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-15 12:16",
+          "price": "49,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 07:31",
+          "price": "39,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -4214,16 +4209,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 17:58",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 18:31",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-17 18:31",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -4310,6 +4295,16 @@
         },
         {
           "date": "2026-12-18 00:30",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 00:30",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 01:33",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -4339,16 +4334,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 18:31",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 18:31",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-17 19:32",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4435,6 +4420,16 @@
         },
         {
           "date": "2026-12-18 00:30",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 01:33",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 01:33",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4554,16 +4549,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 17:58",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 18:31",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-17 18:31",
           "price": "30 zł",
           "note": "Pepco.pl"
@@ -4650,6 +4635,16 @@
         },
         {
           "date": "2026-12-18 00:30",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 00:30",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 01:33",
           "price": "35 zł",
           "note": "Pepco.pl"
         }
@@ -4799,16 +4794,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 18:31",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 18:31",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-17 19:32",
           "price": "35 zł",
           "note": "Pepco.pl"
@@ -4897,6 +4882,160 @@
           "date": "2026-12-18 00:30",
           "price": "30 zł",
           "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 01:33",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 01:33",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/rasasi-hawas-kobra-100ml-edp-1417571",
+      "title": "Rasasi Hawas Kobra 100ml EDP",
+      "link": "https://www.pepper.pl/promocje/rasasi-hawas-kobra-100ml-edp-1417571?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=rasasi-hawas-kobra-100ml-edp-1417571",
+      "published": "Fri, 18 Dec 2026 02:23:58 +0100",
+      "summary": "87,42zł - Allegro Rasasi Hawas Kobra 100ml Nuty zapachowe: Nuty głowy: imbir, bergamotka, tangeryna. Nuty serca: zielona herbata, neroli, cynamon. Nuty bazy: piżmo, nuty drzewne, żywica. Fragrantica Ocena sklepu na Perfumehub",
+      "image_url": "https://static.pepper.pl/threads/raw/90V4W/1417571_1/re/150x150/qt/55/1417571_1.jpg",
+      "price": "87,42zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Rasasi+Hawas+Kobra+100ml+EDP",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-18 01:33",
+          "price": "87,42zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/funko-pop-lidl-sklep-online-figurki-kolekcjonerskie-np-aquaman-groot-cpt-america-cubone-palpatine-1417569",
+      "title": "Funko Pop - Lidl sklep online - figurki kolekcjonerskie, np. Aquaman, Groot, Cpt America, Cubone, Palpatine",
+      "link": "https://www.pepper.pl/promocje/funko-pop-lidl-sklep-online-figurki-kolekcjonerskie-np-aquaman-groot-cpt-america-cubone-palpatine-1417569?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=funko-pop-lidl-sklep-online-figurki-kolekcjonerskie-np-aquaman-groot-cpt-america-cubone-palpatine-1417569",
+      "published": "Fri, 18 Dec 2026 02:16:24 +0100",
+      "summary": "34,99zł - Lidl Fajna cena za kilka fajnych modeli.",
+      "image_url": "https://static.pepper.pl/threads/raw/dhojM/1417569_1/re/150x150/qt/55/1417569_1.jpg",
+      "price": "34,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Lidl",
+      "category": "Rodzina i dzieci",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Funko+Pop+sklep+online+figurki",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-18 01:33",
+          "price": "34,99zł",
+          "note": "Lidl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/apple-watch-series-12-46-mm-czarny-1417568",
+      "title": "Apple Watch Series 12 GPS 46 mm Czarny",
+      "link": "https://www.pepper.pl/promocje/apple-watch-series-12-46-mm-czarny-1417568?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=apple-watch-series-12-46-mm-czarny-1417568",
+      "published": "Fri, 18 Dec 2026 02:06:02 +0100",
+      "summary": "1 987,53zł - Allegro Najniższa cena w ostatnich 6 miesiącach Dodatkowo przy zakupie z Allegro Klik (Casback) 100 zł mniej = 1887 zł!",
+      "image_url": "https://static.pepper.pl/threads/raw/6e5jL/1417568_1/re/150x150/qt/55/1417568_1.jpg",
+      "price": "1 987,53zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Apple+Watch+Series+12+GPS",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-18 01:33",
+          "price": "1 987,53zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/google-play-gra-mobilna-words-search-premium-1417567",
+      "title": "[Google Play] Gra mobilna - Words Search Premium",
+      "link": "https://www.pepper.pl/promocje/google-play-gra-mobilna-words-search-premium-1417567?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=google-play-gra-mobilna-words-search-premium-1417567",
+      "published": "Fri, 18 Dec 2026 02:05:30 +0100",
+      "summary": "Google Play Oferta ważna do dnia 30/12/2026, 00:59 Ponad 800 poziomów w 40 różnych kategoriach wystawi Twój umysł na próbę!• Ponad 800 poziomów 40 kategorii",
+      "image_url": "https://static.pepper.pl/threads/raw/VEpyk/1417567_1/re/150x150/qt/55/1417567_1.jpg",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Google Play",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Gra+mobilna+Words+Search+Premium",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/twinzee-elektryczna-krajalnica-150w-do-chleba-wedlin-1417565",
+      "title": "Twinzee - Elektryczna krajalnica 150W - do chleba, wędlin",
+      "link": "https://www.pepper.pl/promocje/twinzee-elektryczna-krajalnica-150w-do-chleba-wedlin-1417565?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=twinzee-elektryczna-krajalnica-150w-do-chleba-wedlin-1417565",
+      "published": "Fri, 18 Dec 2026 01:42:35 +0100",
+      "summary": "199,99zł - Amazon.pl Krajalnica do chleba, szynki, kiełbasy i sera. Twinzee - Elektryczna krajalnica uniwersalna 150 W - Kompaktowa krajalnica do chleba | Regulowana grubość krojenia 0-15 mm. Krajalnica z 2 ostrzami / nożami. Moc 150 W: ró…",
+      "image_url": "https://static.pepper.pl/threads/raw/bCKaB/1417565_1/re/150x150/qt/55/1417565_1.jpg",
+      "price": "199,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Twinzee+Elektryczna+krajalnica+150W+do",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-18 01:33",
+          "price": "199,99zł",
+          "note": "Amazon.pl"
         }
       ]
     },
@@ -5569,156 +5708,6 @@
           "date": "2026-12-17 22:28",
           "price": "39,99zł",
           "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/nivea-repaircare-regeneracyjny-balsam-do-ciala-400-ml-1417537",
-      "title": "Nivea, Repair&Care, regeneracyjny balsam do ciała, 400 ml",
-      "link": "https://www.pepper.pl/promocje/nivea-repaircare-regeneracyjny-balsam-do-ciala-400-ml-1417537?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nivea-repaircare-regeneracyjny-balsam-do-ciala-400-ml-1417537",
-      "published": "Thu, 17 Dec 2026 23:18:49 +0100",
-      "summary": "13,36zł - Amazon.pl Łapie się na promocję 20/100 oraz Kup za min. 150zt, 25zł na przyszłe zakupy Nivea, Repair&Care, regeneracyjny balsam do ciała, 400 ml Regeneracyjny balsam do ciała NIVEA o pojemności 400 ml to skuteczna pielęgnacja dla…",
-      "image_url": "https://static.pepper.pl/threads/raw/roCal/1417537_1/re/150x150/qt/55/1417537_1.jpg",
-      "price": "13,36zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Zdrowie i uroda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Nivea+Repair+Care+regeneracyjny+balsam",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 22:28",
-          "price": "13,36zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/jayo-filament-pla-czarny-20-rolek-11-kg-22-kg-64640-zl-z-kodem-welcome20-czyli-2938-zlkg-darmowa-wysylka-1417534",
-      "title": "[JAYO] Filament PLA+ czarny 20 rolek × 1,1 kg (22 kg) – 646,40 zł z kodem WELCOME20, czyli 29,38 zł/kg, darmowa wysyłka",
-      "link": "https://www.pepper.pl/promocje/jayo-filament-pla-czarny-20-rolek-11-kg-22-kg-64640-zl-z-kodem-welcome20-czyli-2938-zlkg-darmowa-wysylka-1417534?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=jayo-filament-pla-czarny-20-rolek-11-kg-22-kg-64640-zl-z-kodem-welcome20-czyli-2938-zlkg-darmowa-wysylka-1417534",
-      "published": "Thu, 17 Dec 2026 23:12:14 +0100",
-      "summary": "646,40zł W sklepie JAYO dostępny jest zestaw filamentu PLA+ w kolorze czarnym: 20 rolek po 1,1 kg, łącznie 22 kg, na zwykłych szpulach (Regular Spool). Przy zakupie należy wybrać wariant: Ship to: Europe (excluding the UK), Pack Size: 20 R…",
-      "image_url": "https://static.pepper.pl/threads/raw/nki9Y/1417534_1/re/150x150/qt/55/1417534_1.jpg",
-      "price": "646,40zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Filament+PLA%2B+czarny+20+rolek",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 22:28",
-          "price": "646,40zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/lego-horizon-adventures-pc-na-steam-1417533",
-      "title": "LEGO Horizon Adventures PC na steam",
-      "link": "https://www.pepper.pl/promocje/lego-horizon-adventures-pc-na-steam-1417533?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lego-horizon-adventures-pc-na-steam-1417533",
-      "published": "Thu, 17 Dec 2026 23:11:26 +0100",
-      "summary": "42,25zł - Steam Ulepszenie do deluxe 10 zł https://store.steampowered.com/app/2971640/LEGO_Horizon_Adventures_Upgrade_to_Digital_Deluxe_Edition/",
-      "image_url": "https://static.pepper.pl/threads/raw/amHU5/1417533_1/re/150x150/qt/55/1417533_1.jpg",
-      "price": "42,25zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Steam",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-LEGO+Horizon+Adventures+PC+na",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 22:28",
-          "price": "42,25zł",
-          "note": "Steam"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/koldra-z-barankiem-155x200-1417532",
-      "title": "Kołdra z barankiem 155x200",
-      "link": "https://www.pepper.pl/promocje/koldra-z-barankiem-155x200-1417532?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=koldra-z-barankiem-155x200-1417532",
-      "published": "Thu, 17 Dec 2026 23:10:52 +0100",
-      "summary": "60zł - JYSK My już mamy, narzeczona zadowolona. Ja nie wiem bo i tak zabiera całą w nocy :D Rozmiar tej konkretnej to 155 × 200 cm, ale w promocji też jest 200x200",
-      "image_url": "https://static.pepper.pl/threads/raw/Au1Lq/1417532_1/re/150x150/qt/55/1417532_1.jpg",
-      "price": "60zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "JYSK",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ko%C5%82dra+barankiem+155x200",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 22:28",
-          "price": "60zł",
-          "note": "JYSK"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/mazda-3-25-e-skyactiv-g-rok-produkcji-2027-1417531",
-      "title": "Mazda 3 2,5 E-SKYACTIV G. Rok produkcji 2027",
-      "link": "https://www.pepper.pl/promocje/mazda-3-25-e-skyactiv-g-rok-produkcji-2027-1417531?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=mazda-3-25-e-skyactiv-g-rok-produkcji-2027-1417531",
-      "published": "Thu, 17 Dec 2026 23:07:57 +0100",
-      "summary": "112 200zł Mazda 3 2027 to kompaktowy samochód osobowy dostępny w wersji pięciodrzwiowej Hatchback oraz czterodrzwiowej Sedan (Fastback), wyposażony w benzynowe silniki z układem miękkiej hybrydy Mazda M Hybrid. W wersji e-Skyactiv G samoch…",
-      "image_url": "https://static.pepper.pl/threads/raw/l4IXk/1417531_1/re/150x150/qt/55/1417531_1.jpg",
-      "price": "112 200zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Motoryzacja",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Mazda+E-SKYACTIV+Rok+produkcji+2027",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 22:28",
-          "price": "112 200zł",
-          "note": "Pepper.pl"
         }
       ]
     },
