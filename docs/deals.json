@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 04:34",
+  "updated_at": "2026-12-18 05:30",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -193,40 +193,70 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100414512",
-      "title": "CIEN Masażer do twarzy Gua Sha",
-      "link": "https://www.lidl.pl/p/cien-masazer-do-twarzy-gua-sha/p100414512",
+      "deal_id": "lidl:100396313",
+      "title": "ZURU Interaktywny piesek z akcesoriami Pets Alive - Puppy Rescue Surprise!",
+      "link": "https://www.lidl.pl/p/zuru-interaktywny-piesek-z-akcesoriami-pets-alive-puppy-rescue-surprise/p100396313",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp7518a340e4d141c3910ae0fc88a83d35.png",
-      "price": "59,99 zł",
-      "old_price": "119,99 zł",
-      "lowest_30d": "119,99 zł",
+      "image_url": "https://www.lidl.pl/assets/gcp1e4b6fd9976b452485a47e938455c8d4.jpg",
+      "price": "39,99 zł",
+      "old_price": "82,95 zł",
+      "lowest_30d": "82,95 zł",
       "merchant": "Lidl.pl",
-      "category": "Kategorie/Zdrowie & uroda/Wellness/Masaże/Masażery",
+      "category": "Kategorie/Dziecko/Zabawki/Pluszaki",
       "store_group": "Spożywcze i markety",
-      "discount_pct": 50,
-      "savings_pln": 60.0,
-      "deal_score": 103.0,
+      "discount_pct": 51,
+      "savings_pln": 42.96,
+      "deal_score": 104.15,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CIEN+Masa%C5%BCer+do+twarzy+Gua",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-ZURU+Interaktywny+piesek+akcesoriami+Pets",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "119,99 zł",
-          "note": "przed promocją"
-        },
-        {
           "date": "30 dni przed obniżką",
-          "price": "119,99 zł",
+          "price": "82,95 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-14 11:45",
-          "price": "59,99 zł",
+          "date": "2026-12-18 05:30",
+          "price": "39,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100411335",
+      "title": "CRIVIT Kurtka termiczna damska softshell",
+      "link": "https://www.lidl.pl/p/crivit-kurtka-termiczna-damska-softshell/p100411335",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpaa1e8103bb8b46458cc3e827bfed0eca.jpg",
+      "price": "59,50 zł",
+      "old_price": "119 zł",
+      "lowest_30d": "119 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Odzież sportowa damska/Kurtki i kamizelki sportowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 50,
+      "savings_pln": 59.5,
+      "deal_score": 102.97,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Kurtka+termiczna+damska+softshell",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "119 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-18 05:30",
+          "price": "59,50 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -480,16 +510,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 21:02",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-17 21:58",
-          "price": "83,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-17 21:58",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
@@ -577,6 +597,56 @@
         {
           "date": "2026-12-18 04:34",
           "price": "83,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 04:34",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 05:30",
+          "price": "83,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:366692",
+      "title": "Maybelline New York tusz do rzęs, wydłużający, Black",
+      "link": "https://www.rossmann.pl/Produkt/Tusze-do-rzes/Maybelline-New-York-Lash-Sensational-Sky-High-tusz-do-rzes-wydluzajacy-Black-7-2-ml,366692,13001",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 54,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/366692_360_350_1797200283.webp",
+      "price": "29,99 zł",
+      "old_price": "54,99 zł",
+      "lowest_30d": "54,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Makijaż i paznokcie-Oczy-Tusze do rzęs",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 45,
+      "savings_pln": 25.0,
+      "deal_score": 91.25,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Maybelline+New+York+tusz+do",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "54,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "54,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-15 06:09",
+          "price": "29,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -707,86 +777,6 @@
       ]
     },
     {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100412302",
-      "title": "CRIVIT Koszulka funkcyjna termoaktywna damska",
-      "link": "https://www.lidl.pl/p/crivit-koszulka-funkcyjna-termoaktywna-damska/p100412302",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpea7f8fee67b44c08b2f6f43184591b5e.jpg",
-      "price": "23 zł",
-      "old_price": "41,99 zł",
-      "lowest_30d": "41,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda damska/Odzież sportowa damska/Topy i t-shirty sportowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 45,
-      "savings_pln": 18.99,
-      "deal_score": 90.95,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Koszulka+funkcyjna+termoaktywna+damska",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "41,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "41,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-17 05:11",
-          "price": "23 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:403357",
-      "title": "Guess woda toaletowa dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Guess-Seductive-Red-woda-toaletowa-dla-kobiet-50-ml,403357,13267",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 73,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/403357_360_350_1797186411.webp",
-      "price": "72,99 zł",
-      "old_price": "129,99 zł",
-      "lowest_30d": "73,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Perfumy-Perfumy damskie-Wody toaletowe",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 44,
-      "savings_pln": 57.0,
-      "deal_score": 90.85,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Guess+woda+toaletowa+dla+kobiet",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "129,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "73,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-12 21:36",
-          "price": "72,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
       "source": "Rossmann.pl",
       "deal_id": "rossmann:368506",
       "title": "Esotiq woda perfumowana unisex",
@@ -850,16 +840,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 21:58",
-          "price": "83,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-17 21:58",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-17 22:28",
           "price": "83,99 zł",
           "note": "Rossmann.pl"
@@ -946,6 +926,16 @@
         },
         {
           "date": "2026-12-18 04:34",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 05:30",
+          "price": "83,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 05:30",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
         }
@@ -975,16 +965,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 21:02",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-17 21:58",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-17 21:58",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
@@ -1071,6 +1051,16 @@
         },
         {
           "date": "2026-12-18 04:34",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 04:34",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 05:30",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1100,16 +1090,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 21:58",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-17 21:58",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-17 22:28",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
@@ -1198,46 +1178,16 @@
           "date": "2026-12-18 04:34",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100408382",
-      "title": "ESMARA MEN Koszula sztruksowa męska (Czarny, S (44/46))",
-      "link": "https://www.lidl.pl/p/esmara-men-koszula-sztruksowa-meska/p100408382001",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp7dd6af2d9851455e90eec0665cb973c6.jpg",
-      "price": "30,75 zł",
-      "old_price": "55,90 zł",
-      "lowest_30d": "55,90 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda męska/Koszule/Koszule na co dzień",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 44,
-      "savings_pln": 25.15,
-      "deal_score": 89.26,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+MEN+Koszula+sztruksowa+m%C4%99ska",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "55,90 zł",
-          "note": "przed promocją"
         },
         {
-          "date": "30 dni przed obniżką",
-          "price": "55,90 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
+          "date": "2026-12-18 05:30",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
         },
         {
-          "date": "2026-12-16 05:07",
-          "price": "30,75 zł",
-          "note": "Lidl.pl"
+          "date": "2026-12-18 05:30",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -1447,6 +1397,76 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100410270",
+      "title": "SILVERCREST® Robot kuchenny SKM 350 G1",
+      "link": "https://www.lidl.pl/p/silvercrest-robot-kuchenny-skm-350-g1/p100410270",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp55d867a5086c4f28b0c4fcc0a0ed99bb.png",
+      "price": "139 zł",
+      "old_price": "239 zł",
+      "lowest_30d": "239 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Roboty kuchenne",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 41,
+      "savings_pln": 100.0,
+      "deal_score": 87.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Robot+kuchenny+SKM+350",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "214 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "214 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 11:45",
+          "price": "139 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-18 02:33",
+          "price": "139zł",
+          "note": "Lidl"
+        },
+        {
+          "date": "2026-12-18 03:33",
+          "price": "139 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-18 03:33",
+          "price": "139zł",
+          "note": "Lidl"
+        },
+        {
+          "date": "2026-12-18 04:34",
+          "price": "139 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-18 04:34",
+          "price": "139zł",
+          "note": "Lidl"
+        },
+        {
+          "date": "2026-12-18 05:30",
+          "price": "139 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/kawa-mielona-classic-intense-80066540000.html",
       "title": "Aldi: Kawa mielona Classic Intense",
@@ -1473,46 +1493,6 @@
           "date": "2026-12-13 23:49",
           "price": "25,99 zł",
           "note": "Aldi.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100413225",
-      "title": "SILVERCREST® Mikser ręczny, 500 W",
-      "link": "https://www.lidl.pl/p/silvercrest-mikser-reczny-500-w/p100413225",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpf35e1d58de404fa484320ada5d089df4.png",
-      "price": "59,40 zł",
-      "old_price": "99 zł",
-      "lowest_30d": "99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Miksery & blendery/Miksery ręczne",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 40,
-      "savings_pln": 39.6,
-      "deal_score": 81.98,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Mikser+r%C4%99czny+500",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-14 09:56",
-          "price": "59,40 zł",
-          "note": "Lidl.pl"
         }
       ]
     },
@@ -1748,46 +1728,6 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100408278",
-      "title": "SILVERCREST® Ekspres do kawy kolbowy",
-      "link": "https://www.lidl.pl/p/silvercrest-ekspres-do-kawy-kolbowy/p100408278",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp86ff1db564cf47bd89e6c974f29d3f4a.jpg",
-      "price": "199 zł",
-      "old_price": "319 zł",
-      "lowest_30d": "319 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Kawa & więcej/Ekspresy ciśnieniowe do kawy",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 37,
-      "savings_pln": 120.0,
-      "deal_score": 80.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Ekspres+do+kawy+kolbowy",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "319 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "319 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-15 14:14",
-          "price": "199 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100410226",
       "title": "SILVERCREST® Robot kuchenny »SKM 350 G1«",
       "link": "https://www.lidl.pl/p/silvercrest-robot-kuchenny-skm-350-g1/p100410226",
@@ -1841,6 +1781,16 @@
         },
         {
           "date": "2026-12-18 04:34",
+          "price": "139 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-18 04:34",
+          "price": "139zł",
+          "note": "Lidl"
+        },
+        {
+          "date": "2026-12-18 05:30",
           "price": "139 zł",
           "note": "Lidl.pl"
         }
@@ -2377,6 +2327,41 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412830",
+      "title": "CIEN Golarka rotacyjna Premium Series 900",
+      "link": "https://www.lidl.pl/p/cien-golarka-rotacyjna-premium-series-900/p100412830",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp0f719728919b45c88e85a600612a320f.png",
+      "price": "89 zł",
+      "old_price": "129 zł",
+      "lowest_30d": "129 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Zdrowie & uroda/Uroda/Pielęgnacja ciała/Golarki",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 31,
+      "savings_pln": 40.0,
+      "deal_score": 64.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CIEN+Golarka+rotacyjna+Premium+Series",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "129 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-18 05:30",
+          "price": "89 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Pepper.pl",
       "deal_id": "https://www.pepper.pl/promocje/black-myth-wukong-pc-steam-17430-zl-30-historyczne-minimum-na-steam-1417587",
       "title": "Black Myth: Wukong (PC / Steam) – 174,30 zł (-30%), historyczne minimum na Steam",
@@ -2477,46 +2462,6 @@
         {
           "date": "2026-12-15 10:31",
           "price": "249 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100396948",
-      "title": "ESMARA® Dres welurowy damski",
-      "link": "https://www.lidl.pl/p/esmara-dres-welurowy-damski/p100396948",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpc707addd378844a28ea600a91badc324.jpg",
-      "price": "44,73 zł",
-      "old_price": "63,90 zł",
-      "lowest_30d": "63,90 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda damska/Dresy domowe/Dresy domowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 30,
-      "savings_pln": 19.17,
-      "deal_score": 60.96,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+Dres+welurowy+damski",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "63,90 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "63,90 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-15 12:16",
-          "price": "44,73 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -2678,6 +2623,46 @@
           "date": "2026-12-13 23:49",
           "price": "4,99 zł",
           "note": "Aldi.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100401043",
+      "title": "Książeczki dźwiękowe dla maluchów z 5-6 dźwiękami",
+      "link": "https://www.lidl.pl/p/ksiazeczki-dzwiekowe-dla-maluchow-z-5-6-dzwiekami/p100401043",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp160c336ae6c040f3b75d2098c34e29be.jpg",
+      "price": "26,99 zł",
+      "old_price": "36,99 zł",
+      "lowest_30d": "36,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Książki & Media/Książki dla dzieci i młodzieży/Pozostałe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 27,
+      "savings_pln": 10.0,
+      "deal_score": 54.5,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ksi%C4%85%C5%BCeczki+d%C5%BAwi%C4%99kowe+dla+maluch%C3%B3w+5-6",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "36,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "36,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-16 15:12",
+          "price": "26,99 zł",
+          "note": "Lidl.pl"
         }
       ]
     },
@@ -2848,50 +2833,40 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100400493",
-      "title": "SILVERCREST® Czajnik elektryczny szklany, 3000 W",
-      "link": "https://www.lidl.pl/p/silvercrest-czajnik-elektryczny-szklany-3000-w/p100400493",
+      "deal_id": "lidl:100411552",
+      "title": "SILVERCREST® Elektryczny młynek do soli lub pieprzu (biała)",
+      "link": "https://www.lidl.pl/p/silvercrest-elektryczny-mlynek-do-soli-lub-pieprzu/p100411552002",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp17a3570e475c433696d85254819954ba.jpg",
-      "price": "56,93 zł",
-      "old_price": "75,90 zł",
-      "lowest_30d": "75,90 zł",
+      "image_url": "https://www.lidl.pl/assets/gcp528ef0b4ab2d49fda5282805f8984b98.png",
+      "price": "17,24 zł",
+      "old_price": "22,99 zł",
+      "lowest_30d": "22,99 zł",
       "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Czajniki elektryczne",
+      "category": "Kategorie/Dom & Kuchnia/Akcesoria kuchenne/Młynki do przypraw",
       "store_group": "Spożywcze i markety",
-      "discount_pct": 24,
-      "savings_pln": 18.97,
-      "deal_score": 48.95,
+      "discount_pct": 25,
+      "savings_pln": 5.75,
+      "deal_score": 50.29,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Czajnik+elektryczny+szklany+3000",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Elektryczny+m%C5%82ynek+do+soli",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
           "date": "przed promocją",
-          "price": "75,90 zł",
+          "price": "22,99 zł",
           "note": "przed promocją"
         },
         {
           "date": "30 dni przed obniżką",
-          "price": "75,90 zł",
+          "price": "22,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-14 01:04",
-          "price": "56,93 zł",
-          "note": "Lidl.pl"
-        },
-        {
-          "date": "2026-12-17 14:18",
-          "price": "56,93zł",
-          "note": "Lidl"
-        },
-        {
-          "date": "2026-12-17 15:09",
-          "price": "56,93 zł",
+          "date": "2026-12-16 08:25",
+          "price": "17,24 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -3037,46 +3012,6 @@
         {
           "date": "2026-12-14 11:45",
           "price": "159,20 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100412394",
-      "title": "CRIVIT Kurtka zimowa termiczna męska",
-      "link": "https://www.lidl.pl/p/crivit-kurtka-zimowa-termiczna-meska/p100412394",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp1abc81f766ab44f78179c051fa8a2009.png",
-      "price": "103,20 zł",
-      "old_price": "129 zł",
-      "lowest_30d": "129 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda męska/Kurtki & płaszcze/Kurtki zimowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 20,
-      "savings_pln": 25.8,
-      "deal_score": 41.29,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Kurtka+zimowa+termiczna+m%C4%99ska",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "129 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "129 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-15 12:16",
-          "price": "103,20 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -3265,6 +3200,11 @@
       "compared_offers": [],
       "price_history": [
         {
+          "date": "przed promocją",
+          "price": "64,99 zł",
+          "note": "przed promocją"
+        },
+        {
           "date": "30 dni przed obniżką",
           "price": "59,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -3273,46 +3213,6 @@
           "date": "2026-12-18 04:34",
           "price": "51,99 zł",
           "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100409085",
-      "title": "CRIVIT Kurtka softshell z kapturem męska",
-      "link": "https://www.lidl.pl/p/crivit-kurtka-softshell-z-kapturem-meska/p100409085",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp6c574d57954145638bd9a58aea31d457.jpg",
-      "price": "47,92 zł",
-      "old_price": "59,90 zł",
-      "lowest_30d": "59,90 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda męska/Kurtki & płaszcze/Kurtki przejściowe",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 20,
-      "savings_pln": 11.98,
-      "deal_score": 40.6,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Kurtka+softshell+kapturem+m%C4%99ska",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "59,90 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "59,90 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-15 12:16",
-          "price": "47,92 zł",
-          "note": "Lidl.pl"
         }
       ]
     },
@@ -3358,6 +3258,81 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100409085",
+      "title": "CRIVIT Kurtka softshell z kapturem męska",
+      "link": "https://www.lidl.pl/p/crivit-kurtka-softshell-z-kapturem-meska/p100409085",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp6c574d57954145638bd9a58aea31d457.jpg",
+      "price": "47,92 zł",
+      "old_price": "59,90 zł",
+      "lowest_30d": "59,90 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda męska/Kurtki & płaszcze/Kurtki przejściowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 20,
+      "savings_pln": 11.98,
+      "deal_score": 40.6,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Kurtka+softshell+kapturem+m%C4%99ska",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "59,90 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "59,90 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-15 12:16",
+          "price": "47,92 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100395931",
+      "title": "CRIVIT Koszulka termiczna damska",
+      "link": "https://www.lidl.pl/p/crivit-koszulka-termiczna-damska/p100395931",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp897f699754d545849074dd2864644275.jpg",
+      "price": "35,19 zł",
+      "old_price": "43,99 zł",
+      "lowest_30d": "43,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Odzież sportowa damska/Topy i t-shirty sportowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 20,
+      "savings_pln": 8.8,
+      "deal_score": 40.44,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Koszulka+termiczna+damska",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "30 dni przed obniżką",
+          "price": "43,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-18 05:30",
+          "price": "35,19 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100412269",
       "title": "CRIVIT Rękawiczki zimowe",
       "link": "https://www.lidl.pl/p/crivit-rekawiczki-zimowe/p100412269",
@@ -3391,6 +3366,46 @@
         },
         {
           "date": "2026-12-13 23:49",
+          "price": "31,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412263",
+      "title": "CRIVIT Legginsy termiczne damskie",
+      "link": "https://www.lidl.pl/p/crivit-legginsy-termiczne-damskie/p100412263",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp6680d91f688e4e43a83a9720ecb3073a.jpg",
+      "price": "31,99 zł",
+      "old_price": "39,99 zł",
+      "lowest_30d": "39,99 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Odzież sportowa damska/Spodnie sportowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 20,
+      "savings_pln": 8.0,
+      "deal_score": 40.4,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Legginsy+termiczne+damskie",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "39,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "39,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-15 12:16",
           "price": "31,99 zł",
           "note": "Lidl.pl"
         }
@@ -3467,6 +3482,46 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100412866",
+      "title": "ESMARA MEN Koszula męska, Regular Fit",
+      "link": "https://www.lidl.pl/p/esmara-men-koszula-meska-regular-fit/p100412866",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcp107cb890e0f24fc8bf3d880b42329abb.png",
+      "price": "43,99 zł",
+      "old_price": "54,90 zł",
+      "lowest_30d": "54,90 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda męska/Koszule/Regular Fit",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 19,
+      "savings_pln": 10.91,
+      "deal_score": 38.55,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+MEN+Koszula+m%C4%99ska+Regular",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "54,90 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "54,90 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-15 04:05",
+          "price": "43,99 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/paprykarz-szczecinski-23470000.html",
       "title": "Aldi: Paprykarz szczeciński",
@@ -3508,40 +3563,50 @@
     },
     {
       "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100406480",
-      "title": "SILVERCREST® Kostkarka do lodu",
-      "link": "https://www.lidl.pl/p/silvercrest-kostkarka-do-lodu/p100406480",
+      "deal_id": "lidl:100394689",
+      "title": "CRIVIT Dziecięca kurtka narciarska",
+      "link": "https://www.lidl.pl/p/crivit-dziecieca-kurtka-narciarska/p100394689",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpef12e7ee6dc640e5abc931ba7a254df2.jpg",
-      "price": "249 zł",
-      "old_price": "299 zł",
-      "lowest_30d": "299 zł",
+      "image_url": "https://www.lidl.pl/assets/gcp16811da8a6254aa5b872e4bae5bcc2a7.jpg",
+      "price": "64,99 zł",
+      "old_price": "79,20 zł",
+      "lowest_30d": "79,20 zł",
       "merchant": "Lidl.pl",
-      "category": "Kategorie/Dom & Kuchnia/Małe AGD & Kuchnia/Kostkarki do lodu",
+      "category": "Kategorie/Moda/Moda dziecięca/Odzież sportowa dziewczęca (7-12 lat)/Ski & Snowboard odzież góra",
       "store_group": "Spożywcze i markety",
-      "discount_pct": 16,
-      "savings_pln": 50.0,
-      "deal_score": 34.5,
+      "discount_pct": 17,
+      "savings_pln": 14.21,
+      "deal_score": 34.71,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-SILVERCREST+Kostkarka+do+lodu",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Dzieci%C4%99ca+kurtka+narciarska",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
           "date": "przed promocją",
-          "price": "299 zł",
+          "price": "79,20 zł",
           "note": "przed promocją"
         },
         {
           "date": "30 dni przed obniżką",
-          "price": "299 zł",
+          "price": "79,20 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-17 17:07",
-          "price": "249 zł",
+          "date": "2026-12-15 12:16",
+          "price": "64,99 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-17 13:28",
+          "price": "62,99 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-18 05:30",
+          "price": "64,99 zł",
           "note": "Lidl.pl"
         }
       ]
@@ -3623,51 +3688,6 @@
           "date": "2026-12-17 00:36",
           "price": "164,99 zł",
           "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100411917",
-      "title": "CRIVIT Dziecięca kurtka narciarska",
-      "link": "https://www.lidl.pl/p/crivit-dziecieca-kurtka-narciarska/p100411917",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpa3379f6636a04bf18dae985b4d8704b6.png",
-      "price": "62,99 zł",
-      "old_price": "71,99 zł",
-      "lowest_30d": "71,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda dziecięca/Odzież sportowa chłopięca (7-12 lat)/Ski & Snowboard odzież góra",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 12,
-      "savings_pln": 9.0,
-      "deal_score": 24.45,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Dzieci%C4%99ca+kurtka+narciarska",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "79,20 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "79,20 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-15 12:16",
-          "price": "64,99 zł",
-          "note": "Lidl.pl"
-        },
-        {
-          "date": "2026-12-17 13:28",
-          "price": "62,99 zł",
-          "note": "Lidl.pl"
         }
       ]
     },
@@ -4335,16 +4355,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 21:02",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 21:58",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-17 21:58",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -4431,6 +4441,16 @@
         },
         {
           "date": "2026-12-18 04:34",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 04:34",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 05:30",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -4460,16 +4480,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 21:58",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 21:58",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-17 22:28",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4556,6 +4566,16 @@
         },
         {
           "date": "2026-12-18 04:34",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 05:30",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 05:30",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4675,16 +4695,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 21:02",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 21:58",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-17 21:58",
           "price": "30 zł",
           "note": "Pepco.pl"
@@ -4771,6 +4781,16 @@
         },
         {
           "date": "2026-12-18 04:34",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 04:34",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 05:30",
           "price": "35 zł",
           "note": "Pepco.pl"
         }
@@ -4920,16 +4940,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-17 21:58",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-17 21:58",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-17 22:28",
           "price": "35 zł",
           "note": "Pepco.pl"
@@ -5018,6 +5028,160 @@
           "date": "2026-12-18 04:34",
           "price": "30 zł",
           "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 05:30",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 05:30",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/5-ksiazek-za-30zl-ksiegarnia-znak-1417595",
+      "title": "5 książek za 30zł - Księgarnia Znak",
+      "link": "https://www.pepper.pl/promocje/5-ksiazek-za-30zl-ksiegarnia-znak-1417595?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=5-ksiazek-za-30zl-ksiegarnia-znak-1417595",
+      "published": "Fri, 18 Dec 2026 06:27:29 +0100",
+      "summary": "30zł - Znak Promocja aktywna do 20.12.2026, 23:59 Aktywuj promocję wpisując kod w koszyku. Cena promocyjna obejmuje tylko jeden egz. tego samego tytułu. Promocja obejmuje tylko wskazaną listę książek.",
+      "image_url": "https://static.pepper.pl/threads/raw/34niK/1417595_1/re/150x150/qt/55/1417595_1.jpg",
+      "price": "30zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Znak",
+      "category": "Kultura i rozrywka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-ksi%C4%85%C5%BCek+Ksi%C4%99garnia+Znak",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-18 05:30",
+          "price": "30zł",
+          "note": "Znak"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/crimson-desert-day-one-edition-ps5-1417594",
+      "title": "Crimson Desert Day One Edition PS5",
+      "link": "https://www.pepper.pl/promocje/crimson-desert-day-one-edition-ps5-1417594?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=crimson-desert-day-one-edition-ps5-1417594",
+      "published": "Fri, 18 Dec 2026 06:18:50 +0100",
+      "summary": "159zł - RTV Euro AGD Dobra gra wzbogacona o DLC zestawu premierowego poniżej ceny zwykłej podstawki. Sam bym kupil ale wyszedl nowy warbond w helldiversaxh i męczę jeszcze GTAale uważam ze gra jak najbardziej godna polecenia Crimson Desert…",
+      "image_url": "https://static.pepper.pl/threads/raw/0eClg/1417594_1/re/150x150/qt/55/1417594_1.jpg",
+      "price": "159zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "RTV Euro AGD",
+      "category": "Gaming",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Crimson+Desert+Day+One+Edition",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-18 05:30",
+          "price": "159zł",
+          "note": "RTV Euro AGD"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/buty-meskie-reebok-ground-alpi-ocieplane-rozm-40-45-1417593",
+      "title": "Buty męskie Reebok Ground Alpi ocieplane rozm: 40-45",
+      "link": "https://www.pepper.pl/promocje/buty-meskie-reebok-ground-alpi-ocieplane-rozm-40-45-1417593?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=buty-meskie-reebok-ground-alpi-ocieplane-rozm-40-45-1417593",
+      "published": "Fri, 18 Dec 2026 06:13:23 +0100",
+      "summary": "139,99zł - Worldbox Darmowy odbiór osobisty Najtańsza dostawa inpost 5.99zł 10% zwrot Modivo Gold Męskie trzewiki GROUND ALPI od Reebok to solidny wybór na co dzień dla aktywnych mężczyzn. Cholewka wykonana z wysokogatunkowego tworzywa syn…",
+      "image_url": "https://static.pepper.pl/threads/raw/7D2ma/1417593_1/re/150x150/qt/55/1417593_1.jpg",
+      "price": "139,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Worldbox",
+      "category": "Moda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Buty+m%C4%99skie+Reebok+Ground+Alpi",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-18 05:30",
+          "price": "139,99zł",
+          "note": "Worldbox"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/dodatkowy-darmowy-rok-gwarancji-na-szczoteczki-elektryczne-i-irygatory-oral-bo-po-rejestracji-1417592",
+      "title": "Dodatkowy darmowy rok gwarancji na szczoteczki elektryczne i irygatory oral b po rejestracji",
+      "link": "https://www.pepper.pl/promocje/dodatkowy-darmowy-rok-gwarancji-na-szczoteczki-elektryczne-i-irygatory-oral-bo-po-rejestracji-1417592?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=dodatkowy-darmowy-rok-gwarancji-na-szczoteczki-elektryczne-i-irygatory-oral-bo-po-rejestracji-1417592",
+      "published": "Fri, 18 Dec 2026 06:06:48 +0100",
+      "summary": "Oral-B Święta się zbliżają, dużo ludzi kupuje szczoteczki oral b na prezent- a bo to cashback, a bo to dentysta, Ale jednocześnie mało osób wie że Oral-B daje 3 lata gwarancji - 2 lata normalnej i dodatkowy rok po rejestracji produktu na s…",
+      "image_url": "https://static.pepper.pl/threads/raw/iXBYK/1417592_1/re/150x150/qt/55/1417592_1.jpg",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Oral-B",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dodatkowy+darmowy+rok+gwarancji+na",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/hermes-terre-dhermes-eau-givree-100ml-woda-perfumowana-1417591",
+      "title": "Hermes Terre D'Hermes Eau Givree 100ml woda perfumowana +1 Jean Paul Gaultier Le Male Le Parfum 75ml (218,99pln)",
+      "link": "https://www.pepper.pl/promocje/hermes-terre-dhermes-eau-givree-100ml-woda-perfumowana-1417591?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=hermes-terre-dhermes-eau-givree-100ml-woda-perfumowana-1417591",
+      "published": "Fri, 18 Dec 2026 06:05:50 +0100",
+      "summary": "269,99zł - Rossmann Bardzo rozsadna cena https://www.fragrantica.com/perfume/Hermes/Terre-d-Hermes-Eau-Givree-72439.html Jean Paul Gaultier le Male Le Parfum 75ml woda 218.99 kolejna cena 235.73 https://www.rossmann.pl/Produkt/Wody-perfumo…",
+      "image_url": "https://static.pepper.pl/threads/raw/nAu5C/1417591_1/re/150x150/qt/55/1417591_1.jpg",
+      "price": "269,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Rossmann",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Hermes+Terre+Hermes+Eau+Givree",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-18 05:30",
+          "price": "269,99zł",
+          "note": "Rossmann"
         }
       ]
     },
@@ -5347,6 +5511,16 @@
           "date": "2026-12-18 04:34",
           "price": "139zł",
           "note": "Lidl"
+        },
+        {
+          "date": "2026-12-18 05:30",
+          "price": "139 zł",
+          "note": "Lidl.pl"
+        },
+        {
+          "date": "2026-12-18 05:30",
+          "price": "139zł",
+          "note": "Lidl"
         }
       ]
     },
@@ -5635,156 +5809,6 @@
           "date": "2026-12-18 00:30",
           "price": "119zł",
           "note": "Vobis"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/karta-podarunkowa-amazon-20-zl-za-2190-pkt-w-microsoft-rewards-1417562",
-      "title": "Karta podarunkowa Amazon 20 zł za 2190 pkt w Microsoft Rewards",
-      "link": "https://www.pepper.pl/promocje/karta-podarunkowa-amazon-20-zl-za-2190-pkt-w-microsoft-rewards-1417562?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=karta-podarunkowa-amazon-20-zl-za-2190-pkt-w-microsoft-rewards-1417562",
-      "published": "Fri, 18 Dec 2026 00:57:57 +0100",
-      "summary": "Znana i lubiana akcja. Kto się nie wyzerował w zeszłym miesiącu ma okazję to uczynić.",
-      "image_url": "https://static.pepper.pl/threads/raw/hDCsM/1417562_1/re/150x150/qt/55/1417562_1.jpg",
-      "price": "20 zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Karta+podarunkowa+2190+pkt+Microsoft",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-18 00:30",
-          "price": "20 zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/klocki-cobi-citroen-15-cv-six-d-1417561",
-      "title": "Klocki Cobi CITRöEN 15 CV SIX D",
-      "link": "https://www.pepper.pl/promocje/klocki-cobi-citroen-15-cv-six-d-1417561?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=klocki-cobi-citroen-15-cv-six-d-1417561",
-      "published": "Fri, 18 Dec 2026 00:53:07 +0100",
-      "summary": "38,58zł - Amazon.pl Najniższa cena wg. Ceneo 56.00zł Klocki Cobi CITRöEN 15 CV SIX D dostępne na Amazon za 38.58 to konstrukcyjny zestaw , który pozwala na zbudowanie modelu samochodu z 1954 roku. Zestaw składa się z 262 elementów wykonany…",
-      "image_url": "https://static.pepper.pl/threads/raw/3gkCv/1417561_1/re/150x150/qt/55/1417561_1.jpg",
-      "price": "38,58zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Kultura i rozrywka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Klocki+Cobi+CITR+EN+15",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 23:55",
-          "price": "38,58zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/srodziemie-kompletna-kolekcja-hobbit-trylogia-wladca-pierscieni-trylogia-box-15xblu-ray-4k16xblu-ray-1417560",
-      "title": "Śródziemie. Kompletna Kolekcja: Hobbit Trylogia | Władca Pierścieni Trylogia [BOX] [15xBlu-Ray 4K]+[16xBlu-Ray]",
-      "link": "https://www.pepper.pl/promocje/srodziemie-kompletna-kolekcja-hobbit-trylogia-wladca-pierscieni-trylogia-box-15xblu-ray-4k16xblu-ray-1417560?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=srodziemie-kompletna-kolekcja-hobbit-trylogia-wladca-pierscieni-trylogia-box-15xblu-ray-4k16xblu-ray-1417560",
-      "published": "Fri, 18 Dec 2026 00:39:43 +0100",
-      "summary": "799,99zł - dvdmax Specyfikacja produktu: „Władca Pierścieni: Drużyna Pierścienia” (2001), polska wersja językowa „Władca Pierścieni: Dwie Wieże” (2002), polska wersja językowa „Władca Pierścieni: Powrót Króla” (2003), polska wersja językow…",
-      "image_url": "https://static.pepper.pl/threads/raw/RzCLs/1417560_1/re/150x150/qt/55/1417560_1.jpg",
-      "price": "799,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "dvdmax",
-      "category": "Kultura i rozrywka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-%C5%9Ar%C3%B3dziemie+Kompletna+Kolekcja+Hobbit+Trylogia",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 23:55",
-          "price": "799,99zł",
-          "note": "dvdmax"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/wideorejestrator-samochodowy-70mai-a800se-4k-z-kamera-tylna-1417559",
-      "title": "Wideorejestrator samochodowy 70MAI A800SE 4K (z kamerą tylną)",
-      "link": "https://www.pepper.pl/promocje/wideorejestrator-samochodowy-70mai-a800se-4k-z-kamera-tylna-1417559?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=wideorejestrator-samochodowy-70mai-a800se-4k-z-kamera-tylna-1417559",
-      "published": "Fri, 18 Dec 2026 00:31:51 +0100",
-      "summary": "437zł - RTV Euro AGD 70MAI A800SE 4K za 437 zł Kod: RKA1812 W Ceneo od 499,00 zł Darmowa dostawa :) Dane o produkcie: Rozdzielczość filmu: 4K 3840 × 2160 / 30 fps Model Sensora: GC8613 Model procesora: NT98529-E Format zapisu plików: MP4 K…",
-      "image_url": "https://static.pepper.pl/threads/raw/F7sxt/1417559_1/re/150x150/qt/55/1417559_1.jpg",
-      "price": "437zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "RTV Euro AGD",
-      "category": "Motoryzacja",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Wideorejestrator+samochodowy+70MAI+A800SE+4K",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 23:55",
-          "price": "437zł",
-          "note": "RTV Euro AGD"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/zestaw-100-petelek-do-zawieszenia-smycz-z-kolkiem-w-opisie-inny-model-za-1276zl-1417558",
-      "title": "Zestaw 100 pętelek do zawieszenia, smycz z kółkiem (w opisie inny model za 12.76zł)",
-      "link": "https://www.pepper.pl/promocje/zestaw-100-petelek-do-zawieszenia-smycz-z-kolkiem-w-opisie-inny-model-za-1276zl-1417558?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zestaw-100-petelek-do-zawieszenia-smycz-z-kolkiem-w-opisie-inny-model-za-1276zl-1417558",
-      "published": "Fri, 18 Dec 2026 00:28:07 +0100",
-      "summary": "10,99zł - Amazon.pl Zestaw 100 pętelek do zawieszenia na telefon komórkowy, smycz do telefonu komórkowego z karabińczykiem i kółkiem rozszczepialnym do samodzielnego wykonania. Dostępne również 100 szt. za 12.76zł. Darmowa dostawa z Prime.…",
-      "image_url": "https://static.pepper.pl/threads/raw/dNCND/1417558_1/re/150x150/qt/55/1417558_1.jpg",
-      "price": "10,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestaw+100+p%C4%99telek+do+zawieszenia",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-17 23:55",
-          "price": "10,99zł",
-          "note": "Amazon.pl"
         }
       ]
     },
