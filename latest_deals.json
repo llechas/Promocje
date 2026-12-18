@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 20:59",
+  "updated_at": "2026-12-18 21:29",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -148,41 +148,6 @@
           "date": "2026-12-18 20:01",
           "price": "29zł",
           "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/apple-tv-itunes-skazani-na-shawshank-1994-1499-zl-oraz-casablanca-powrot-do-przyszlosci-lot-nad-kukulczym-gniazdem-1418149",
-      "title": "[Apple TV / iTunes] Skazani na Shawshank (1994) – 14,99 zł (oraz Casablanca, Powrót do przyszłości, Lot nad kukułczym gniazdem i inne)",
-      "link": "https://www.pepper.pl/promocje/apple-tv-itunes-skazani-na-shawshank-1994-1499-zl-oraz-casablanca-powrot-do-przyszlosci-lot-nad-kukulczym-gniazdem-1418149?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=apple-tv-itunes-skazani-na-shawshank-1994-1499-zl-oraz-casablanca-powrot-do-przyszlosci-lot-nad-kukulczym-gniazdem-1418149",
-      "published": "Fri, 18 Dec 2026 20:27:34 +0100",
-      "summary": "14,99zł - iTunes / App Store Ponadczasowy numer 1 w rankingach filmowych w świetnej cenie ( 14,99 zł zamiast 39,99 zł) do dodania do cyfrowej biblioteki Apple TV (iTunes). Specyfikacja techniczna (Skazani na Shawshank): Jakość: 4K Ultra HD…",
-      "image_url": "https://static.pepper.pl/threads/raw/vDK0L/1418149_1/re/150x150/qt/55/1418149_1.jpg",
-      "price": "14,99zł",
-      "old_price": "39,99 zł",
-      "lowest_30d": "",
-      "merchant": "iTunes / App Store",
-      "category": "Kultura i rozrywka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 63,
-      "savings_pln": 25.0,
-      "deal_score": 127.25,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Skazani+na+Shawshank",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "39,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "2026-12-18 20:01",
-          "price": "14,99zł",
-          "note": "iTunes / App Store"
         }
       ]
     },
@@ -468,125 +433,40 @@
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:146828",
-      "title": "Calvin Klein woda perfumowana dla kobiet",
-      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Calvin-Klein-Obsession-Night-woda-perfumowana-dla-kobiet-100-ml,146828,13266",
+      "deal_id": "rossmann:256018",
+      "title": "Lancôme woda perfumowana dla kobiet, z możliwością ponownego uzupełnienia",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Lancome-La-Vie-est-Belle-woda-perfumowana-dla-kobiet-z-mozliwoscia-ponownego-uzupelnienia-30-ml,256018,13266",
       "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 149,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/146828_360_350_1797170297.webp",
-      "price": "83,99 zł",
-      "old_price": "149,99 zł",
-      "lowest_30d": "149,99 zł",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 179,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/256018_360_350_1797166642.webp",
+      "price": "154,99 zł",
+      "old_price": "269,99 zł",
+      "lowest_30d": "179,99 zł",
       "merchant": "Rossmann.pl",
       "category": "Perfumy-Perfumy damskie-Wody perfumowane",
       "store_group": "Odzież i uroda",
-      "discount_pct": 44,
-      "savings_pln": 66.0,
-      "deal_score": 91.3,
+      "discount_pct": 43,
+      "savings_pln": 115.0,
+      "deal_score": 91.75,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Calvin+Klein+woda+perfumowana+dla",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lanc+me+woda+perfumowana+dla",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 08:38",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
+          "date": "przed promocją",
+          "price": "269,99 zł",
+          "note": "przed promocją"
         },
         {
-          "date": "2026-12-18 09:34",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
+          "date": "30 dni przed obniżką",
+          "price": "179,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-18 10:31",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 11:25",
-          "price": "83,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 11:25",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 11:25",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 12:02",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 12:02",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 13:24",
-          "price": "83,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 13:24",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 16:30",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 17:55",
-          "price": "83,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 17:55",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 18:29",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 19:19",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 19:19",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 20:01",
-          "price": "83,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 20:01",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 20:01",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 20:59",
-          "price": "83,99 zł",
+          "date": "2026-12-14 09:56",
+          "price": "154,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -820,16 +700,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 09:34",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 10:31",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-18 11:25",
           "price": "83,99 zł",
           "note": "Rossmann.pl"
@@ -918,6 +788,16 @@
           "date": "2026-12-18 20:59",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 20:59",
+          "price": "84,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 21:29",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -986,6 +866,16 @@
         },
         {
           "date": "2026-12-18 20:59",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 20:59",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 21:29",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1063,6 +953,16 @@
           "date": "2026-12-18 20:59",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 21:29",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 21:29",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
         }
       ]
     },
@@ -1089,16 +989,6 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
-        {
-          "date": "2026-12-18 10:31",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 11:25",
-          "price": "83,99 zł",
-          "note": "Rossmann.pl"
-        },
         {
           "date": "2026-12-18 11:25",
           "price": "114,99 zł",
@@ -1186,6 +1076,16 @@
         },
         {
           "date": "2026-12-18 20:59",
+          "price": "84,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 21:29",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 21:29",
           "price": "84,99 zł",
           "note": "Rossmann.pl"
         }
@@ -3602,6 +3502,36 @@
       ]
     },
     {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/lataffa-qaed-al-fursan-i-now-50ml-1418192",
+      "title": "Lataffa Qaed Al Fursan i Now 50ml",
+      "link": "https://www.pepper.pl/promocje/lataffa-qaed-al-fursan-i-now-50ml-1418192?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lataffa-qaed-al-fursan-i-now-50ml-1418192",
+      "published": "Fri, 18 Dec 2026 22:23:05 +0100",
+      "summary": "5zł Znalezione w Biedronce, wchodzą na promocję 1+1 na perfumy więc wychodzi za 5 zł jedna sztuka.",
+      "image_url": "https://static.pepper.pl/threads/raw/bJsXa/1418192_1/re/150x150/qt/55/1418192_1.jpg",
+      "price": "5zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 15.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lataffa+Qaed+Al+Fursan+Now",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-18 21:29",
+          "price": "5zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
       "source": "Pepco.pl",
       "deal_id": "pepco:/products/pluszak-harry-potter-639873",
       "title": "Pepco: Pluszak Harry Potter",
@@ -4195,16 +4125,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 13:24",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 14:14",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 14:14",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -4291,6 +4211,16 @@
         },
         {
           "date": "2026-12-18 20:59",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 20:59",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 21:29",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -4320,16 +4250,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 14:14",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 14:14",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 15:06",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4416,6 +4336,16 @@
         },
         {
           "date": "2026-12-18 20:59",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 21:29",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 21:29",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4535,16 +4465,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 13:24",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 14:14",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 14:14",
           "price": "30 zł",
           "note": "Pepco.pl"
@@ -4631,6 +4551,16 @@
         },
         {
           "date": "2026-12-18 20:59",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 20:59",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 21:29",
           "price": "35 zł",
           "note": "Pepco.pl"
         }
@@ -4780,16 +4710,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 14:14",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 14:14",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 15:06",
           "price": "35 zł",
           "note": "Pepco.pl"
@@ -4876,6 +4796,16 @@
         },
         {
           "date": "2026-12-18 20:59",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 21:29",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 21:29",
           "price": "30 zł",
           "note": "Pepco.pl"
         }
@@ -4883,61 +4813,181 @@
     },
     {
       "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/klawiatura-hyperx-alloy-core-rgb-1418148",
-      "title": "Klawiatura Hyperx Alloy Core RGB",
-      "link": "https://www.pepper.pl/promocje/klawiatura-hyperx-alloy-core-rgb-1418148?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=klawiatura-hyperx-alloy-core-rgb-1418148",
-      "published": "Fri, 18 Dec 2026 20:31:33 +0100",
-      "summary": "89,99zł - RTV Euro AGD Polecana klawiatura przez kolegę @oI00 . Dobra okazja w cenie 100-110zł za 90zł. Z zen możliwe 2.5zł taniej. Opis i dane techniczne Opis produktu Dane techniczne Dane techniczne Klawiatura membranowa HyperX Alloy Cor…",
-      "image_url": "https://static.pepper.pl/threads/raw/89LEs/1418148_1/re/150x150/qt/55/1418148_1.jpg",
-      "price": "89,99zł",
+      "deal_id": "https://www.pepper.pl/promocje/telewizor-samsung-55-cali-qe55qn80h-1418191",
+      "title": "Telewizor Samsung 55 cali QE55QN80H",
+      "link": "https://www.pepper.pl/promocje/telewizor-samsung-55-cali-qe55qn80h-1418191?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=telewizor-samsung-55-cali-qe55qn80h-1418191",
+      "published": "Fri, 18 Dec 2026 22:22:07 +0100",
+      "summary": "2 737zł - Sferis • Przekątna ekranu: 55 cali • Rozdzielczość: 4K Ultra HD • Technologia wyświetlacza: Neo QLED",
+      "image_url": "https://static.pepper.pl/threads/raw/PN9nF/1418191_1/re/150x150/qt/55/1418191_1.jpg",
+      "price": "2 737zł",
       "old_price": "",
       "lowest_30d": "",
-      "merchant": "RTV Euro AGD",
+      "merchant": "Sferis",
       "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 2.5,
-      "deal_score": 0.12,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Klawiatura+Hyperx+Alloy+Core+RGB",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-18 20:01",
-          "price": "89,99zł",
-          "note": "RTV Euro AGD"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/dickie-city-czerwony-autobus-przegubowy-volvo-40-cm-3747015-dostepne-rowniez-w-empik-1418183",
-      "title": "Dickie City Czerwony Autobus Przegubowy Volvo 40 cm 3747015 | dostępne również w Empik",
-      "link": "https://www.pepper.pl/promocje/dickie-city-czerwony-autobus-przegubowy-volvo-40-cm-3747015-dostepne-rowniez-w-empik-1418183?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=dickie-city-czerwony-autobus-przegubowy-volvo-40-cm-3747015-dostepne-rowniez-w-empik-1418183",
-      "published": "Fri, 18 Dec 2026 21:54:09 +0100",
-      "summary": "31zł - Amazon.pl Wysyła i sprzedaje Amazon. Darmowa dostawa z Amazon Prime. Taka sama cena także w Empik Autobus Volvo (40 cm) – to duży zabawkowy pojazd z obrotowymi kołami, funkcją kierowania i otwieranymi drzwiami . Podróżuj po mieście…",
-      "image_url": "https://static.pepper.pl/threads/raw/7Ua3K/1418183_1/re/150x150/qt/55/1418183_1.jpg",
-      "price": "31zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Rodzina i dzieci",
       "store_group": "Elektronika i okazje",
       "discount_pct": 0,
       "savings_pln": 0.0,
       "deal_score": 0.0,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Dickie+City+Czerwony+Autobus+Przegubowy",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Telewizor+Samsung+55+cali+QE55QN80H",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 20:59",
-          "price": "31zł",
+          "date": "2026-12-18 21:29",
+          "price": "2 737zł",
+          "note": "Sferis"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/poduszka-podrozna-pod-kark-maska-i-zatyczki-do-spania-1418190",
+      "title": "Poduszka podróżna, pod kark + maska i zatyczki do spania",
+      "link": "https://www.pepper.pl/promocje/poduszka-podrozna-pod-kark-maska-i-zatyczki-do-spania-1418190?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=poduszka-podrozna-pod-kark-maska-i-zatyczki-do-spania-1418190",
+      "published": "Fri, 18 Dec 2026 22:20:08 +0100",
+      "summary": "15,88zł - Amazon.pl Super cena za prawilnie wyglądającą poduszkę podróżną z piankowym wypełnieniem (wg producenta memory foam). Możliwość kompresji I schowania do przenośnej torebki. Posiada sznurki umożliwiające najlepsze dopasowanie. Pok…",
+      "image_url": "https://static.pepper.pl/threads/raw/NfUZX/1418190_1/re/150x150/qt/55/1418190_1.jpg",
+      "price": "15,88zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Sport i turystyka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Poduszka+podr%C3%B3%C5%BCna+pod+kark+maska",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-18 21:29",
+          "price": "15,88zł",
           "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/kupony/kody-rabatowe-aliexpress-start-21-grudnia-o-0000-1418186",
+      "title": "Kody rabatowe Aliexpress Start 21 grudnia o 00:00",
+      "link": "https://www.pepper.pl/kupony/kody-rabatowe-aliexpress-start-21-grudnia-o-0000-1418186?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kody-rabatowe-aliexpress-start-21-grudnia-o-0000-1418186",
+      "published": "Fri, 18 Dec 2026 22:18:33 +0100",
+      "summary": "AliExpress Kody rabatowe Aliexpress ważne od 21 Grudnia o 00:00 do 23 Grudnia o 23:59 2$ rabatu od 18$: BDPL02 (11,11%) 4$ rabatu od 35$: BDPL04 (11,43%) 6$ rabatu od 59$: BDPL06 (10,17%) 10$ rabatu od 99$: BDPL10 (10,10%) 15$ rabatu od 13…",
+      "image_url": "https://static.pepper.pl/merchants/raw/avatar/435_2/re/352x352/qt/60/435_2.jpg",
+      "price": "59 2$",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "AliExpress",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kody+Aliexpress+Start+21+grudnia",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-18 21:29",
+          "price": "59 2$",
+          "note": "AliExpress"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/tasma-uszczelniajaca-swietnie-sie-sprawdza-w-razie-wyciekow-1418188",
+      "title": "Taśma uszczelniająca - świetnie się sprawdza w razie wycieków",
+      "link": "https://www.pepper.pl/promocje/tasma-uszczelniajaca-swietnie-sie-sprawdza-w-razie-wyciekow-1418188?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=tasma-uszczelniajaca-swietnie-sie-sprawdza-w-razie-wyciekow-1418188",
+      "published": "Fri, 18 Dec 2026 22:15:37 +0100",
+      "summary": "29,87zł - Leroy Merlin Materiał główny w całkowitej masie produktu : Silikon Szerokość (w cm) : 2.5 Długość (w cm) : 300 Idealnie uszczelnia każdy wyciek - warto mieć ją w te święta :) Kiedyś kupowałem 5 drożej - chyba jest ostatnio popyt…",
+      "image_url": "https://static.pepper.pl/threads/raw/2cHAl/1418188_1/re/150x150/qt/55/1418188_1.jpg",
+      "price": "29,87zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Leroy Merlin",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ta%C5%9Bma+uszczelniaj%C4%85ca+%C5%9Bwietnie+si%C4%99+sprawdza",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-18 21:29",
+          "price": "29,87zł",
+          "note": "Leroy Merlin"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/lotki-winmau-maverick-90-21g-inne-wagi-w-opisie-1418187",
+      "title": "Lotki WINMAU Maverick 90%, 21g - inne wagi w opisie",
+      "link": "https://www.pepper.pl/promocje/lotki-winmau-maverick-90-21g-inne-wagi-w-opisie-1418187?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lotki-winmau-maverick-90-21g-inne-wagi-w-opisie-1418187",
+      "published": "Fri, 18 Dec 2026 22:15:11 +0100",
+      "summary": "130,95zł - Amazon.pl Lotki WINMAU Maverick w tej cenie 21g. Inne wagi dostępne trochę drożej. Na niemieckim Amazonie 25g za 26,25€ czyli 117zł. Z darmową wysyłką do punktów dostępu. Pozostałe wagi drożej.",
+      "image_url": "https://static.pepper.pl/threads/raw/Keztj/1418187_1/re/150x150/qt/55/1418187_1.jpg",
+      "price": "130,95zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Sport i turystyka",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lotki+WINMAU+Maverick+90+21g",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-18 21:29",
+          "price": "130,95zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/edbak-podwojny-uchwyt-ze-sprezyna-gazowa-19-35-kabel-hdmi-1418185",
+      "title": "Edbak Podwójny uchwyt ze sprężyną gazową 19\"-35\" + kabel HDMI @x-kom gorący strzał",
+      "link": "https://www.pepper.pl/promocje/edbak-podwojny-uchwyt-ze-sprezyna-gazowa-19-35-kabel-hdmi-1418185?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=edbak-podwojny-uchwyt-ze-sprezyna-gazowa-19-35-kabel-hdmi-1418185",
+      "published": "Fri, 18 Dec 2026 22:05:53 +0100",
+      "summary": "199zł - x-kom Promka na 500 sztuk. Edbak Podwójny uchwyt ze sprężyną gazową 19-35 + kabel HDMI Podwójny uchwyt Edbak ze sprężyną gazową to doskonałe rozwiązanie do biurowych stanowisk pracy i domowych zestawów komputerowych. Umożliwia wygo…",
+      "image_url": "https://static.pepper.pl/threads/raw/iXhOL/1418185_1/re/150x150/qt/55/1418185_1.jpg",
+      "price": "199zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "x-kom",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Edbak+Podw%C3%B3jny+uchwyt+ze+spr%C4%99%C5%BCyn%C4%85",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-18 21:29",
+          "price": "199zł",
+          "note": "x-kom"
         }
       ]
     },
@@ -5118,36 +5168,6 @@
           "date": "2026-12-18 20:59",
           "price": "18,16zł",
           "note": "Xbox"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/kurtka-meska-zimowa-pikowana-urban-classics-r-s-l-1418173",
-      "title": "Kurtka Męska Zimowa Pikowana Urban Classics r S-L | 9.99€ |",
-      "link": "https://www.pepper.pl/promocje/kurtka-meska-zimowa-pikowana-urban-classics-r-s-l-1418173?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kurtka-meska-zimowa-pikowana-urban-classics-r-s-l-1418173",
-      "published": "Fri, 18 Dec 2026 21:28:16 +0100",
-      "summary": "44,28zł - Picksport Kurtka zimowa w niskiej cenie. Męska kurtka z kapturem URBAN CLASSICS TB1807 w kolorze ciemnoniebieskim stawia na wyraźny pikowany wygląd i swobodny komfort. Odpinany kaptur oraz wygodny krój dopełniają tę kurtkę idealn…",
-      "image_url": "https://static.pepper.pl/threads/raw/IhCEw/1418173_1/re/150x150/qt/55/1418173_1.jpg",
-      "price": "44,28zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Picksport",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kurtka+M%C4%99ska+Zimowa+Pikowana+Urban",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-18 20:59",
-          "price": "44,28zł",
-          "note": "Picksport"
         }
       ]
     },
@@ -5585,96 +5605,6 @@
         {
           "date": "2026-12-18 20:01",
           "price": "69,35zł",
-          "note": "Allegro"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/zestaw-12-wielofunkcyjnych-szczotek-do-czyszczenia-1418147",
-      "title": "Zestaw 12 wielofunkcyjnych szczotek do czyszczenia",
-      "link": "https://www.pepper.pl/promocje/zestaw-12-wielofunkcyjnych-szczotek-do-czyszczenia-1418147?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zestaw-12-wielofunkcyjnych-szczotek-do-czyszczenia-1418147",
-      "published": "Fri, 18 Dec 2026 20:23:34 +0100",
-      "summary": "19,99zł - Amazon.pl 12-częściowy zestaw szczotek do czyszczenia fug – wielofunkcyjna szczotka do czyszczenia szczelin ANOMM – 6 szczotek do fug, 2 szczotki ze sztywnym włosiem, 2 narzędzia do usuwania brudu i 2 skrobaki. Ten kompleksowy ze…",
-      "image_url": "https://static.pepper.pl/threads/raw/PBrRr/1418147_1/re/150x150/qt/55/1418147_1.jpg",
-      "price": "19,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestaw+12+wielofunkcyjnych+szczotek+do",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-18 20:01",
-          "price": "19,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/quick-detailer-do-lakieru-app-for-ad-autogloss-500-ml-nablyszczacz-i-warstwa-hydrofobowa-1418146",
-      "title": "Quick Detailer do lakieru APP for AD Autogloss 500 ml, nabłyszczacz i warstwa hydrofobowa",
-      "link": "https://www.pepper.pl/promocje/quick-detailer-do-lakieru-app-for-ad-autogloss-500-ml-nablyszczacz-i-warstwa-hydrofobowa-1418146?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=quick-detailer-do-lakieru-app-for-ad-autogloss-500-ml-nablyszczacz-i-warstwa-hydrofobowa-1418146",
-      "published": "Fri, 18 Dec 2026 20:23:13 +0100",
-      "summary": "14,99zł - Amazon.pl APP for AD Autogloss Quick Detailer 500 ml Marka: APP (Auto-Plast Produkt), indeks producenta 223020 Pojemność: 500 ml – cena jednostkowa 29,98 zł/l Waga produktu: 600 g; opakowanie 26 x 6,5 x 6,5 cm Gotowy do użycia qu…",
-      "image_url": "https://static.pepper.pl/threads/raw/UxueE/1418146_1/re/150x150/qt/55/1418146_1.jpg",
-      "price": "14,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Motoryzacja",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Quick+Detailer+do+lakieru+APP",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-18 20:01",
-          "price": "14,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/rekawiczki-damskie-ochnik-skora-welna-1418145",
-      "title": "Rękawiczki damskie Ochnik skóra + wełna",
-      "link": "https://www.pepper.pl/promocje/rekawiczki-damskie-ochnik-skora-welna-1418145?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=rekawiczki-damskie-ochnik-skora-welna-1418145",
-      "published": "Fri, 18 Dec 2026 20:20:09 +0100",
-      "summary": "83,94zł - Allegro W opisie aukcji jest dostawa za 11 dni. Ja zamówiłem wczoraj i paczka dziś została wysłana. Dostępne rozmiary M i L. Wykonane z naturalnej skóry, wyróżniają się klasycznym czarnym kolorem i starannym wykończeniem. Wnętrze…",
-      "image_url": "https://static.pepper.pl/threads/raw/xrHDi/1418145_1/re/150x150/qt/55/1418145_1.jpg",
-      "price": "83,94zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Allegro",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-R%C4%99kawiczki+damskie+Ochnik+sk%C3%B3ra+we%C5%82na",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-18 20:01",
-          "price": "83,94zł",
           "note": "Allegro"
         }
       ]
