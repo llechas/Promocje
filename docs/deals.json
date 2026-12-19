@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 02:30",
+  "updated_at": "2026-12-19 03:11",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -543,16 +543,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 20:01",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 20:01",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-18 20:59",
           "price": "83,99 zł",
           "note": "Rossmann.pl"
@@ -639,6 +629,16 @@
         },
         {
           "date": "2026-12-19 02:30",
+          "price": "83,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 02:30",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 03:11",
           "price": "83,99 zł",
           "note": "Rossmann.pl"
         }
@@ -873,16 +873,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 20:01",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 20:59",
-          "price": "83,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-18 20:59",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
@@ -969,6 +959,16 @@
         },
         {
           "date": "2026-12-19 02:30",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 03:11",
+          "price": "83,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 03:11",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
         }
@@ -998,16 +998,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 17:55",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 18:29",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-18 19:19",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
@@ -1094,6 +1084,16 @@
         },
         {
           "date": "2026-12-19 02:30",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 02:30",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 03:11",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1123,16 +1123,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 18:29",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 19:19",
-          "price": "149,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-18 20:01",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
@@ -1219,6 +1209,16 @@
         },
         {
           "date": "2026-12-19 02:30",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 03:11",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 03:11",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1425,46 +1425,6 @@
         {
           "date": "2026-12-18 13:24",
           "price": "53,99 zł",
-          "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2141534",
-      "title": "Stara Mydlarnia zestaw kosmetyków dla kobiet, żel do kąpieli i pod prysznic 250ml + masło do ciała 150ml",
-      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Stara-Mydlarnia-zestaw-kosmetykow-dla-kobiet-zel-do-kapieli-i-pod-prysznic-250ml-maslo-do-ciala-1,2141534,20442",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 47,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2141534_360_350_1797225300.webp",
-      "price": "39,99 zł",
-      "old_price": "69,99 zł",
-      "lowest_30d": "47,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Pielęgnacja i higiena-Ciało-Zestawy kosmetyków",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 43,
-      "savings_pln": 30.0,
-      "deal_score": 87.5,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Stara+Mydlarnia+zestaw+kosmetyk%C3%B3w+dla",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "69,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "47,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-18 20:01",
-          "price": "39,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -2270,6 +2230,51 @@
         {
           "date": "2026-12-17 01:43",
           "price": "15,49 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:2144666",
+      "title": "Miya Cosmetics zestaw prezentowy, 2x kosmetyk, miś-brelok, różne rodzaje",
+      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Miya-Cosmetics-YYOU-zestaw-prezentowy-2x-kosmetyk-mis-brelok-rozne-rodzaje-1-szt,2144666,20441",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 49,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2144666_360_350_1797189548.webp",
+      "price": "39,99 zł",
+      "old_price": "59,99 zł",
+      "lowest_30d": "49,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Pielęgnacja i higiena-Twarz-Zestawy kosmetyków",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 33,
+      "savings_pln": 20.0,
+      "deal_score": 67.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Miya+Cosmetics+zestaw+prezentowy+2x",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "59,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "59,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-15 12:16",
+          "price": "49,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-17 07:31",
+          "price": "39,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -4293,16 +4298,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 19:19",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 20:01",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 20:01",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -4389,6 +4384,16 @@
         },
         {
           "date": "2026-12-19 02:30",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 02:30",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 03:11",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -4418,16 +4423,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 20:01",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 20:01",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 20:59",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4514,6 +4509,16 @@
         },
         {
           "date": "2026-12-19 02:30",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 03:11",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 03:11",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4633,16 +4638,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 19:19",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 20:01",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 20:01",
           "price": "30 zł",
           "note": "Pepco.pl"
@@ -4729,6 +4724,16 @@
         },
         {
           "date": "2026-12-19 02:30",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 02:30",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 03:11",
           "price": "35 zł",
           "note": "Pepco.pl"
         }
@@ -4878,16 +4883,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 20:01",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 20:01",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 20:59",
           "price": "35 zł",
           "note": "Pepco.pl"
@@ -4976,6 +4971,76 @@
           "date": "2026-12-19 02:30",
           "price": "30 zł",
           "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 03:11",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 03:11",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/torba-narzedziowa-monterska-wodoodporna-50kg-12-kieszeni-pas-blaupunkt-1418266",
+      "title": "Torba narzędziowa monterska wodoodporna 50kg 12 kieszeni PAS BLAUPUNKT",
+      "link": "https://www.pepper.pl/promocje/torba-narzedziowa-monterska-wodoodporna-50kg-12-kieszeni-pas-blaupunkt-1418266?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=torba-narzedziowa-monterska-wodoodporna-50kg-12-kieszeni-pas-blaupunkt-1418266",
+      "published": "Sat, 19 Dec 2026 03:52:28 +0100",
+      "summary": "60,91zł - Allegro Specyfikacja techniczna torby Blaupunkt Materiał : Tworzywo sztuczne Maksymalne obciążenie (kg) : 50 Dodatkowa funkcjonalność : Dodatkowy dłuższy pas Waga netto (kg) : 0,9 kg Szerokość (cm) : 20 Wysokość (cm) : 24 Długość…",
+      "image_url": "https://static.pepper.pl/threads/raw/eouPD/1418266_1/re/150x150/qt/55/1418266_1.jpg",
+      "price": "60,91zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Torba+narz%C4%99dziowa+monterska+wodoodporna+50kg",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-19 03:11",
+          "price": "60,91zł",
+          "note": "Allegro"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/czujnik-napiecia-uni-t-ut12d-eu-seria-ut12-ac-podwojny-zakres-24-v-1000-v-ac-5060-hz-1418265",
+      "title": "Czujnik napięcia UNI-T UT12D-EU Seria UT12 AC, podwójny zakres, 24 V-1000 V AC, 50/60 Hz",
+      "link": "https://www.pepper.pl/promocje/czujnik-napiecia-uni-t-ut12d-eu-seria-ut12-ac-podwojny-zakres-24-v-1000-v-ac-5060-hz-1418265?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=czujnik-napiecia-uni-t-ut12d-eu-seria-ut12-ac-podwojny-zakres-24-v-1000-v-ac-5060-hz-1418265",
+      "published": "Sat, 19 Dec 2026 03:45:39 +0100",
+      "summary": "27,90zł - Amazon.pl Bezdotykowe czujniki napięcia AC serii UT12 są szeroko stosowane w konserwacji urządzeń niskiego napięcia, takich jak przewody, kable, wtyczki i inne instrumenty elektryczne/elektroniczne. Jest to bardzo przydatne narzę…",
+      "image_url": "https://static.pepper.pl/threads/raw/6LkYO/1418265_1/re/150x150/qt/55/1418265_1.jpg",
+      "price": "27,90zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Ogród i majsterkowanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Czujnik+napi%C4%99cia+UNI-T+UT12D-EU+Seria",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-19 03:11",
+          "price": "27,90zł",
+          "note": "Amazon.pl"
         }
       ]
     },
@@ -5636,66 +5701,6 @@
           "date": "2026-12-18 23:22",
           "price": "189zł",
           "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/reolink-rlc-810a-kamera-do-monitoringu-ip-poe-ai-detekcja-1418229",
-      "title": "Reolink RLC-810A - Kamera do monitoringu IP, PoE, AI (detekcja)",
-      "link": "https://www.pepper.pl/promocje/reolink-rlc-810a-kamera-do-monitoringu-ip-poe-ai-detekcja-1418229?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=reolink-rlc-810a-kamera-do-monitoringu-ip-poe-ai-detekcja-1418229",
-      "published": "Sat, 19 Dec 2026 00:07:23 +0100",
-      "summary": "349,99zł - Amazon.pl Okazja na kamerkę Reolinka do monitoringu, akurat szukałem i wpadły mi w ręce dwa modele na Amazonie, które są w bardzo dobrej cenie względem strony producenta / innych miejsc. Kamera Reolink RLC-810A to zaawansowane u…",
-      "image_url": "https://static.pepper.pl/threads/raw/7O81n/1418229_1/re/150x150/qt/55/1418229_1.jpg",
-      "price": "349,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Reolink+RLC-810A+Kamera+do+monitoringu",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-18 23:22",
-          "price": "349,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/kupony/kalendarz-decathlon-voucher-30300-zl-do-odebrania-1418228",
-      "title": "Kalendarz Decathlon. Voucher 30/300 zł do odebrania.",
-      "link": "https://www.pepper.pl/kupony/kalendarz-decathlon-voucher-30300-zl-do-odebrania-1418228?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kalendarz-decathlon-voucher-30300-zl-do-odebrania-1418228",
-      "published": "Sat, 19 Dec 2026 00:06:57 +0100",
-      "summary": "W aplikacji Decathlon do odebrania Voucher 30/300 zł. Z vouchera można skorzystać w dniach 19-20. 12. Tylko na produkty Decathlon.",
-      "image_url": "https://www.pepper.pl/assets/img/default-voucher_ee5e5.svg",
-      "price": "30zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kalendarz+Decathlon+Voucher+30+do",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-18 23:22",
-          "price": "30zł",
-          "note": "Pepper.pl"
         }
       ]
     },
