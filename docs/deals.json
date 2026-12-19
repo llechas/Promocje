@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 23:53",
+  "updated_at": "2026-12-19 00:29",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -411,6 +411,46 @@
     },
     {
       "source": "Rossmann.pl",
+      "deal_id": "rossmann:256018",
+      "title": "Lancôme woda perfumowana dla kobiet, z możliwością ponownego uzupełnienia",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Lancome-La-Vie-est-Belle-woda-perfumowana-dla-kobiet-z-mozliwoscia-ponownego-uzupelnienia-30-ml,256018,13266",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 179,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/256018_360_350_1797166642.webp",
+      "price": "154,99 zł",
+      "old_price": "269,99 zł",
+      "lowest_30d": "179,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 43,
+      "savings_pln": 115.0,
+      "deal_score": 91.75,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lanc+me+woda+perfumowana+dla",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "269,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "179,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-14 09:56",
+          "price": "154,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
       "deal_id": "rossmann:146828",
       "title": "Calvin Klein woda perfumowana dla kobiet",
       "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Calvin-Klein-Obsession-Night-woda-perfumowana-dla-kobiet-100-ml,146828,13266",
@@ -432,16 +472,6 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
-        {
-          "date": "2026-12-18 17:55",
-          "price": "83,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 17:55",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
         {
           "date": "2026-12-18 18:29",
           "price": "84,99 zł",
@@ -531,45 +561,15 @@
           "date": "2026-12-18 23:53",
           "price": "83,99 zł",
           "note": "Rossmann.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:366692",
-      "title": "Maybelline New York tusz do rzęs, wydłużający, Black",
-      "link": "https://www.rossmann.pl/Produkt/Tusze-do-rzes/Maybelline-New-York-Lash-Sensational-Sky-High-tusz-do-rzes-wydluzajacy-Black-7-2-ml,366692,13001",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 54,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/366692_360_350_1797200283.webp",
-      "price": "29,99 zł",
-      "old_price": "54,99 zł",
-      "lowest_30d": "54,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Makijaż i paznokcie-Oczy-Tusze do rzęs",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 45,
-      "savings_pln": 25.0,
-      "deal_score": 91.25,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Maybelline+New+York+tusz+do",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "54,99 zł",
-          "note": "przed promocją"
         },
         {
-          "date": "30 dni przed obniżką",
-          "price": "54,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
+          "date": "2026-12-18 23:53",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
         },
         {
-          "date": "2026-12-15 06:09",
-          "price": "29,99 zł",
+          "date": "2026-12-19 00:29",
+          "price": "83,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -763,16 +763,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 17:55",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 18:29",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-18 19:19",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
@@ -859,6 +849,16 @@
         },
         {
           "date": "2026-12-18 23:53",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 00:29",
+          "price": "83,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 00:29",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
         }
@@ -969,6 +969,16 @@
         },
         {
           "date": "2026-12-18 23:53",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-18 23:53",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 00:29",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1084,6 +1094,16 @@
         },
         {
           "date": "2026-12-18 23:53",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 00:29",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 00:29",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1296,40 +1316,45 @@
     },
     {
       "source": "Rossmann.pl",
-      "deal_id": "rossmann:2141534",
-      "title": "Stara Mydlarnia zestaw kosmetyków dla kobiet, żel do kąpieli i pod prysznic 250ml + masło do ciała 150ml",
-      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Stara-Mydlarnia-zestaw-kosmetykow-dla-kobiet-zel-do-kapieli-i-pod-prysznic-250ml-maslo-do-ciala-1,2141534,20442",
+      "deal_id": "rossmann:418502",
+      "title": "Sabrina Carpenter woda perfumowana dla kobiet",
+      "link": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Sabrina-Carpenter-Sweet-Tooth-woda-perfumowana-dla-kobiet-75-ml,418502,13266",
       "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 47,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/2141534_360_350_1797225300.webp",
-      "price": "39,99 zł",
-      "old_price": "69,99 zł",
-      "lowest_30d": "47,99 zł",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 119,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/418502_360_350_1785343665.webp",
+      "price": "104,99 zł",
+      "old_price": "179,99 zł",
+      "lowest_30d": "119,99 zł",
       "merchant": "Rossmann.pl",
-      "category": "Pielęgnacja i higiena-Ciało-Zestawy kosmetyków",
+      "category": "Perfumy-Perfumy damskie-Wody perfumowane",
       "store_group": "Odzież i uroda",
-      "discount_pct": 43,
-      "savings_pln": 30.0,
-      "deal_score": 87.5,
+      "discount_pct": 42,
+      "savings_pln": 75.0,
+      "deal_score": 87.75,
       "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Stara+Mydlarnia+zestaw+kosmetyk%C3%B3w+dla",
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Sabrina+Carpenter+woda+perfumowana+dla",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
       "price_history": [
         {
           "date": "przed promocją",
-          "price": "69,99 zł",
+          "price": "179,99 zł",
           "note": "przed promocją"
         },
         {
           "date": "30 dni przed obniżką",
-          "price": "47,99 zł",
+          "price": "129,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-18 20:01",
-          "price": "39,99 zł",
+          "date": "2026-12-15 15:59",
+          "price": "119,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-16 23:56",
+          "price": "104,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -2307,11 +2332,11 @@
     {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100413826",
-      "title": "CIEN CIEN Wielofunkcyjne urządzenie do stylizacji włosów, 1500 W (niebieski/miedziany)",
-      "link": "https://www.lidl.pl/p/cien-cien-wielofunkcyjne-urzadzenie-do-stylizacji-wlosow-1500-w/p100413826003",
+      "title": "CIEN CIEN Wielofunkcyjne urządzenie do stylizacji włosów, 1500 W",
+      "link": "https://www.lidl.pl/p/cien-cien-wielofunkcyjne-urzadzenie-do-stylizacji-wlosow-1500-w/p100413826",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp14421a6282dc4ca78ce265094e616db4.png",
+      "image_url": "https://www.lidl.pl/assets/gcpf9d6037bbed64027a40eac934a14954e.png",
       "price": "249 zł",
       "old_price": "349 zł",
       "lowest_30d": "349 zł",
@@ -4173,16 +4198,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 17:25",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 17:55",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 17:55",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -4269,6 +4284,16 @@
         },
         {
           "date": "2026-12-18 23:53",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 23:53",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 00:29",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -4298,16 +4323,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 17:55",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 17:55",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 18:29",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4394,6 +4409,16 @@
         },
         {
           "date": "2026-12-18 23:53",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 00:29",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 00:29",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4513,16 +4538,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 17:25",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 17:55",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 17:55",
           "price": "30 zł",
           "note": "Pepco.pl"
@@ -4609,6 +4624,16 @@
         },
         {
           "date": "2026-12-18 23:53",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-18 23:53",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 00:29",
           "price": "35 zł",
           "note": "Pepco.pl"
         }
@@ -4758,16 +4783,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 17:55",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 17:55",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 18:29",
           "price": "35 zł",
           "note": "Pepco.pl"
@@ -4856,6 +4871,106 @@
           "date": "2026-12-18 23:53",
           "price": "30 zł",
           "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 00:29",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 00:29",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/pizza-na-wynos-at-zabka-1418253",
+      "title": "Pizza na wynos @Żabka",
+      "link": "https://www.pepper.pl/promocje/pizza-na-wynos-at-zabka-1418253?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pizza-na-wynos-at-zabka-1418253",
+      "published": "Sat, 19 Dec 2026 01:23:22 +0100",
+      "summary": "17,50zł Jutro (niedziela handlowa) wpadnie kupon na żabkową pizzę na wynos/podgrzaną przy kasie, trochę sensowniejsza cena niż standardowa po ostatnich podwyżkach. Kupon do aktywacji w zakładce \"top kupony\". Prawdopodobnie limit 1 sztuki n…",
+      "image_url": "https://static.pepper.pl/threads/raw/1x3pn/1418253_1/re/150x150/qt/55/1418253_1.jpg",
+      "price": "17,50zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "",
+      "category": "Artykuły spożywcze",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Pizza+na+wynos+%C5%BBabka",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-19 00:29",
+          "price": "17,50zł",
+          "note": "Pepper.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/brennenstuhl-adapter-gniazdowy-z-ochrona-przepieciowa-antracyt-1418252",
+      "title": "Brennenstuhl adapter gniazdowy z ochroną przepięciową, antracyt",
+      "link": "https://www.pepper.pl/promocje/brennenstuhl-adapter-gniazdowy-z-ochrona-przepieciowa-antracyt-1418252?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=brennenstuhl-adapter-gniazdowy-z-ochrona-przepieciowa-antracyt-1418252",
+      "published": "Sat, 19 Dec 2026 01:11:15 +0100",
+      "summary": "30,78zł - Amazon.de 1 adapter gniazdka uziemiającego ze zwiększoną ochroną przed dotykiem Adapter z bezpieczną funkcją dzięki zintegrowanemu monitorowaniu termicznemu z wyświetlaczem funkcyjnym Skutecznie chroni podłączone urządzenia przed…",
+      "image_url": "https://static.pepper.pl/threads/raw/PiiAQ/1418252_1/re/150x150/qt/55/1418252_1.jpg",
+      "price": "30,78zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.de",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Brennenstuhl+adapter+gniazdowy+ochron%C4%85+przepi%C4%99ciow%C4%85",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-19 00:29",
+          "price": "30,78zł",
+          "note": "Amazon.de"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/odol-med3-pasta-do-zebow-white-shine-wybielanie-zebow-4-x-75-ml-ewentualnie-z-amazonde-1418249",
+      "title": "Odol-med3 pasta do zębów White & Shine, 4 x 75 ml | ewentualnie z Amazon.de",
+      "link": "https://www.pepper.pl/promocje/odol-med3-pasta-do-zebow-white-shine-wybielanie-zebow-4-x-75-ml-ewentualnie-z-amazonde-1418249?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=odol-med3-pasta-do-zebow-white-shine-wybielanie-zebow-4-x-75-ml-ewentualnie-z-amazonde-1418249",
+      "published": "Sat, 19 Dec 2026 00:58:39 +0100",
+      "summary": "11,31zł - Amazon.pl Wysyła i sprzedaje Amazon. Darmowa dostawa z Amazon Prime. Ten sam produkt na amazon.de : 2.53 EUR (~11,25 zł) — darmowa dostawa do InPost Paczkomat lub Automat DHL BOX lub DHL POP Żabka Po prostu rozjaśnij zęby z pastą…",
+      "image_url": "https://static.pepper.pl/threads/raw/6PALf/1418249_1/re/150x150/qt/55/1418249_1.jpg",
+      "price": "11,31zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Odol-med3+pasta+do+z%C4%99b%C3%B3w+White",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-19 00:29",
+          "price": "11,31zł",
+          "note": "Amazon.pl"
         }
       ]
     },
@@ -5572,96 +5687,6 @@
       "price_verdict": "",
       "compared_offers": [],
       "price_history": []
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/zestaw-12-ozdob-na-choinke-wysokosc-7cm-1418215",
-      "title": "Zestaw 12 ozdób na choinkę (wysokość 7cm)",
-      "link": "https://www.pepper.pl/promocje/zestaw-12-ozdob-na-choinke-wysokosc-7cm-1418215?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=zestaw-12-ozdob-na-choinke-wysokosc-7cm-1418215",
-      "published": "Fri, 18 Dec 2026 23:27:40 +0100",
-      "summary": "9,99zł - Amazon.pl 12 świątecznych piernikowych o wymiarach 7 na 5cm Na Amazonie za 9.99 można nabyć zestaw 12 ozdób na choinkę , który składa się z uroczych figurek piernikowych o wysokości 7 cm. Każda z tych dekoracji przedstawia świątec…",
-      "image_url": "https://static.pepper.pl/threads/raw/o25ST/1418215_1/re/150x150/qt/55/1418215_1.jpg",
-      "price": "9,99zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Dom i mieszkanie",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Zestaw+12+ozd%C3%B3b+na+choink%C4%99",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-18 22:57",
-          "price": "9,99zł",
-          "note": "Amazon.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/makaron-udon-z-dodatkami-teriyaki-kung-pao-kimchi-lub-satay-marki-vitasia-w-747g-lub-756g-opakowaniu-lidl-1418205",
-      "title": "Makaron Udon z dodatkami (teriyaki, kung pao, kimchi, satay) marki Vitasia w 747g lub 756g opakowaniu. @Lidl Olesno",
-      "link": "https://www.pepper.pl/promocje/makaron-udon-z-dodatkami-teriyaki-kung-pao-kimchi-lub-satay-marki-vitasia-w-747g-lub-756g-opakowaniu-lidl-1418205?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=makaron-udon-z-dodatkami-teriyaki-kung-pao-kimchi-lub-satay-marki-vitasia-w-747g-lub-756g-opakowaniu-lidl-1418205",
-      "published": "Fri, 18 Dec 2026 22:58:38 +0100",
-      "summary": "1,29zł - Lidl Makaron udon z dodatkami w czterech wersjach: teriyaki, satay, kimchi lub kung pao marki Vitasia po kolejnej obniżce ceny, znaleziony w ofercie sklepu Lidl-Olesno Standardowa cena produktu w Lidlu - 12,99zł Gramatura 747g lub…",
-      "image_url": "https://static.pepper.pl/threads/raw/7a81S/1418205_1/re/150x150/qt/55/1418205_1.jpg",
-      "price": "1,29zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Lidl",
-      "category": "Artykuły spożywcze",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Makaron+Udon+dodatkami+marki+Vitasia",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-18 22:01",
-          "price": "1,29zł",
-          "note": "Lidl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/lexar-es4-2tb-przenosny-dysk-ssd-do-1050-mbs-1418209",
-      "title": "Lexar ES4 2TB - przenośny dysk SSD, do 1050 MB/s",
-      "link": "https://www.pepper.pl/promocje/lexar-es4-2tb-przenosny-dysk-ssd-do-1050-mbs-1418209?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lexar-es4-2tb-przenosny-dysk-ssd-do-1050-mbs-1418209",
-      "published": "Fri, 18 Dec 2026 22:57:31 +0100",
-      "summary": "870,06zł - Amazon.pl Przenośny dysk SSD Lexar ES4 o pojemności 2 TB. Dobra propozycja do przechowywania zdjęć, filmów, dokumentów oraz tworzenia kopii zapasowych. Najważniejsze cechy: Pojemność: 2 TB Prędkość odczytu do 1050 MB/s Prędkość…",
-      "image_url": "https://static.pepper.pl/threads/raw/UcBQs/1418209_1/re/150x150/qt/55/1418209_1.jpg",
-      "price": "870,06zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.pl",
-      "category": "Elektronika",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Lexar+ES4+2TB+przeno%C5%9Bny+dysk",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-18 22:01",
-          "price": "870,06zł",
-          "note": "Amazon.pl"
-        }
-      ]
     },
     {
       "source": "ŁowcyChin.pl",
@@ -7264,6 +7289,30 @@
     },
     {
       "source": "Biedronka Home",
+      "deal_id": "biedronka-home:000000000000822437",
+      "title": "DREAME",
+      "link": "https://home.biedronka.pl/dreame-robot-sprzatajacy-dreame-l40s-pro-ultra-z-funkcja-mopowania-i-samoczyszczenia-bialy-000000000000822437.html",
+      "published": "Biedronka Home",
+      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
+      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwe1fd6f9d/images/hi-res/822437_999993.jpg?sw=270&sh=270&sm=fit",
+      "price": "",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Biedronka Home",
+      "category": "Dom i warsztat",
+      "store_group": "Budowlane i dom",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-DREAME",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": []
+    },
+    {
+      "source": "Biedronka Home",
       "deal_id": "biedronka-home:000000000000438424",
       "title": "MG HOME",
       "link": "https://home.biedronka.pl/mg-home-zestaw-garnkow-mg-home-verso-10-elementow-z-wkladem-do-gotowania-na-parze-000000000000438424.html",
@@ -7809,30 +7858,6 @@
       "deal_score": 0.0,
       "is_leaflet": false,
       "ceneo_url": "https://www.ceneo.pl/;szukaj-HOFFEN",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
-    },
-    {
-      "source": "Biedronka Home",
-      "deal_id": "biedronka-home:000000000000822465",
-      "title": "PHILIPS",
-      "link": "https://home.biedronka.pl/philips-generator-pary-philips-psg2000%2f20-2400-w-000000000000822465.html",
-      "published": "Biedronka Home",
-      "summary": "Promocja ze sklepu Biedronka Home (chwilowo niedostępny online).",
-      "image_url": "https://home.biedronka.pl/dw/image/v2/BJJL_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwca60e6e6/images/hi-res/822465_6MOOD2.jpg?sw=270&sh=270&sm=fit",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Biedronka Home",
-      "category": "Dom i warsztat",
-      "store_group": "Budowlane i dom",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-PHILIPS",
       "price_status": "",
       "price_verdict": "",
       "compared_offers": [],
