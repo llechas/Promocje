@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 00:29",
+  "updated_at": "2026-12-19 01:30",
   "deals": [
     {
       "source": "Aldi.pl (Oferty)",
@@ -280,6 +280,46 @@
       ]
     },
     {
+      "source": "Lidl.pl (Promocje)",
+      "deal_id": "lidl:100411335",
+      "title": "CRIVIT Kurtka termiczna damska softshell",
+      "link": "https://www.lidl.pl/p/crivit-kurtka-termiczna-damska-softshell/p100411335",
+      "published": "Aktualna oferta Lidl.pl",
+      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
+      "image_url": "https://www.lidl.pl/assets/gcpaa1e8103bb8b46458cc3e827bfed0eca.jpg",
+      "price": "59,50 zł",
+      "old_price": "119 zł",
+      "lowest_30d": "119 zł",
+      "merchant": "Lidl.pl",
+      "category": "Kategorie/Moda/Moda damska/Odzież sportowa damska/Kurtki i kamizelki sportowe",
+      "store_group": "Spożywcze i markety",
+      "discount_pct": 50,
+      "savings_pln": 59.5,
+      "deal_score": 102.97,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-CRIVIT+Kurtka+termiczna+damska+softshell",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "119 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "119 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-18 05:30",
+          "price": "59,50 zł",
+          "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
       "source": "Aldi.pl (Oferty)",
       "deal_id": "aldi:https://www.aldi.pl/produkt-szczegoly/jaja-z-wolnego-wybiegu-l-30590003.html",
       "title": "Aldi: Jaja z wolnego wybiegu L",
@@ -473,16 +513,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 18:29",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 19:19",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-18 19:19",
           "price": "84,99 zł",
           "note": "Rossmann.pl"
@@ -570,6 +600,56 @@
         {
           "date": "2026-12-19 00:29",
           "price": "83,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 00:29",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 01:30",
+          "price": "83,99 zł",
+          "note": "Rossmann.pl"
+        }
+      ]
+    },
+    {
+      "source": "Rossmann.pl",
+      "deal_id": "rossmann:366692",
+      "title": "Maybelline New York tusz do rzęs, wydłużający, Black",
+      "link": "https://www.rossmann.pl/Produkt/Tusze-do-rzes/Maybelline-New-York-Lash-Sensational-Sky-High-tusz-do-rzes-wydluzajacy-Black-7-2-ml,366692,13001",
+      "published": "Aktualna promocja Rossmann.pl",
+      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 54,99 zł.",
+      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_7_medium/366692_360_350_1797200283.webp",
+      "price": "29,99 zł",
+      "old_price": "54,99 zł",
+      "lowest_30d": "54,99 zł",
+      "merchant": "Rossmann.pl",
+      "category": "Makijaż i paznokcie-Oczy-Tusze do rzęs",
+      "store_group": "Odzież i uroda",
+      "discount_pct": 45,
+      "savings_pln": 25.0,
+      "deal_score": 91.25,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Maybelline+New+York+tusz+do",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "54,99 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "30 dni przed obniżką",
+          "price": "54,99 zł",
+          "note": "Najniższa z 30 dni (Omnibus)"
+        },
+        {
+          "date": "2026-12-15 06:09",
+          "price": "29,99 zł",
           "note": "Rossmann.pl"
         }
       ]
@@ -763,16 +843,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 19:19",
-          "price": "114,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
-          "date": "2026-12-18 19:19",
-          "price": "84,99 zł",
-          "note": "Rossmann.pl"
-        },
-        {
           "date": "2026-12-18 20:01",
           "price": "83,99 zł",
           "note": "Rossmann.pl"
@@ -859,6 +929,16 @@
         },
         {
           "date": "2026-12-19 00:29",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 01:30",
+          "price": "83,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 01:30",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
         }
@@ -888,11 +968,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "259,99 zł",
-          "note": "przed promocją"
-        },
-        {
           "date": "30 dni przed obniżką",
           "price": "134,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
@@ -979,6 +1054,16 @@
         },
         {
           "date": "2026-12-19 00:29",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 00:29",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 01:30",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1008,16 +1093,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "259,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "134,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
           "date": "2026-12-18 17:55",
           "price": "114,99 zł",
           "note": "Rossmann.pl"
@@ -1104,6 +1179,16 @@
         },
         {
           "date": "2026-12-19 00:29",
+          "price": "149,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 01:30",
+          "price": "114,99 zł",
+          "note": "Rossmann.pl"
+        },
+        {
+          "date": "2026-12-19 01:30",
           "price": "149,99 zł",
           "note": "Rossmann.pl"
         }
@@ -1592,11 +1677,11 @@
     {
       "source": "Lidl.pl (Promocje)",
       "deal_id": "lidl:100413390",
-      "title": "ESMARA MEN Piżama męska świąteczna (Czerwony, XXL (60/62))",
-      "link": "https://www.lidl.pl/p/esmara-men-pizama-meska-swiateczna/p100413390005",
+      "title": "ESMARA MEN Piżama męska świąteczna",
+      "link": "https://www.lidl.pl/p/esmara-men-pizama-meska-swiateczna/p100413390",
       "published": "Aktualna oferta Lidl.pl",
       "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcp5166b531679a435c852d47554eed380b.png",
+      "image_url": "https://www.lidl.pl/assets/gcpa40af5641cc24b33b5ecee4741930608.png",
       "price": "20,99 zł",
       "old_price": "34,99 zł",
       "lowest_30d": "34,99 zł",
@@ -1613,57 +1698,12 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "przed promocją",
-          "price": "34,99 zł",
-          "note": "przed promocją"
-        },
-        {
           "date": "30 dni przed obniżką",
           "price": "34,99 zł",
           "note": "Najniższa z 30 dni (Omnibus)"
         },
         {
-          "date": "2026-12-18 23:22",
-          "price": "20,99 zł",
-          "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Lidl.pl (Promocje)",
-      "deal_id": "lidl:100412124",
-      "title": "ESMARA® Piżama damska świąteczna",
-      "link": "https://www.lidl.pl/p/esmara-pizama-damska-swiateczna/p100412124",
-      "published": "Aktualna oferta Lidl.pl",
-      "summary": "Megaokazja • Promocja bezpośrednio ze sklepu Lidl.pl.",
-      "image_url": "https://www.lidl.pl/assets/gcpb91fdb2026ba47cbba70860d671eb098.png",
-      "price": "20,99 zł",
-      "old_price": "34,99 zł",
-      "lowest_30d": "34,99 zł",
-      "merchant": "Lidl.pl",
-      "category": "Kategorie/Moda/Moda damska/Bielizna nocna & szlafroki/Piżamy",
-      "store_group": "Spożywcze i markety",
-      "discount_pct": 40,
-      "savings_pln": 14.0,
-      "deal_score": 80.7,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-ESMARA+Pi%C5%BCama+damska+%C5%9Bwi%C4%85teczna",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "34,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "34,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-18 23:22",
+          "date": "2026-12-19 01:30",
           "price": "20,99 zł",
           "note": "Lidl.pl"
         }
@@ -2096,6 +2136,41 @@
           "date": "2026-12-13 23:49",
           "price": "119 zł",
           "note": "Lidl.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/odkurzacz-workowy-linia-500-eb51a3wb-78-db-1418256",
+      "title": "Odkurzacz workowy linia 500 EB51A3WB 78 dB",
+      "link": "https://www.pepper.pl/promocje/odkurzacz-workowy-linia-500-eb51a3wb-78-db-1418256?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=odkurzacz-workowy-linia-500-eb51a3wb-78-db-1418256",
+      "published": "Sat, 19 Dec 2026 02:05:16 +0100",
+      "summary": "299zł - Neonet Cena z kodem rabatowym: WYPRZEDAZ Najniższa cena na Ceneo: 434,43 zł Electrolux EB51A3WB to kompaktowy odkurzacz workowy, zaprojektowany z myślą o efektywnym sprzątaniu twardych podłóg oraz dywanów przy użyciu szczotki AllFl…",
+      "image_url": "https://static.pepper.pl/threads/raw/GWjgw/1418256_1/re/150x150/qt/55/1418256_1.jpg",
+      "price": "299zł",
+      "old_price": "434,43 zł",
+      "lowest_30d": "",
+      "merchant": "Neonet",
+      "category": "Dom i mieszkanie",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 31,
+      "savings_pln": 135.43,
+      "deal_score": 68.77,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Odkurzacz+workowy+linia+500+EB51A3WB",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "przed promocją",
+          "price": "434,43 zł",
+          "note": "przed promocją"
+        },
+        {
+          "date": "2026-12-19 01:30",
+          "price": "299zł",
+          "note": "Neonet"
         }
       ]
     },
@@ -2961,46 +3036,6 @@
           "date": "2026-12-17 05:11",
           "price": "71,99 zł",
           "note": "Lidl.pl"
-        }
-      ]
-    },
-    {
-      "source": "Rossmann.pl",
-      "deal_id": "rossmann:2143471",
-      "title": "Ziaja zestaw kosmetyków dla kobiet, peeling cukrowy 300ml + żel pod prysznic 500ml + pianka do mycia 250ml + krem do rąk 50ml",
-      "link": "https://www.rossmann.pl/Produkt/Zestawy-kosmetykow/Ziaja-Marshmallow-zestaw-kosmetykow-dla-kobiet-peeling-cukrowy-300ml-zel-pod-prysznic-500ml-pia,2143471,20442",
-      "published": "Aktualna promocja Rossmann.pl",
-      "summary": "Promocja w drogerii Rossmann.pl • Najniższa z 30 dni: 59,99 zł.",
-      "image_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_medium/2143471_360_350_1796151414.webp",
-      "price": "51,99 zł",
-      "old_price": "64,99 zł",
-      "lowest_30d": "59,99 zł",
-      "merchant": "Rossmann.pl",
-      "category": "Pielęgnacja i higiena-Ciało-Zestawy kosmetyków",
-      "store_group": "Odzież i uroda",
-      "discount_pct": 20,
-      "savings_pln": 13.0,
-      "deal_score": 40.65,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ziaja+zestaw+kosmetyk%C3%B3w+dla+kobiet",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "przed promocją",
-          "price": "64,99 zł",
-          "note": "przed promocją"
-        },
-        {
-          "date": "30 dni przed obniżką",
-          "price": "59,99 zł",
-          "note": "Najniższa z 30 dni (Omnibus)"
-        },
-        {
-          "date": "2026-12-18 04:34",
-          "price": "51,99 zł",
-          "note": "Rossmann.pl"
         }
       ]
     },
@@ -4198,16 +4233,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 17:55",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 18:29",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 18:29",
           "price": "150 zł",
           "note": "Pepco.pl"
@@ -4294,6 +4319,16 @@
         },
         {
           "date": "2026-12-19 00:29",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 00:29",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 01:30",
           "price": "120 zł",
           "note": "Pepco.pl"
         }
@@ -4323,16 +4358,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 18:29",
-          "price": "120 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 18:29",
-          "price": "150 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 19:19",
           "price": "120 zł",
           "note": "Pepco.pl"
@@ -4419,6 +4444,16 @@
         },
         {
           "date": "2026-12-19 00:29",
+          "price": "150 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 01:30",
+          "price": "120 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 01:30",
           "price": "150 zł",
           "note": "Pepco.pl"
         }
@@ -4538,16 +4573,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 17:55",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 18:29",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 18:29",
           "price": "30 zł",
           "note": "Pepco.pl"
@@ -4634,6 +4659,16 @@
         },
         {
           "date": "2026-12-19 00:29",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 00:29",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 01:30",
           "price": "35 zł",
           "note": "Pepco.pl"
         }
@@ -4783,16 +4818,6 @@
       "compared_offers": [],
       "price_history": [
         {
-          "date": "2026-12-18 18:29",
-          "price": "35 zł",
-          "note": "Pepco.pl"
-        },
-        {
-          "date": "2026-12-18 18:29",
-          "price": "30 zł",
-          "note": "Pepco.pl"
-        },
-        {
           "date": "2026-12-18 19:19",
           "price": "35 zł",
           "note": "Pepco.pl"
@@ -4881,6 +4906,136 @@
           "date": "2026-12-19 00:29",
           "price": "30 zł",
           "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 01:30",
+          "price": "35 zł",
+          "note": "Pepco.pl"
+        },
+        {
+          "date": "2026-12-19 01:30",
+          "price": "30 zł",
+          "note": "Pepco.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/samsung-s26-ultra-12512-amazones-1418258",
+      "title": "Samsung S26 Ultra 12/512 Amazon.es",
+      "link": "https://www.pepper.pl/promocje/samsung-s26-ultra-12512-amazones-1418258?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=samsung-s26-ultra-12512-amazones-1418258",
+      "published": "Sat, 19 Dec 2026 02:21:58 +0100",
+      "summary": "4 873zł - Amazon.es Sprzedaje i wysyła Amazon Hiszpania. W cenie o 100€ niższej wersja 12/256 = 4425 zł po dzisiejszym kursie wymiany. Oczywiście możliwość zakupu na firmę wtedy odpowiednio cena netto za wersję 512gb = 4026 netto lub 256 G…",
+      "image_url": "https://static.pepper.pl/threads/raw/9OYCi/1418258_1/re/150x150/qt/55/1418258_1.jpg",
+      "price": "4 873zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.es",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Samsung+S26+Ultra+12+512",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-19 01:30",
+          "price": "4 873zł",
+          "note": "Amazon.es"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/baseus-ladowarka-sieciowa-enerfill-fe11-2-x-usb-c-usb-a-100w-1418257",
+      "title": "Baseus Ładowarka sieciowa EnerFill FE11 2 x USB-C / USB-A 100W",
+      "link": "https://www.pepper.pl/promocje/baseus-ladowarka-sieciowa-enerfill-fe11-2-x-usb-c-usb-a-100w-1418257?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=baseus-ladowarka-sieciowa-enerfill-fe11-2-x-usb-c-usb-a-100w-1418257",
+      "published": "Sat, 19 Dec 2026 02:20:26 +0100",
+      "summary": "59,99zł - Neonet Darmowy odbiór w salonie Cena z kodem rabatowym: WYPRZEDAZ Baseus EnerFill FE11 to kompaktowa ładowarka sieciowa o mocy 100W, wykorzystująca technologię GaN. Wyposażona jest w dwa porty USB-C oraz jeden port USB-A, co umoż…",
+      "image_url": "https://static.pepper.pl/threads/raw/q4XRe/1418257_1/re/150x150/qt/55/1418257_1.jpg",
+      "price": "59,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Neonet",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Baseus+%C5%81adowarka+sieciowa+EnerFill+FE11",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-19 01:30",
+          "price": "59,99zł",
+          "note": "Neonet"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/cisnieniomierz-naramienny-omron-x1-easyfit-mankiet-fit-cuff-22-42cm-sprawdzony-klinicznie-wykrywanie-arytmii-5lat-gwarancji-at-amazon-1418255",
+      "title": "Ciśnieniomierz naramienny OMRON X1 EasyFit, Mankiet Fit Cuff 22-42cm, sprawdzony klinicznie, wykrywanie arytmii (5lat gwarancji) @Amazon",
+      "link": "https://www.pepper.pl/promocje/cisnieniomierz-naramienny-omron-x1-easyfit-mankiet-fit-cuff-22-42cm-sprawdzony-klinicznie-wykrywanie-arytmii-5lat-gwarancji-at-amazon-1418255?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=cisnieniomierz-naramienny-omron-x1-easyfit-mankiet-fit-cuff-22-42cm-sprawdzony-klinicznie-wykrywanie-arytmii-5lat-gwarancji-at-amazon-1418255",
+      "published": "Sat, 19 Dec 2026 01:43:39 +0100",
+      "summary": "91,99zł - Amazon.pl Linka do specyfikacji KLIK Prosty ciśnieniomierz na ramię do użytku domowego Monitorowanie ciśnienia krwi powinno być proste i bezstresowe. Ciśnieniomierz ramienny OMRON X1 EasyFit pomaga szybko i wygodnie mierzyć ciśni…",
+      "image_url": "https://static.pepper.pl/threads/raw/h4TPq/1418255_1/re/150x150/qt/55/1418255_1.jpg",
+      "price": "91,99zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Amazon.pl",
+      "category": "Zdrowie i uroda",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Ci%C5%9Bnieniomierz+naramienny+OMRON+X1+EasyFit",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-19 01:30",
+          "price": "91,99zł",
+          "note": "Amazon.pl"
+        }
+      ]
+    },
+    {
+      "source": "Pepper.pl",
+      "deal_id": "https://www.pepper.pl/promocje/anker-nano-ladowarka-usb-c-45w-gan-z-inteligentnym-wyswietlaczem-czarna-a121dg11-1418254",
+      "title": "Anker Nano ładowarka USB-C 45W GaN z inteligentnym wyświetlaczem czarna (A121DG11)",
+      "link": "https://www.pepper.pl/promocje/anker-nano-ladowarka-usb-c-45w-gan-z-inteligentnym-wyswietlaczem-czarna-a121dg11-1418254?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=anker-nano-ladowarka-usb-c-45w-gan-z-inteligentnym-wyswietlaczem-czarna-a121dg11-1418254",
+      "published": "Sat, 19 Dec 2026 01:37:59 +0100",
+      "summary": "89zł - Allegro Szybka Ładowarka USB-C Anker 45W z Wyświetlaczem LED Szukasz niezawodnej ładowarki, która szybko i bezpiecznie naładuje Twój telefon, tablet lub laptop?.... Najważniejsze zalety: Moc 45W z technologią PowerIQ 3.0: Błyskawicz…",
+      "image_url": "https://static.pepper.pl/threads/raw/ebrcx/1418254_1/re/150x150/qt/55/1418254_1.jpg",
+      "price": "89zł",
+      "old_price": "",
+      "lowest_30d": "",
+      "merchant": "Allegro",
+      "category": "Elektronika",
+      "store_group": "Elektronika i okazje",
+      "discount_pct": 0,
+      "savings_pln": 0.0,
+      "deal_score": 0.0,
+      "is_leaflet": false,
+      "ceneo_url": "https://www.ceneo.pl/;szukaj-Anker+Nano+%C5%82adowarka+USB-C+45W",
+      "price_status": "",
+      "price_verdict": "",
+      "compared_offers": [],
+      "price_history": [
+        {
+          "date": "2026-12-19 01:30",
+          "price": "89zł",
+          "note": "Allegro"
         }
       ]
     },
@@ -5543,150 +5698,6 @@
           "note": "Decathlon"
         }
       ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/suzuki-vitara-14-boosterjet-mild-hybrid-2wd-6mt-premium-rocznik-2026-1418221",
-      "title": "Suzuki Vitara 1.4 BoosterJet mild Hybrid 2WD 6MT Premium (rocznik 2026)",
-      "link": "https://www.pepper.pl/promocje/suzuki-vitara-14-boosterjet-mild-hybrid-2wd-6mt-premium-rocznik-2026-1418221?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=suzuki-vitara-14-boosterjet-mild-hybrid-2wd-6mt-premium-rocznik-2026-1418221",
-      "published": "Sat, 19 Dec 2026 00:01:09 +0100",
-      "summary": "89 900zł • Silnik i układ napędowy. Czterocylindrowa jednostka turbodoładowana 1.4 BoosterJet (K14D, 1373 cm³) z układem miękkiej hybrydy (mild Hybrid) i napędem na przednią oś (2WD). • Moc i moment obrotowy. 110 KM (80,9 kW) oraz 235 Nm d…",
-      "image_url": "https://static.pepper.pl/threads/raw/f4tkZ/1418221_1/re/150x150/qt/55/1418221_1.jpg",
-      "price": "89 900zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Motoryzacja",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Suzuki+Vitara+BoosterJet+mild+Hybrid",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-18 23:22",
-          "price": "89 900zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/polka-boczna-preston-ventalite-side-tray-xl-1418218",
-      "title": "Półka Boczna Preston Ventalite Side Tray - XL",
-      "link": "https://www.pepper.pl/promocje/polka-boczna-preston-ventalite-side-tray-xl-1418218?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=polka-boczna-preston-ventalite-side-tray-xl-1418218",
-      "published": "Fri, 18 Dec 2026 23:55:48 +0100",
-      "summary": "299zł Od jakiegoś czasu wsiąkam w feeder i powoli sobie kompletuję graty pod stanowisko. Wpadła mi w oko taka wrzutka na grupie zapalonych feederowców – sprawdziłem ceny i nigdzie nie widziałem taniej, więc wrzucam dla fanów wędkarstwa. Ta…",
-      "image_url": "https://static.pepper.pl/threads/raw/2lf8N/1418218_1/re/150x150/qt/55/1418218_1.jpg",
-      "price": "299zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "",
-      "category": "Sport i turystyka",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-P%C3%B3%C5%82ka+Boczna+Preston+Ventalite+Side",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-18 22:57",
-          "price": "299zł",
-          "note": "Pepper.pl"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/damski-zegarek-timex-q-tw2v65900-36mm-3168eur-1418220",
-      "title": "Damski zegarek Timex Q TW2V65900 36mm - 31,68€",
-      "link": "https://www.pepper.pl/promocje/damski-zegarek-timex-q-tw2v65900-36mm-3168eur-1418220?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=damski-zegarek-timex-q-tw2v65900-36mm-3168eur-1418220",
-      "published": "Fri, 18 Dec 2026 23:51:39 +0100",
-      "summary": "141,61zł - Amazon.de Darmowa wysyłka do punktów odbioru.",
-      "image_url": "https://static.pepper.pl/threads/raw/RDvY6/1418220_1/re/150x150/qt/55/1418220_1.jpg",
-      "price": "141,61zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Amazon.de",
-      "category": "Moda",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Damski+zegarek+Timex+TW2V65900+36mm",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-18 22:57",
-          "price": "141,61zł",
-          "note": "Amazon.de"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/final-fantasy-vii-remake-intergrade-steam-epic-games-1418219",
-      "title": "FINAL FANTASY VII REMAKE / REBIRTH - STEAM / EPIC GAMES",
-      "link": "https://www.pepper.pl/promocje/final-fantasy-vii-remake-intergrade-steam-epic-games-1418219?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=final-fantasy-vii-remake-intergrade-steam-epic-games-1418219",
-      "published": "Fri, 18 Dec 2026 23:50:09 +0100",
-      "summary": "28,62zł - Steam FINAL FANTASY VII REMAKE INTERGRADE – 28,62 zł (Steam / Epic Games Store) Świetna okazja na pierwszą część odświeżonej trylogii Final Fantasy VII w kompletnym wydaniu Intergrade (zawiera podstawową grę, fabularny dodatek Ep…",
-      "image_url": "https://static.pepper.pl/threads/raw/GfzAy/1418219_1/re/150x150/qt/55/1418219_1.jpg",
-      "price": "28,62zł",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Steam",
-      "category": "Gaming",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-FINAL+FANTASY+VII+REMAKE+REBIRTH",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": [
-        {
-          "date": "2026-12-18 22:57",
-          "price": "28,62zł",
-          "note": "Steam"
-        }
-      ]
-    },
-    {
-      "source": "Pepper.pl",
-      "deal_id": "https://www.pepper.pl/promocje/kody-ceneo-20150-i-40400-1418217",
-      "title": "Kod w aplikacji Ceneo 40/400",
-      "link": "https://www.pepper.pl/promocje/kody-ceneo-20150-i-40400-1418217?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=kody-ceneo-20150-i-40400-1418217",
-      "published": "Fri, 18 Dec 2026 23:39:58 +0100",
-      "summary": "Ceneo Kody w aplikacji Ceneo 40/400 40SANTA ceneo.pl/NewsletterOpen?data=PqEer-KliO1QcmR4zaOlPEh2q1_j9TsLf8_Sq8RqdiP8J0B08d9y6FkuRvZl30R15klTdWdh2isXt_1m8ZcOcFPeH213Eof3dy_qerMRxAzUAd_dV6qgkHm3nyAnPUOGkFVvm_uWZZqnwm8RfjlS5w==",
-      "image_url": "https://static.pepper.pl/threads/raw/gso5I/1418217_1/re/150x150/qt/55/1418217_1.jpg",
-      "price": "",
-      "old_price": "",
-      "lowest_30d": "",
-      "merchant": "Ceneo",
-      "category": "Internet i usługi telekomunikacyjne",
-      "store_group": "Elektronika i okazje",
-      "discount_pct": 0,
-      "savings_pln": 0.0,
-      "deal_score": 0.0,
-      "is_leaflet": false,
-      "ceneo_url": "https://www.ceneo.pl/;szukaj-Kod+aplikacji+40+400",
-      "price_status": "",
-      "price_verdict": "",
-      "compared_offers": [],
-      "price_history": []
     },
     {
       "source": "ŁowcyChin.pl",
